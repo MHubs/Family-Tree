@@ -1,0 +1,1916 @@
+{
+ "people": [
+  {
+   "id": "ruth-cobb-1781",
+   "birth": {
+    "date": "5 Feb 1781",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r5-tolland-cobb",
+     "src-hub-waldo"
+    ]
+   },
+   "story": "Ruth was born at Tolland and moved with her parents to Springfield, Vermont. She married the widower Isaac Hubbard there in December 1805. Three months later her father died on his way home. Her youngest child was the Rev. Isaac George Hubbard. She died less than three weeks after her husband.",
+   "notes": "Tolland had other Ruth Cobbs. One was her aunt, who married Ephraim West; another married Gurdon Manning in 1816."
+  },
+  {
+   "id": "samuel-cobb-1746",
+   "birth": {
+    "date": "2 Aug 1746",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r5-tolland-cobb-1743"
+    ]
+   },
+   "death": {
+    "date": "15 Mar 1806",
+    "place": "Springfield, Vermont",
+    "sources": [
+     "src-r5-cobb-death-card"
+    ]
+   },
+   "occupation": "Physician",
+   "story": "Samuel lost his mother when he was four months old. He became a doctor like his father, married twice at Tolland, and moved to Springfield, Vermont. He died in March 1806 at the house of the Rev. R. Smiley, on his way home from the center of town.",
+   "notes": "His age at death, 59 years, 7 months and 13 days, gives exactly his recorded birthday."
+  },
+  {
+   "id": "ann-slate-cobb",
+   "notes": "The register copy can be read Slat, Stal or Steel; Waldo prints Slate. Ann Slate, born at Mansfield in 1756 to Ezekiel, is not her: she married William Martin."
+  },
+  {
+   "id": "mary-hinckley-cobb",
+   "birth": {
+    "date": "26 Sep 1718",
+    "place": "Barnstable, Massachusetts",
+    "sources": [
+     "src-r5-hinckley-cbr"
+    ]
+   },
+   "death": {
+    "date": "9 Dec 1746",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r5-tolland-cobb-1743"
+    ]
+   },
+   "story": "Mary married Dr. Samuel Cobb in August 1743. She died at 28, four months after her son Samuel was born.",
+   "notes": "The Goodspeed history puts her birth in 1719."
+  },
+  {
+   "id": "thankful-hinckley-hatch",
+   "birth": {
+    "date": "2 Dec 1723",
+    "place": "Barnstable, Massachusetts",
+    "sources": [
+     "src-r5-hinckley-cbr",
+     "src-r5-otis"
+    ]
+   },
+   "story": "Thankful married Jonathan Hatch at Tolland in September 1740, when she was sixteen, and was widowed within three years. Her elder daughter Rebecca died in 1749. The Hinckley genealogy says she later married George Nye."
+  },
+  {
+   "id": "ichabod-hinckley-of-tolland",
+   "birth": {
+    "date": "28 Aug 1680",
+    "place": "Barnstable, Massachusetts",
+    "sources": [
+     "src-r5-otis",
+     "src-r5-hinckley-cbr"
+    ]
+   },
+   "death": {
+    "date": "10 May 1768",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r5-hinckley-cbr",
+     "src-hub-waldo"
+    ]
+   },
+   "story": "Ichabod moved from Barnstable to Tolland about 1732 and lived to 87. Jonathan Hatch chose him to carry out his will.",
+   "notes": "Ichabod probably stands in the tree twice. Isaac Hubbard descended from his daughter Thankful, and Isaac’s wife Ruth Cobb from his daughter Mary."
+  },
+  {
+   "id": "isaac-george-hubbard-1818",
+   "notes": "His death record gives his age as 60 years, 11 months and 17 days, and heart disease as the cause."
+  },
+  {
+   "id": "hannah-davis-boston",
+   "name": "Hannah Call",
+   "notes": "Her surname comes from a Boston marriage of 1799 and her daughter’s middle name. It is probable, not proven. Another Hannah Call, daughter of Nathaniel and Elizabeth, married Jacob Stearns and is a different person."
+  },
+  {
+   "id": "recompense-stimpson",
+   "birth": {
+    "date": "21 Feb 1728",
+    "place": "",
+    "sources": [
+     "src-r5-findagrave-stimpson"
+    ]
+   },
+   "death": {
+    "date": "17 Mar 1790",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r5-findagrave-stimpson"
+    ]
+   },
+   "notes": "The dates come from a cemetery index only. No gravestone picture has been seen."
+  },
+  {
+   "id": "isaac-hall-1740",
+   "notes": "Born in January 1739 by the old calendar, 1740 by the new. His death is in conflict. The Hall genealogy says 24 November 1789, a cemetery index 29 November 1789, and a family Bible copied in the Cutter genealogy 24 November 1805, aged 66. A deed recorded in 1789 names him; the date it was signed has not been read."
+  },
+  {
+   "id": "ebenezer-cutter",
+   "birth": {
+    "date": "11 Nov 1698",
+    "place": "Charlestown, Massachusetts",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "death": {
+    "date": "29 Jun 1750",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "story": "Ebenezer married his first cousin Sarah Cutter in 1722 and later moved to Medford. The family history says he gave fuel to his pastor at Cambridge."
+  },
+  {
+   "id": "sarah-cutter-cutter",
+   "death": {
+    "date": "4 Feb 1788",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "notes": "Baptised 18 October 1702."
+  },
+  {
+   "id": "david-goodrich-1667",
+   "notes": "The Goodrich genealogy gives his birth as 4 May 1667; the printed town records have 10 June 1666."
+  },
+  {
+   "id": "william-goodrich-of-wethersfield",
+   "death": {
+    "date": "1676",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-r5-wethersfield-goodrich",
+     "src-hub-goodrich"
+    ]
+   }
+  },
+  {
+   "id": "benjamin-churchill-of-wethersfield",
+   "birth": {
+    "date": "16 May 1652",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-r5-wethersfield-churchill"
+    ]
+   }
+  },
+  {
+   "id": "joseph-hatch-1654",
+   "death": {
+    "date": "16 Feb 1735",
+    "place": "Falmouth, Massachusetts",
+    "sources": [
+     "src-r5-otis"
+    ]
+   },
+   "notes": "Otis took his age, 83, from the gravestone. The birth date in the Hatch genealogy makes him 80."
+  },
+  {
+   "id": "philip-delano",
+   "death": {
+    "date": "between Aug 1681 and 4 Mar 1682",
+    "place": "Duxbury, Massachusetts",
+    "sources": [
+     "src-r5-delano-estate"
+    ]
+   },
+   "notes": "The settlement of his estate names several children but not Jonathan."
+  },
+  {
+   "id": "samuel-cobb-1716",
+   "notes": "Two printed books say he was born in Wales. Someone has written “No” and “Barnstable” beside that sentence in a scanned copy, so the birthplace is left open. He is not the Samuel born on 26 October 1716 in Otis’s book, who belonged to the Isum family."
+  },
+  {
+   "id": "mary-bassett-hinckley",
+   "name": "Mary Bassett",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "mary-goodspeed-hinckley",
+   "name": "Mary Goodspeed",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "10 Jan 1678",
+    "place": "Barnstable, Massachusetts",
+    "sources": [
+     "src-r5-otis",
+     "src-r5-hinckley-cbr"
+    ]
+   },
+   "death": {
+    "date": "1 Oct 1719",
+    "place": "Barnstable, Massachusetts",
+    "sources": [
+     "src-r5-goodspeed",
+     "src-r5-hinckley-cbr"
+    ]
+   },
+   "notes": "Her father spoke his last wishes in September 1677, so she was probably born four months after he died."
+  },
+  {
+   "id": "john-hinckley-1644",
+   "name": "Ensign John Hinckley",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "24 May 1644",
+    "place": "Barnstable, Massachusetts",
+    "sources": [
+     "src-r5-hinckley-cbr"
+    ]
+   },
+   "death": {
+    "date": "7 Dec 1709",
+    "place": "Barnstable, Massachusetts",
+    "sources": [
+     "src-r5-otis",
+     "src-r5-hinckley-cbr"
+    ]
+   },
+   "story": "John was a large landholder at Barnstable and a brother of Governor Thomas Hinckley. Four of his sons settled in Connecticut."
+  },
+  {
+   "id": "bethia-lothrop",
+   "name": "Bethia Lothrop",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "23 Jul 1649",
+    "place": "Barnstable, Massachusetts",
+    "sources": [
+     "src-r5-hinckley-cbr"
+    ]
+   },
+   "death": {
+    "date": "10 Jul 1697",
+    "place": "Barnstable, Massachusetts",
+    "sources": [
+     "src-r5-otis",
+     "src-r5-hinckley-cbr"
+    ]
+   },
+   "story": "Bethia was baptised by her grandfather, the Rev. John Lothrop."
+  },
+  {
+   "id": "samuel-hinckley",
+   "name": "Samuel Hinckley",
+   "sex": "M",
+   "living": false,
+   "story": "Samuel came from Tenterden in Kent on the ship Hercules in 1635, with his wife Sarah, and settled at Barnstable. In 1651 he and Jonathan Hatch, another ancestor of this family, were prosecuted for hiring land from the Indians."
+  },
+  {
+   "id": "sarah-unknown-hinckley",
+   "name": "Sarah (surname unknown) Hinckley",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "thomas-lothrop-barnstable",
+   "name": "Thomas Lothrop",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1621",
+    "place": "England",
+    "sources": [
+     "src-r5-hinckley-cbr"
+    ]
+   }
+  },
+  {
+   "id": "sarah-learned",
+   "name": "Sarah Learned",
+   "sex": "F",
+   "living": false,
+   "notes": "She was the widow of Thomas Ewer."
+  },
+  {
+   "id": "william-learned",
+   "name": "William Learned",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "john-lothrop-minister",
+   "name": "Rev. John Lothrop",
+   "sex": "M",
+   "living": false,
+   "death": {
+    "date": "8 Nov 1653",
+    "place": "Barnstable, Massachusetts",
+    "sources": [
+     "src-r5-hinckley-cbr"
+    ]
+   },
+   "occupation": "Minister",
+   "story": "John Lothrop led an independent church in London. Otis says he was held in prison for two years, until the spring of 1634, and that his wife died about then. He then came to New England, and led his church to Barnstable about 1639."
+  },
+  {
+   "id": "benjamin-goodspeed",
+   "name": "Benjamin Goodspeed",
+   "sex": "M",
+   "living": false,
+   "story": "Benjamin was dying of a wound in 1677 when he left everything to “his Loving wife” by word of mouth."
+  },
+  {
+   "id": "roger-goodspeed",
+   "name": "Roger Goodspeed",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "alice-goodspeed",
+   "name": "Alice (surname unknown) Goodspeed",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "mary-davis-1654",
+   "name": "Mary Davis",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "3 Jan 1654",
+    "place": "Barnstable, Massachusetts",
+    "sources": [
+     "src-r5-otis"
+    ]
+   },
+   "story": "Mary was first the wife of Benjamin Goodspeed. Twenty years after his death she married Ensign John Hinckley, whose son Ichabod later married her daughter Mary."
+  },
+  {
+   "id": "john-davis-barnstable",
+   "name": "John Davis",
+   "sex": "M",
+   "living": false,
+   "death": {
+    "date": "1703",
+    "place": "Barnstable, Massachusetts",
+    "sources": [
+     "src-r5-otis"
+    ]
+   }
+  },
+  {
+   "id": "hannah-linnell",
+   "name": "Hannah Linnell",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "dolar-davis",
+   "name": "Dolar Davis",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "robert-linnell",
+   "name": "Robert Linnell",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "nathaniel-cutter-1663",
+   "name": "Nathaniel Cutter",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "11 Dec 1663",
+    "place": "Cambridge, Massachusetts",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   }
+  },
+  {
+   "id": "mary-fillebrown",
+   "name": "Mary Fillebrown",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "5 May 1662",
+    "place": "",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   }
+  },
+  {
+   "id": "thomas-fillebrown",
+   "name": "Thomas Fillebrown",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "anne-fillebrown",
+   "name": "Anne (surname unknown) Fillebrown",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "william-cutter-1650",
+   "name": "William Cutter",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "22 Feb 1650",
+    "place": "Cambridge, Massachusetts",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   }
+  },
+  {
+   "id": "rebecca-rolfe",
+   "name": "Rebecca Rolfe",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "john-rolfe-of-cambridge",
+   "name": "John Rolfe",
+   "sex": "M",
+   "living": false,
+   "death": {
+    "date": "1 Oct 1681",
+    "place": "Cambridge, Massachusetts",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "notes": "He came from Newbury by way of Nantucket. He is not the John Rolfe of Virginia."
+  },
+  {
+   "id": "richard-cutter",
+   "name": "Richard Cutter",
+   "sex": "M",
+   "living": false,
+   "occupation": "Cooper",
+   "story": "Richard became a freeman in June 1641. He told his church that he had come over by sea and had a hard voyage. Two of his sons, William and Nathaniel, are both ancestors of this family."
+  },
+  {
+   "id": "frances-cutter",
+   "name": "Frances (surname unknown) Cutter",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "elizabeth-cutter-immigrant",
+   "name": "Elizabeth (surname unknown) Cutter",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1575",
+    "place": "England",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "death": {
+    "date": "10 Jan 1664",
+    "place": "Cambridge, Massachusetts",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "story": "Elizabeth was a widow of about 65 when she crossed the Atlantic around 1640. She died at Cambridge at about 89. The family history says the Cutters came from Newcastle upon Tyne.",
+   "notes": "She would have been about 45 when her son Richard was born, which is late but possible. Her age at death may be overstated."
+  },
+  {
+   "id": "sarah-marvin",
+   "name": "Sarah Marvin",
+   "sex": "F",
+   "living": false,
+   "death": {
+    "date": "1702",
+    "place": "",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   }
+  },
+  {
+   "id": "matthew-marvin",
+   "name": "Matthew Marvin",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "elizabeth-unknown-marvin",
+   "name": "Elizabeth (surname unknown) Marvin",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "josiah-churchill",
+   "name": "Josiah Churchill",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "elizabeth-unknown-churchill",
+   "name": "Elizabeth (surname unknown) Churchill",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1616",
+    "place": "",
+    "sources": [
+     "src-r5-wethersfield-churchill"
+    ]
+   },
+   "death": {
+    "date": "8 Sep 1700",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-r5-wethersfield-churchill"
+    ]
+   }
+  },
+  {
+   "id": "susanna-blodget",
+   "name": "Susanna Blodget",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "hester-dewsbury",
+   "name": "Hester Dewsbury",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "sarah-rowley",
+   "name": "Sarah Rowley",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "henry-rowley",
+   "name": "Henry Rowley",
+   "sex": "M",
+   "living": false
+  }
+ ],
+ "parentage": [
+  {
+   "child": "ruth-cobb-1781",
+   "father": "samuel-cobb-1746",
+   "mother": "ann-slate-cobb",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Ruth of Springfield, Vermont, married Isaac Hubbard there in December 1805. Dr. Samuel Cobb, with wife Ann, died there three months later, and his exact age gives a birth on 2 August 1746, the day Tolland records for Samuel, son of Dr. Cobb. Tolland lists Ruth, born in 1781, in his family. Her son’s death record says she was born at Tolland.",
+   "sources": [
+    "src-r5-cobb-bride-card",
+    "src-r5-hubbard-groom-card",
+    "src-r5-cobb-death-card",
+    "src-r5-tolland-cobb",
+    "src-r5-isaac-george-death",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "samuel-cobb-1746",
+   "father": "samuel-cobb-1716",
+   "mother": "mary-hinckley-cobb",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the old Tolland book: his parents’ marriage in 1743, his birth in August 1746 and his mother’s death that December, all on one page. The birth entry names only the father.",
+   "sources": [
+    "src-r5-tolland-cobb-1743",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "isaac-george-hubbard-1818",
+   "father": "isaac-hubbard-1770",
+   "mother": "ruth-cobb-1781",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "His death record names Isaac Hubbard and Ruth Cobb, both born at Tolland. Three printed accounts agree.",
+   "sources": [
+    "src-r5-isaac-george-death",
+    "src-hub-waite",
+    "src-hub-ministry",
+    "src-hub-day"
+   ]
+  },
+  {
+   "child": "thankful-hinckley-hatch",
+   "father": "ichabod-hinckley-of-tolland",
+   "mother": "mary-bassett-hinckley",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Her husband’s will calls Ichabod his father-in-law. The Hinckley genealogy makes her the child of his second marriage, born in 1723. Ichabod did marry Mary Bassett at Sandwich in 1721.",
+   "sources": [
+    "src-hub-manwaring",
+    "src-hub-hatch",
+    "src-r5-tolland-hinckley",
+    "src-r5-hinckley-cbr",
+    "src-r5-otis",
+    "src-r5-hinckley-bassett"
+   ]
+  },
+  {
+   "child": "mary-hinckley-cobb",
+   "father": "ichabod-hinckley-of-tolland",
+   "mother": "mary-goodspeed-hinckley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Hinckley genealogy names her husband as Dr. Samuel Cobb. The Goodspeed history lists her as a daughter but puts her birth in 1719. No will or birth entry has been read.",
+   "sources": [
+    "src-r5-hinckley-cbr",
+    "src-r5-goodspeed",
+    "src-r5-otis"
+   ]
+  },
+  {
+   "child": "ichabod-hinckley-of-tolland",
+   "father": "john-hinckley-1644",
+   "mother": "bethia-lothrop",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Otis, using the Barnstable town record, and the Hinckley genealogy agree. Both take Ichabod to Tolland.",
+   "sources": [
+    "src-r5-otis",
+    "src-r5-hinckley-cbr"
+   ]
+  },
+  {
+   "child": "john-hinckley-1644",
+   "father": "samuel-hinckley",
+   "mother": "sarah-unknown-hinckley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Otis and the Hinckley genealogy.",
+   "sources": [
+    "src-r5-otis",
+    "src-r5-hinckley-cbr"
+   ]
+  },
+  {
+   "child": "bethia-lothrop",
+   "father": "thomas-lothrop-barnstable",
+   "mother": "sarah-learned",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Hinckley genealogy.",
+   "sources": [
+    "src-r5-hinckley-cbr"
+   ]
+  },
+  {
+   "child": "thomas-lothrop-barnstable",
+   "father": "john-lothrop-minister",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "The Hinckley genealogy.",
+   "sources": [
+    "src-r5-hinckley-cbr"
+   ]
+  },
+  {
+   "child": "sarah-learned",
+   "father": "william-learned",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "The Hinckley genealogy.",
+   "sources": [
+    "src-r5-hinckley-cbr"
+   ]
+  },
+  {
+   "child": "mary-goodspeed-hinckley",
+   "father": "benjamin-goodspeed",
+   "mother": "mary-davis-1654",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Goodspeed history, Otis and the Hinckley genealogy agree.",
+   "sources": [
+    "src-r5-goodspeed",
+    "src-r5-otis",
+    "src-r5-hinckley-cbr"
+   ]
+  },
+  {
+   "child": "benjamin-goodspeed",
+   "father": "roger-goodspeed",
+   "mother": "alice-goodspeed",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Goodspeed history.",
+   "sources": [
+    "src-r5-goodspeed"
+   ]
+  },
+  {
+   "child": "mary-davis-1654",
+   "father": "john-davis-barnstable",
+   "mother": "hannah-linnell",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Otis; the Hinckley genealogy names the same parents.",
+   "sources": [
+    "src-r5-otis",
+    "src-r5-hinckley-cbr"
+   ]
+  },
+  {
+   "child": "john-davis-barnstable",
+   "father": "dolar-davis",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Otis.",
+   "sources": [
+    "src-r5-otis"
+   ]
+  },
+  {
+   "child": "hannah-linnell",
+   "father": "robert-linnell",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Otis.",
+   "sources": [
+    "src-r5-otis"
+   ]
+  },
+  {
+   "child": "abigail-cutter-1742",
+   "father": "ebenezer-cutter",
+   "mother": "sarah-cutter-cutter",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "A deed recorded in 1789 names “Isaac Hall … & Abigail his Wife” among the heirs of both Ebenezer Cutter and his widow Sarah. The Cutter genealogy gives her birth, and the other heirs match its list of the family.",
+   "sources": [
+    "src-r5-cutter-deed",
+    "src-r5-cutter-gen",
+    "src-r3-cutter-gen",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "ebenezer-cutter",
+   "father": "nathaniel-cutter-1663",
+   "mother": "mary-fillebrown",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Cutter genealogy, which cites baptisms.",
+   "sources": [
+    "src-r5-cutter-gen"
+   ]
+  },
+  {
+   "child": "sarah-cutter-cutter",
+   "father": "william-cutter-1650",
+   "mother": "rebecca-rolfe",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Cutter genealogy, which cites her baptism and a legacy from her father.",
+   "sources": [
+    "src-r5-cutter-gen"
+   ]
+  },
+  {
+   "child": "nathaniel-cutter-1663",
+   "father": "richard-cutter",
+   "mother": "frances-cutter",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Cutter genealogy, which says he was an executor of his father’s will.",
+   "sources": [
+    "src-r5-cutter-gen"
+   ]
+  },
+  {
+   "child": "william-cutter-1650",
+   "father": "richard-cutter",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "The Cutter genealogy.",
+   "sources": [
+    "src-r5-cutter-gen"
+   ]
+  },
+  {
+   "child": "mary-fillebrown",
+   "father": "thomas-fillebrown",
+   "mother": "anne-fillebrown",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Cutter genealogy.",
+   "sources": [
+    "src-r5-cutter-gen"
+   ]
+  },
+  {
+   "child": "rebecca-rolfe",
+   "father": "john-rolfe-of-cambridge",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "The Cutter genealogy.",
+   "sources": [
+    "src-r5-cutter-gen"
+   ]
+  },
+  {
+   "child": "richard-cutter",
+   "father": null,
+   "mother": "elizabeth-cutter-immigrant",
+   "fatherGrade": "Unresolved",
+   "motherGrade": "Probable",
+   "why": "The Cutter genealogy, which used her account to Cambridge church and her will. Her husband’s name is only a guess there.",
+   "sources": [
+    "src-r5-cutter-gen"
+   ]
+  },
+  {
+   "child": "hannah-goodrich-1707",
+   "father": "david-goodrich-1667",
+   "mother": "prudence-churchill-1678",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Wethersfield’s town records, as printed in 1863, list Hannah, born 2 August 1707, to David and his second wife Prudence. The Goodrich genealogy and Jacobus agree.",
+   "sources": [
+    "src-r5-wethersfield-goodrich",
+    "src-hub-goodrich",
+    "src-hub-jacobus"
+   ]
+  },
+  {
+   "child": "prudence-churchill-1678",
+   "father": "benjamin-churchill-of-wethersfield",
+   "mother": "mary-unknown-churchill",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The printed Wethersfield records call her daughter of Benjamin Churchill. Her mother comes from the Goodrich genealogy only.",
+   "sources": [
+    "src-r5-wethersfield-goodrich",
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "child": "david-goodrich-1667",
+   "father": "william-goodrich-of-wethersfield",
+   "mother": "sarah-marvin",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "The printed Wethersfield records list David among the children of William Goodrich and Sarah Marvin. The Goodrich genealogy agrees.",
+   "sources": [
+    "src-r5-wethersfield-goodrich",
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "child": "sarah-marvin",
+   "father": "matthew-marvin",
+   "mother": "elizabeth-unknown-marvin",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Her marriage entry, as printed, calls her daughter of Matthew Marvin of Hartford. Her mother comes from the Goodrich genealogy.",
+   "sources": [
+    "src-r5-wethersfield-goodrich",
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "child": "benjamin-churchill-of-wethersfield",
+   "father": "josiah-churchill",
+   "mother": "elizabeth-unknown-churchill",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The printed Wethersfield records list a Benjamin of the right age. No record ties that birth to Prudence’s father by name.",
+   "sources": [
+    "src-r5-wethersfield-churchill"
+   ]
+  },
+  {
+   "child": "charles-stimpson-1766",
+   "father": "recompense-stimpson",
+   "mother": "susanna-blodget",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "A family record names his father. The mother is inferred: Recompense, whose name is very rare, married Susanna Blodget seven years before Charles was born. No birth record has been found.",
+   "sources": [
+    "src-r3-hall-gen",
+    "src-r5-boston-marriages"
+   ]
+  },
+  {
+   "child": "elizabeth-call-stimpson",
+   "father": "charles-davis-boston",
+   "mother": "hannah-davis-boston",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Her death record names Charles and Hannah Davis. Charles Davies married Hannah Call in Boston in 1799, and this daughter was called Elizabeth Call Davis. No birth record joins them.",
+   "sources": [
+    "src-r3-stimpson-d-1869",
+    "src-r5-davies-call"
+   ]
+  },
+  {
+   "child": "jonathan-delano-1648",
+   "father": "philip-delano",
+   "mother": "hester-dewsbury",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Philip’s estate papers do not name him. The case rests on the rare surname and land at Dartmouth. If he was Philip’s son, his birth about 1648 falls after the marriage to Hester in 1634.",
+   "sources": [
+    "src-r3-delano-page",
+    "src-r3-delano-gen",
+    "src-r5-delano-marriage"
+   ]
+  },
+  {
+   "child": "joseph-hatch-1689",
+   "father": "joseph-hatch-1654",
+   "mother": "amy-allen-hatch",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Otis gives his birth from local records and says this son moved to Tolland. The Hatch genealogy agrees, and Falmouth has his parents’ marriage in 1683.",
+   "sources": [
+    "src-r5-otis",
+    "src-hub-hatch",
+    "src-r5-falmouth-hatch"
+   ]
+  },
+  {
+   "child": "joseph-hatch-1654",
+   "father": "jonathan-hatch-1625",
+   "mother": "sarah-rowley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Otis and the Hatch genealogy.",
+   "sources": [
+    "src-r5-otis",
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "sarah-rowley",
+   "father": "henry-rowley",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Otis. Her mother was a daughter of William Palmer, by Otis’s reading of Palmer’s will of 1637.",
+   "sources": [
+    "src-r5-otis"
+   ]
+  },
+  {
+   "child": "thomas-weaver-1713",
+   "father": "john-weaver-1690",
+   "mother": "alice-berry-1690",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "The Newport records, as printed, list Thomas among the children of John and Alice, and his marriage in 1735 calls him “of John”. The Weaver genealogy agrees.",
+   "sources": [
+    "src-r5-arnold-newport",
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "john-hubbard-1655",
+   "father": "john-hubbard-of-hadley",
+   "mother": "mary-unknown-hubbard-of-hadley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Wethersfield has the birth of a John, son of John and Marie “Hubert”, on the date Judd and Jacobus give. They identify him as the later John of Glastonbury. No will or deed says so.",
+   "sources": [
+    "src-hub-judd",
+    "src-hub-jacobus",
+    "src-r5-hubert-card"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "isaac-hubbard-1770",
+   "b": "ruth-cobb-1781",
+   "date": "17 Dec 1805",
+   "place": "Springfield, Vermont",
+   "grade": "Proven",
+   "why": "Bride’s and groom’s cards from the Springfield records.",
+   "sources": [
+    "src-r5-cobb-bride-card",
+    "src-r5-hubbard-groom-card"
+   ]
+  },
+  {
+   "a": "samuel-cobb-1746",
+   "b": "ann-slate-cobb",
+   "date": "16 Dec 1773",
+   "place": "Tolland, Connecticut",
+   "grade": "Proven",
+   "why": "Tolland register copy.",
+   "sources": [
+    "src-r5-tolland-cobb",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "a": "samuel-cobb-1716",
+   "b": "mary-hinckley-cobb",
+   "date": "25 Aug 1743",
+   "place": "Tolland, Connecticut",
+   "grade": "Proven",
+   "why": "Read in the old Tolland book.",
+   "sources": [
+    "src-r5-tolland-cobb-1743"
+   ]
+  },
+  {
+   "a": "jonathan-hatch-1718",
+   "b": "thankful-hinckley-hatch",
+   "date": "2 Sep 1740",
+   "place": "Tolland, Connecticut",
+   "grade": "Proven",
+   "why": "Tolland register copy. The Hatch genealogy says 1 September.",
+   "sources": [
+    "src-r5-tolland-hinckley",
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "a": "charles-davis-boston",
+   "b": "hannah-davis-boston",
+   "date": "16 May 1799",
+   "place": "Boston, Massachusetts",
+   "grade": "Probable",
+   "why": "Boston’s register has Charles Davies and Hannah Call. The match to this couple is probable.",
+   "sources": [
+    "src-r5-davies-call",
+    "src-r3-stimpson-d-1869"
+   ]
+  },
+  {
+   "a": "recompense-stimpson",
+   "b": "susanna-blodget",
+   "date": "1759",
+   "place": "Boston, Massachusetts",
+   "grade": "Proven",
+   "why": "Boston’s printed marriages. The clerk wrote Simpson; the intention has Stimpson.",
+   "sources": [
+    "src-r5-boston-marriages"
+   ]
+  },
+  {
+   "a": "david-goodrich-1667",
+   "b": "prudence-churchill-1678",
+   "date": "1 Dec 1698",
+   "place": "Wethersfield, Connecticut",
+   "grade": "Proven",
+   "why": "Printed Wethersfield records.",
+   "sources": [
+    "src-r5-wethersfield-goodrich",
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "a": "william-goodrich-of-wethersfield",
+   "b": "sarah-marvin",
+   "date": "4 Oct 1648",
+   "place": "Hartford, Connecticut",
+   "grade": "Probable",
+   "why": "Printed Wethersfield records. The place is taken from her father’s home.",
+   "sources": [
+    "src-r5-wethersfield-goodrich",
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "a": "ebenezer-cutter",
+   "b": "sarah-cutter-cutter",
+   "date": "19 Jul 1722",
+   "place": "",
+   "grade": "Proven",
+   "why": "The Cutter genealogy; the 1789 deed calls Sarah his widow.",
+   "sources": [
+    "src-r5-cutter-gen",
+    "src-r5-cutter-deed"
+   ]
+  },
+  {
+   "a": "ichabod-hinckley-of-tolland",
+   "b": "mary-bassett-hinckley",
+   "date": "3 Aug 1721",
+   "place": "Sandwich, Massachusetts",
+   "grade": "Proven",
+   "why": "Printed Sandwich records; the year comes from the Hinckley genealogy.",
+   "sources": [
+    "src-r5-hinckley-bassett",
+    "src-r5-hinckley-cbr"
+   ]
+  },
+  {
+   "a": "ichabod-hinckley-of-tolland",
+   "b": "mary-goodspeed-hinckley",
+   "date": "Jan 1702",
+   "place": "Barnstable, Massachusetts",
+   "grade": "Probable",
+   "why": "Otis and the Goodspeed history say 7 January, the Hinckley genealogy 5 January.",
+   "sources": [
+    "src-r5-otis",
+    "src-r5-goodspeed",
+    "src-r5-hinckley-cbr"
+   ]
+  },
+  {
+   "a": "john-hinckley-1644",
+   "b": "bethia-lothrop",
+   "date": "Jul 1668",
+   "place": "Barnstable, Massachusetts",
+   "grade": "Probable",
+   "why": "Otis and the Hinckley genealogy.",
+   "sources": [
+    "src-r5-otis",
+    "src-r5-hinckley-cbr"
+   ]
+  },
+  {
+   "a": "philip-delano",
+   "b": "hester-dewsbury",
+   "date": "19 Dec 1634",
+   "place": "Plymouth, Massachusetts",
+   "grade": "Proven",
+   "why": "Printed Plymouth Colony records.",
+   "sources": [
+    "src-r5-delano-marriage"
+   ]
+  },
+  {
+   "a": "joseph-hatch-1654",
+   "b": "amy-allen-hatch",
+   "date": "7 Dec 1683",
+   "place": "Falmouth, Massachusetts",
+   "grade": "Proven",
+   "why": "Printed Falmouth records and Otis.",
+   "sources": [
+    "src-r5-falmouth-hatch",
+    "src-r5-otis"
+   ]
+  },
+  {
+   "a": "jonathan-hatch-1625",
+   "b": "sarah-rowley",
+   "date": "11 Apr 1646",
+   "place": "",
+   "grade": "Probable",
+   "why": "Otis.",
+   "sources": [
+    "src-r5-otis"
+   ]
+  },
+  {
+   "a": "john-weaver-1690",
+   "b": "alice-berry-1690",
+   "date": "15 Mar 1710",
+   "place": "Newport, Rhode Island",
+   "grade": "Proven",
+   "why": "Printed Newport County records.",
+   "sources": [
+    "src-r5-arnold-newport"
+   ]
+  },
+  {
+   "a": "thomas-weaver-1713",
+   "b": "sarah-davis-1713",
+   "date": "1 May 1735",
+   "place": "Newport, Rhode Island",
+   "grade": "Proven",
+   "why": "Printed Newport County records.",
+   "sources": [
+    "src-r5-arnold-newport"
+   ]
+  },
+  {
+   "a": "nathaniel-cutter-1663",
+   "b": "mary-fillebrown",
+   "date": "8 Oct 1688",
+   "place": "",
+   "grade": "Probable",
+   "why": "The Cutter genealogy.",
+   "sources": [
+    "src-r5-cutter-gen"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-r5-cobb-death",
+   "type": "death",
+   "date": "15 Mar 1806",
+   "year": 1806,
+   "place": "Springfield, Vermont",
+   "people": [
+    "samuel-cobb-1746",
+    "ruth-cobb-1781"
+   ],
+   "title": "A country doctor does not reach home",
+   "text": "Dr. Samuel Cobb died at the Rev. Mr. Smiley’s house, three months after the minister had married his daughter Ruth to Isaac Hubbard.",
+   "sources": [
+    "src-r5-cobb-death-card",
+    "src-r5-cobb-bride-card"
+   ],
+   "artifact": "art-r5-dc",
+   "story": true
+  },
+  {
+   "id": "ev-r5-hercules",
+   "type": "migration",
+   "date": "1635",
+   "year": 1635,
+   "place": "Tenterden, England",
+   "people": [
+    "samuel-hinckley",
+    "sarah-unknown-hinckley"
+   ],
+   "title": "The Hinckleys sail on the Hercules",
+   "text": "Samuel and Sarah Hinckley left Kent for New England.",
+   "sources": [
+    "src-r5-otis"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r5-lothrop",
+   "type": "migration",
+   "date": "1634",
+   "year": 1634,
+   "place": "London, England",
+   "people": [
+    "john-lothrop-minister"
+   ],
+   "title": "A minister leaves prison",
+   "text": "John Lothrop was freed after two years in a London prison and came to New England.",
+   "sources": [
+    "src-r5-otis",
+    "src-r5-hinckley-cbr"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r5-cutter-deed",
+   "type": "court",
+   "date": "recorded 1789",
+   "year": 1789,
+   "place": "Medford, Massachusetts",
+   "people": [
+    "isaac-hall-1740",
+    "abigail-cutter-1742"
+   ],
+   "title": "The Cutter heirs join together",
+   "text": "Isaac and Abigail Hall and the other heirs named an attorney to settle her parents’ estates.",
+   "sources": [
+    "src-r5-cutter-deed"
+   ],
+   "artifact": "art-r5-de",
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r5-cobb-bride-card",
+   "title": "Marriage of Ruth Cobb and Isaac Hubbard, bride’s card",
+   "type": "vital record",
+   "date": "17 Dec 1805",
+   "repository": "FamilySearch",
+   "reference": "Vermont vital records cards, Springfield",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:9398-QH9V-QF",
+   "level": "town clerk’s card copy",
+   "quote": "“Cobb, Ruth … Isaac Hubbard … Springfield … 1805 Dec. 17 … R. Smiley, Pr.”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-hubbard-groom-card",
+   "title": "Marriage of Isaac Hubbard and Ruth Cobb, groom’s card",
+   "type": "vital record",
+   "date": "17 Dec 1805",
+   "repository": "FamilySearch",
+   "reference": "Vermont vital records cards, Springfield",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:939V-S6KN-Z",
+   "level": "town clerk’s card copy",
+   "quote": "“Hubbard, Isaac … Ruth Cobb … Claremont, N.H. … 1805 Dec. 17 … R. Smiley, Pr.”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-cobb-death-card",
+   "title": "Death of Dr. Samuel Cobb",
+   "type": "vital record",
+   "date": "15 Mar 1806",
+   "repository": "FamilySearch",
+   "reference": "Vermont vital records cards, Springfield; Summer Hill cemetery",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:9398-QH9N-XV",
+   "level": "town clerk’s card copy",
+   "quote": "“Cobb, Dr. Samuel … 59 Yrs. 7 Mos. 13 Days … Ann … March 15, 1806 … Departed this life at the house of Rev. R. Smiley on his way from the center of the town to his own house.”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-isaac-george-death",
+   "title": "Death of Isaac George Hubbard",
+   "type": "vital record",
+   "date": "30 Mar 1879",
+   "repository": "FamilySearch",
+   "reference": "New Hampshire death records, Claremont",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-XWB9-B4Q",
+   "level": "certified copy",
+   "quote": "“Isaac George Hubbard … March 30, 1879 … Clergyman … Heart Disease … Isaac Hubbard … Ruth Cobb … Tolland, Conn. … Tolland, Conn.”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-tolland-cobb",
+   "title": "Family of Samuel Cobb Jr.",
+   "type": "vital record",
+   "date": "1769–1781",
+   "repository": "FamilySearch",
+   "reference": "Tolland register copy, p. 84; film 7619770, image 558",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89K7-17L6",
+   "level": "original image (register copy)",
+   "quote": "“Saml Cobb Jr & Esther Grant were married Dec 14 1769 … Esther wife died Feby 20 1771 … Saml Cobb Jr & Ann [Slat or Steel] were married Dec 16 1773 … Ruth … Feby 5 1781”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-tolland-cobb-1743",
+   "title": "Marriage of Samuel Cobb and Mary Hinckley, and their children",
+   "type": "vital record",
+   "date": "1743–1746",
+   "repository": "FamilySearch",
+   "reference": "Tolland vital records, p. 147; film 7619770, image 81",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89K7-1WKH",
+   "level": "original image",
+   "quote": "“Mr Samuel Cobb & Mrs Mary Hinckly both of Tolland Were Married August ye 25th Day AD 1743 … Samuel ye Son of Doct. Samuel Cobb was Born ye 2d Day of August AD 1746 … Mrs Mary ye Wife of Doct. Saml Cobb Dyed ye 9th Day of December AD 1746”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-tolland-hinckley",
+   "title": "Marriage of Jonathan Hatch and Thankful Hinckley, and their children",
+   "type": "vital record",
+   "date": "1740–1749",
+   "repository": "FamilySearch",
+   "reference": "Tolland register copy, p. 50; film 7619770, image 541",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89K7-17KH",
+   "level": "original image (register copy)",
+   "quote": "“Jonathan Hatch & Thankful Hinckley were married Sept 2 1740 … Rebecca … Feby 14 1740/1 … Thankful … Oct 24 1742 … Jonathan Hatch died Feby 5 1742/3 … Rebecca daughter [died] Dec 28 1749”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-hinckley-cbr",
+   "title": "Hinckley family",
+   "type": "book",
+   "date": "published about 1903",
+   "repository": "FamilySearch",
+   "reference": "Commemorative Biographical Record, pp. 214–215; image 188",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9DX-1SN6",
+   "level": "published book",
+   "quote": "“Mary, born Sept. 26, 1718, married Dr. Samuel Cobb, of Tolland … Thankful, born Dec. 2, 1723, married (first) Jonathan Hatch”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-otis",
+   "title": "Genealogical Notes of Barnstable Families (Amos Otis)",
+   "type": "book",
+   "date": "1888",
+   "repository": "Internet Archive",
+   "reference": "Articles on Davis, Goodspeed, Hatch, Hinckley and Lothrop",
+   "url": "https://archive.org/details/genealogicalnote0001cfsw",
+   "level": "published book",
+   "quote": "Joseph Hatch “married Dec. 7, 1683, Amy Allen of Chilmark”; John Hinckley “married for his first wife July 1668, Bethia Lothrop”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-hinckley-bassett",
+   "title": "Marriage of Ichabod Hinckley and Mary Bassett",
+   "type": "vital record",
+   "date": "3 Aug 1721",
+   "repository": "Internet Archive",
+   "reference": "Vital Records of Sandwich, vol. 1",
+   "url": "https://archive.org/details/vitalrecordsofsakard_1",
+   "level": "published transcript",
+   "quote": "“Ichabod Hinckley of Barnstable and Mary Bassett of Sandwich entered into a Solemn covenant of Maryage … before Mr. Rowland Cotton Minester the third day of August”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-goodspeed",
+   "title": "History of the Goodspeed Family",
+   "type": "book",
+   "date": "1907",
+   "repository": "Internet Archive",
+   "reference": "Part I, Benjamin (5) and Mary (18)",
+   "url": "https://archive.org/details/historyofgoodspe00good",
+   "level": "published book",
+   "quote": "“Mary (18) married Jan. 7, 1702, Ichabod Hinckley, she died Oct. 1, 1719”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-cutter-deed",
+   "title": "Heirs of Ebenezer and Sarah Cutter appoint an attorney",
+   "type": "deed",
+   "date": "recorded 1789",
+   "repository": "FamilySearch",
+   "reference": "Middlesex County Deeds, vol. 100, p. 415; image 495",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9Z7-68P8",
+   "level": "original image (record-book copy)",
+   "quote": "“Isaac Hall of Medford aforesaid Gentleman & Abigail his Wife … Heirs to the Estate of Ebenezer Cutter late of Medford … deceased & Heirs also to the Estate of Sarah Cutter widow to the s[ai]d deceased, also deceased”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-cutter-gen",
+   "title": "A History of the Cutter Family of New England",
+   "type": "book",
+   "date": "1871",
+   "repository": "Internet Archive",
+   "reference": "pp. 1–35, 88–90",
+   "url": "https://archive.org/details/historyofcutterf00byucutt",
+   "level": "published book",
+   "quote": "“Ebenezer, b. in Charlestown, 11 Nov. 1698 … July 19, 1722, he married Sarah Cutter, daughter of William and Rebecca (Rolfe) Cutter”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-davies-call",
+   "title": "Marriage of Charles Davies and Hannah Call",
+   "type": "vital record",
+   "date": "16 May 1799",
+   "repository": "FamilySearch",
+   "reference": "Register of Publishments and Marriages in Boston, 1646–1799; image 284",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9Q1-QQVQ",
+   "level": "original image (city’s typed register)",
+   "quote": "“1799 May 16 Charles Davies, Hannah Call, Rev Peter Thacher”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-boston-marriages",
+   "title": "Boston Marriages from 1752 to 1809",
+   "type": "vital record",
+   "date": "1759",
+   "repository": "Internet Archive",
+   "reference": "Record Commissioners’ Report, vol. 30, marriages of 1759",
+   "url": "https://archive.org/details/volumeofrecordsr3017bost",
+   "level": "published transcript",
+   "quote": "“Recomponce Wadsworth Simpson & Susanna Blodget. Int. reads [Stimpson] [Bloggett]”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-findagrave-stimpson",
+   "title": "Recompense Wadsworth Stimpson, burial index",
+   "type": "index",
+   "date": "1790",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave index, Trinity Church, Boston",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6Y4P-PDN5",
+   "level": "index only",
+   "quote": "Born 21 February 1728, died 17 March 1790",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-wethersfield-churchill",
+   "title": "Wethersfield town records: Churchill",
+   "type": "vital record",
+   "date": "1639–1700",
+   "repository": "Internet Archive",
+   "reference": "New England Historical and Genealogical Register, vol. 16 (1862)",
+   "url": "https://archive.org/details/newenglandhistor1618unse",
+   "level": "published transcript",
+   "quote": "“Churchill, Josias. Children of, by Elizabeth his wife … Benjamin, May 16, ’52”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-wethersfield-goodrich",
+   "title": "Wethersfield town records: Goodrich",
+   "type": "vital record",
+   "date": "1648–1723",
+   "repository": "Internet Archive",
+   "reference": "New England Historical and Genealogical Register, vol. 17 (1863), pp. 357–358",
+   "url": "https://archive.org/details/newenglandhistor1718unse",
+   "level": "published transcript",
+   "quote": "“Goodrich, William and Sarah, dau. of Matthew Marvin, of Hartford, were m. Oct. 4, 1648 … D. G. and Prudence, the 2d wife of said G., the dau. of Benjn. Churchill, were m. Dec. 1, 1698 … Hannah, Aug. 2, ’07”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-hubert-card",
+   "title": "Birth of John Hubert",
+   "type": "vital record",
+   "date": "12 Apr 1655",
+   "repository": "FamilySearch",
+   "reference": "Barbour Collection, Wethersfield Vital Records vol. LR1, p. 20",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS5X-JYRZ",
+   "level": "derivative image",
+   "quote": "“HUBERT, John s. John & Marie, b. Apr. 12, 1655”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-delano-marriage",
+   "title": "Marriage of Philip Delano and Hester Dewsbury",
+   "type": "court record",
+   "date": "19 Dec 1634",
+   "repository": "Internet Archive",
+   "reference": "Plymouth Colony Records, printed in The Mayflower Descendant",
+   "url": "https://archive.org/details/mayflowerdescendv1314mass",
+   "level": "published transcript",
+   "quote": "“Phillip Delanoe and Hester Dewsbery wer maried”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-falmouth-hatch",
+   "title": "Marriage of Joseph Hatch and Amy Allen",
+   "type": "vital record",
+   "date": "7 Dec 1683",
+   "repository": "Internet Archive",
+   "reference": "Vital Records of Falmouth to 1850, p. 176",
+   "url": "https://archive.org/details/vitalrecordsoffa00brow",
+   "level": "published transcript",
+   "quote": "“HATCH, Joseph and Amey Allen, 7 Dec 1683”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-arnold-newport",
+   "title": "Newport County marriages and births: Weaver",
+   "type": "vital record",
+   "date": "1710–1735",
+   "repository": "Internet Archive",
+   "reference": "Arnold, Vital Record of Rhode Island, vol. 4",
+   "url": "https://archive.org/details/cu31924098819976",
+   "level": "published transcript",
+   "quote": "“WEAVER John, of Newport, and Alice Berry, of East Greenwich … March 15, 1710 … Thomas, of John, and Sarah Davis … May 1, 1735”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r5-delano-estate",
+   "title": "Settlement of Philip Delano’s estate",
+   "type": "probate",
+   "date": "5 Jul 1682",
+   "repository": "Internet Archive",
+   "reference": "Plymouth Colony Wills 4:2:120, printed in The Mayflower Descendant, vol. 11",
+   "url": "https://archive.org/details/mayflowerdescendv1112mass",
+   "level": "published transcript",
+   "quote": "“his house and land is Given to his 3 eldest”; it names Philip, Thomas, John, Samuel, Jane and Rebecca",
+   "accessed": "2026-12-24"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r5-bc",
+   "file": "hubbard-cobb-bride-card-1805.jpg",
+   "title": "Ruth Cobb marries at Springfield",
+   "date": "17 Dec 1805",
+   "reference": "Vermont vital records cards, Springfield",
+   "imageNumber": "9398-QH9V-QF",
+   "summary": "The bride’s card puts Ruth at Springfield, Vermont, not Tolland. That led to her father.",
+   "facts": [
+    "Ruth lived at Springfield",
+    "The minister was R. Smiley"
+   ],
+   "transcription": "“Cobb, Ruth … Isaac Hubbard … Springfield … 1805 Dec. 17 … R. Smiley, Pr.”",
+   "translation": null,
+   "people": [
+    "ruth-cobb-1781",
+    "isaac-hubbard-1770"
+   ],
+   "place": "Springfield, Vermont",
+   "source": "src-r5-cobb-bride-card",
+   "related": []
+  },
+  {
+   "id": "art-r5-gc",
+   "file": "hubbard-hubbard-groom-card-1805.jpg",
+   "title": "Isaac Hubbard of Claremont, groom",
+   "date": "17 Dec 1805",
+   "reference": "Vermont vital records cards, Springfield",
+   "imageNumber": "939V-S6KN-Z",
+   "summary": "The matching card for Isaac gives his home as Claremont, New Hampshire.",
+   "facts": [
+    "Married 17 December 1805"
+   ],
+   "transcription": "“Hubbard, Isaac … Ruth Cobb … Claremont, N.H. … 1805 Dec. 17 … R. Smiley, Pr.”",
+   "translation": null,
+   "people": [
+    "isaac-hubbard-1770",
+    "ruth-cobb-1781"
+   ],
+   "place": "Springfield, Vermont",
+   "source": "src-r5-hubbard-groom-card",
+   "related": []
+  },
+  {
+   "id": "art-r5-dc",
+   "file": "hubbard-samuel-cobb-death-1806.jpg",
+   "title": "Dr. Samuel Cobb dies on his way home",
+   "date": "15 Mar 1806",
+   "reference": "Vermont vital records cards, Springfield; Summer Hill cemetery",
+   "imageNumber": "9398-QH9N-XV",
+   "summary": "He died at the house of the minister who had married his daughter three months before.",
+   "facts": [
+    "His age gives a birth on 2 August 1746",
+    "His wife was Ann",
+    "Buried at Summer Hill"
+   ],
+   "transcription": "“Cobb, Dr. Samuel … 59 Yrs. 7 Mos. 13 Days … Ann … March 15, 1806 … Departed this life at the house of Rev. R. Smiley on his way from the center of the town to his own house.”",
+   "translation": null,
+   "people": [
+    "samuel-cobb-1746",
+    "ann-slate-cobb",
+    "ruth-cobb-1781"
+   ],
+   "place": "Springfield, Vermont",
+   "source": "src-r5-cobb-death-card",
+   "related": []
+  },
+  {
+   "id": "art-r5-ig",
+   "file": "hubbard-isaac-george-death-1879.jpg",
+   "title": "The Rev. Isaac George Hubbard’s death record",
+   "date": "30 Mar 1879",
+   "reference": "New Hampshire death records, Claremont",
+   "imageNumber": "S3HY-XWB9-B4Q",
+   "summary": "It names his parents and says both were born at Tolland, Connecticut.",
+   "facts": [
+    "Aged 60 years, 11 months and 17 days",
+    "Cause: heart disease"
+   ],
+   "transcription": "“Isaac George Hubbard … March 30, 1879 … Clergyman … Heart Disease … Isaac Hubbard … Ruth Cobb … Tolland, Conn. … Tolland, Conn.”",
+   "translation": null,
+   "people": [
+    "isaac-george-hubbard-1818",
+    "isaac-hubbard-1770",
+    "ruth-cobb-1781"
+   ],
+   "place": "Claremont, New Hampshire",
+   "source": "src-r5-isaac-george-death",
+   "related": []
+  },
+  {
+   "id": "art-r5-tc",
+   "file": "hubbard-cobb-family-tolland-register.jpg",
+   "title": "Ruth Cobb in the Tolland register",
+   "date": "1769–1781",
+   "reference": "Tolland register copy, p. 84; film 7619770, image 558",
+   "imageNumber": "3QS7-89K7-17L6",
+   "summary": "The family of Samuel Cobb Jr. by his two wives. Ruth is the last child listed.",
+   "facts": [
+    "A later copy of the town book",
+    "Ruth was born on 5 February 1781"
+   ],
+   "transcription": "“Saml Cobb Jr & Esther Grant were married Dec 14 1769 … Esther wife died Feby 20 1771 … Saml Cobb Jr & Ann [Slat or Steel] were married Dec 16 1773 … Ruth … Feby 5 1781”",
+   "translation": null,
+   "people": [
+    "samuel-cobb-1746",
+    "ann-slate-cobb",
+    "ruth-cobb-1781"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-r5-tolland-cobb",
+   "related": []
+  },
+  {
+   "id": "art-r5-t4",
+   "file": "hubbard-cobb-hinckley-1743.jpg",
+   "title": "A marriage, two births and a death",
+   "date": "1743–1746",
+   "reference": "Tolland vital records, p. 147; film 7619770, image 81",
+   "imageNumber": "3QS7-89K7-1WKH",
+   "summary": "The old Tolland book tells Mary Hinckley’s short married life on one faded page.",
+   "facts": [
+    "Married 25 August 1743",
+    "Samuel born 2 August 1746",
+    "Mary died 9 December 1746"
+   ],
+   "transcription": "“Mr Samuel Cobb & Mrs Mary Hinckly both of Tolland Were Married August ye 25th Day AD 1743 … Samuel ye Son of Doct. Samuel Cobb was Born ye 2d Day of August AD 1746 … Mrs Mary ye Wife of Doct. Saml Cobb Dyed ye 9th Day of December AD 1746”",
+   "translation": null,
+   "people": [
+    "samuel-cobb-1716",
+    "mary-hinckley-cobb",
+    "samuel-cobb-1746"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-r5-tolland-cobb-1743",
+   "related": []
+  },
+  {
+   "id": "art-r5-th",
+   "file": "hubbard-hatch-hinckley-tolland-1740.jpg",
+   "title": "Jonathan Hatch and Thankful Hinckley",
+   "date": "1740–1749",
+   "reference": "Tolland register copy, p. 50; film 7619770, image 541",
+   "imageNumber": "3QS7-89K7-17KH",
+   "summary": "Their marriage, their two daughters and Jonathan’s early death.",
+   "facts": [
+    "Thankful was born on 24 October 1742",
+    "Jonathan died on 5 February 1743"
+   ],
+   "transcription": "“Jonathan Hatch & Thankful Hinckley were married Sept 2 1740 … Rebecca … Feby 14 1740/1 … Thankful … Oct 24 1742 … Jonathan Hatch died Feby 5 1742/3 … Rebecca daughter [died] Dec 28 1749”",
+   "translation": null,
+   "people": [
+    "jonathan-hatch-1718",
+    "thankful-hinckley-hatch",
+    "thankful-hatch-1742"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-r5-tolland-hinckley",
+   "related": []
+  },
+  {
+   "id": "art-r5-de",
+   "file": "hubbard-cutter-heirs-deed-1789.jpg",
+   "title": "The heirs of Ebenezer and Sarah Cutter",
+   "date": "recorded 1789",
+   "reference": "Middlesex County Deeds, vol. 100, p. 415; image 495",
+   "imageNumber": "3QS7-L9Z7-68P8",
+   "summary": "More than a dozen heirs give one man power to settle the estates. Isaac Hall and his wife Abigail are among them, which proves her parents.",
+   "facts": [
+    "Isaac Hall is called “Gentleman”",
+    "The attorney was James Wyman of Medford"
+   ],
+   "transcription": "“Isaac Hall of Medford aforesaid Gentleman & Abigail his Wife … Heirs to the Estate of Ebenezer Cutter late of Medford … deceased & Heirs also to the Estate of Sarah Cutter widow to the s[ai]d deceased, also deceased”",
+   "translation": null,
+   "people": [
+    "isaac-hall-1740",
+    "abigail-cutter-1742",
+    "ebenezer-cutter",
+    "sarah-cutter-cutter"
+   ],
+   "place": "Medford, Massachusetts",
+   "source": "src-r5-cutter-deed",
+   "related": []
+  },
+  {
+   "id": "art-r5-dv",
+   "file": "hubbard-davies-call-1799.jpg",
+   "title": "Charles Davies and Hannah Call",
+   "date": "16 May 1799",
+   "reference": "Register of Publishments and Marriages in Boston, 1646–1799; image 284",
+   "imageNumber": "3QSQ-G9Q1-QQVQ",
+   "summary": "Probably the parents of Elizabeth Call Davis. If so, her middle name was her mother’s surname.",
+   "facts": [
+    "Married by the Rev. Peter Thacher",
+    "A typed copy made by the city"
+   ],
+   "transcription": "“1799 May 16 Charles Davies, Hannah Call, Rev Peter Thacher”",
+   "translation": null,
+   "people": [
+    "charles-davis-boston",
+    "hannah-davis-boston",
+    "elizabeth-call-stimpson"
+   ],
+   "place": "Boston, Massachusetts",
+   "source": "src-r5-davies-call",
+   "related": []
+  },
+  {
+   "id": "art-r5-hu",
+   "file": "hubbard-hubert-birth-card-1655.jpg",
+   "title": "John “Hubert” is born at Wethersfield",
+   "date": "12 Apr 1655",
+   "reference": "Barbour Collection, Wethersfield Vital Records vol. LR1, p. 20",
+   "imageNumber": "3Q9M-CS5X-JYRZ",
+   "summary": "An index card made from the first Wethersfield land book. The date matches the one historians give for John Hubbard of Glastonbury.",
+   "facts": [
+    "Parents: John and Marie",
+    "The card copies the old spelling"
+   ],
+   "transcription": "“HUBERT, John s. John & Marie, b. Apr. 12, 1655”",
+   "translation": null,
+   "people": [
+    "john-hubbard-1655",
+    "john-hubbard-of-hadley",
+    "mary-unknown-hubbard-of-hadley"
+   ],
+   "place": "Wethersfield, Connecticut",
+   "source": "src-r5-hubert-card",
+   "related": []
+  }
+ ],
+ "leads": [],
+ "places": [
+  {
+   "name": "Springfield, Vermont",
+   "lat": 43.3,
+   "lon": -72.48
+  },
+  {
+   "name": "Charlestown, Massachusetts",
+   "lat": 42.38,
+   "lon": -71.06
+  },
+  {
+   "name": "Duxbury, Massachusetts",
+   "lat": 42.04,
+   "lon": -70.67
+  },
+  {
+   "name": "Tenterden, England",
+   "lat": 51.07,
+   "lon": 0.69
+  },
+  {
+   "name": "London, England",
+   "lat": 51.51,
+   "lon": -0.13
+  }
+ ],
+ "openSlots": [
+  {
+   "person": "isaac-hall-1740",
+   "missing": "death",
+   "nextRecord": "Medford deaths for November 1789, and the Middlesex probate file."
+  },
+  {
+   "person": "hannah-davis-boston",
+   "missing": "father and mother",
+   "nextRecord": "Boston or Charlestown baptisms of a Hannah Call, about 1775–1780."
+  },
+  {
+   "person": "charles-davis-boston",
+   "missing": "father and mother",
+   "nextRecord": "Boston directories and probate for Charles Davis or Davies after 1799."
+  },
+  {
+   "person": "susanna-blodget",
+   "missing": "father and mother",
+   "nextRecord": "The Blodgett genealogy, and Boston or Woburn births about 1735."
+  },
+  {
+   "person": "samuel-cobb-1716",
+   "missing": "father and mother",
+   "nextRecord": "A printed register of Harvard graduates of the 1730s, to test the pencilled note, and his Tolland gravestone."
+  },
+  {
+   "person": "mary-hinckley-cobb",
+   "missing": "proof of the line",
+   "nextRecord": "Ichabod Hinckley’s will, about 1768, which should name his Cobb grandchildren."
+  },
+  {
+   "person": "mary-bassett-hinckley",
+   "missing": "father and mother",
+   "nextRecord": "Sandwich births about 1690–1700, and Bassett wills."
+  },
+  {
+   "person": "john-hubbard-1655",
+   "missing": "proof of the line",
+   "nextRecord": "The estate of John Hubbard of Hadley and Hatfield, Hampshire County probate, about 1705."
+  },
+  {
+   "person": "benjamin-churchill-of-wethersfield",
+   "missing": "proof of the line",
+   "nextRecord": "Josiah Churchill’s will, Hartford probate."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Is Ichabod Hinckley’s will in FamilySearch’s full-text search?",
+   "checked": "One full-text search: “Ichabod Hinckley”, will and “Mary Cobb”, Connecticut, 1755–1775.",
+   "result": "Not found",
+   "detail": "The search may miss a badly read page. The Tolland probate books have not been read page by page."
+  },
+  {
+   "question": "Does a Hampshire County record name John of Glastonbury as son of John Hubbard of Hadley?",
+   "checked": "One full-text search: “John Hubbard”, Hatfield and Glastonbury, Hampshire County, 1695–1735.",
+   "result": "Not found",
+   "detail": "The probate volume itself has not been read."
+  },
+  {
+   "question": "Is Charles Stimpson’s birth in 1766 recorded?",
+   "checked": "FamilySearch index, Charles Stimpson, Boston, 1766; first page of results.",
+   "result": "Not found",
+   "detail": "His marriage and later records came up, but no birth or baptism."
+  },
+  {
+   "question": "Which Charles and Hannah Davis were Elizabeth’s parents?",
+   "checked": "FamilySearch index, Charles Davis with wife Hannah, Boston, 1790–1803; Boston Marriages 1752–1809.",
+   "result": "One fit",
+   "detail": "Charles Davies and Hannah Call, 1799. A Charles Davis married Hannah Gardner at Nantucket in February 1801; nothing links them to the name Call."
+  },
+  {
+   "question": "Who were Ann Slate’s parents?",
+   "checked": "FamilySearch index, Ann Slate, Connecticut, 1740–1757; first page of results.",
+   "result": "Not settled",
+   "detail": "One Ann was born at Litchfield in 1740 to Samuel and Mary, another at Mansfield in 1756 to Ezekiel. The Mansfield one married William Martin."
+  }
+ ]
+}

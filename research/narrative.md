@@ -1,6 +1,6 @@
 # The Hubbards and their kin
 
-This is the story as the records tell it after four rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
+This is the story as the records tell it after five rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
 
 ## John and Barbara
 
@@ -36,11 +36,31 @@ Two years later he took his family to a property at Claremont known as the Gover
 
 His wife was [Thankful Hatch](@thankful-hatch-1742). In 1750, when she was seven, her grandfather left her a small Bible in his will. He noted that he had already given her late father his share.[^src-hub-manwaring] That single line is what ties her to the Hatch family.
 
+## The doctor who did not reach home
+
+Isaac Hubbard’s second wife, the mother of the Rev. Isaac, was [Ruth Cobb](@ruth-cobb-1781). They married on 17 December 1805. The record is not at Claremont or Tolland but at Springfield, Vermont, where Ruth was living.[^src-r5-cobb-bride-card] The minister was the Rev. R. Smiley.
+
+Three months later, on 15 March 1806, a Dr. Samuel Cobb died at Springfield. The town clerk noted that he “departed this life at the house of Rev. R. Smiley on his way from the center of the town to his own house.”[^src-r5-cobb-death-card]
+
+![Dr. Samuel Cobb’s death, 1806.](art-r5-dc)
+
+The record gives his age to the day: 59 years, 7 months and 13 days. Counting back gives 2 August 1746. The old book at Tolland has the birth of [Samuel](@samuel-cobb-1746), son of Dr. Samuel Cobb, on exactly that day.[^src-r5-tolland-cobb-1743] So he was Ruth’s father. Four months after his birth, the same page records the death of his mother, [Mary Hinckley](@mary-hinckley-cobb).
+
+![Mary Hinckley’s marriage, children and death on one page.](art-r5-t4)
+
+Mary was probably a daughter of [Ichabod Hinckley](@ichabod-hinckley-of-tolland), who moved from Barnstable to Tolland about 1732.[^src-r5-hinckley-cbr] Ichabod was also the grandfather of Thankful Hatch, Isaac’s mother. If so, Isaac and Ruth were distant cousins and Ichabod is in this tree twice.
+
+Behind Ichabod stand some of the first families of Barnstable. His grandfather [Samuel Hinckley](@samuel-hinckley) came from Kent on the ship Hercules in 1635. His mother was a granddaughter of the [Rev. John Lothrop](@john-lothrop-minister), who had spent two years in a London prison for his preaching.[^src-r5-otis] These steps come from published genealogies and are probable, not proven.
+
 ## Captain Hall and the Mayflower
 
 Elizabeth’s father was [William Cutter Stimpson](@william-cutler-stimpson), a clerk in a missionary house. His death card names his parents as Charles and Elenor.[^src-r3-stimpson-d-1875] A family record printed in 1883 identifies them: [Charles Stimpson](@charles-stimpson-1766) of Boston and [Eleanor Hall](@eleanor-hall-1764) of Medford.[^src-r3-hall-gen]
 
 Eleanor’s father was [Captain Isaac Hall](@isaac-hall-1740). In April 1775 Paul Revere rode through Medford. “I awaked the Captain of the Minute men,” he wrote later.[^src-r3-revere] He did not give the captain’s name, but the Paul Revere House links the line to Isaac Hall’s home. Eleanor was ten.
+
+Eleanor’s mother was [Abigail Cutter](@abigail-cutter-1742). A deed recorded in 1789 names Isaac and Abigail Hall among the heirs of [Ebenezer Cutter](@ebenezer-cutter) of Medford and his widow Sarah.[^src-r5-cutter-deed] That proves her parents, who were cousins as well as husband and wife. The family history takes both of them back to [Elizabeth Cutter](@elizabeth-cutter-immigrant), a widow of about 65 when she crossed the Atlantic around 1640.[^src-r5-cutter-gen]
+
+![The Cutter heirs, recorded in 1789.](art-r5-de)
 
 ![The family record that joins the Stimpsons to the Halls.](art-r3-hall)
 

@@ -1558,28 +1558,7 @@
    "lon": -74.211
   }
  ],
- "openSlots": [
-  {
-   "person": "isaac-hall-1740",
-   "missing": "death",
-   "nextRecord": "Medford deaths, 1789 and 1805, and Middlesex County probate."
-  },
-  {
-   "person": "charles-stimpson-1766",
-   "missing": "mother",
-   "nextRecord": "Boston births, 1766, and Recompense Stimpson’s marriage."
-  },
-  {
-   "person": "charles-davis-boston",
-   "missing": "father and mother",
-   "nextRecord": "Boston records about 1800 for Charles and Hannah Davis; the name Call may be a family surname."
-  },
-  {
-   "person": "ebenezer-cutter",
-   "missing": "father and mother",
-   "nextRecord": "The Cutter genealogy, pp. 80–90."
-  }
- ],
+ "openSlots": [],
  "searchLog": [
   {
    "question": "Did a Hubbard marry a Dickinson?",
