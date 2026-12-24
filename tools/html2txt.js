@@ -1,0 +1,1 @@
+const fs=require('fs');let h=fs.readFileSync(process.argv[2],'utf8');h=h.replace(/<(script|style|svg|nav|footer)[\s\S]*?<\/\1>/gi,' ').replace(/<br\s*\/?>|<\/(p|div|li|h\d|tr|td)>/gi,'\n').replace(/<[^>]+>/g,'').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&').replace(/&#39;|&rsquo;/g,"'").replace(/[ \t]+/g,' ').replace(/\s*\n\s*/g,'\n');console.log(h.slice(0,+process.argv[3]||6000))

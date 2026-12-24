@@ -1,0 +1,3513 @@
+{
+ "people": [
+  {
+   "id": "john-stimpson-hubbard-1930",
+   "name": "John Stimpson Hubbard",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "15 Mar 1930",
+    "place": "Brooklyn, New York",
+    "sources": [
+     "src-obit-john-hubbard-2021"
+    ]
+   },
+   "death": {
+    "date": "25 Oct 2021",
+    "place": "St. Johnsbury, Vermont",
+    "sources": [
+     "src-obit-john-hubbard-2021"
+    ]
+   },
+   "story": "",
+   "notes": ""
+  },
+  {
+   "id": "stimpson-hubbard-1904",
+   "name": "Stimpson Hubbard",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "29 Feb 1904",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Stimpson was born on a leap day in 1904 and was christened William Stimpson, after his father. He graduated from Trinity College in the class of 1926 and married Katherine Hay at Catskill, New York, in July 1928. By the 1950s the couple had homes in Westport, Connecticut, and Wellfleet, Massachusetts.",
+   "notes": "The 1926 engagement calls him “W. Stimpson Hubbard Jr.”; later notices drop the first name. The birthplace is not stated (probably Brooklyn). No death record was found, but he would now be over 120."
+  },
+  {
+   "id": "katherine-hay-hubbard",
+   "name": "Katherine Hay",
+   "sex": "F",
+   "living": false,
+   "story": "Katherine grew up in Catskill, New York, the daughter of Mr. and Mrs. J. Arch Hay. She married Stimpson Hubbard at St. Luke’s Church, Catskill, on 28 July 1928.",
+   "notes": "Aged 4 in the 1910 census. Exact birth date and death not found."
+  },
+  {
+   "id": "nancy-hubbard-ranscht",
+   "name": "Nancy (Hubbard) Ranscht",
+   "sex": "F",
+   "living": true
+  },
+  {
+   "id": "william-stimpson-hubbard-1866",
+   "name": "Dr. William Stimpson Hubbard",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "20 Sep 1866",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-hub-medicine",
+     "src-hub-weaver"
+    ]
+   },
+   "death": {
+    "date": "1 Sep 1944",
+    "place": "Philadelphia, Pennsylvania",
+    "sources": [
+     "src-hub-annals"
+    ]
+   },
+   "story": "William was a clergyman’s son from Claremont who went to Holderness School and Trinity College, then taught boys and part-owned Camp Sunapee, an early summer camp. He took his medical degree at Long Island College Hospital in 1894 and practised in Brooklyn for about forty years. In retirement he lived with his daughter Ruth in Philadelphia, where he died.",
+   "notes": "The Annals of Internal Medicine prints his birth year as 1886, a misprint for 1866: he graduated from college in 1888.",
+   "occupation": "Physician"
+  },
+  {
+   "id": "mary-howe-rice-weaver-1866",
+   "name": "Mary Howe Rice Weaver",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "6 Apr 1866",
+    "place": "Newburgh, New York",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Mary was the only child of John Robinson Weaver’s third marriage listed in the Weaver genealogy. She married Dr. William Stimpson Hubbard in Brooklyn in 1896 and had three children.",
+   "notes": "Called Marie Howe Rice Weaver in the 1919 biography of her husband. Death not found."
+  },
+  {
+   "id": "ruth-weaver-hubbard-1897",
+   "name": "Ruth Weaver Hubbard",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "26 Mar 1897",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "death": {
+    "date": "6 Dec 1955",
+    "place": "Rush, New York",
+    "sources": [
+     "src-hub-freeman-1955"
+    ]
+   },
+   "story": "Ruth directed the visiting nurses’ society of Philadelphia for 25 years and was president of the national association of public health nurses. She died while visiting her sister near Rochester, New York.",
+   "notes": "",
+   "occupation": "Public health nurse"
+  },
+  {
+   "id": "elizabeth-warner-hubbard-1898",
+   "name": "Elizabeth Warner Hubbard Seymour",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1 Oct 1898",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Elizabeth married Merrill Wilmer Seymour and was living at Rush, near Rochester, New York, in 1955.",
+   "notes": "Her 1955 residence comes from her sister’s obituary."
+  },
+  {
+   "id": "j-arch-hay",
+   "name": "J. Arch Hay",
+   "sex": "M",
+   "living": false,
+   "story": "J. Arch Hay lived at Catskill, New York, where his daughter Katherine was married in 1928.",
+   "notes": "The 1910 census calls him John A.; the full name John Arch Hay comes from a cemetery index. His parents’ names come from an 1880 census index only."
+  },
+  {
+   "id": "isaac-george-hubbard-1818",
+   "name": "Rev. Isaac George Hubbard",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "13 Apr 1818",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-hub-ministry"
+    ]
+   },
+   "death": {
+    "date": "30 Mar 1879",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-hub-ministry"
+    ]
+   },
+   "story": "Isaac graduated from Trinity College in 1839 and was ordained an Episcopal priest in 1847. He served parishes in Vergennes, Potsdam, New York City, Manchester and Claremont. He died in 1879 while still rector at West Claremont.",
+   "notes": "Native Ministry calls his father “Rev. Isaac”, which is a slip: Isaac Hubbard Esq. was a farmer and town officer.",
+   "occupation": "Episcopal clergyman"
+  },
+  {
+   "id": "elizabeth-davis-stimpson",
+   "name": "Elizabeth Davis Stimpson",
+   "sex": "F",
+   "living": false,
+   "story": "Elizabeth, daughter of William Cutter Stimpson and Elizabeth Call Davis, married the Rev. Isaac G. Hubbard in Boston in April 1852. She brought the name Stimpson into the Hubbard family.",
+   "notes": "Her widowhood on the Claremont farm is mentioned in Waite’s history (1895). Dates of birth and death were seen only in a search summary of a page that refused access, so they are not entered."
+  },
+  {
+   "id": "william-cutler-stimpson",
+   "name": "William Cutler Stimpson",
+   "sex": "M",
+   "living": false,
+   "story": "William was the father of Elizabeth Davis Stimpson, who married in Boston in 1852.",
+   "notes": "An online tree is said to spell him “Cutter” and to call his wife Elizabeth Call Davis; see leads."
+  },
+  {
+   "id": "elizabeth-call-stimpson",
+   "name": "Elizabeth (Call) Stimpson",
+   "sex": "F",
+   "living": false,
+   "story": "Elizabeth is named as the mother of Elizabeth Davis Stimpson in the 1906 Native Ministry of New Hampshire.",
+   "notes": "Her maiden name may be Davis, with Call as a middle name; see leads."
+  },
+  {
+   "id": "isaac-hubbard-1770",
+   "name": "Isaac Hubbard Esq.",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "28 Jul 1770",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-hatch",
+     "src-hub-waite"
+    ]
+   },
+   "death": {
+    "date": "28 Jan 1861",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-hub-waite"
+    ]
+   },
+   "story": "Isaac came to Claremont as a boy of about eight when his father settled the Governor’s Farm on the Connecticut River. He farmed there all his life, served as selectman and state representative, and bred a mammoth ox that was exhibited in London.",
+   "notes": "Waite gives his death as 28 January on p. 438 and 29 January on p. 174.",
+   "occupation": "Farmer, selectman and state representative",
+   "photo": "photo-isaac-hubbard-1770.jpg"
+  },
+  {
+   "id": "caroline-jones-hubbard",
+   "name": "Caroline Jones",
+   "sex": "F",
+   "living": false,
+   "death": {
+    "date": "1 Dec 1803",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-hub-cow"
+    ]
+   },
+   "story": "Caroline was the first wife of Isaac Hubbard and the mother of his daughter Caroline, born in 1802.",
+   "notes": "Not an ancestor of the later Hubbards."
+  },
+  {
+   "id": "ruth-cobb-1781",
+   "name": "Ruth Cobb",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "5 Feb 1781",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-waldo"
+    ]
+   },
+   "death": {
+    "date": "14 Feb 1861",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-hub-cow"
+    ]
+   },
+   "story": "Ruth married the widower Isaac Hubbard in 1805. Her youngest child was the Rev. Isaac George Hubbard. She died less than three weeks after her husband.",
+   "notes": "The birth date depends on her being the Ruth listed by Waldo."
+  },
+  {
+   "id": "jonathan-hatch-hubbard-1768",
+   "name": "Judge Jonathan Hatch Hubbard",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "7 May 1768",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "story": "Jonathan, elder brother of Isaac, became a judge and congressman at Windsor, Vermont.",
+   "notes": "",
+   "occupation": "Judge and congressman"
+  },
+  {
+   "id": "george-hubbard-1739",
+   "name": "Captain George Hubbard",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "30 Nov 1739",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "death": {
+    "date": "16 Apr 1818",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-hub-waite"
+    ]
+   },
+   "story": "George inherited his father’s Tolland farm in 1763. In 1776 he was ensign in a Connecticut battalion raised to reinforce Washington at New York. In 1778 he moved to Claremont and held the Governor’s Farm against all attempts to remove him.",
+   "notes": "The Hatch genealogy says he moved to Springfield, Vermont, in 1782. The Claremont records of 1779–1781 and Waite support Claremont from 1778.",
+   "occupation": "Farmer and militia officer"
+  },
+  {
+   "id": "thankful-hatch-1742",
+   "name": "Thankful Hatch",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "24 Oct 1742",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "death": {
+    "date": "28 Oct 1802",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-hub-cow"
+    ]
+   },
+   "story": "Thankful lost her father when she was a baby. She was left a share of his farm, and a small Bible by her grandfather Captain Joseph Hatch. She married George Hubbard in 1760 and had nine children.",
+   "notes": ""
+  },
+  {
+   "id": "isaac-hubbard-1701",
+   "name": "Captain Isaac Hubbard",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1701",
+    "place": "Glastonbury, Connecticut",
+    "sources": [
+     "src-hub-jacobus"
+    ]
+   },
+   "death": {
+    "date": "29 Aug 1763",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-jacobus"
+    ]
+   },
+   "story": "Isaac received land in Glastonbury from his father John in 1725 and later moved to the part of Windsor near Tolland, where he was lieutenant and then captain of militia. His will left the farm to his son George.",
+   "notes": "Older books put another Isaac, husband of Hannah Dickinson, between this man and John. The deeds abstracted by Jacobus show he was John’s own son.",
+   "occupation": "Farmer and militia captain"
+  },
+  {
+   "id": "sarah-smithsen-1704",
+   "name": "Sarah Smithsen",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1704",
+    "place": "",
+    "sources": [
+     "src-hub-jacobus"
+    ]
+   },
+   "death": {
+    "date": "8 Oct 1728",
+    "place": "Glastonbury, Connecticut",
+    "sources": [
+     "src-hub-jacobus"
+    ]
+   },
+   "story": "Sarah was the first wife of Isaac Hubbard and mother of his eldest son, Isaac.",
+   "notes": "Not an ancestor of the later Hubbards."
+  },
+  {
+   "id": "hannah-goodrich-1707",
+   "name": "Hannah Goodrich",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "2 Aug 1707",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-jacobus",
+     "src-hub-goodrich"
+    ]
+   },
+   "death": {
+    "date": "3 Sep 1773",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-jacobus",
+     "src-hub-goodrich"
+    ]
+   },
+   "story": "Hannah was a daughter of Colonel David Goodrich of Wethersfield. She was Isaac Hubbard’s second wife and joint executor of his will with her son George.",
+   "notes": ""
+  },
+  {
+   "id": "john-hubbard-1655",
+   "name": "John Hubbard",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "12 Apr 1655",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-jacobus",
+     "src-hub-judd"
+    ]
+   },
+   "death": {
+    "date": "after 1737",
+    "place": "Glastonbury, Connecticut",
+    "sources": [
+     "src-hub-jacobus"
+    ]
+   },
+   "story": "John settled in Glastonbury and sat in the Connecticut General Assembly many times between 1700 and 1724.",
+   "notes": "",
+   "occupation": "Farmer and deputy to the General Assembly"
+  },
+  {
+   "id": "mary-unknown-hubbard-1660",
+   "name": "Mary (surname unknown) Hubbard",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1660",
+    "place": "",
+    "sources": [
+     "src-hub-jacobus"
+    ]
+   },
+   "death": {
+    "date": "8 Mar 1722",
+    "place": "Glastonbury, Connecticut",
+    "sources": [
+     "src-hub-jacobus"
+    ]
+   },
+   "story": "Mary, wife of John Hubbard of Glastonbury, died in her 62nd year according to her gravestone.",
+   "notes": "Day’s 1895 book calls her Mary Wright; Jacobus leaves the surname blank. The death date is 8 March 1721/2."
+  },
+  {
+   "id": "john-hubbard-of-hadley",
+   "name": "John Hubbard of Hadley",
+   "sex": "M",
+   "living": false,
+   "death": {
+    "date": "about 1705",
+    "place": "Hatfield, Massachusetts",
+    "sources": [
+     "src-hub-judd"
+    ]
+   },
+   "story": "John moved from Wethersfield to the new town of Hadley, Massachusetts, about 1660.",
+   "notes": ""
+  },
+  {
+   "id": "mary-unknown-hubbard-of-hadley",
+   "name": "Mary (surname unknown) Hubbard",
+   "sex": "F",
+   "living": false,
+   "story": "Mary, wife of John Hubbard of Hadley, outlived him.",
+   "notes": "“Perhaps Merriam of Concord” (Judd). See leads."
+  },
+  {
+   "id": "george-hubbard-of-guilford",
+   "name": "George Hubbard of Guilford",
+   "sex": "M",
+   "living": false,
+   "death": {
+    "date": "Jan 1683",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-hub-steiner",
+     "src-hub-day"
+    ]
+   },
+   "story": "George came from England about 1634 and was among the first settlers of Wethersfield. He moved on to Milford and in 1648 bought land at Guilford, where he served as deputy and magistrate.",
+   "notes": "Not to be confused with George Hubbard of Hartford and Middletown.",
+   "occupation": "Surveyor, deputy and magistrate"
+  },
+  {
+   "id": "mary-bishop-hubbard",
+   "name": "Mary Bishop",
+   "sex": "F",
+   "living": false,
+   "death": {
+    "date": "14 Sep 1675",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-hub-day"
+    ]
+   },
+   "story": "Mary was a daughter of John and Anne Bishop, who settled at Guilford before their daughter and son-in-law arrived.",
+   "notes": ""
+  },
+  {
+   "id": "john-bishop-of-guilford",
+   "name": "John Bishop",
+   "sex": "M",
+   "living": false,
+   "story": "John Bishop and his wife Anne were settled at Guilford before 1648.",
+   "notes": ""
+  },
+  {
+   "id": "anne-unknown-bishop",
+   "name": "Anne (surname unknown) Bishop",
+   "sex": "F",
+   "living": false,
+   "story": "Anne was the wife of John Bishop of Guilford.",
+   "notes": ""
+  },
+  {
+   "id": "jonathan-hatch-1718",
+   "name": "Jonathan Hatch",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "29 Sep 1718",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "death": {
+    "date": "5 Feb 1743",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-hatch",
+     "src-hub-manwaring"
+    ]
+   },
+   "story": "Jonathan died at 24, leaving a young widow and two small daughters. His will split his farm at Lambstown between them.",
+   "notes": "The Hatch genealogy dates his death February 1743/4. The will is dated 27 January 1742/3 and was proved on 5 April 1743, so he died in February 1742/3."
+  },
+  {
+   "id": "thankful-hinckley-hatch",
+   "name": "Thankful Hinckley",
+   "sex": "F",
+   "living": false,
+   "story": "Thankful married Jonathan Hatch at Tolland on 1 September 1740 and was widowed within three years.",
+   "notes": ""
+  },
+  {
+   "id": "ichabod-hinckley-of-tolland",
+   "name": "Ichabod Hinckley",
+   "sex": "M",
+   "living": false,
+   "story": "Ichabod was the father-in-law whom Jonathan Hatch chose to carry out his will.",
+   "notes": "Not yet tied to the Barnstable Hinckleys."
+  },
+  {
+   "id": "joseph-hatch-1689",
+   "name": "Captain Joseph Hatch",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "3 Aug 1689",
+    "place": "Falmouth, Massachusetts",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "death": {
+    "date": "27 Apr 1750",
+    "place": "Falmouth, Massachusetts",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "story": "Joseph was the first settler of Tolland, Connecticut, and its first military officer. He died on a visit to Falmouth, his birthplace, a few weeks after making his will.",
+   "notes": "",
+   "occupation": "Farmer and militia captain"
+  },
+  {
+   "id": "mercy-delano-1686",
+   "name": "Mercy Delano",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "27 Oct 1686",
+    "place": "Dartmouth, Massachusetts",
+    "sources": [
+     "src-hub-dartmouth",
+     "src-hub-hatch"
+    ]
+   },
+   "story": "Mercy married Joseph Hatch in January 1713 and went with him to the new settlement at Tolland.",
+   "notes": "A Delano genealogy calls Joseph Hatch’s wife Mary instead of Mercy. The birth date assumes she is the Mercy in the Dartmouth records."
+  },
+  {
+   "id": "joseph-hatch-1654",
+   "name": "Joseph Hatch",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "7 May 1654",
+    "place": "Barnstable, Massachusetts",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "story": "Joseph was born at Barnstable and lived at Falmouth.",
+   "notes": ""
+  },
+  {
+   "id": "amy-allen-hatch",
+   "name": "Amy Allen",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "14 Aug 1663",
+    "place": "",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "story": "Amy married Joseph Hatch in 1683.",
+   "notes": ""
+  },
+  {
+   "id": "jonathan-hatch-1625",
+   "name": "Jonathan Hatch",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1625",
+    "place": "England",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "story": "Jonathan came from England and was the father of Joseph Hatch of Falmouth.",
+   "notes": ""
+  },
+  {
+   "id": "thomas-hatch-immigrant",
+   "name": "Thomas Hatch",
+   "sex": "M",
+   "living": false,
+   "story": "Thomas is the first generation in the Hatch genealogy.",
+   "notes": ""
+  },
+  {
+   "id": "james-allen-1637",
+   "name": "James Allen",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1637",
+    "place": "",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "death": {
+    "date": "25 Jul 1714",
+    "place": "Tisbury, Massachusetts",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "story": "James died at Tisbury on Martha’s Vineyard.",
+   "notes": ""
+  },
+  {
+   "id": "elizabeth-unknown-allen",
+   "name": "Elizabeth (surname unknown) Allen",
+   "sex": "F",
+   "living": false,
+   "story": "Elizabeth was the wife of James Allen.",
+   "notes": ""
+  },
+  {
+   "id": "george-allen-of-sandwich",
+   "name": "George Allen",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "",
+    "place": "England",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "death": {
+    "date": "1648",
+    "place": "Sandwich, Massachusetts",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "story": "George was born in England and served as a deputy. He was buried at Sandwich on 2 May 1648.",
+   "notes": ""
+  },
+  {
+   "id": "catherine-unknown-allen",
+   "name": "Catherine (surname unknown) Allen",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1605",
+    "place": "",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "death": {
+    "date": "1656",
+    "place": "",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "story": "Catherine was the wife of George Allen.",
+   "notes": ""
+  },
+  {
+   "id": "samuel-cobb-1746",
+   "name": "Samuel Cobb Jr.",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "2 Aug 1746",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-waldo"
+    ]
+   },
+   "story": "Samuel, a doctor’s son, married Esther Grant in 1769 and Ann Slate in 1773.",
+   "notes": ""
+  },
+  {
+   "id": "ann-slate-cobb",
+   "name": "Ann Slate",
+   "sex": "F",
+   "living": false,
+   "story": "Ann married Samuel Cobb Jr. in December 1773. Her last listed child was Ruth.",
+   "notes": "An online article calls her Ann Steel."
+  },
+  {
+   "id": "samuel-cobb-1716",
+   "name": "Dr. Samuel Cobb",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1716",
+    "place": "",
+    "sources": [
+     "src-hub-waldo"
+    ]
+   },
+   "story": "Dr. Cobb came to Tolland about 1743. His son Amos was killed at White Plains in October 1776.",
+   "notes": "Waldo says he was born in Wales. Someone has written “No” and “Barnstable” beside that sentence in the scanned copy, so the birthplace is left open.",
+   "occupation": "Physician"
+  },
+  {
+   "id": "mary-hinckley-cobb",
+   "name": "Mary Hinckley",
+   "sex": "F",
+   "living": false,
+   "story": "Mary married Dr. Samuel Cobb in August 1743.",
+   "notes": ""
+  },
+  {
+   "id": "david-goodrich-1667",
+   "name": "Colonel David Goodrich",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "4 May 1667",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   },
+   "death": {
+    "date": "23 Jun 1755",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   },
+   "story": "David lived at Wethersfield, married twice and died at 88.",
+   "notes": "The birthplace is assumed from residence in the genealogy."
+  },
+  {
+   "id": "prudence-churchill-1678",
+   "name": "Prudence Churchill",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "2 Jul 1678",
+    "place": "",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   },
+   "death": {
+    "date": "9 May 1752",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   },
+   "story": "Prudence was the second wife of David Goodrich.",
+   "notes": ""
+  },
+  {
+   "id": "benjamin-churchill-of-wethersfield",
+   "name": "Benjamin Churchill",
+   "sex": "M",
+   "living": false,
+   "story": "Benjamin was the father of Prudence Churchill.",
+   "notes": ""
+  },
+  {
+   "id": "mary-unknown-churchill",
+   "name": "Mary (surname unknown) Churchill",
+   "sex": "F",
+   "living": false,
+   "story": "Mary was the wife of Benjamin Churchill.",
+   "notes": ""
+  },
+  {
+   "id": "william-goodrich-of-wethersfield",
+   "name": "William Goodrich",
+   "sex": "M",
+   "living": false,
+   "story": "William is the first generation in the Goodrich genealogy.",
+   "notes": ""
+  },
+  {
+   "id": "john-robinson-weaver-1806",
+   "name": "John Robinson Weaver",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "31 Aug 1806",
+    "place": "Jamestown, Rhode Island",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "death": {
+    "date": "5 Mar 1870",
+    "place": "Newburgh, New York",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "John was superintendent of a paper mill. He lived at Troy and then Newburgh, New York, and married three times.",
+   "notes": "",
+   "occupation": "Paper mill superintendent"
+  },
+  {
+   "id": "anna-pardee-rice-1830",
+   "name": "Anna Pardee Rice",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "11 Aug 1830",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "death": {
+    "date": "30 May 1879",
+    "place": "Chicago, Illinois",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Anna was John Robinson Weaver’s third wife and mother of Mary Howe Rice Weaver.",
+   "notes": ""
+  },
+  {
+   "id": "john-weaver-1768",
+   "name": "John Weaver",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "20 Sep 1768",
+    "place": "Middletown, Rhode Island",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "death": {
+    "date": "before 19 Mar 1839",
+    "place": "Troy, New York",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "John moved from Rhode Island to the Troy area about 1811.",
+   "notes": ""
+  },
+  {
+   "id": "ruth-chase-1774",
+   "name": "Ruth Chase",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "7 Oct 1774",
+    "place": "Portsmouth, Rhode Island",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Ruth was the daughter of Aaron and Elizabeth (Perry) Chase of Prudence Island.",
+   "notes": ""
+  },
+  {
+   "id": "aaron-chase-of-prudence-island",
+   "name": "Aaron Chase",
+   "sex": "M",
+   "living": false,
+   "story": "Aaron lived on Prudence Island, Rhode Island.",
+   "notes": ""
+  },
+  {
+   "id": "elizabeth-perry-chase",
+   "name": "Elizabeth Perry",
+   "sex": "F",
+   "living": false,
+   "story": "Elizabeth was the wife of Aaron Chase.",
+   "notes": ""
+  },
+  {
+   "id": "john-weaver-1739",
+   "name": "John Weaver",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "2 Feb 1739",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "death": {
+    "date": "23 Mar 1812",
+    "place": "Jamestown, Rhode Island",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "John made his will at Jamestown twelve days before he died.",
+   "notes": ""
+  },
+  {
+   "id": "mary-unknown-weaver-1739",
+   "name": "Mary (surname unknown) Weaver",
+   "sex": "F",
+   "living": false,
+   "story": "Mary was John Weaver’s first wife and probably died by 1772.",
+   "notes": ""
+  },
+  {
+   "id": "thomas-weaver-1713",
+   "name": "Thomas Weaver",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "3 Oct 1713",
+    "place": "Newport, Rhode Island",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "death": {
+    "date": "between 20 Aug and 30 Dec 1751",
+    "place": "Westerly, Rhode Island",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Thomas moved from Newport to Westerly, where he died at 38.",
+   "notes": ""
+  },
+  {
+   "id": "sarah-davis-1713",
+   "name": "Sarah Davis",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "7 Mar 1713",
+    "place": "Westerly, Rhode Island",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "death": {
+    "date": "2 Dec 1800",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Sarah was a widow for more than twenty years before marrying John Robinson of Hopkinton in 1773.",
+   "notes": ""
+  },
+  {
+   "id": "peter-davis-of-westerly",
+   "name": "Peter Davis",
+   "sex": "M",
+   "living": false,
+   "story": "Peter was the father of Sarah Davis of Westerly.",
+   "notes": ""
+  },
+  {
+   "id": "mary-shorey-davis",
+   "name": "Mary Shorey",
+   "sex": "F",
+   "living": false,
+   "story": "Mary was the wife of Peter Davis.",
+   "notes": ""
+  },
+  {
+   "id": "john-weaver-1690",
+   "name": "John Weaver",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1690",
+    "place": "Newport, Rhode Island",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "death": {
+    "date": "31 Jul 1754",
+    "place": "Cranston, Rhode Island",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "John left Newport and died at Cranston.",
+   "notes": "A manuscript date of 1696 for his birth is rejected by the genealogy: he married in 1710."
+  },
+  {
+   "id": "alice-berry-1690",
+   "name": "Alice Berry",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "30 Jun 1690",
+    "place": "East Greenwich, Rhode Island",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "death": {
+    "date": "24 Jul 1731",
+    "place": "Newport, Rhode Island",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Alice belonged to the Second Baptist Church in Newport.",
+   "notes": ""
+  },
+  {
+   "id": "elisha-berry-of-east-greenwich",
+   "name": "Elisha Berry",
+   "sex": "M",
+   "living": false,
+   "story": "Elisha was the father of Alice Berry.",
+   "notes": ""
+  },
+  {
+   "id": "elizabeth-unknown-berry",
+   "name": "Elizabeth (surname unknown) Berry",
+   "sex": "F",
+   "living": false,
+   "story": "Elizabeth was the wife of Elisha Berry.",
+   "notes": ""
+  },
+  {
+   "id": "thomas-weaver-1658",
+   "name": "Thomas Weaver",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1658",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "death": {
+    "date": "between 17 Jul 1752 and 18 Jun 1753",
+    "place": "Middletown, Rhode Island",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Thomas was a lieutenant, and deputy for Newport in eleven different years. He helped found the separate town of Middletown in 1743.",
+   "notes": "The genealogy says “before 1657” in one place, “1661 or earlier” in another, and about 85 in 1743. He was well over 90 at death.",
+   "occupation": "Farmer and deputy"
+  },
+  {
+   "id": "clement-weaver-1620",
+   "name": "Clement Weaver",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "between 1617 and 1625",
+    "place": "Glastonbury, England",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "death": {
+    "date": "about 1683",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Clement was born in Glastonbury, Somerset, and settled in Rhode Island. His will was made in 1680.",
+   "notes": ""
+  },
+  {
+   "id": "mary-freeborn-1627",
+   "name": "Mary Freeborn",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "1627",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Mary was a daughter of William Freeborn, one of the founders of Rhode Island.",
+   "notes": ""
+  },
+  {
+   "id": "william-freeborn-of-portsmouth",
+   "name": "William Freeborn",
+   "sex": "M",
+   "living": false,
+   "story": "William was one of the founders of Rhode Island.",
+   "notes": ""
+  },
+  {
+   "id": "clement-weaver-1592",
+   "name": "Clement Weaver",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1592",
+    "place": "England",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Clement married Rebecca Holbrook at St. John’s, Glastonbury, on 19 May 1617.",
+   "notes": "The “Welsh pedigree” printed for his ancestors is unsupported and not entered."
+  },
+  {
+   "id": "rebecca-holbrook-weaver",
+   "name": "Rebecca Holbrook",
+   "sex": "F",
+   "living": false,
+   "story": "Rebecca was a daughter of William Holbrook of Glastonbury.",
+   "notes": ""
+  },
+  {
+   "id": "william-holbrook-of-glastonbury",
+   "name": "William Holbrook",
+   "sex": "M",
+   "living": false,
+   "story": "William lived at Glastonbury, Somerset, and named his daughter Rebecca in his will.",
+   "notes": ""
+  }
+ ],
+ "parentage": [
+  {
+   "child": "john-stimpson-hubbard-1930",
+   "father": "stimpson-hubbard-1904",
+   "mother": "katherine-hay-hubbard",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "His own obituary names both parents; the 1956 wedding report calls him son of Mr. and Mrs. Stimpson Hubbard; the college obituary independently names his father, grandfather and great-grandfather.",
+   "sources": [
+    "src-obit-john-hubbard-2021",
+    "src-hub-cumb-1956",
+    "src-hub-trinity"
+   ]
+  },
+  {
+   "child": "nancy-hubbard-ranscht",
+   "father": "stimpson-hubbard-1904",
+   "mother": "katherine-hay-hubbard",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named as John’s sister in his obituary and college notice.",
+   "sources": [
+    "src-obit-john-hubbard-2021",
+    "src-hub-trinity"
+   ]
+  },
+  {
+   "child": "stimpson-hubbard-1904",
+   "father": "william-stimpson-hubbard-1866",
+   "mother": "mary-howe-rice-weaver-1866",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "The 1928 wedding report names Dr. and Mrs. William S. Hubbard as his parents; the Weaver genealogy gives his birth to the same couple; his sister Ruth’s 1955 obituary names him as her brother in Westport.",
+   "sources": [
+    "src-hub-nyt-1928",
+    "src-hub-weaver",
+    "src-hub-freeman-1955",
+    "src-hub-trinity"
+   ]
+  },
+  {
+   "child": "katherine-hay-hubbard",
+   "father": "j-arch-hay",
+   "mother": null,
+   "fatherGrade": "Proven",
+   "motherGrade": "Unresolved",
+   "why": "The wedding report printed the next day calls her daughter of Mr. and Mrs. J. Arch Hay. Her mother’s own name is not given.",
+   "sources": [
+    "src-hub-nyt-1928"
+   ]
+  },
+  {
+   "child": "ruth-weaver-hubbard-1897",
+   "father": "william-stimpson-hubbard-1866",
+   "mother": "mary-howe-rice-weaver-1866",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Listed with birth date in the Weaver genealogy and named as his daughter in Dr. Hubbard’s obituary.",
+   "sources": [
+    "src-hub-weaver",
+    "src-hub-annals",
+    "src-hub-medicine"
+   ]
+  },
+  {
+   "child": "elizabeth-warner-hubbard-1898",
+   "father": "william-stimpson-hubbard-1866",
+   "mother": "mary-howe-rice-weaver-1866",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Listed in the Weaver genealogy and the 1919 biography; named in her sister’s obituary.",
+   "sources": [
+    "src-hub-weaver",
+    "src-hub-medicine",
+    "src-hub-freeman-1955"
+   ]
+  },
+  {
+   "child": "william-stimpson-hubbard-1866",
+   "father": "isaac-george-hubbard-1818",
+   "mother": "elizabeth-davis-stimpson",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "His biography, published in his lifetime, names both parents. Day (1895) lists William among the children of the Rev. Isaac and Elizabeth Stimpson, and Trinity College records the same descent.",
+   "sources": [
+    "src-hub-medicine",
+    "src-hub-day",
+    "src-hub-trinity"
+   ]
+  },
+  {
+   "child": "isaac-george-hubbard-1818",
+   "father": "isaac-hubbard-1770",
+   "mother": "ruth-cobb-1781",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Waite calls him son of Isaac Hubbard Esq.; Native Ministry and Day both name Isaac and Ruth Cobb.",
+   "sources": [
+    "src-hub-waite",
+    "src-hub-ministry",
+    "src-hub-day"
+   ]
+  },
+  {
+   "child": "elizabeth-davis-stimpson",
+   "father": "william-cutler-stimpson",
+   "mother": "elizabeth-call-stimpson",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "One good derivative source, Native Ministry (1906), names both parents. The mother’s exact maiden name is in doubt.",
+   "sources": [
+    "src-hub-ministry"
+   ]
+  },
+  {
+   "child": "isaac-hubbard-1770",
+   "father": "george-hubbard-1739",
+   "mother": "thankful-hatch-1742",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Waite, who knew the family, names Isaac as son and successor of George on the same farm; the Hatch genealogy lists his birth at Tolland to George and Thankful with the same date.",
+   "sources": [
+    "src-hub-waite",
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "jonathan-hatch-hubbard-1768",
+   "father": "george-hubbard-1739",
+   "mother": "thankful-hatch-1742",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed in the Hatch genealogy with his brothers and sisters.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "ruth-cobb-1781",
+   "father": "samuel-cobb-1746",
+   "mother": "ann-slate-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Waldo lists Ruth, born 5 February 1781, to Samuel Cobb Jr. and Ann Slate of Tolland, the Hubbards’ home town. An independent article makes Isaac’s wife a daughter of Samuel and Ann, born about 1781. No marriage or birth register seen.",
+   "sources": [
+    "src-hub-waldo",
+    "src-hub-cow"
+   ]
+  },
+  {
+   "child": "george-hubbard-1739",
+   "father": "isaac-hubbard-1701",
+   "mother": "hannah-goodrich-1707",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Isaac’s 1763 will names wife Hannah and leaves the farm to his son George, an executor. Isaac’s first wife died in 1728, eleven years before George was born. Read in Jacobus’s abstract.",
+   "sources": [
+    "src-hub-jacobus"
+   ]
+  },
+  {
+   "child": "thankful-hatch-1742",
+   "father": "jonathan-hatch-1718",
+   "mother": "thankful-hinckley-hatch",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Jonathan’s will names his wife Thankful and daughter Thankful, and her grandfather’s 1750 will calls her daughter of Jonathan. Both read in published abstracts.",
+   "sources": [
+    "src-hub-manwaring",
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "isaac-hubbard-1701",
+   "father": "john-hubbard-1655",
+   "mother": "mary-unknown-hubbard-1660",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Deeds abstracted by Jacobus: John conveyed land “to his son, Isaac Hubbard” in 1725, and Isaac in 1735 referred to “his father, John Hubbard, Sr.” and brother David. Mary is John’s only known wife, and died in 1721/2. This rules out the extra Isaac and Hannah Dickinson inserted by Day.",
+   "sources": [
+    "src-hub-jacobus"
+   ]
+  },
+  {
+   "child": "hannah-goodrich-1707",
+   "father": "david-goodrich-1667",
+   "mother": "prudence-churchill-1678",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Goodrich genealogy and Jacobus agree on her parents and dates. No original register seen.",
+   "sources": [
+    "src-hub-goodrich",
+    "src-hub-jacobus"
+   ]
+  },
+  {
+   "child": "john-hubbard-1655",
+   "father": "john-hubbard-of-hadley",
+   "mother": "mary-unknown-hubbard-of-hadley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Judd and Jacobus agree, with the same birth date. No original Wethersfield entry seen.",
+   "sources": [
+    "src-hub-judd",
+    "src-hub-jacobus"
+   ]
+  },
+  {
+   "child": "john-hubbard-of-hadley",
+   "father": "george-hubbard-of-guilford",
+   "mother": "mary-bishop-hubbard",
+   "fatherGrade": "Probable",
+   "motherGrade": "Possible",
+   "why": "Judd, Jacobus and Day all make John a son of George of Guilford. George’s 1682 will should confirm this, but it has not been read. Mary Bishop as his mother is stated only by Day (1895), a book Jacobus calls “confused and in part inaccurate”, so she is Possible.",
+   "sources": [
+    "src-hub-judd",
+    "src-hub-jacobus",
+    "src-hub-day"
+   ]
+  },
+  {
+   "child": "mary-bishop-hubbard",
+   "father": "john-bishop-of-guilford",
+   "mother": "anne-unknown-bishop",
+   "fatherGrade": "Possible",
+   "motherGrade": "Possible",
+   "why": "Stated only by Day (1895), whose book Jacobus calls “confused and in part inaccurate”. No will or register seen.",
+   "sources": [
+    "src-hub-day"
+   ]
+  },
+  {
+   "child": "jonathan-hatch-1718",
+   "father": "joseph-hatch-1689",
+   "mother": "mercy-delano-1686",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Joseph’s 1750 will refers to “Jonathan Hatch in his lifetime” as father of his granddaughter Thankful. The mother is from the Hatch genealogy.",
+   "sources": [
+    "src-hub-manwaring",
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "thankful-hinckley-hatch",
+   "father": "ichabod-hinckley-of-tolland",
+   "mother": null,
+   "fatherGrade": "Proven",
+   "motherGrade": "Unresolved",
+   "why": "Her husband’s will calls Ichabod Hinckley his “honoured father-in-law”; the Hatch genealogy agrees.",
+   "sources": [
+    "src-hub-manwaring",
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "joseph-hatch-1689",
+   "father": "joseph-hatch-1654",
+   "mother": "amy-allen-hatch",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "joseph-hatch-1654",
+   "father": "jonathan-hatch-1625",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "jonathan-hatch-1625",
+   "father": "thomas-hatch-immigrant",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "amy-allen-hatch",
+   "father": "james-allen-1637",
+   "mother": "elizabeth-unknown-allen",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "james-allen-1637",
+   "father": "george-allen-of-sandwich",
+   "mother": "catherine-unknown-allen",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "samuel-cobb-1746",
+   "father": "samuel-cobb-1716",
+   "mother": "mary-hinckley-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Waldo’s town history lists him as their son with a birth date.",
+   "sources": [
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "david-goodrich-1667",
+   "father": "william-goodrich-of-wethersfield",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Goodrich genealogy.",
+   "sources": [
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "child": "prudence-churchill-1678",
+   "father": "benjamin-churchill-of-wethersfield",
+   "mother": "mary-unknown-churchill",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Goodrich genealogy.",
+   "sources": [
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "child": "mary-howe-rice-weaver-1866",
+   "father": "john-robinson-weaver-1806",
+   "mother": "anna-pardee-rice-1830",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy lists her as child of the third wife. It was published in her lifetime, but it is the only source.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "john-robinson-weaver-1806",
+   "father": "john-weaver-1768",
+   "mother": "ruth-chase-1774",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Weaver genealogy (1928), one compiled source; no original register seen.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "ruth-chase-1774",
+   "father": "aaron-chase-of-prudence-island",
+   "mother": "elizabeth-perry-chase",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Weaver genealogy (1928), one compiled source; no original register seen.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "john-weaver-1768",
+   "father": "john-weaver-1739",
+   "mother": "mary-unknown-weaver-1739",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Weaver genealogy (1928), one compiled source; no original register seen.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "john-weaver-1739",
+   "father": "thomas-weaver-1713",
+   "mother": "sarah-davis-1713",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Weaver genealogy (1928), one compiled source; no original register seen.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "sarah-davis-1713",
+   "father": "peter-davis-of-westerly",
+   "mother": "mary-shorey-davis",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Weaver genealogy (1928), one compiled source; no original register seen.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "thomas-weaver-1713",
+   "father": "john-weaver-1690",
+   "mother": "alice-berry-1690",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Weaver genealogy (1928), one compiled source; no original register seen.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "alice-berry-1690",
+   "father": "elisha-berry-of-east-greenwich",
+   "mother": "elizabeth-unknown-berry",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Weaver genealogy (1928), one compiled source; no original register seen.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "john-weaver-1690",
+   "father": "thomas-weaver-1658",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Weaver genealogy (1928), one compiled source; no original register seen.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "thomas-weaver-1658",
+   "father": "clement-weaver-1620",
+   "mother": "mary-freeborn-1627",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Weaver genealogy (1928), one compiled source; no original register seen.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "mary-freeborn-1627",
+   "father": "william-freeborn-of-portsmouth",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Weaver genealogy (1928), one compiled source; no original register seen.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "clement-weaver-1620",
+   "father": "clement-weaver-1592",
+   "mother": "rebecca-holbrook-weaver",
+   "fatherGrade": "Possible",
+   "motherGrade": "Possible",
+   "why": "Weaver genealogy (1928) only. This step crosses back to England, where a single compiled book is weak evidence; an English parish register entry is needed.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "rebecca-holbrook-weaver",
+   "father": "william-holbrook-of-glastonbury",
+   "mother": null,
+   "fatherGrade": "Possible",
+   "motherGrade": "Unresolved",
+   "why": "Weaver genealogy (1928) only. This step crosses back to England, where a single compiled book is weak evidence; an English parish register entry is needed.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "john-stimpson-hubbard-1930",
+   "b": "barbara-jean-bright-1930",
+   "date": "30 Jun 1956",
+   "place": "Darien, Connecticut",
+   "grade": "Proven",
+   "why": "Reported in the bride’s home newspaper three days later.",
+   "sources": [
+    "src-hub-cumb-1956"
+   ]
+  },
+  {
+   "a": "stimpson-hubbard-1904",
+   "b": "katherine-hay-hubbard",
+   "date": "28 Jul 1928",
+   "place": "Catskill, New York",
+   "grade": "Proven",
+   "why": "Reported in the New York Times the next day.",
+   "sources": [
+    "src-hub-nyt-1928"
+   ]
+  },
+  {
+   "a": "william-stimpson-hubbard-1866",
+   "b": "mary-howe-rice-weaver-1866",
+   "date": "9 Apr 1896",
+   "place": "Brooklyn, New York",
+   "grade": "Proven",
+   "why": "Two separate publications give the same date.",
+   "sources": [
+    "src-hub-medicine",
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "a": "isaac-george-hubbard-1818",
+   "b": "elizabeth-davis-stimpson",
+   "date": "13 Apr 1852",
+   "place": "Boston, Massachusetts",
+   "grade": "Proven",
+   "why": "Notice printed in Boston within three weeks, plus the exact date in Native Ministry.",
+   "sources": [
+    "src-hub-gleason",
+    "src-hub-ministry"
+   ]
+  },
+  {
+   "a": "william-cutler-stimpson",
+   "b": "elizabeth-call-stimpson",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Named together as parents.",
+   "sources": [
+    "src-hub-ministry"
+   ]
+  },
+  {
+   "a": "isaac-hubbard-1770",
+   "b": "caroline-jones-hubbard",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Named by Day.",
+   "sources": [
+    "src-hub-day"
+   ]
+  },
+  {
+   "a": "isaac-hubbard-1770",
+   "b": "ruth-cobb-1781",
+   "date": "1805",
+   "place": "",
+   "grade": "Probable",
+   "why": "Year given by Day and repeated online; no register seen.",
+   "sources": [
+    "src-hub-day",
+    "src-hub-cow"
+   ]
+  },
+  {
+   "a": "george-hubbard-1739",
+   "b": "thankful-hatch-1742",
+   "date": "10 Jun 1760",
+   "place": "Tolland, Connecticut",
+   "grade": "Proven",
+   "why": "The marriage is agreed by all sources, but the day is not: the Hatch genealogy has 10 June, Jacobus 2 June.",
+   "sources": [
+    "src-hub-hatch",
+    "src-hub-jacobus"
+   ]
+  },
+  {
+   "a": "isaac-hubbard-1701",
+   "b": "sarah-smithsen-1704",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Jacobus’s reasoning from her mother’s will and deeds.",
+   "sources": [
+    "src-hub-jacobus"
+   ]
+  },
+  {
+   "a": "isaac-hubbard-1701",
+   "b": "hannah-goodrich-1707",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as wife in his will; maiden name from Jacobus and the Goodrich genealogy.",
+   "sources": [
+    "src-hub-jacobus",
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "a": "john-hubbard-1655",
+   "b": "mary-unknown-hubbard-1660",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "From her gravestone, as reported by Jacobus.",
+   "sources": [
+    "src-hub-jacobus"
+   ]
+  },
+  {
+   "a": "john-hubbard-of-hadley",
+   "b": "mary-unknown-hubbard-of-hadley",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Judd.",
+   "sources": [
+    "src-hub-judd"
+   ]
+  },
+  {
+   "a": "george-hubbard-of-guilford",
+   "b": "mary-bishop-hubbard",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Day.",
+   "sources": [
+    "src-hub-day"
+   ]
+  },
+  {
+   "a": "john-bishop-of-guilford",
+   "b": "anne-unknown-bishop",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Day.",
+   "sources": [
+    "src-hub-day"
+   ]
+  },
+  {
+   "a": "jonathan-hatch-1718",
+   "b": "thankful-hinckley-hatch",
+   "date": "1 Sep 1740",
+   "place": "Tolland, Connecticut",
+   "grade": "Probable",
+   "why": "Date from the Hatch genealogy; the couple is confirmed by his will.",
+   "sources": [
+    "src-hub-hatch",
+    "src-hub-manwaring"
+   ]
+  },
+  {
+   "a": "joseph-hatch-1689",
+   "b": "mercy-delano-1686",
+   "date": "12 Jan 1713",
+   "place": "",
+   "grade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "a": "joseph-hatch-1654",
+   "b": "amy-allen-hatch",
+   "date": "7 Dec 1683",
+   "place": "",
+   "grade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "a": "james-allen-1637",
+   "b": "elizabeth-unknown-allen",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "a": "george-allen-of-sandwich",
+   "b": "catherine-unknown-allen",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "a": "samuel-cobb-1746",
+   "b": "ann-slate-cobb",
+   "date": "16 Dec 1773",
+   "place": "Tolland, Connecticut",
+   "grade": "Probable",
+   "why": "Waldo.",
+   "sources": [
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "a": "samuel-cobb-1716",
+   "b": "mary-hinckley-cobb",
+   "date": "25 Aug 1743",
+   "place": "Tolland, Connecticut",
+   "grade": "Probable",
+   "why": "Waldo.",
+   "sources": [
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "a": "david-goodrich-1667",
+   "b": "prudence-churchill-1678",
+   "date": "1 Dec 1698",
+   "place": "",
+   "grade": "Probable",
+   "why": "Goodrich genealogy.",
+   "sources": [
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "a": "benjamin-churchill-of-wethersfield",
+   "b": "mary-unknown-churchill",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Goodrich genealogy.",
+   "sources": [
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "a": "john-robinson-weaver-1806",
+   "b": "anna-pardee-rice-1830",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "a": "john-weaver-1768",
+   "b": "ruth-chase-1774",
+   "date": "8 Mar 1797",
+   "place": "",
+   "grade": "Probable",
+   "why": "Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "a": "aaron-chase-of-prudence-island",
+   "b": "elizabeth-perry-chase",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "a": "john-weaver-1739",
+   "b": "mary-unknown-weaver-1739",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "a": "thomas-weaver-1713",
+   "b": "sarah-davis-1713",
+   "date": "1 May 1735",
+   "place": "Newport, Rhode Island",
+   "grade": "Probable",
+   "why": "Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "a": "peter-davis-of-westerly",
+   "b": "mary-shorey-davis",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "a": "john-weaver-1690",
+   "b": "alice-berry-1690",
+   "date": "15 Mar 1710",
+   "place": "",
+   "grade": "Probable",
+   "why": "Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "a": "elisha-berry-of-east-greenwich",
+   "b": "elizabeth-unknown-berry",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "a": "clement-weaver-1620",
+   "b": "mary-freeborn-1627",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "a": "clement-weaver-1592",
+   "b": "rebecca-holbrook-weaver",
+   "date": "19 May 1617",
+   "place": "Glastonbury, England",
+   "grade": "Probable",
+   "why": "Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-hub-wethersfield",
+   "type": "migration",
+   "date": "about 1635",
+   "year": 1635,
+   "place": "Wethersfield, Connecticut",
+   "people": [
+    "george-hubbard-of-guilford"
+   ],
+   "title": "The Hubbards reach New England",
+   "text": "George Hubbard came from England about 1634 and probably went with the first settlers to Wethersfield. This bears out the family tradition of New England roots in the 1600s.",
+   "sources": [
+    "src-hub-steiner",
+    "src-hub-day"
+   ],
+   "artifact": null,
+   "story": true
+  },
+  {
+   "id": "ev-hub-guilford",
+   "type": "migration",
+   "date": "22 Sep 1648",
+   "year": 1648,
+   "place": "Guilford, Connecticut",
+   "people": [
+    "george-hubbard-of-guilford"
+   ],
+   "title": "George buys a home in Guilford",
+   "text": "George bought Jacob Sheaffe’s property at Guilford. He became a deputy and magistrate there and died in January 1683.",
+   "sources": [
+    "src-hub-steiner",
+    "src-hub-day"
+   ],
+   "artifact": null,
+   "story": true
+  },
+  {
+   "id": "ev-hub-hadley",
+   "type": "migration",
+   "date": "about 1660",
+   "year": 1660,
+   "place": "Hadley, Massachusetts",
+   "people": [
+    "john-hubbard-of-hadley",
+    "mary-unknown-hubbard-of-hadley"
+   ],
+   "title": "John moves up the river to Hadley",
+   "text": "John Hubbard left Wethersfield about 1660 for the new settlement at Hadley.",
+   "sources": [
+    "src-hub-judd"
+   ],
+   "artifact": "art-hub-judd-hubbard",
+   "story": true
+  },
+  {
+   "id": "ev-hub-assembly",
+   "type": "occupation",
+   "date": "1700–1724",
+   "year": 1700,
+   "place": "Glastonbury, Connecticut",
+   "people": [
+    "john-hubbard-1655"
+   ],
+   "title": "A seat in the General Assembly",
+   "text": "John Hubbard of Glastonbury was a deputy to the Connecticut General Assembly repeatedly between 1700 and 1724.",
+   "sources": [
+    "src-hub-jacobus"
+   ],
+   "artifact": null,
+   "story": false
+  },
+  {
+   "id": "ev-hub-hatch-tolland",
+   "type": "migration",
+   "date": "1713",
+   "year": 1713,
+   "place": "Tolland, Connecticut",
+   "people": [
+    "joseph-hatch-1689",
+    "mercy-delano-1686"
+   ],
+   "title": "First settler of Tolland",
+   "text": "Joseph Hatch married Mercy Delano in January 1713 and is said to have gone to Connecticut that April. The Hatch genealogy calls him the first settler of Tolland.",
+   "sources": [
+    "src-hub-hatch"
+   ],
+   "artifact": "art-hub-joseph-hatch-tolland",
+   "story": true
+  },
+  {
+   "id": "ev-hub-deed-1725",
+   "type": "other",
+   "date": "18 Jan 1725",
+   "year": 1725,
+   "place": "Glastonbury, Connecticut",
+   "people": [
+    "john-hubbard-1655",
+    "isaac-hubbard-1701"
+   ],
+   "title": "A gift of land, “for love”",
+   "text": "John Hubbard deeded land to his son Isaac. This deed shows Isaac was John’s son, not his grandson, and removes Hannah Dickinson from the family line.",
+   "sources": [
+    "src-hub-jacobus"
+   ],
+   "artifact": null,
+   "story": true
+  },
+  {
+   "id": "ev-hub-hatch-will",
+   "type": "other",
+   "date": "2 Apr 1750",
+   "year": 1750,
+   "place": "Tolland, Connecticut",
+   "people": [
+    "joseph-hatch-1689",
+    "thankful-hatch-1742"
+   ],
+   "title": "A small Bible for Thankful",
+   "text": "Captain Joseph Hatch left his granddaughter Thankful a small Bible and noted that her father Jonathan was already dead. She was seven.",
+   "sources": [
+    "src-hub-manwaring"
+   ],
+   "artifact": "art-hub-joseph-hatch-will-1750",
+   "story": true
+  },
+  {
+   "id": "ev-hub-will-1763",
+   "type": "other",
+   "date": "23 Aug 1763",
+   "year": 1763,
+   "place": "Tolland, Connecticut",
+   "people": [
+    "isaac-hubbard-1701",
+    "hannah-goodrich-1707",
+    "george-hubbard-1739"
+   ],
+   "title": "George inherits the farm",
+   "text": "Six days before he died, Captain Isaac Hubbard left his housing and lands to his son George, who was to pay legacies to his brothers and sisters.",
+   "sources": [
+    "src-hub-jacobus"
+   ],
+   "artifact": null,
+   "story": true
+  },
+  {
+   "id": "ev-hub-war-1776",
+   "type": "military",
+   "date": "Jun–Dec 1776",
+   "year": 1776,
+   "place": "White Plains, New York",
+   "people": [
+    "george-hubbard-1739"
+   ],
+   "title": "An ensign in Washington’s army",
+   "text": "George Hubbard of Tolland was ensign of the Fourth Company in Colonel Sage’s battalion, raised to reinforce Washington at New York. The battalion was caught in the retreat of 15 September and fought at White Plains on 28 October. The roll shows his rank and unit, not where he personally stood.",
+   "sources": [
+    "src-hub-rosc",
+    "src-hub-dar"
+   ],
+   "artifact": "art-hub-sage-battalion-1776",
+   "story": true
+  },
+  {
+   "id": "ev-hub-war-1777",
+   "type": "military",
+   "date": "1 Jan – 29 Dec 1777",
+   "year": 1777,
+   "place": "",
+   "people": [
+    "george-hubbard-1739"
+   ],
+   "title": "A lieutenant’s commission",
+   "text": "A George Hubbard was lieutenant in the Second Connecticut Regiment through 1777. The list gives no town; a DAR lineage book identifies him as our George.",
+   "sources": [
+    "src-hub-rosc",
+    "src-hub-dar"
+   ],
+   "artifact": "art-hub-second-connecticut-1777",
+   "story": false
+  },
+  {
+   "id": "ev-hub-claremont",
+   "type": "migration",
+   "date": "1778",
+   "year": 1778,
+   "place": "Claremont, New Hampshire",
+   "people": [
+    "george-hubbard-1739",
+    "thankful-hatch-1742",
+    "isaac-hubbard-1770"
+   ],
+   "title": "“Neither the Governor nor His Majesty”",
+   "text": "George took his family to the Governor’s Farm at Claremont. When the governor’s agents tried to remove him he answered that “neither the Governor nor His Majesty King George shall drive me from this soil.”",
+   "sources": [
+    "src-hub-waite"
+   ],
+   "artifact": "art-hub-hubbard-farm",
+   "story": true
+  },
+  {
+   "id": "ev-hub-isaac-office",
+   "type": "occupation",
+   "date": "1811–1821",
+   "year": 1811,
+   "place": "Claremont, New Hampshire",
+   "people": [
+    "isaac-hubbard-1770"
+   ],
+   "title": "Farmer, selectman and ox breeder",
+   "text": "Isaac served five terms as selectman and two as representative. He also bred a mammoth ox that was shown in London in 1839.",
+   "sources": [
+    "src-hub-waite",
+    "src-hub-cow"
+   ],
+   "artifact": "art-hub-isaac-portrait",
+   "story": true
+  },
+  {
+   "id": "ev-hub-m-1852",
+   "type": "marriage",
+   "date": "13 Apr 1852",
+   "year": 1852,
+   "place": "Boston, Massachusetts",
+   "people": [
+    "isaac-george-hubbard-1818",
+    "elizabeth-davis-stimpson"
+   ],
+   "title": "The Stimpson name joins the family",
+   "text": "The Rev. Isaac G. Hubbard married Elizabeth Davis Stimpson in Boston on his 34th birthday. Their son William was given her surname as a middle name, and it has been used in each generation since.",
+   "sources": [
+    "src-hub-gleason",
+    "src-hub-ministry"
+   ],
+   "artifact": "art-hub-marriage-notice-1852",
+   "story": true
+  },
+  {
+   "id": "ev-hub-m-1896",
+   "type": "marriage",
+   "date": "9 Apr 1896",
+   "year": 1896,
+   "place": "Brooklyn, New York",
+   "people": [
+    "william-stimpson-hubbard-1866",
+    "mary-howe-rice-weaver-1866"
+   ],
+   "title": "The doctor marries in Brooklyn",
+   "text": "Dr. William Stimpson Hubbard, two years out of medical school, married Mary Howe Rice Weaver of a Rhode Island and Hudson Valley family.",
+   "sources": [
+    "src-hub-medicine",
+    "src-hub-weaver"
+   ],
+   "artifact": "art-hub-weaver-genealogy-p388",
+   "story": true
+  },
+  {
+   "id": "ev-hub-eng-1926",
+   "type": "other",
+   "date": "12 Sep 1926",
+   "year": 1926,
+   "place": "Catskill, New York",
+   "people": [
+    "stimpson-hubbard-1904",
+    "katherine-hay-hubbard"
+   ],
+   "title": "Three engagements at a bridge party",
+   "text": "Katherine Hay’s engagement to Stimpson Hubbard was announced together with those of two friends.",
+   "sources": [
+    "src-hub-nyt-1926"
+   ],
+   "artifact": "art-hub-engagement-1926",
+   "story": true
+  },
+  {
+   "id": "ev-hub-m-1928",
+   "type": "marriage",
+   "date": "28 Jul 1928",
+   "year": 1928,
+   "place": "Catskill, New York",
+   "people": [
+    "stimpson-hubbard-1904",
+    "katherine-hay-hubbard"
+   ],
+   "title": "A summer wedding at St. Luke’s",
+   "text": "Katherine Hay and Stimpson Hubbard were married by the Rev. Walter E. Howe at St. Luke’s Church, Catskill.",
+   "sources": [
+    "src-hub-nyt-1928"
+   ],
+   "artifact": "art-hub-wedding-1928",
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-hub-cumb-1956",
+   "title": "Wedding of Barbara Bright and John Stimpson Hubbard",
+   "type": "Newspaper",
+   "date": "3 Jul 1956",
+   "repository": "Internet Archive",
+   "reference": "Cumberland News (Maryland), 3 July 1956",
+   "url": "https://archive.org/details/cumberland-news-1956-07-03",
+   "level": "transcription",
+   "quote": "“Barbara Bright Is Bride Of John Stimpson Hubbard”; “John Stimpson Hubbard, son of Mr. and Mrs. Stimpson Hubbard, Westport. Conn., and”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-cumb-1955",
+   "title": "Engagement of Barbara Jean Bright and John Stimpson Hubbard",
+   "type": "Newspaper",
+   "date": "19 Nov 1955",
+   "repository": "Internet Archive",
+   "reference": "Cumberland News (Maryland), 19 November 1955",
+   "url": "https://archive.org/details/cumberland-news-1955-11-19",
+   "level": "transcription",
+   "quote": "“announce the engagement of their daughter, Barbara Jean, to John Stimpson Hubbard, Westport, Connecticut and Wellfleet, Massachusetts”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-trinity",
+   "title": "The Trinity Reporter, In Memory: John S. Hubbard, class of 1952",
+   "type": "College magazine obituary",
+   "date": "Spring 2022",
+   "repository": "Trinity College, Hartford",
+   "reference": "In Memory section, class of 1952",
+   "url": "https://www.trincoll.edu/reporter/wp-content/uploads/sites/143/2026/05/Reporter-Spring-In-Memory.pdf",
+   "level": "web page",
+   "quote": "“Hubbard was a fourth-generation Trinity alumnus; his father was Stimpson Hubbard, Class of 1926, his grandfather was William S. Hubbard, M.D., Class of 1888, and his great-grandfather was the Rev. Isaac G. Hubbard, Class of 1839.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-nyt-1926",
+   "title": "Betrothals announced at Catskill",
+   "type": "Newspaper",
+   "date": "13 Sep 1926",
+   "repository": "Internet Archive",
+   "reference": "New York Times, 13 September 1926; scan leaf 24",
+   "url": "https://archive.org/details/sim_new-york-times_1926-09-13_75_25069/page/n24",
+   "level": "original image",
+   "quote": "“The engagements of Miss Katherine Hay of Catskill to W. Stimpson Hubbard Jr. of Brooklyn”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-nyt-1928",
+   "title": "Hubbard–Hay wedding",
+   "type": "Newspaper",
+   "date": "29 Jul 1928",
+   "repository": "Internet Archive",
+   "reference": "New York Times, 29 July 1928; scan leaf 23",
+   "url": "https://archive.org/details/sim_new-york-times_1928-07-29_77_25754/page/n23",
+   "level": "original image",
+   "quote": "“Miss Katherine Hay, daughter of Mr. and Mrs. J. Arch Hay of Catskill, was married to Stimpson Hubbard, son of Dr. and Mrs. William S. Hubbard of 1,138 Bergen Avenue, Brooklyn, today in St. Luke’s Church here”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-freeman-1955",
+   "title": "Prominent Nurse Dies (Ruth Weaver Hubbard)",
+   "type": "Newspaper",
+   "date": "7 Dec 1955",
+   "repository": "Internet Archive",
+   "reference": "Kingston Daily Freeman, 7 December 1955",
+   "url": "https://archive.org/details/kingston-daily-freeman-1955-12-07",
+   "level": "transcription",
+   "quote": "“Miss Ruth Weaver Hubbard of Philadelphia … died yesterday while visiting her sister, Mrs. Merrill W. Seymour of nearby Rush … She also leaves a brother, Stimpson Hubbard of Westport, Conn.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-weaver",
+   "title": "History and Genealogy of a Branch of the Weaver Family",
+   "type": "Compiled genealogy",
+   "date": "1928",
+   "repository": "Internet Archive",
+   "reference": "p. 388 (leaf 405) for the Hubbard family; entries no. 322, 164, 87, 35, 15, 5, 2 and 1 for the earlier line (leaves 40–404)",
+   "url": "https://archive.org/details/historygenealogy00weav/page/n405",
+   "level": "transcription",
+   "quote": "“Mary Howe Rice, b. April 6, 1866, in Newburgh, N. Y.; m. April 9, 1896, William Stimpson Hubbard, b. Sept. 20, 1866. He is a physician in Brooklyn … William Stimpson, b. Feb. 29, 1904.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-medicine",
+   "title": "History of Medicine in New York, vol. 5: William Stimpson Hubbard, M.D.",
+   "type": "Biographical dictionary",
+   "date": "1919",
+   "repository": "Internet Archive",
+   "reference": "vol. 5, pp. 115–116; leaf 153",
+   "url": "https://archive.org/details/historymedicine03walsgoog/page/n153",
+   "level": "transcription",
+   "quote": "“was born in Claremont, New Hampshire, September 20, 1866, and is the son of the Rev. Isaac G. and Elizabeth D. (Stimpson) Hubbard … married in Brooklyn, April 9, 1896, Marie Howe Rice Weaver”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-annals",
+   "title": "Obituary: Dr. William Stimpson Hubbard",
+   "type": "Medical journal obituary",
+   "date": "Oct 1944",
+   "repository": "Internet Archive",
+   "reference": "Annals of Internal Medicine, October 1944, pp. 744–745",
+   "url": "https://archive.org/details/sim_annals-of-internal-medicine_1944-10_21_4",
+   "level": "transcription",
+   "quote": "“died September 1, 1944, at the home of his daughter, Miss Ruth W. Hubbard, in Philadelphia, where he had lived since his retirement nine years ago”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-jama",
+   "title": "Deaths: William Stimpson Hubbard",
+   "type": "Medical journal obituary",
+   "date": "2 Dec 1944",
+   "repository": "Internet Archive",
+   "reference": "Journal of the American Medical Association, 2 December 1944",
+   "url": "https://archive.org/details/sim_jama_1944-12-02_126_14",
+   "level": "transcription",
+   "quote": "“William Stimpson Hubbard, Philadelphia; Long Island College Hospital, Brooklyn, 1894 … for many years practiced medicine in Brooklyn”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-ministry",
+   "title": "Native Ministry of New Hampshire",
+   "type": "Biographical dictionary",
+   "date": "1906",
+   "repository": "Internet Archive",
+   "reference": "pp. 136–137; leaves 149–150",
+   "url": "https://archive.org/details/nativeministryof00cartrich/page/n149",
+   "level": "transcription",
+   "quote": "“Isaac George Hubbard, A. M., D. D., Episcopalian, son of Rev. Isaac and Ruth (Cobb) Hubbard, was born April 13, 1818 … Married Elizabeth Davis, daughter of William Cutler and Elizabeth (Call) Stimpson, at Boston, Mass., April 13, 1852.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-gleason",
+   "title": "Marriage notice, Gleason’s Pictorial",
+   "type": "Newspaper",
+   "date": "1 May 1852",
+   "repository": "Internet Archive",
+   "reference": "Gleason’s Pictorial Drawing-Room Companion, vol. 2 no. 18, 1 May 1852; leaf 12",
+   "url": "https://archive.org/details/sim_ballous-pictorial-drawing-room-companion_1852-05-01_2_18/page/n12",
+   "level": "original image",
+   "quote": "“In this city, by Rev. Mr. Mason, Rev. Isaac G. Hubbard to Miss Elizabeth D. Stimpson.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-waite",
+   "title": "History of the Town of Claremont, New Hampshire (Otis F. R. Waite)",
+   "type": "Town history",
+   "date": "1895",
+   "repository": "Internet Archive",
+   "reference": "pp. 38–39, 173–174, 438 and births; leaves 268, 282, 461, 637",
+   "url": "https://archive.org/details/historyoftownofc00inwait/page/n637",
+   "level": "transcription",
+   "quote": "“Lieut. George Hubbard, father of the late Isaac Hubbard, Esq. … having come here in 1778”; “To Capt. George and Thankful Hubbard. Son, Ahira, Oct. 13, 1779. Daughter, Parmela, April 13, 1781.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-day",
+   "title": "One Thousand Years of Hubbard History (Edward Warren Day)",
+   "type": "Compiled genealogy",
+   "date": "1895",
+   "repository": "Internet Archive",
+   "reference": "pp. 201–205, 213–220; leaves 222, 225",
+   "url": "https://archive.org/details/onethousandyears00daye/page/n222",
+   "level": "transcription",
+   "quote": "“Isaac — b in Glastonbury 1679; received land from his father in 1725; supposed to have afterward rem to Ellington, Ct, and died there; m abt 1700 Hannah Dickinson.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-cow",
+   "title": "Cow Hampshire blog: Claremont’s mammoth ox and Hon. Isaac Hubbard",
+   "type": "Web article",
+   "date": "8 Dec 2015",
+   "repository": "Cow Hampshire (Janice Brown)",
+   "reference": "Family notes at the foot of the article",
+   "url": "https://www.cowhampshireblog.com/2015/12/08/claremont-new-hampshires-american-mammoth-ox-and-hon-isaac-hubbard/",
+   "level": "web page",
+   "quote": "“He m2) 1805 Ruth Cobb, daughter of Samuel & Ann (Steel) Cobb. She was b. abt 1781 in Tolland CT and d. 14 Feb 1861 in Claremont NH.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-waldo",
+   "title": "The Early History of Tolland (Loren P. Waldo)",
+   "type": "Town history",
+   "date": "1861",
+   "repository": "Internet Archive",
+   "reference": "p. 97; leaf 104",
+   "url": "https://archive.org/details/earlyhistoryofho00wald/page/n104",
+   "level": "transcription",
+   "quote": "“Samuel Cobb, Jr. … married for second wife, Ann Slate, Dec. 16, 1773. Their children were: … Ruth, February 5, 1781.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-hatch",
+   "title": "Genealogy and History of the Hatch Family",
+   "type": "Compiled genealogy",
+   "date": "1925",
+   "repository": "Internet Archive",
+   "reference": "Joseph Hatch (no. 18), leaf 112; Jonathan Hatch (no. 58), p. 77, leaf 190",
+   "url": "https://archive.org/details/genealogyhistory01unse/page/n190",
+   "level": "transcription",
+   "quote": "“Thankful … md. Capt. George Hubbard, who was b. 30 Nov., 1739 in Tolland, Conn. He was a Revolutionary Soldier … They were md. 10 June, 1760; he d. in Claremont, N. H.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-manwaring",
+   "title": "Digest of the Early Connecticut Probate Records, vol. 3",
+   "type": "Published probate abstracts",
+   "date": "1743–1750",
+   "repository": "Internet Archive",
+   "reference": "Will of Jonathan Hatch, leaf 442; will of Capt. Joseph Hatch, pp. 566–567, leaf 596",
+   "url": "https://archive.org/details/digestofearlycon03manw/page/n596",
+   "level": "transcription",
+   "quote": "“I give to my granddaughter Thankful Hatch 1 small Bible, having given to her father Jonathan Hatch in his lifetime his portion of my estate.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-rosc",
+   "title": "Record of Service of Connecticut Men in the War of the Revolution",
+   "type": "State military record compilation",
+   "date": "1889",
+   "repository": "Internet Archive",
+   "reference": "p. 388, leaf 421 (Third Battalion, Wadsworth’s Brigade); leaf 179 (Second Regiment lieutenants)",
+   "url": "https://archive.org/details/recordofserviceo00john/page/n421",
+   "level": "transcription",
+   "quote": "“Ensign, George Hubbard, Tolland.” “Battalion raised, June, ’76, to reinforce Washington at N. Y. … Engaged at battle of White Plains, Oct. 28.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-dar",
+   "title": "DAR Lineage Book, vols. 66–67: George Hubbard (1739–1818)",
+   "type": "Lineage society book",
+   "date": "1920s",
+   "repository": "Internet Archive",
+   "reference": "leaf 38",
+   "url": "https://archive.org/details/lineagebook6766daug/page/n38",
+   "level": "transcription",
+   "quote": "“George Hubbard (1739-1818) enlisted in the Continental Army, 1776, and was made ensign in Capt. Jonathan Birge’s company, Col. Comfort Sage’s battalion”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-jacobus",
+   "title": "The Hubbard Family of Glastonbury, Conn. (Donald Lines Jacobus)",
+   "type": "Scholarly article citing deeds, wills and gravestones",
+   "date": "Jan 1951",
+   "repository": "Internet Archive",
+   "reference": "The American Genealogist, vol. 27, pp. 8–9, 52–53; leaf 49",
+   "url": "https://archive.org/details/sim_american-genealogist_1951-01_27_1/page/n49",
+   "level": "transcription",
+   "quote": "“John Hubbard of Glastonbury conveyed for love to his son, Isaac Hubbard, 18 Jan. 1725”; “Isaac Hubbard of Glastonbury, referring to the deed of his father, John Hubbard, Sr., and mentioning his brother David”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-goodrich",
+   "title": "The Goodrich Family in America",
+   "type": "Compiled genealogy",
+   "date": "1889",
+   "repository": "Internet Archive",
+   "reference": "pp. 37–38; leaf 63",
+   "url": "https://archive.org/details/goodrichfamilyin00good/page/n63",
+   "level": "transcription",
+   "quote": "“Hannah, b. Aug. 2, 1707; d. Sept. 3, 1773; m. Isaac, son of Isaac Hubbard and Hannah Dickinson.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-dickinson",
+   "title": "Descendants of Nathaniel Dickinson",
+   "type": "Compiled genealogy",
+   "date": "1955",
+   "repository": "Internet Archive",
+   "reference": "Nehemiah’s children, leaf 272; Emily Dickinson, leaf 184",
+   "url": "https://archive.org/details/descendantsofnat00dick/page/n272",
+   "level": "transcription",
+   "quote": "“Hannah b. Sept. 6, 1684, m. 1st abt. 1700 to Isaac Hubbard of Glastonbury … She m. 2nd Sept. 23, 1714 to Benjamin son of Samuel and Mary (Churchill) Church.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-judd",
+   "title": "History of Hadley, with Family Genealogies (Sylvester Judd)",
+   "type": "Town history and genealogies",
+   "date": "1905 edition",
+   "repository": "Internet Archive",
+   "reference": "Genealogies pp. 33–34 (Dickinson, leaf 603) and p. 73 (Hubbard, leaf 642)",
+   "url": "https://archive.org/details/historyofhadleyi00judd_0/page/n642",
+   "level": "transcription",
+   "quote": "“HUBBARD, John, s. of George of Wethersfield, Milford and Guilford, Ct., came abt. 1660 from Wethersfield, Ct., and d. abt. 1705. He m. Mary (perhaps Merriam of Concord) who survived him.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-steiner",
+   "title": "History of the Plantation of Menunkatuck (Bernard C. Steiner)",
+   "type": "Town history",
+   "date": "1897",
+   "repository": "Internet Archive",
+   "reference": "p. 125; leaf 130",
+   "url": "https://archive.org/details/historyofplantat00steiuoft/page/n130",
+   "level": "transcription",
+   "quote": "“George Hubbard came from England about 1634 and probably went with the early settlers to Wethersfield … He removed to Milford about 1643, and September 22, 1648, purchased from Jacob Sheaffe the property in Guilford … and died in January, 1683.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-hub-dartmouth",
+   "title": "Vital Records of Dartmouth, Massachusetts, Births",
+   "type": "Published town vital records",
+   "date": "1929",
+   "repository": "Internet Archive",
+   "reference": "Delano births; leaves 83–84",
+   "url": "https://archive.org/details/vitalrecordsofdaunse/page/n83",
+   "level": "transcription",
+   "quote": "“Mercy, d. Jonathan, Oct. 27, 1686.”",
+   "accessed": "2026-12-23"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-hub-engagement-1926",
+   "file": "hubbard-engagement-1926.jpg",
+   "title": "Three Catskill engagements",
+   "date": "13 Sep 1926",
+   "reference": "New York Times, 13 September 1926",
+   "imageNumber": "leaf 24",
+   "summary": "Katherine Hay’s engagement to W. Stimpson Hubbard Jr. was announced with two others at a bridge party.",
+   "facts": [
+    "Katherine Hay of Catskill",
+    "W. Stimpson Hubbard Jr. of Brooklyn"
+   ],
+   "transcription": "CATSKILL, N. Y., Sept. 12.—The engagements of Miss Katherine Hay of Catskill to W. Stimpson Hubbard Jr. of Brooklyn, Miss Mary Alice Sage of Catskill to George Madison Reaves of Bastrop, La., and Miss Eleanor Johnston of East Orange, N. J., to Charles W. Beach of Catskill were announced simultaneously …",
+   "translation": null,
+   "people": [
+    "stimpson-hubbard-1904",
+    "katherine-hay-hubbard"
+   ],
+   "place": "Catskill, New York",
+   "source": "src-hub-nyt-1926",
+   "related": [
+    "art-hub-wedding-1928"
+   ]
+  },
+  {
+   "id": "art-hub-wedding-1928",
+   "file": "hubbard-wedding-1928.jpg",
+   "title": "The Hubbard–Hay wedding",
+   "date": "29 Jul 1928",
+   "reference": "New York Times, 29 July 1928",
+   "imageNumber": "leaf 23",
+   "summary": "A short report of the wedding that names both sets of parents. It is the key proof for this generation.",
+   "facts": [
+    "Married 28 July 1928 at St. Luke’s Church, Catskill",
+    "Bride’s parents: Mr. and Mrs. J. Arch Hay",
+    "Groom’s parents: Dr. and Mrs. William S. Hubbard"
+   ],
+   "transcription": "Hubbard—Hay. … CATSKILL, N. Y., July 28.—Miss Katherine Hay, daughter of Mr. and Mrs. J. Arch Hay of Catskill, was married to Stimpson Hubbard, son of Dr. and Mrs. William S. Hubbard of 1,138 Bergen Avenue, Brooklyn, today in St. Luke’s Church here. The Rev. Walter E. Howe, rector of the church, performed the ceremony.",
+   "translation": null,
+   "people": [
+    "stimpson-hubbard-1904",
+    "katherine-hay-hubbard",
+    "j-arch-hay",
+    "william-stimpson-hubbard-1866",
+    "mary-howe-rice-weaver-1866"
+   ],
+   "place": "Catskill, New York",
+   "source": "src-hub-nyt-1928",
+   "related": [
+    "art-hub-engagement-1926",
+    "art-hub-weaver-genealogy-p388"
+   ]
+  },
+  {
+   "id": "art-hub-weaver-genealogy-p388",
+   "file": "hubbard-weaver-genealogy-p388.jpg",
+   "title": "Mary Weaver and her Hubbard children",
+   "date": "1928",
+   "reference": "Weaver genealogy, p. 388",
+   "imageNumber": "leaf 405",
+   "summary": "The Weaver family book lists Mary Howe Rice Weaver, her marriage to Dr. Hubbard, and their three children.",
+   "facts": [
+    "Mary born 6 April 1866, Newburgh",
+    "Married 9 April 1896",
+    "Son William Stimpson born 29 February 1904"
+   ],
+   "transcription": "X. Mary Howe Rice, b. April 6, 1866, in Newburgh, N. Y.; m. April 9, 1896, William Stimpson Hubbard, b. Sept. 20, 1866. He is a physician in Brooklyn, N. Y. Children (Hubbard): 1. Ruth Weaver, b. March 26, 1897. 2. Elizabeth Warner, b. Oct. 1, 1898; m. Merrill Wilmer Seymour. … 3. William Stimpson, b. Feb. 29, 1904.",
+   "translation": null,
+   "people": [
+    "mary-howe-rice-weaver-1866",
+    "william-stimpson-hubbard-1866",
+    "ruth-weaver-hubbard-1897",
+    "elizabeth-warner-hubbard-1898",
+    "stimpson-hubbard-1904"
+   ],
+   "place": "Newburgh, New York",
+   "source": "src-hub-weaver",
+   "related": [
+    "art-hub-dr-hubbard-biography-1919"
+   ]
+  },
+  {
+   "id": "art-hub-dr-hubbard-biography-1919",
+   "file": "hubbard-dr-hubbard-biography-1919.jpg",
+   "title": "Dr. Hubbard’s biography",
+   "date": "1919",
+   "reference": "History of Medicine in New York, vol. 5, p. 115",
+   "imageNumber": "leaf 153",
+   "summary": "A biography printed in Dr. Hubbard’s lifetime. It names his parents and birthplace.",
+   "facts": [
+    "Born Claremont, New Hampshire, 20 September 1866",
+    "Son of the Rev. Isaac G. and Elizabeth D. (Stimpson) Hubbard",
+    "Medical degree 1894"
+   ],
+   "transcription": "William Stimpson Hubbard, M.D., of Brooklyn, was born in Claremont, New Hampshire, September 20, 1866, and is the son of the Rev. Isaac G. and Elizabeth D. (Stimpson) Hubbard. He was sent to the Holderness School for Boys, and from thence went to Trinity College, Hartford, Connecticut. …",
+   "translation": null,
+   "people": [
+    "william-stimpson-hubbard-1866",
+    "isaac-george-hubbard-1818",
+    "elizabeth-davis-stimpson"
+   ],
+   "place": "Brooklyn, New York",
+   "source": "src-hub-medicine",
+   "related": [
+    "art-hub-weaver-genealogy-p388",
+    "art-hub-marriage-notice-1852"
+   ]
+  },
+  {
+   "id": "art-hub-marriage-notice-1852",
+   "file": "hubbard-marriage-notice-1852.jpg",
+   "title": "How Stimpson became a Hubbard name",
+   "date": "1 May 1852",
+   "reference": "Gleason’s Pictorial, vol. 2 no. 18",
+   "imageNumber": "leaf 12",
+   "summary": "The Boston marriage notice of the Rev. Isaac G. Hubbard and Elizabeth D. Stimpson.",
+   "facts": [
+    "Printed within three weeks of the wedding",
+    "Officiant: Rev. Mr. Mason"
+   ],
+   "transcription": "In this city, by Rev. Mr. Mason, Rev. Isaac G. Hubbard to Miss Elizabeth D. Stimpson.",
+   "translation": null,
+   "people": [
+    "isaac-george-hubbard-1818",
+    "elizabeth-davis-stimpson"
+   ],
+   "place": "Boston, Massachusetts",
+   "source": "src-hub-gleason",
+   "related": [
+    "art-hub-rev-isaac-ministry"
+   ]
+  },
+  {
+   "id": "art-hub-rev-isaac-ministry",
+   "file": "hubbard-rev-isaac-ministry.jpg",
+   "title": "The Rev. Isaac George Hubbard",
+   "date": "1906",
+   "reference": "Native Ministry of New Hampshire, pp. 136–137",
+   "imageNumber": "leaves 149–150",
+   "summary": "A clergy dictionary entry giving Isaac’s parents, career, marriage and wife’s parents.",
+   "facts": [
+    "Born 13 April 1818",
+    "Trinity College 1839",
+    "Married Boston, 13 April 1852",
+    "Died 30 March 1879"
+   ],
+   "transcription": "Isaac George Hubbard, A. M., D. D., Episcopalian, son of Rev. Isaac and Ruth (Cobb) Hubbard, was born April 13, 1818. … Died, West Claremont, March 30, 1879. Married Elizabeth Davis, daughter of William Cutler and Elizabeth (Call) Stimpson, at Boston, Mass., April 13, 1852.",
+   "translation": null,
+   "people": [
+    "isaac-george-hubbard-1818",
+    "elizabeth-davis-stimpson",
+    "isaac-hubbard-1770",
+    "ruth-cobb-1781",
+    "william-cutler-stimpson",
+    "elizabeth-call-stimpson"
+   ],
+   "place": "Claremont, New Hampshire",
+   "source": "src-hub-ministry",
+   "related": [
+    "art-hub-marriage-notice-1852",
+    "art-hub-isaac-biography"
+   ]
+  },
+  {
+   "id": "art-hub-isaac-portrait",
+   "file": "hubbard-isaac-portrait.jpg",
+   "title": "Isaac Hubbard Esq.",
+   "date": "1895",
+   "reference": "Waite, History of Claremont, portrait plate",
+   "imageNumber": "leaf 282",
+   "summary": "A photographic portrait of Isaac Hubbard as an old man, printed in the Claremont town history.",
+   "facts": [
+    "Lived 1770–1861"
+   ],
+   "transcription": "ISAAC HUBBARD. [printed caption]",
+   "translation": null,
+   "people": [
+    "isaac-hubbard-1770"
+   ],
+   "place": "Claremont, New Hampshire",
+   "source": "src-hub-waite",
+   "related": [
+    "art-hub-isaac-biography"
+   ]
+  },
+  {
+   "id": "art-hub-isaac-biography",
+   "file": "hubbard-isaac-biography.jpg",
+   "title": "Isaac Hubbard’s life in the town history",
+   "date": "1895",
+   "reference": "Waite, History of Claremont, p. 438",
+   "imageNumber": "leaf 637",
+   "summary": "The town history’s account of Isaac: his birth at Tolland, move to Claremont, and public offices.",
+   "facts": [
+    "Born Tolland, Connecticut, 28 July 1770",
+    "Came to Claremont 1778",
+    "Died 28 January 1861"
+   ],
+   "transcription": "ISAAC HUBBARD, Son of George Hubbard, a Revolutionary soldier, was born in Tolland, Conn., July 28, 1770. In 1778 he came with his parents to Claremont and settled on the farm in the southwest corner of the town … He was selectman in 1811, 1812, 1816, 1817, and 1818; representative in the New Hampshire legislature in 1819 and 1821 …",
+   "translation": null,
+   "people": [
+    "isaac-hubbard-1770",
+    "george-hubbard-1739",
+    "isaac-george-hubbard-1818"
+   ],
+   "place": "Claremont, New Hampshire",
+   "source": "src-hub-waite",
+   "related": [
+    "art-hub-isaac-portrait",
+    "art-hub-hubbard-farm"
+   ]
+  },
+  {
+   "id": "art-hub-hubbard-farm",
+   "file": "hubbard-hubbard-farm.jpg",
+   "title": "The Hubbard farm",
+   "date": "1895",
+   "reference": "Waite, History of Claremont, p. 173",
+   "imageNumber": "leaf 268",
+   "summary": "The Governor’s Farm on the Connecticut River, which the Hubbards held for generations.",
+   "facts": [
+    "Settled by George Hubbard in 1778",
+    "Passed to his son Isaac"
+   ],
+   "transcription": "[See image; transcription not made in full]",
+   "translation": null,
+   "people": [
+    "george-hubbard-1739",
+    "isaac-hubbard-1770"
+   ],
+   "place": "Claremont, New Hampshire",
+   "source": "src-hub-waite",
+   "related": [
+    "art-hub-isaac-biography"
+   ]
+  },
+  {
+   "id": "art-hub-sage-battalion-1776",
+   "file": "hubbard-sage-battalion-1776.jpg",
+   "title": "Ensign George Hubbard in Washington’s army",
+   "date": "1776",
+   "reference": "Record of Service of Connecticut Men, p. 388",
+   "imageNumber": "leaf 421",
+   "summary": "The officer list of Colonel Sage’s battalion, raised to reinforce Washington at New York. George Hubbard of Tolland is the last name in the Fourth Company.",
+   "facts": [
+    "Ensign, George Hubbard, Tolland",
+    "Captain Jonathan Birge died after White Plains",
+    "Battalion time expired 25 December 1776"
+   ],
+   "transcription": "[Battalion raised, June, ’76, to reinforce Washington at N. Y. Served in N. Y. City and on L. I. Caught in the retreat from the city, Sept. 15, and suffered some loss. Engaged at battle of White Plains, Oct. 28. Time expired Dec. 25, ’76.] FOURTH COMPANY. Captain, Jonathan Birge, Bolton, Wounded battle of White Plains Oct. 28. Dead. 1st Lieut., Edward Payne, Bolton. 2d Lieut., Nathaniel West, Tolland. Ensign, George Hubbard, Tolland.",
+   "translation": null,
+   "people": [
+    "george-hubbard-1739"
+   ],
+   "place": "White Plains, New York",
+   "source": "src-hub-rosc",
+   "related": [
+    "art-hub-second-connecticut-1777"
+   ]
+  },
+  {
+   "id": "art-hub-second-connecticut-1777",
+   "file": "hubbard-second-connecticut-1777.jpg",
+   "title": "A Lieutenant George Hubbard in 1777",
+   "date": "1777",
+   "reference": "Record of Service of Connecticut Men, Second Regiment",
+   "imageNumber": "leaf 179",
+   "summary": "A George Hubbard was a lieutenant in the Second Connecticut Regiment. No town is given, so the match to our George is probable, not proven.",
+   "facts": [
+    "Commissioned 1 January 1777",
+    "Resigned 29 December 1777",
+    "Town left blank"
+   ],
+   "transcription": "George Hubbard, ———, Com. Jan. 1, ’77; resign’d Dec. 29, ’77.",
+   "translation": null,
+   "people": [
+    "george-hubbard-1739"
+   ],
+   "place": "",
+   "source": "src-hub-rosc",
+   "related": [
+    "art-hub-sage-battalion-1776"
+   ]
+  },
+  {
+   "id": "art-hub-hatch-genealogy-p77",
+   "file": "hubbard-hatch-genealogy-p77.jpg",
+   "title": "Thankful Hatch and George Hubbard’s children",
+   "date": "1925",
+   "reference": "Hatch genealogy, p. 77",
+   "imageNumber": "leaf 190",
+   "summary": "The Hatch family book lists the nine children of George and Thankful, including Isaac.",
+   "facts": [
+    "George born Tolland 30 November 1739",
+    "Married 10 June 1760",
+    "Isaac born 28 July 1770"
+   ],
+   "transcription": "Thankful, b. 24 Oct., 1742-3; md. Capt. George Hubbard, who was b. 30 Nov., 1739 in Tolland, Conn. He was a Revolutionary Soldier and came to Springfield, Vt. in 1782. They were md. 10 June, 1760; he d. in Claremont, N. H.",
+   "translation": null,
+   "people": [
+    "thankful-hatch-1742",
+    "george-hubbard-1739",
+    "isaac-hubbard-1770",
+    "jonathan-hatch-hubbard-1768",
+    "jonathan-hatch-1718"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-hub-hatch",
+   "related": [
+    "art-hub-joseph-hatch-will-1750"
+   ]
+  },
+  {
+   "id": "art-hub-joseph-hatch-will-1750",
+   "file": "hubbard-joseph-hatch-will-1750.jpg",
+   "title": "A small Bible for Thankful",
+   "date": "2 Apr 1750",
+   "reference": "Manwaring’s Digest of Connecticut Probate Records, vol. 3, p. 567",
+   "imageNumber": "leaf 596",
+   "summary": "Captain Joseph Hatch’s will leaves a Bible to his granddaughter Thankful and names her late father, proving three generations.",
+   "facts": [
+    "Granddaughter Thankful Hatch",
+    "Her father Jonathan had his portion in his lifetime",
+    "Daughter Mercy Shiverick"
+   ],
+   "transcription": "I give to my granddaughter Thankful Hatch 1 small Bible, having given to her father Jonathan Hatch in his lifetime his portion of my estate.",
+   "translation": null,
+   "people": [
+    "joseph-hatch-1689",
+    "thankful-hatch-1742",
+    "jonathan-hatch-1718"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-hub-manwaring",
+   "related": [
+    "art-hub-hatch-genealogy-p77",
+    "art-hub-joseph-hatch-tolland"
+   ]
+  },
+  {
+   "id": "art-hub-joseph-hatch-tolland",
+   "file": "hubbard-joseph-hatch-tolland.jpg",
+   "title": "First settler of Tolland",
+   "date": "1925",
+   "reference": "Hatch genealogy, entry no. 18",
+   "imageNumber": "leaf 112",
+   "summary": "The Hatch genealogy’s account of Captain Joseph Hatch, his marriage to Mercy Delano and his part in founding Tolland.",
+   "facts": [
+    "Born Falmouth 3 August 1689",
+    "Married 12 January 1713",
+    "Died Falmouth 27 April 1750"
+   ],
+   "transcription": "Joseph Hatch … b. at Falmouth, Mass., 3 Aug., 1689. Md. 12 Jan., 1713, Mercy Delano who was b. 27 Oct., 1686. Removed to State of Connecticut, it is said, in April, 1713, and was first settler at Tolland, Conn.",
+   "translation": null,
+   "people": [
+    "joseph-hatch-1689",
+    "mercy-delano-1686"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-hub-hatch",
+   "related": [
+    "art-hub-mercy-delano-birth",
+    "art-hub-joseph-hatch-will-1750"
+   ]
+  },
+  {
+   "id": "art-hub-mercy-delano-birth",
+   "file": "hubbard-mercy-delano-birth.jpg",
+   "title": "Mercy Delano’s birth",
+   "date": "27 Oct 1686",
+   "reference": "Vital Records of Dartmouth, Births",
+   "imageNumber": "leaf 83",
+   "summary": "The printed Dartmouth register gives Mercy, daughter of Jonathan, the same birth date as the Hatch genealogy gives Joseph Hatch’s wife.",
+   "facts": [
+    "Father named only as Jonathan"
+   ],
+   "transcription": "Mercy, d. Jonathan, Oct. 27, 1686.",
+   "translation": null,
+   "people": [
+    "mercy-delano-1686"
+   ],
+   "place": "Dartmouth, Massachusetts",
+   "source": "src-hub-dartmouth",
+   "related": [
+    "art-hub-joseph-hatch-tolland"
+   ]
+  },
+  {
+   "id": "art-hub-judd-hubbard",
+   "file": "hubbard-judd-hubbard.jpg",
+   "title": "The Hubbards of Hadley",
+   "date": "1905",
+   "reference": "Judd, History of Hadley, genealogies p. 73",
+   "imageNumber": "leaf 642",
+   "summary": "Judd’s sketch of John Hubbard, son of George of Guilford, and his son John who settled in Glastonbury.",
+   "facts": [
+    "John came to Hadley about 1660",
+    "Son John born 12 April 1655",
+    "Isaac listed as a child of John of Glastonbury"
+   ],
+   "transcription": "1. HUBBARD, John, s. of George of Wethersfield, Milford and Guilford, Ct., came abt. 1660 from Wethersfield, Ct., and d. abt. 1705. He m. Mary (perhaps Merriam of Concord) who survived him. … 2. John, s. of John, (1) settled in Glastenbury, Ct. Children—John; David; Ephraim; Isaac; Sarah.",
+   "translation": null,
+   "people": [
+    "john-hubbard-of-hadley",
+    "mary-unknown-hubbard-of-hadley",
+    "george-hubbard-of-guilford",
+    "john-hubbard-1655",
+    "isaac-hubbard-1701"
+   ],
+   "place": "Hadley, Massachusetts",
+   "source": "src-hub-judd",
+   "related": [
+    "art-hub-day-dickinson-claim",
+    "art-hub-judd-dickinson"
+   ]
+  },
+  {
+   "id": "art-hub-day-dickinson-claim",
+   "file": "hubbard-day-dickinson-claim.jpg",
+   "title": "The Dickinson story in print",
+   "date": "1895",
+   "reference": "Day, One Thousand Years of Hubbard History, p. 217",
+   "imageNumber": "leaf 222",
+   "summary": "The passage that says an Isaac Hubbard married Hannah Dickinson about 1700. Later research on the deeds shows this Isaac is a mistaken extra generation.",
+   "facts": [
+    "Isaac “b in Glastonbury 1679”",
+    "Married about 1700 Hannah Dickinson",
+    "Contradicted by Jacobus in 1951"
+   ],
+   "transcription": "Isaac—b in Glastonbury 1679; received land from his father in 1725; supposed to have afterward rem to Ellington, Ct, and died there; m abt 1700 Hannah Dickinson. Children—Hannah (b 1703) and Isaac (b 1701, owned land in Glastonbury in 1736, m Hannah Goodrich of Tolland, Ct …",
+   "translation": null,
+   "people": [
+    "isaac-hubbard-1701"
+   ],
+   "place": "Glastonbury, Connecticut",
+   "source": "src-hub-day",
+   "related": [
+    "art-hub-judd-dickinson",
+    "art-hub-judd-hubbard"
+   ]
+  },
+  {
+   "id": "art-hub-judd-dickinson",
+   "file": "hubbard-judd-dickinson.jpg",
+   "title": "Hannah Dickinson of Hadley",
+   "date": "1905",
+   "reference": "Judd, History of Hadley, genealogies",
+   "imageNumber": "leaf 603",
+   "summary": "Judd lists Hannah, daughter of Nehemiah Dickinson, with one marriage only, to Benjamin Church in 1714. No Hubbard is mentioned.",
+   "facts": [
+    "Hannah born 6 September 1684",
+    "Married 23 September 1714 Benjamin Church"
+   ],
+   "transcription": "5. Nehemiah, s. of Nathaniel … Hannah, b. Sept. 6, 1684, m. Sept. 23, 1714, Benjamin Church",
+   "translation": null,
+   "people": [],
+   "place": "Hadley, Massachusetts",
+   "source": "src-hub-judd",
+   "related": [
+    "art-hub-day-dickinson-claim"
+   ]
+  },
+  {
+   "id": "art-hub-cobb-tolland",
+   "file": "hubbard-cobb-tolland.jpg",
+   "title": "The Cobbs of Tolland",
+   "date": "1861",
+   "reference": "Waldo, Early History of Tolland, p. 97",
+   "imageNumber": "leaf 104",
+   "summary": "The town history lists the family of Dr. Samuel Cobb and his son Samuel Jr., whose youngest daughter Ruth is probably Isaac Hubbard’s wife. A reader has pencilled corrections beside the claim of a Welsh birth.",
+   "facts": [
+    "Samuel Jr. born 2 August 1746",
+    "Married Ann Slate 16 December 1773",
+    "Ruth born 5 February 1781"
+   ],
+   "transcription": "Samuel Cobb, Jr., married Esther, daughter of Ephraim Grant, Dec. 14, 1769. … He married for second wife, Ann Slate, Dec. 16, 1773. Their children were: Jeduthan, born January 29, 1776. Amos, January 2, 1778. Esther, July 4, 1779. Ruth, February 5, 1781. [Margin, handwritten:] No … Barnstable, [Ma?] … Harvard 173[?]",
+   "translation": null,
+   "people": [
+    "samuel-cobb-1716",
+    "samuel-cobb-1746",
+    "ann-slate-cobb",
+    "mary-hinckley-cobb",
+    "ruth-cobb-1781"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-hub-waldo",
+   "related": []
+  }
+ ],
+ "leads": [
+  {
+   "id": "lead-hub-dickinson",
+   "child": "isaac-hubbard-1701",
+   "role": "mother",
+   "name": "Hannah Dickinson",
+   "dates": "1684–",
+   "claim": "Family story: an Isaac Hubbard married a Dickinson related to Emily Dickinson. Day (1895) and the Dickinson genealogy (1955) say an Isaac born 1679 married Hannah, daughter of Nehemiah Dickinson, about 1700, and make them parents of Captain Isaac.",
+   "caution": "Disproven as an ancestor. Glastonbury deeds make Captain Isaac a son of John Hubbard directly. The claim also fights itself: this Isaac is said to have received land in 1725, yet Hannah remarried in 1714, and Judd gives her only the 1714 marriage. Had it been true, Hannah would have been a first cousin of Emily’s great-great-great-grandfather Ebenezer, and Dr. William Hubbard Emily’s sixth cousin. That kinship cannot be claimed through this marriage.",
+   "settle": "Read Glastonbury Deeds 4:30, 4:132 and 4:171 in the original. Two genuine Hubbard–Dickinson marriages have now been found among cousins; see Jonathan Dickinson and John Hubbard of Hatfield.",
+   "grade": "Disproven",
+   "sources": [
+    "src-hub-day",
+    "src-hub-dickinson",
+    "src-hub-goodrich",
+    "src-hub-jacobus",
+    "src-hub-judd"
+   ]
+  },
+  {
+   "id": "lead-hub-merriam",
+   "child": "john-hubbard-of-hadley",
+   "role": "other",
+   "name": "Mary Merriam",
+   "dates": "",
+   "claim": "John Hubbard of Hadley’s wife Mary may have been a Merriam of Concord, Massachusetts.",
+   "caution": "Judd says only “perhaps”; Day states it as fact without a record. The Sunderland history says her son Jonathan married a Merriam whose uncle gave him land in Concord, so the name may have been moved from the son’s wife to his mother.",
+   "settle": "Concord vital records and the Merriam family wills.",
+   "grade": "Possible",
+   "sources": [
+    "src-hub-judd",
+    "src-hub-day",
+    "src-r3-sunderland"
+   ]
+  },
+  {
+   "id": "lead-hub-wright",
+   "child": "john-hubbard-1655",
+   "role": "other",
+   "name": "Mary Wright",
+   "dates": "about 1660–1722",
+   "claim": "Day (1895) and the Sunderland history call John’s wife Mary, daughter of Thomas Wright; the latter adds that she was the widow of John Elson.",
+   "caution": "Neither part holds up. John Elson died in the 1630s or 1640s, before John Hubbard was born, and his widow Margaret married Thomas Wright. Thomas’s granddaughter Mary Wright, born 1664, married Jonathan Belding. Another Mary Wright cannot be ruled out, but none has been found.",
+   "settle": "Glastonbury and Wethersfield probate for a Wright naming daughter Mary Hubbard.",
+   "grade": "Disproven",
+   "sources": [
+    "src-hub-day",
+    "src-hub-jacobus",
+    "src-r3-sunderland",
+    "src-r3-wethersfield-gen"
+   ]
+  },
+  {
+   "id": "lead-hub-vaughan",
+   "child": "john-weaver-1690",
+   "role": "mother",
+   "name": "Mary Vaughan",
+   "dates": "1658–",
+   "claim": "Thomas Weaver’s wife Mary was probably the daughter of John and Gillian Vaughan of Newport.",
+   "caution": "The Weaver genealogy says only “probably”. Austin’s Rhode Island dictionary confirms that John and Gillian Vaughan of Newport had a family, but the scanned text is too poor to show a daughter who married a Weaver.",
+   "settle": "Newport deeds and Vaughan wills.",
+   "grade": "Possible",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "id": "lead-hub-horace",
+   "child": "isaac-george-hubbard-1818",
+   "role": "other",
+   "name": "Horace Stimpson Hubbard",
+   "dates": "1894–1979",
+   "claim": "Horace Stimpson Hubbard was thought to be a possible nephew of Dr. William.",
+   "caution": "He was not. Census indexes list him as a son of Samuel V. and Florence Hubbard of Cromwell, Connecticut. How he came by the name Stimpson is unknown.",
+   "settle": "Nothing more needed for this line.",
+   "grade": "Disproven",
+   "sources": [
+    "src-r3-horace-1900"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Brooklyn, New York",
+   "lat": 40.6782,
+   "lon": -73.9442
+  },
+  {
+   "name": "St. Johnsbury, Vermont",
+   "lat": 44.4193,
+   "lon": -72.0151
+  },
+  {
+   "name": "Catskill, New York",
+   "lat": 42.2173,
+   "lon": -73.8646
+  },
+  {
+   "name": "Darien, Connecticut",
+   "lat": 41.0787,
+   "lon": -73.4693
+  },
+  {
+   "name": "Claremont, New Hampshire",
+   "lat": 43.3767,
+   "lon": -72.3468
+  },
+  {
+   "name": "Philadelphia, Pennsylvania",
+   "lat": 39.9526,
+   "lon": -75.1652
+  },
+  {
+   "name": "Newburgh, New York",
+   "lat": 41.5034,
+   "lon": -74.0104
+  },
+  {
+   "name": "Rush, New York",
+   "lat": 42.9959,
+   "lon": -77.6456
+  },
+  {
+   "name": "Boston, Massachusetts",
+   "lat": 42.3601,
+   "lon": -71.0589
+  },
+  {
+   "name": "Tolland, Connecticut",
+   "lat": 41.8715,
+   "lon": -72.3687
+  },
+  {
+   "name": "Glastonbury, Connecticut",
+   "lat": 41.7123,
+   "lon": -72.6081
+  },
+  {
+   "name": "Wethersfield, Connecticut",
+   "lat": 41.7143,
+   "lon": -72.6526
+  },
+  {
+   "name": "Guilford, Connecticut",
+   "lat": 41.2889,
+   "lon": -72.6815
+  },
+  {
+   "name": "Hadley, Massachusetts",
+   "lat": 42.3417,
+   "lon": -72.5884
+  },
+  {
+   "name": "Hatfield, Massachusetts",
+   "lat": 42.3709,
+   "lon": -72.5981
+  },
+  {
+   "name": "White Plains, New York",
+   "lat": 41.034,
+   "lon": -73.7629
+  },
+  {
+   "name": "Falmouth, Massachusetts",
+   "lat": 41.5515,
+   "lon": -70.6148
+  },
+  {
+   "name": "Dartmouth, Massachusetts",
+   "lat": 41.6145,
+   "lon": -70.9973
+  },
+  {
+   "name": "Tisbury, Massachusetts",
+   "lat": 41.4537,
+   "lon": -70.6036
+  },
+  {
+   "name": "Sandwich, Massachusetts",
+   "lat": 41.759,
+   "lon": -70.4939
+  },
+  {
+   "name": "Barnstable, Massachusetts",
+   "lat": 41.7003,
+   "lon": -70.3002
+  },
+  {
+   "name": "England",
+   "lat": 52.3555,
+   "lon": -1.1743
+  },
+  {
+   "name": "Glastonbury, England",
+   "lat": 51.1474,
+   "lon": -2.7185
+  },
+  {
+   "name": "Jamestown, Rhode Island",
+   "lat": 41.497,
+   "lon": -71.3673
+  },
+  {
+   "name": "Chicago, Illinois",
+   "lat": 41.8781,
+   "lon": -87.6298
+  },
+  {
+   "name": "Middletown, Rhode Island",
+   "lat": 41.5457,
+   "lon": -71.2914
+  },
+  {
+   "name": "Troy, New York",
+   "lat": 42.7284,
+   "lon": -73.6918
+  },
+  {
+   "name": "Portsmouth, Rhode Island",
+   "lat": 41.6023,
+   "lon": -71.2503
+  },
+  {
+   "name": "Newport, Rhode Island",
+   "lat": 41.4901,
+   "lon": -71.3128
+  },
+  {
+   "name": "Westerly, Rhode Island",
+   "lat": 41.3776,
+   "lon": -71.8273
+  },
+  {
+   "name": "Cranston, Rhode Island",
+   "lat": 41.7798,
+   "lon": -71.4373
+  },
+  {
+   "name": "East Greenwich, Rhode Island",
+   "lat": 41.6604,
+   "lon": -71.4559
+  },
+  {
+   "name": "New York",
+   "lat": 42.95,
+   "lon": -75.5
+  },
+  {
+   "name": "Pennsylvania",
+   "lat": 40.9,
+   "lon": -77.7
+  }
+ ],
+ "openSlots": [
+  {
+   "person": "katherine-hay-hubbard",
+   "missing": "mother",
+   "nextRecord": "1910 and 1920 census, Catskill, Greene County, New York, household of J. Arch Hay (FamilySearch, free sign-in); then St. Luke’s Church, Catskill, baptisms."
+  },
+  {
+   "person": "j-arch-hay",
+   "missing": "father and mother",
+   "nextRecord": "1900–1920 censuses for full first name and birthplace; then his death certificate or Catskill obituary."
+  },
+  {
+   "person": "stimpson-hubbard-1904",
+   "missing": "death",
+   "nextRecord": "Wellfleet, Massachusetts, cemetery and death records; Cape Cod newspapers after 1958."
+  },
+  {
+   "person": "katherine-hay-hubbard",
+   "missing": "birth and death",
+   "nextRecord": "Baptisms at St. Luke’s Church, Catskill, about 1906, and a Wellfleet gravestone."
+  },
+  {
+   "person": "anna-pardee-rice-1830",
+   "missing": "father and mother",
+   "nextRecord": "1850 census and her 1879 Chicago death record. The Pardee genealogy (1927) was checked and does not list her."
+  },
+  {
+   "person": "ruth-cobb-1781",
+   "missing": "birth",
+   "nextRecord": "Tolland vital records (Barbour Collection) for her birth, and Tolland or Claremont marriages for 1805."
+  },
+  {
+   "person": "ann-slate-cobb",
+   "missing": "father and mother",
+   "nextRecord": "Tolland and Mansfield vital records, Barbour Collection."
+  },
+  {
+   "person": "samuel-cobb-1716",
+   "missing": "father and mother",
+   "nextRecord": "Barnstable births about 1716 and Harvard graduate biographies."
+  },
+  {
+   "person": "thankful-hinckley-hatch",
+   "missing": "mother",
+   "nextRecord": "Tolland vital records, Barbour Collection."
+  },
+  {
+   "person": "ichabod-hinckley-of-tolland",
+   "missing": "father and mother",
+   "nextRecord": "Barnstable vital records and Ichabod’s own probate file."
+  },
+  {
+   "person": "mary-unknown-hubbard-1660",
+   "missing": "father and mother",
+   "nextRecord": "Hartford District probate, 1680–1720, for a daughter Mary Hubbard."
+  },
+  {
+   "person": "david-goodrich-1667",
+   "missing": "mother",
+   "nextRecord": "Goodrich genealogy, first generation, then Wethersfield vital records."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Did an ancestor serve in Washington’s army?",
+   "checked": "Record of Service of Connecticut Men, p. 388 and Second Regiment officers; DAR Lineage Book vols. 66–67, leaf 38; Hatch genealogy p. 77",
+   "result": "found",
+   "detail": "True. Rank, name and town match Ensign George Hubbard of Tolland. Other men named George Hubbard served from Connecticut; the town distinguishes this one. The 1777 commission has no town and is less certain."
+  },
+  {
+   "question": "Did an Isaac Hubbard marry a Dickinson related to Emily Dickinson?",
+   "checked": "Day p. 217; Descendants of Nathaniel Dickinson, leaves 184 and 272; Judd’s Hadley genealogies pp. 33–34, 73; Goodrich p. 38; Jacobus in The American Genealogist 27:8–9, 52–53",
+   "result": "found",
+   "detail": "The story has a printed origin, but it is disproven for the direct line. Jacobus’s deeds make Captain Isaac a son of John Hubbard, leaving no room for Isaac and Hannah Dickinson."
+  },
+  {
+   "question": "Has the family been in New England since the 1600s?",
+   "checked": "Steiner p. 125; Day pp. 201–205; Judd p. 73; Jacobus",
+   "result": "found",
+   "detail": "True. George Hubbard came about 1634 and was at Wethersfield, Milford and Guilford. Links before 1700 rest on published works, not original registers."
+  },
+  {
+   "question": "Are most men named Isaac, John, Stimpson or William?",
+   "checked": "The direct Hubbard line in this file",
+   "result": "found",
+   "detail": "Largely true: Isaac three times, John three times including John born 1930, William and Stimpson from 1866. George appears twice. Stimpson comes from the 1852 marriage."
+  },
+  {
+   "question": "When and where did Stimpson and Katherine Hubbard die?",
+   "checked": "Internet Archive full-text searches for “Stimpson Hubbard”, “Mrs. Stimpson Hubbard”, “Katherine Hay Hubbard”; web searches",
+   "result": "not found",
+   "detail": "Latest sighting is the 1956 wedding report."
+  },
+  {
+   "question": "Who were J. Arch Hay’s wife and parents?",
+   "checked": "Internet Archive full-text searches for “Arch Hay”, “James Archibald Hay”, “J. A. Hay” Catskill; Hudson Valley history (1931) p. 131; web search",
+   "result": "not found",
+   "detail": "The Hay family of Cohoes in the 1931 history has no matching child."
+  },
+  {
+   "question": "Are the Stimpsons in the Charlestown Stimpson genealogy?",
+   "checked": "Whittier’s Stimpson genealogy (1907) and Wyman’s Charlestown, text searches for William Cutler/Cutter Stimpson",
+   "result": "not found",
+   "detail": "No match in the searchable text."
+  },
+  {
+   "question": "Gravestones in Wellfleet and Claremont",
+   "checked": "findagrave.com memorial 53196979; billiongraves.com South Wellfleet Cemetery",
+   "result": "blocked",
+   "detail": "Both returned 403. Open them by hand in a browser and search Hubbard in Wellfleet, and Hubbard in Claremont."
+  },
+  {
+   "question": "WikiTree, Geni and Merriam tree pages",
+   "checked": "wikitree.com Stimpson-437; geni.com William Stimpson; merriamfamilytree.org family F11662",
+   "result": "blocked",
+   "detail": "Refused automatic access. Open by hand if wanted; treat only as clues."
+  },
+  {
+   "question": "Wellfleet Historical Society photograph entry",
+   "checked": "wellfleethistoricalsociety.pastperfectonline.com",
+   "result": "blocked",
+   "detail": "Returned 403. Open by hand and search Hubbard."
+  },
+  {
+   "question": "Horace Stimpson Hubbard, 1894–1979",
+   "checked": "ancestors.familysearch.org LYKN-NCY; Internet Archive text search “Horace Stimpson” Hubbard",
+   "result": "blocked",
+   "detail": "The page loads only in a full browser. Open it by hand and note his parents."
+  },
+  {
+   "question": "Census, civil registration and original town registers",
+   "checked": "FamilySearch",
+   "result": "blocked",
+   "detail": "Needs a signed-in account, so no census or register image was read for this branch. Sign in, then start with Catskill 1910 and Brooklyn 1905 and 1920."
+  },
+  {
+   "question": "National Cyclopaedia of American Biography, vol. 34: Hubbard",
+   "checked": "Internet Archive nationalcyclopae0034vari",
+   "result": "blocked",
+   "detail": "Lending-only book; just a search snippet was visible. Borrow it with a free account."
+  }
+ ]
+}

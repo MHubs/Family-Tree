@@ -1,0 +1,1246 @@
+{
+ "people": [
+  {
+   "id": "barbara-jean-bright-1930",
+   "name": "Barbara Jean Bright",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "14 Dec 1930",
+    "place": "Newark, New Jersey",
+    "sources": [
+     "src-obit-barbara-hubbard-2019"
+    ]
+   },
+   "death": {
+    "date": "6 Apr 2019",
+    "place": "St. Johnsbury, Vermont",
+    "sources": [
+     "src-obit-barbara-hubbard-2019"
+    ]
+   }
+  },
+  {
+   "id": "arthur-clegg-bright",
+   "name": "Arthur Clegg Bright",
+   "sex": "M",
+   "living": false,
+   "occupation": "Chemical engineer (Du Pont)",
+   "death": {
+    "date": "before 6 Apr 2019",
+    "place": "",
+    "sources": [
+     "src-obit-barbara-hubbard-2019"
+    ]
+   },
+   "story": "Arthur Clegg Bright was born in Pennsylvania in March 1897 and spent part of his childhood in the Philadelphia home of his grandfather Eli Clegg. The family later moved to the 22nd Ward, near Mount Airy. He studied electro-chemical engineering at the Pennsylvania State College in the class of 1918, where he was nicknamed \"Arky\". In 1925 he and his wife belonged to the Ridley Park Presbyterian Church. They later lived in The Dingle at Cumberland, Maryland. By May 1950 they were near Kennett Square, Pennsylvania, and he was a chemical engineer with Du Pont. In 1955 the newspapers placed them in Atlanta and then at Silvermine in Norwalk, Connecticut.",
+   "notes": "The 1900 census gives his birth as March, with a written-over year that could be read 1893, 1895 or 1897, and his age as 3. His ages of 13 in 1910 and 53 in 1950 agree with 1897. The full name Arthur Clegg Bright appears in his daughters' notices and in the Penn State yearbook. His course, Pennsylvania birth and later profession match.",
+   "birth": {
+    "date": "Mar 1897",
+    "place": "Pennsylvania",
+    "sources": [
+     "src-bright-clegg-1900",
+     "src-bright-1950"
+    ]
+   },
+   "photo": "photo-arthur-clegg-bright.jpg"
+  },
+  {
+   "id": "anna-clark-bright",
+   "name": "Anna Clark",
+   "sex": "F",
+   "living": false,
+   "death": {
+    "date": "before 6 Apr 2019",
+    "place": "",
+    "sources": [
+     "src-obit-barbara-hubbard-2019"
+    ]
+   },
+   "story": "Anna Clark was born in Pennsylvania about 1897 and married Arthur Clegg Bright. They had two daughters, Beatrice and Barbara. At Cumberland, Maryland, she was president of the Woman's Civic Club, and in May 1947 she asked the county commissioners for an emergency home for homeless and neglected children. In October 1948 she was a soloist at a Presbyterian women's meeting.",
+   "notes": "Her maiden name rests on her daughter Barbara's 2019 obituary alone. In 1950 she is listed as Anna C., aged 53. Her parents have not been found.",
+   "birth": {
+    "date": "about 1897",
+    "place": "Pennsylvania",
+    "sources": [
+     "src-bright-1950"
+    ]
+   }
+  },
+  {
+   "id": "beatrice-anne-bright",
+   "name": "Beatrice Anne Bright",
+   "sex": "F",
+   "living": false,
+   "death": {
+    "date": "before 6 Apr 2019",
+    "place": "",
+    "sources": [
+     "src-obit-barbara-hubbard-2019"
+    ]
+   },
+   "story": "Beatrice was Barbara's sister. In September 1955, when she lived in Wilmington, Delaware, the Cumberland News announced her wedding to Charles Francis Kelley III at Green Hill Presbyterian Church. She belonged to the Chester County, Pennsylvania, chapter of the Daughters of the American Revolution.",
+   "notes": "Birth date not found."
+  },
+  {
+   "id": "charles-francis-kelley-iii",
+   "name": "Charles Francis Kelley III",
+   "sex": "M",
+   "living": true
+  },
+  {
+   "id": "arthur-t-bright-1868",
+   "name": "Arthur T. Bright",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Apr 1868",
+    "place": "New York",
+    "sources": [
+     "src-bright-clegg-1900",
+     "src-bright-1910"
+    ]
+   },
+   "occupation": "Cloth designer; later insurance agent",
+   "story": "Arthur T. Bright was born in New York in April 1868 to parents who were both born in Scotland. He married Lily Clegg about 1890. In 1900 he was a cloth designer living with his wife's parents on North Eighth Street in Philadelphia. By 1910 he was an insurance agent with his own household in the 22nd Ward. They were still at 7115 Chew Street in 1920.",
+   "notes": "His middle initial is written F in 1900 and T in 1910. The household is the same: wife Lily A., born in Pennsylvania to English parents, and son Arthur C. No death record has been found, but he would be over 150 years old."
+  },
+  {
+   "id": "lily-a-clegg-1870",
+   "name": "Lily A. Clegg",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "Aug 1870",
+    "place": "Pennsylvania",
+    "sources": [
+     "src-bright-clegg-1900"
+    ]
+   },
+   "story": "Lily A. Clegg was born in Pennsylvania in August 1870, the year the census says her parents came from England. She married Arthur T. Bright about 1890. In 1910 the census recorded that she had borne two children and that both were living.",
+   "notes": "She is Lillie A., aged 9, on the 1880 card."
+  },
+  {
+   "id": "lydia-j-bright-1907",
+   "name": "Lydia J. Bright",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1907",
+    "place": "Pennsylvania",
+    "sources": [
+     "src-bright-1910",
+     "src-bright-1920"
+    ]
+   },
+   "story": "Lydia was the younger child of Arthur T. and Lily Bright. She was 3 in April 1910 and 12 in 1920.",
+   "notes": "Not traced after 1920."
+  },
+  {
+   "id": "eli-clegg-1838",
+   "name": "Eli Clegg",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Sep 1838",
+    "place": "England",
+    "sources": [
+     "src-bright-clegg-1900"
+    ]
+   },
+   "occupation": "Cloth weaver",
+   "story": "Eli Clegg was born in England in September 1838 and came to the United States in 1870. In 1900 he was a cloth weaver in Philadelphia, where he owned a mortgaged house at 2940 North Eighth Street. Eight people of three generations lived there, including his grandson Arthur Clegg Bright. A daughter's birthplace shows that the family was in Texas for a time about 1878, and they were back in Philadelphia by 1880.",
+   "notes": "The census gives his citizenship entry as \"No\". The 1880 index card appears to give his age as 46, which would make him born about 1834. The 1900 census gives September 1838."
+  },
+  {
+   "id": "sarah-g-clegg-1841",
+   "name": "Sarah G. (surname unknown) Clegg",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "Dec 1841",
+    "place": "England",
+    "sources": [
+     "src-bright-clegg-1900"
+    ]
+   },
+   "story": "Sarah was born in England in December 1841 and came to the United States in 1870. She had been married to Eli Clegg for 31 years in 1900. She had borne seven children, five of whom were living.",
+   "notes": "Maiden name not found. Her middle initial reads G in 1900 but J on the 1880 card."
+  },
+  {
+   "id": "isabella-w-clegg-1875",
+   "name": "Isabella W. Clegg",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "Feb 1875",
+    "place": "Pennsylvania",
+    "sources": [
+     "src-bright-clegg-1900"
+    ]
+   },
+   "story": "She was a cloth weaver in Philadelphia in 1900. Her sister Lily was Barbara Bright's grandmother.",
+   "notes": ""
+  },
+  {
+   "id": "joseph-w-clegg-1880",
+   "name": "Joseph W. Clegg",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Feb 1880",
+    "place": "Pennsylvania",
+    "sources": [
+     "src-bright-clegg-1900"
+    ]
+   },
+   "story": "He was a bill clerk in Philadelphia in 1900. His sister Lily was Barbara Bright's grandmother.",
+   "notes": ""
+  },
+  {
+   "id": "ebenezer-s-clegg-1882",
+   "name": "Ebenezer S. Clegg",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Sep 1882",
+    "place": "Pennsylvania",
+    "sources": [
+     "src-bright-clegg-1900"
+    ]
+   },
+   "story": "He was an audit clerk in Philadelphia in 1900. His sister Lily was Barbara Bright's grandmother.",
+   "notes": ""
+  },
+  {
+   "id": "mary-e-clegg-1873",
+   "name": "Mary E. Clegg",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1873",
+    "place": "Pennsylvania",
+    "sources": [
+     "src-bright-clegg-1880"
+    ]
+   },
+   "story": "She was 7 in 1880, living in Philadelphia with her parents and sisters.",
+   "notes": "Not traced after 1880. The card writes her initial before her first name."
+  },
+  {
+   "id": "lydia-j-clegg-1878",
+   "name": "Lydia J. Clegg",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1878",
+    "place": "Texas",
+    "sources": [
+     "src-bright-clegg-1880"
+    ]
+   },
+   "story": "She was 2 in 1880, living in Philadelphia with her parents and sisters.",
+   "notes": "Not traced after 1880. The card writes her initial before her first name."
+  }
+ ],
+ "parentage": [
+  {
+   "child": "barbara-jean-bright-1930",
+   "father": "arthur-clegg-bright",
+   "mother": "anna-clark-bright",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Father: the 1955 engagement and 1956 wedding notices name Mr. and Mrs. Arthur Clegg Bright as her parents, and her 2019 obituary independently names Arthur and Anna (Clark) Bright. The notices also match her Penn State degree, Cumberland youth and husband. Mother: the given name and maiden name Clark come only from the obituary. The 1950 census independently shows Arthur C. and Anna C. Bright in Chester County.",
+   "sources": [
+    "src-bright-wedding-1956",
+    "src-bright-engagement-1955",
+    "src-obit-barbara-hubbard-2019",
+    "src-bright-1950"
+   ]
+  },
+  {
+   "child": "beatrice-anne-bright",
+   "father": "arthur-clegg-bright",
+   "mother": "anna-clark-bright",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The 1955 wedding notice names her father, the 1956 notice calls Mrs. Kelley the bride's sister, and Barbara's obituary names her sister Beatrice Kelley. That she had the same mother is inferred.",
+   "sources": [
+    "src-bright-kelley-1955",
+    "src-bright-wedding-1956",
+    "src-obit-barbara-hubbard-2019"
+   ]
+  },
+  {
+   "child": "isabella-w-clegg-1875",
+   "father": "eli-clegg-1838",
+   "mother": "sarah-g-clegg-1841",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as a child of the head, Eli Clegg, in 1900. Sarah had been his wife since about 1869, before this birth, but the census does not state the mother directly.",
+   "sources": [
+    "src-bright-clegg-1900",
+    "src-bright-clegg-1880"
+   ]
+  },
+  {
+   "child": "joseph-w-clegg-1880",
+   "father": "eli-clegg-1838",
+   "mother": "sarah-g-clegg-1841",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as a child of the head, Eli Clegg, in 1900. Sarah had been his wife since about 1869, before this birth, but the census does not state the mother directly.",
+   "sources": [
+    "src-bright-clegg-1900",
+    "src-bright-clegg-1880"
+   ]
+  },
+  {
+   "child": "ebenezer-s-clegg-1882",
+   "father": "eli-clegg-1838",
+   "mother": "sarah-g-clegg-1841",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as a child of the head, Eli Clegg, in 1900. Sarah had been his wife since about 1869, before this birth, but the census does not state the mother directly.",
+   "sources": [
+    "src-bright-clegg-1900"
+   ]
+  },
+  {
+   "child": "arthur-clegg-bright",
+   "father": "arthur-t-bright-1868",
+   "mother": "lily-a-clegg-1870",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "The 1910 census lists Arthur C., 13, as son of Arthur T. and Lily A. Bright. In 1900 he is grandson of Eli Clegg, beside his parents. Identity with Barbara's father: the middle name Clegg matches Lily's maiden name, his ages in 1900, 1910 and 1950 agree, and both the family and the Penn State student Arthur Clegg Bright lived in north-west Philadelphia. All 1910 index cards for Bright in Philadelphia were read, and he is the only Arthur C. In 1920 his parents were still at the same address, 7115 Chew Street.",
+   "sources": [
+    "src-bright-clegg-1900",
+    "src-bright-1910",
+    "src-bright-lavie-1919",
+    "src-bright-1950",
+    "src-bright-1920"
+   ]
+  },
+  {
+   "child": "lydia-j-bright-1907",
+   "father": "arthur-t-bright-1868",
+   "mother": "lily-a-clegg-1870",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Listed as daughter in the 1910 census, which also credits Lily with two children, both living.",
+   "sources": [
+    "src-bright-1910",
+    "src-bright-1920"
+   ]
+  },
+  {
+   "child": "lily-a-clegg-1870",
+   "father": "eli-clegg-1838",
+   "mother": "sarah-g-clegg-1841",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The 1900 census lists Lily A. Bright as daughter, and her husband as son-in-law, of Eli Clegg. Sarah had been married to Eli for 31 years, since about 1869, and Lily was born in August 1870, so Sarah is very likely her mother. The 1880 index card also lists her, aged 9, as daughter in the home of Eli and Sarah.",
+   "sources": [
+    "src-bright-clegg-1900",
+    "src-bright-clegg-1880"
+   ]
+  },
+  {
+   "child": "mary-e-clegg-1873",
+   "father": "eli-clegg-1838",
+   "mother": "sarah-g-clegg-1841",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed as daughter of Eli Clegg, beside his wife Sarah, on the 1880 census index card. The census page itself was not read.",
+   "sources": [
+    "src-bright-clegg-1880"
+   ]
+  },
+  {
+   "child": "lydia-j-clegg-1878",
+   "father": "eli-clegg-1838",
+   "mother": "sarah-g-clegg-1841",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed as daughter of Eli Clegg, beside his wife Sarah, on the 1880 census index card. The census page itself was not read.",
+   "sources": [
+    "src-bright-clegg-1880"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "arthur-clegg-bright",
+   "b": "anna-clark-bright",
+   "date": "by 1925",
+   "place": "",
+   "grade": "Proven",
+   "why": "The 1950 census lists Anna C. as wife of Arthur C. Bright, and Barbara's obituary names her parents as Arthur and Anna (Clark) Bright. A Mrs. Arthur Clegg Bright was on the Ridley Park church list in 1925, but her first name is not given there.",
+   "sources": [
+    "src-obit-barbara-hubbard-2019",
+    "src-bright-ridley-1925",
+    "src-bright-1950"
+   ]
+  },
+  {
+   "a": "barbara-jean-bright-1930",
+   "b": "john-stimpson-hubbard-1930",
+   "date": "30 Jun 1956",
+   "place": "Darien, Connecticut",
+   "grade": "Proven",
+   "why": "Contemporary wedding report naming both sets of parents. The notice of 15 June 1956 places Noroton Presbyterian Church in Noroton, which is part of Darien.",
+   "sources": [
+    "src-bright-wedding-1956"
+   ]
+  },
+  {
+   "a": "beatrice-anne-bright",
+   "b": "charles-francis-kelley-iii",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Wedding-day notice, and she appears as Mrs. Kelley, the bride's sister, at Barbara's wedding the next year.",
+   "sources": [
+    "src-bright-kelley-1955",
+    "src-bright-wedding-1956"
+   ]
+  },
+  {
+   "a": "arthur-t-bright-1868",
+   "b": "lily-a-clegg-1870",
+   "date": "about 1890",
+   "place": "",
+   "grade": "Proven",
+   "why": "Both censuses list them as husband and wife, married 10 years in 1900 and 20 years in 1910.",
+   "sources": [
+    "src-bright-clegg-1900",
+    "src-bright-1910"
+   ]
+  },
+  {
+   "a": "eli-clegg-1838",
+   "b": "sarah-g-clegg-1841",
+   "date": "about 1869",
+   "place": "",
+   "grade": "Proven",
+   "why": "The 1900 census lists them as husband and wife, married 31 years.",
+   "sources": [
+    "src-bright-clegg-1900"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-bright-sigep-1915",
+   "type": "other",
+   "date": "May 1915",
+   "year": 1915,
+   "place": "State College, Pennsylvania",
+   "people": [
+    "arthur-clegg-bright"
+   ],
+   "title": "Arthur Bright joins a new fraternity chapter",
+   "text": "The fraternity's journal lists Arthur Clegg Bright of Mt. Airy, an electro-chemistry student in the class of 1918, among the first members of the Pennsylvania Eta chapter of Sigma Phi Epsilon at Penn State.",
+   "sources": [
+    "src-bright-sigep-1915"
+   ],
+   "artifact": null,
+   "story": true
+  },
+  {
+   "id": "ev-bright-lavie",
+   "type": "other",
+   "date": "1918",
+   "year": 1918,
+   "place": "State College, Pennsylvania",
+   "people": [
+    "arthur-clegg-bright"
+   ],
+   "title": "\"Arky\" in the Penn State yearbook",
+   "text": "The yearbook shows Arthur in round spectacles. He studied electro-chemical engineering, played in the Mandolin Club and sang in the Glee Club. The next volume lists him with the graduating class of 1918, from Mount Airy.",
+   "sources": [
+    "src-bright-lavie-1918",
+    "src-bright-lavie-1919"
+   ],
+   "artifact": "art-bright-lavie-1918",
+   "story": true
+  },
+  {
+   "id": "ev-bright-ridley",
+   "type": "other",
+   "date": "May 1925",
+   "year": 1925,
+   "place": "Ridley Park, Pennsylvania",
+   "people": [
+    "arthur-clegg-bright"
+   ],
+   "title": "Members of the Ridley Park church",
+   "text": "When the Ridley Park Presbyterian Church marked its fiftieth anniversary, Mr. and Mrs. Arthur Clegg Bright were on its printed list of members.",
+   "sources": [
+    "src-bright-ridley-1925"
+   ],
+   "artifact": null,
+   "story": true
+  },
+  {
+   "id": "ev-bright-heart",
+   "type": "other",
+   "date": "12 Jan 1949",
+   "year": 1949,
+   "place": "Cumberland, Maryland",
+   "people": [
+    "anna-clark-bright"
+   ],
+   "title": "Mrs. Bright helps found a heart association",
+   "text": "Mrs. Arthur C. Bright represented the Women's Civic Club on the newly elected board of the Allegany County Rheumatic Fever and Heart Association. The Cumberland News printed her photograph with the other officers.",
+   "sources": [
+    "src-bright-heart-1949"
+   ],
+   "artifact": null,
+   "story": true
+  },
+  {
+   "id": "ev-bright-wedding",
+   "type": "marriage",
+   "date": "30 Jun 1956",
+   "year": 1956,
+   "place": "Darien, Connecticut",
+   "people": [
+    "barbara-jean-bright-1930",
+    "john-stimpson-hubbard-1930",
+    "arthur-clegg-bright",
+    "beatrice-anne-bright"
+   ],
+   "title": "Barbara Bright marries John Hubbard",
+   "text": "Barbara married John Stimpson Hubbard at 3:30 p.m. in the Noroton Presbyterian Church, with her sister as matron of honor. Her father gave a reception at the Silvermine Tavern. The Cumberland News reported the wedding for the family's old neighbours.",
+   "sources": [
+    "src-bright-wedding-1956"
+   ],
+   "artifact": null,
+   "story": true
+  },
+  {
+   "id": "ev-bright-clegg-1870",
+   "type": "migration",
+   "date": "1870",
+   "year": 1870,
+   "place": "Philadelphia, Pennsylvania",
+   "people": [
+    "eli-clegg-1838",
+    "sarah-g-clegg-1841"
+   ],
+   "title": "The Cleggs leave England",
+   "text": "The 1900 census says Eli and Sarah Clegg came to the United States in 1870. Their daughter Lily was born in Pennsylvania that August.",
+   "sources": [
+    "src-bright-clegg-1900"
+   ],
+   "artifact": "art-bright-clegg-1900",
+   "story": true
+  },
+  {
+   "id": "ev-bright-1900",
+   "type": "census",
+   "date": "Jun 1900",
+   "year": 1900,
+   "place": "Philadelphia, Pennsylvania",
+   "people": [
+    "eli-clegg-1838",
+    "sarah-g-clegg-1841",
+    "arthur-t-bright-1868",
+    "lily-a-clegg-1870",
+    "arthur-clegg-bright",
+    "isabella-w-clegg-1875",
+    "joseph-w-clegg-1880",
+    "ebenezer-s-clegg-1882"
+   ],
+   "title": "Three generations on North Eighth Street",
+   "text": "Eli Clegg, a cloth weaver from England, shared his house with his wife, three grown children, his daughter Lily, her husband Arthur Bright and their small son. The boy, Arthur C. Bright, carried the Clegg name as his middle name.",
+   "sources": [
+    "src-bright-clegg-1900"
+   ],
+   "artifact": "art-bright-clegg-1900",
+   "story": true
+  },
+  {
+   "id": "ev-bright-1910",
+   "type": "census",
+   "date": "Apr 1910",
+   "year": 1910,
+   "place": "Philadelphia, Pennsylvania",
+   "people": [
+    "arthur-t-bright-1868",
+    "lily-a-clegg-1870",
+    "arthur-clegg-bright",
+    "lydia-j-bright-1907"
+   ],
+   "title": "The Brights on Chew Street",
+   "text": "Arthur T. Bright had left cloth design for insurance. He and Lily lived at 7115 Chew Street with Arthur, 13, and Lydia, 3. The census says his parents were born in Scotland and hers in England.",
+   "sources": [
+    "src-bright-1910",
+    "src-bright-1920"
+   ],
+   "artifact": "art-bright-1910",
+   "story": true
+  },
+  {
+   "id": "ev-bright-commissioners",
+   "type": "other",
+   "date": "27 May 1947",
+   "year": 1947,
+   "place": "Cumberland, Maryland",
+   "people": [
+    "anna-clark-bright"
+   ],
+   "title": "Mrs. Bright speaks up for homeless children",
+   "text": "As president of the Women's Civic Club, Mrs. Arthur C. Bright led a group to the county commissioners. They asked for immediate action on an emergency home for homeless and neglected children.",
+   "sources": [
+    "src-bright-commissioners-1947"
+   ],
+   "artifact": null,
+   "story": true
+  },
+  {
+   "id": "ev-bright-1950",
+   "type": "census",
+   "date": "May 1950",
+   "year": 1950,
+   "place": "East Marlborough, Pennsylvania",
+   "people": [
+    "arthur-clegg-bright",
+    "anna-clark-bright"
+   ],
+   "title": "A Du Pont engineer in Chester County",
+   "text": "The census found Arthur and Anna Bright on Route 82 in East Marlborough. Arthur, 53, was a chemical engineer working 45 hours a week for Du Pont.",
+   "sources": [
+    "src-bright-1950"
+   ],
+   "artifact": "art-bright-1950",
+   "story": true
+  },
+  {
+   "id": "ev-bright-1880",
+   "type": "census",
+   "date": "Jun 1880",
+   "year": 1880,
+   "place": "Philadelphia, Pennsylvania",
+   "people": [
+    "eli-clegg-1838",
+    "sarah-g-clegg-1841",
+    "lily-a-clegg-1870",
+    "mary-e-clegg-1873",
+    "isabella-w-clegg-1875",
+    "lydia-j-clegg-1878",
+    "joseph-w-clegg-1880"
+   ],
+   "title": "The Cleggs back from Texas",
+   "text": "The census index lists Eli and Sarah Clegg in Philadelphia with five children. Lydia, 2, was born in Texas, but baby Joseph was born in Pennsylvania.",
+   "sources": [
+    "src-bright-clegg-1880"
+   ],
+   "artifact": "art-bright-clegg-1880",
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-obit-barbara-hubbard-2019",
+   "title": "Obituary of Barbara Bright Hubbard",
+   "type": "obituary",
+   "date": "April 2019",
+   "repository": "Guibord / Caledonia Life Services",
+   "reference": "",
+   "url": "https://www.caledonialifeservices.com/obituaries/barbara-hubbard",
+   "level": "web page",
+   "quote": "She was born in Newark, NJ on December 14, 1930, the daughter of Arthur and Anna (Clark) Bright. ... She was predeceased by her parents and her sister, Beatrice Kelley.",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-wedding-1956",
+   "title": "Barbara Bright Is Bride Of John Stimpson Hubbard",
+   "type": "newspaper",
+   "date": "3 Jul 1956",
+   "repository": "The Cumberland News (Cumberland, Maryland), via Internet Archive",
+   "reference": "Issue of 3 Jul 1956",
+   "url": "https://archive.org/details/cumberland-news-1956-07-03",
+   "level": "derivative image",
+   "quote": "Miss Barbara Jean Bright, daughter of Mr. and Mrs. Arthur Clegg Bright, Silvermine, Norwalk, Conn., former residents, became the bride of John Stimpson Hubbard ... June 30 ... Mrs. Charles Francis Kelley III was her sister's matron of honor",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-engagement-1955",
+   "title": "Miss Barbara Jean Bright Engaged To John Hubbard",
+   "type": "newspaper",
+   "date": "19 Nov 1955",
+   "repository": "The Cumberland News (Cumberland, Maryland), via Internet Archive",
+   "reference": "Issue of 19 Nov 1955",
+   "url": "https://archive.org/details/cumberland-news-1955-11-19",
+   "level": "derivative image",
+   "quote": "Mr. and Mrs. Arthur Clegg Bright, Silvermine, Norwalk, Connecticut, announce the engagement of their daughter, Barbara Jean ... a member of the Chester County Chapter, Daughters of the American Revolution",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-kelley-1955",
+   "title": "Beatrice Anne Bright To Be Bride Charles F. Kelley, III",
+   "type": "newspaper",
+   "date": "3 Sep 1955",
+   "repository": "The Cumberland News (Cumberland, Maryland), via Internet Archive",
+   "reference": "Issue of 3 Sep 1955",
+   "url": "https://archive.org/details/cumberland-news-1955-09-03",
+   "level": "derivative image",
+   "quote": "Miss Beatrice Anne Bright, Wilmington, Del., daughter of Mr. and Mrs. Arthur Clegg Bright, Atlanta, Ga., former residents here ... Green Hill Presbyterian Church ... Chester County, Pa., Chapter of Daughters of the American Revolution",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-whoswho-1951",
+   "title": "Barbara Bright Is Listed In College Publication",
+   "type": "newspaper",
+   "date": "25 Apr 1951",
+   "repository": "The Cumberland News (Cumberland, Maryland), via Internet Archive",
+   "reference": "Issue of 25 Apr 1951",
+   "url": "https://archive.org/details/cumberland-news-1951-04-25",
+   "level": "derivative image",
+   "quote": "daughter of Mr. and Mrs. Arthur C. Bright, Kennett Square, Pa., former residents of The Dingle, here, has been entered in 'Who's in the News at Penn State 1950-1951.'",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-heart-1949",
+   "title": "Heart clinic heads (photograph caption)",
+   "type": "newspaper",
+   "date": "13 Jan 1949",
+   "repository": "The Cumberland News (Cumberland, Maryland), via Internet Archive",
+   "reference": "Issue of 13 Jan 1949",
+   "url": "https://archive.org/details/cumberland-news-1949-01-13",
+   "level": "derivative image",
+   "quote": "Seated (left to right) are Mrs. Arthur C. Bright, director, representing the Women's Civic Club",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-lavie-1918",
+   "title": "La Vie 1918 (Pennsylvania State College yearbook), junior class",
+   "type": "yearbook",
+   "date": "1918",
+   "repository": "Penn State University Libraries, La Vie digital collection",
+   "reference": "p. 109",
+   "url": "https://digital.libraries.psu.edu/digital/collection/lavie/id/24819",
+   "level": "original image",
+   "quote": "ARTHUR CLEGG BRIGHT, Sigma Phi Epsilon, \"Arky\", Electro-Chem. Engineering, Philadelphia. Mandolin Club (2, 3); Glee Club (3).",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-lavie-1919",
+   "title": "La Vie 1919 (Pennsylvania State College yearbook), senior class of 1918",
+   "type": "yearbook",
+   "date": "1919",
+   "repository": "Penn State University Libraries, La Vie digital collection",
+   "reference": "p. 97",
+   "url": "https://digital.libraries.psu.edu/digital/collection/lavie/id/25383",
+   "level": "original image",
+   "quote": "Bright, Arthur Clegg, Sigma Phi Epsilon, Electro-Chemical Engineering - Mount Airy",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-sigep-1915",
+   "title": "Sigma Phi Epsilon Journal, vol. 12 no. 4: installation of Pennsylvania Eta",
+   "type": "fraternity journal",
+   "date": "May 1915",
+   "repository": "Internet Archive",
+   "reference": "vol. 12, no. 4, installation of Pennsylvania Eta (about p. 377)",
+   "url": "https://archive.org/details/sigmaphiepsilonj124sigm",
+   "level": "transcription",
+   "quote": "Arthur Clegg Bright, Electro-Chem., '18, Mt. Airy, Pa.",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-ridley-1925",
+   "title": "The fiftieth anniversary celebration of the Ridley Park Presbyterian Church, May 16 and 17, 1925: list of members",
+   "type": "church history",
+   "date": "1925",
+   "repository": "Princeton Theological Seminary Library, via Internet Archive",
+   "reference": "member list",
+   "url": "https://archive.org/details/fiftiethannivers00ridl",
+   "level": "transcription",
+   "quote": "Bright, Arthur Clegg / Bright, Mrs. Arthur Clegg",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-patent-1940",
+   "title": "Official Gazette of the U.S. Patent Office, vol. 516, patent 2,212,135 (Production of Nitric Acid)",
+   "type": "patent notice",
+   "date": "August 1940",
+   "repository": "Internet Archive",
+   "reference": "vol. 516, patent 2,212,135",
+   "url": "https://archive.org/details/officialgazette516unit",
+   "level": "transcription",
+   "quote": "Nicolay Titlestad, White Plains, N. Y., and Arthur C. Bright, Piney River, Va., assignors to Chemical Construction Corporation, New York, N. Y. ... Application January 20, 1939",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-clegg-1900",
+   "title": "1900 U.S. census, Philadelphia: Eli Clegg household",
+   "type": "census",
+   "date": "Jun 1900",
+   "repository": "National Archives microfilm T623 (12thcensusofpopu1474unit), digitised by Internet Archive",
+   "reference": "ED 847, sheet 3A, lines 26-33, 2940 N. Eighth Street; leaf n920. Soundex cards for the same entry: soundex1900pa054, leaves n291-n292",
+   "url": "https://archive.org/download/12thcensusofpopu1474unit/page/n920_w3600.jpg",
+   "level": "original image",
+   "quote": "Clegg, Eli, Head, Sep 1838, 61, England ... Sarah G, Wife, Dec 1841 ... Bright, Arthur F, S in law, Apl 1868, 32, New York / Lily A, Daughter, Aug 1870, 29, Penna / Arthur C, Grandson, Mar 1897[?], 3, Penna",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-1910",
+   "title": "1910 U.S. census, Philadelphia: Arthur T. Bright household",
+   "type": "census",
+   "date": "Apr 1910",
+   "repository": "National Archives microfilm T624, roll 1396 (13thcensus1910po1396unit), digitised by Internet Archive",
+   "reference": "22nd Ward, ED 425, lines 65-68, 7115 Chew Street, family 123; leaf n76. Index card: soundex1910pa541, leaf n679",
+   "url": "https://archive.org/download/13thcensus1910po1396unit/page/n76_w3600.jpg",
+   "level": "original image",
+   "quote": "Bright, Arthur T, Head, 42, M1, 20, New York, Scotland, Scotland, Agent, Insurance / Lily A, Wife, 39 / Arthur C, Son, 13 / Lydia J, Daughter, 3",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-1950",
+   "title": "1950 U.S. census, East Marlborough, Pennsylvania: Arthur C. Bright household",
+   "type": "census",
+   "date": "May 1950",
+   "repository": "U.S. National Archives, 1950 Census website",
+   "reference": "Chester County, ED 15-48, sheet 75, lines 10-11; image 43290879-Pennsylvania-020225-0035",
+   "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Pennsylvania%2F43290879-Pennsylvania-020225%2F43290879-Pennsylvania-020225-0035.jpg/full/3000,/0/default.jpg",
+   "level": "original image",
+   "quote": "Bright, Arthur C., head, 53, Pennsylvania, Engineering (Chemical), Du Pont / Anna C., wife, 53, Pennsylvania",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-commissioners-1947",
+   "title": "Civic Club Group Requests Action From County Board",
+   "type": "newspaper",
+   "date": "28 May 1947",
+   "repository": "The Cumberland News (Cumberland, Maryland), via Internet Archive",
+   "reference": "Issue of 28 May 1947",
+   "url": "https://archive.org/details/cumberland-news-1947-05-28",
+   "level": "derivative image",
+   "quote": "Mrs. Arthur C. Bright, president of the Women's Civic Club, and two other members of the organization appeared before the County Commissioners yesterday and asked immediate action on the provision of an emergency home for homeless and delinquent children.",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-soloist-1948",
+   "title": "Presbyterian women's meeting (notice)",
+   "type": "newspaper",
+   "date": "26 Oct 1948",
+   "repository": "The Cumberland News (Cumberland, Maryland), via Internet Archive",
+   "reference": "Issue of 26 Oct 1948",
+   "url": "https://archive.org/details/cumberland-news-1948-10-26",
+   "level": "derivative image",
+   "quote": "Mrs. Arthur C. Bright will be soloist",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-clegg-1880",
+   "title": "1880 U.S. census Soundex cards: Eli Clegg",
+   "type": "census index card",
+   "date": "1880",
+   "repository": "National Archives microfilm T769, digitised by Internet Archive (soundex1880pa024)",
+   "reference": "C420, Pennsylvania; Philadelphia, vol. 76, ED 578, sheet 33, line 1; leaves n141 and n142",
+   "url": "https://archive.org/download/soundex1880pa024/page/n141_w1200.jpg",
+   "level": "index",
+   "quote": "Clegg, Eli, 46, England / J. Sarah, W, 38, England / A. Lillie, D, 9, Penna / E. Mary, D, 7 / Isabella, D, 5 / J. Lydia, D, 2, Texas / W. Joseph, S, 3/12",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-bright-1920",
+   "title": "1920 U.S. census Soundex card: Arthur Bright",
+   "type": "census index card",
+   "date": "1920",
+   "repository": "National Archives microfilm M1584, reel 63, digitised by Internet Archive (soundex1920pa063)",
+   "reference": "B623, Pennsylvania; Philadelphia, vol. 235, ED 615, sheet 5, line 96; leaf n433",
+   "url": "https://archive.org/download/soundex1920pa063/page/n433_w1800.jpg",
+   "level": "index",
+   "quote": "Bright, Arthur, W, 51, New York, Philadelphia, Chew [Street] 7115 / Lily A., W, 49, Pennsylvania / Lydia J., D, 12, Pennsylvania",
+   "accessed": "2026-12-23"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-bright-lavie-1918",
+   "file": "bright-arthur-clegg-bright-la-vie-1918.jpg",
+   "title": "Arthur Clegg Bright in the Penn State yearbook",
+   "date": "1918",
+   "reference": "La Vie 1918, p. 109",
+   "imageNumber": "item 24819",
+   "summary": "Portrait and class entry of Arthur Clegg Bright as a junior in the class of 1918 at the Pennsylvania State College.",
+   "facts": [
+    "Nickname: Arky",
+    "Course: electro-chemical engineering",
+    "Home: Philadelphia",
+    "Sigma Phi Epsilon; Mandolin Club; Glee Club"
+   ],
+   "transcription": "ARTHUR CLEGG BRIGHT, ΣΦE / \"Arky\" / Electro-Chem. Engineering  Philadelphia / Mandolin Club (2, 3); / Glee Club (3).",
+   "translation": null,
+   "people": [
+    "arthur-clegg-bright"
+   ],
+   "place": "State College, Pennsylvania",
+   "source": "src-bright-lavie-1918",
+   "related": [
+    "art-bright-clegg-1900",
+    "art-bright-1910",
+    "art-bright-1950",
+    "art-bright-clegg-1880",
+    "art-bright-1920"
+   ]
+  },
+  {
+   "id": "art-bright-clegg-1900",
+   "file": "bright-clegg-1900-census.jpg",
+   "title": "The Clegg and Bright household in 1900",
+   "date": "Jun 1900",
+   "reference": "1900 census, Philadelphia, ED 847, sheet 3A, lines 26-33",
+   "imageNumber": "leaf n920",
+   "summary": "Eli Clegg's household at 2940 North Eighth Street, with his son-in-law Arthur Bright and grandson Arthur C. Bright.",
+   "facts": [
+    "Eli and Sarah Clegg born in England, arrived 1870",
+    "Lily Bright is Eli's daughter",
+    "Arthur Bright born in New York to Scottish-born parents"
+   ],
+   "transcription": "Clegg Eli, Head, Sep 1838, 61, M 31, England, Cloth Weaver / Sarah G, Wife, Dec 1841, 58, 7 [children] 5 [living], England / Isabella W, Daughter, Feb 1875, 25, Cloth Weaver / Joseph W, Son, Feb 1880, 20, Bill Clerk / Ebenezer S, Son, Sep 1882, 17, Audit Clerk / Bright Aurthur F, S in law, Apl 1868, 32, M 10, New York, Scotland, Scotland, Cloth Designer / Lily A, Daughter, Aug 1870, 29, Penna / Arthur C, Grandson, Mar 189[7?], 3, Penna",
+   "translation": null,
+   "people": [
+    "eli-clegg-1838",
+    "sarah-g-clegg-1841",
+    "arthur-t-bright-1868",
+    "lily-a-clegg-1870",
+    "arthur-clegg-bright",
+    "isabella-w-clegg-1875",
+    "joseph-w-clegg-1880",
+    "ebenezer-s-clegg-1882"
+   ],
+   "place": "Philadelphia, Pennsylvania",
+   "source": "src-bright-clegg-1900",
+   "related": [
+    "art-bright-lavie-1918",
+    "art-bright-1910",
+    "art-bright-1950",
+    "art-bright-clegg-1880",
+    "art-bright-1920"
+   ]
+  },
+  {
+   "id": "art-bright-1910",
+   "file": "bright-1910-census-mount-airy.jpg",
+   "title": "Arthur T. Bright and family in 1910",
+   "date": "Apr 1910",
+   "reference": "1910 census, Philadelphia, 22nd Ward, ED 425, lines 65-68",
+   "imageNumber": "leaf n76",
+   "summary": "Arthur T. and Lily Bright with their two children, Arthur C. and Lydia J.",
+   "facts": [
+    "Arthur T. was an insurance agent",
+    "Married 20 years, two children, both living"
+   ],
+   "transcription": "Bright Arthur T, Head, 42, M1 20, New York, Scotland, Scotland, Agent, Insurance / Lily A, Wife, 39, 2 2, Pennsylvania, England, England / Arthur C, Son, 13 / Lydia J, Daughter, 3",
+   "translation": null,
+   "people": [
+    "arthur-t-bright-1868",
+    "lily-a-clegg-1870",
+    "arthur-clegg-bright",
+    "lydia-j-bright-1907"
+   ],
+   "place": "Philadelphia, Pennsylvania",
+   "source": "src-bright-1910",
+   "related": [
+    "art-bright-lavie-1918",
+    "art-bright-clegg-1900",
+    "art-bright-1950",
+    "art-bright-clegg-1880",
+    "art-bright-1920"
+   ]
+  },
+  {
+   "id": "art-bright-1950",
+   "file": "bright-1950-census-east-marlborough.jpg",
+   "title": "Arthur and Anna Bright in 1950",
+   "date": "May 1950",
+   "reference": "1950 census, Chester County, Pennsylvania, ED 15-48, sheet 75, lines 10-11",
+   "imageNumber": "0035",
+   "summary": "Arthur C. Bright, a chemical engineer with Du Pont, and his wife Anna C.",
+   "facts": [
+    "Both aged 53",
+    "Both born in Pennsylvania"
+   ],
+   "transcription": "Bright, Arthur C., head, W M 53 mar Pennsylvania, wk 45, Engineering (Chemical), Du Pont / Anna C., wife, W F 53 mar Pennsylvania",
+   "translation": null,
+   "people": [
+    "arthur-clegg-bright",
+    "anna-clark-bright"
+   ],
+   "place": "East Marlborough, Pennsylvania",
+   "source": "src-bright-1950",
+   "related": [
+    "art-bright-lavie-1918",
+    "art-bright-clegg-1900",
+    "art-bright-1910",
+    "art-bright-clegg-1880",
+    "art-bright-1920"
+   ]
+  },
+  {
+   "id": "art-bright-clegg-1880",
+   "file": "bright-clegg-1880-soundex.jpg",
+   "title": "Eli Clegg's family on the 1880 census index",
+   "date": "1880",
+   "reference": "1880 Soundex C420, Philadelphia, ED 578, sheet 33",
+   "imageNumber": "leaves n141-n142",
+   "summary": "Two index cards listing Eli and Sarah Clegg with five children, including Lillie, 9.",
+   "facts": [
+    "Eli and Sarah born in England",
+    "Lydia, 2, born in Texas"
+   ],
+   "transcription": "Clegg, Eli, W M 4[6?], England, Philadelphia, West End[?] / J. Sarah, W, 38, England / A. Lillie, D, 9, Penna / E. Mary, D, 7, Penna / Isabella, D, 5, Penna / J. Lydia, D, 2, Texas / W. Joseph, S, 3/12, Penna",
+   "translation": null,
+   "people": [
+    "eli-clegg-1838",
+    "sarah-g-clegg-1841",
+    "lily-a-clegg-1870",
+    "mary-e-clegg-1873",
+    "isabella-w-clegg-1875",
+    "lydia-j-clegg-1878",
+    "joseph-w-clegg-1880"
+   ],
+   "place": "Philadelphia, Pennsylvania",
+   "source": "src-bright-clegg-1880",
+   "related": [
+    "art-bright-lavie-1918",
+    "art-bright-clegg-1900",
+    "art-bright-1910",
+    "art-bright-1950",
+    "art-bright-1920"
+   ]
+  },
+  {
+   "id": "art-bright-1920",
+   "file": "bright-1920-soundex-chew-street.jpg",
+   "title": "Arthur and Lily Bright on the 1920 census index",
+   "date": "1920",
+   "reference": "1920 Soundex B623, Philadelphia, ED 615, sheet 5",
+   "imageNumber": "leaf n433",
+   "summary": "Index card for Arthur and Lily Bright and their daughter Lydia at 7115 Chew Street.",
+   "facts": [
+    "Same address as in 1910"
+   ],
+   "transcription": "Bright, Arthur, W, 51, New York, Philadelphia, Chew 7115 / Lily A., W, 49, Pennsylvania / Lydia J., D, 12, Pennsylvania",
+   "translation": null,
+   "people": [
+    "arthur-t-bright-1868",
+    "lily-a-clegg-1870",
+    "lydia-j-bright-1907"
+   ],
+   "place": "Philadelphia, Pennsylvania",
+   "source": "src-bright-1920",
+   "related": [
+    "art-bright-lavie-1918",
+    "art-bright-clegg-1900",
+    "art-bright-1910",
+    "art-bright-1950",
+    "art-bright-clegg-1880"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "id": "lead-bright-piney-river",
+   "child": "arthur-clegg-bright",
+   "role": "other",
+   "name": "Arthur C. Bright of Piney River, Virginia",
+   "dates": "1939-1940",
+   "claim": "An Arthur C. Bright of Piney River, Virginia, shared a nitric-acid patent applied for in January 1939 and assigned to the Chemical Construction Corporation of New York. The field fits Barbara's father, a trained electro-chemical engineer.",
+   "caution": "The patent gives only a middle initial. Nothing seen links the Piney River man to the family.",
+   "settle": "The 1940 census for Nelson or Amherst County, Virginia, showing whether he had daughters Beatrice and Barbara.",
+   "grade": "Possible",
+   "sources": [
+    "src-bright-patent-1940"
+   ]
+  },
+  {
+   "id": "lead-bright-dar-patriot",
+   "child": "anna-clark-bright",
+   "role": "other",
+   "name": "Unnamed Revolutionary War patriot",
+   "dates": "",
+   "claim": "Barbara and her sister both belonged to the Chester County, Pennsylvania, chapter of the DAR by 1955, so the DAR had accepted a line to a Revolutionary War patriot. It almost certainly runs through their mother, Anna Clark, because the census says all four of their father's grandparents were born in Scotland or England.",
+   "caution": "No source seen names the patriot. An application through the father's side is very unlikely but has not been ruled out by a DAR paper.",
+   "settle": "The DAR application of Barbara Jean or Beatrice Anne Bright. Anna’s parents are now known to be Harry E. Clark and Belle E. Russell, so the patriot is most likely an ancestor of a Clark or a Russell.",
+   "grade": "Unresolved",
+   "sources": [
+    "src-bright-engagement-1955",
+    "src-bright-kelley-1955",
+    "src-bright-clegg-1900",
+    "src-bright-1910"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Newark, New Jersey",
+   "lat": 40.7357,
+   "lon": -74.1724
+  },
+  {
+   "name": "St. Johnsbury, Vermont",
+   "lat": 44.4193,
+   "lon": -72.0151
+  },
+  {
+   "name": "State College, Pennsylvania",
+   "lat": 40.7934,
+   "lon": -77.86
+  },
+  {
+   "name": "Ridley Park, Pennsylvania",
+   "lat": 39.8812,
+   "lon": -75.3238
+  },
+  {
+   "name": "Cumberland, Maryland",
+   "lat": 39.6529,
+   "lon": -78.7625
+  },
+  {
+   "name": "Darien, Connecticut",
+   "lat": 41.0787,
+   "lon": -73.4693
+  },
+  {
+   "name": "Philadelphia, Pennsylvania",
+   "lat": 39.9526,
+   "lon": -75.1652
+  },
+  {
+   "name": "East Marlborough, Pennsylvania",
+   "lat": 39.8837,
+   "lon": -75.7268
+  },
+  {
+   "name": "New York",
+   "lat": 42.9,
+   "lon": -75.5
+  },
+  {
+   "name": "Pennsylvania",
+   "lat": 40.9,
+   "lon": -77.8
+  },
+  {
+   "name": "England",
+   "lat": 52.6,
+   "lon": -1.5
+  },
+  {
+   "name": "Texas",
+   "lat": 31.5,
+   "lon": -99.3
+  }
+ ],
+ "openSlots": [
+  {
+   "person": "anna-clark-bright",
+   "missing": "father",
+   "nextRecord": "The DAR application of Barbara Jean Bright or Beatrice Anne Bright (Chester County Chapter), which should name Anna's parents and each generation back. Otherwise the Bright-Clark marriage licence, Pennsylvania, about 1919-1925."
+  },
+  {
+   "person": "anna-clark-bright",
+   "missing": "mother",
+   "nextRecord": "The same DAR application or marriage licence."
+  },
+  {
+   "person": "arthur-t-bright-1868",
+   "missing": "father",
+   "nextRecord": "The 1870 and 1880 censuses for a Scottish-born Bright family in New York or Philadelphia with a son Arthur born April 1868, or Arthur T. Bright's Pennsylvania death certificate."
+  },
+  {
+   "person": "arthur-t-bright-1868",
+   "missing": "mother",
+   "nextRecord": "Arthur T. Bright's Pennsylvania death certificate, which should give her maiden name. He was alive in 1920, and Pennsylvania death certificates from 1906 are indexed."
+  },
+  {
+   "person": "eli-clegg-1838",
+   "missing": "father",
+   "nextRecord": "The English marriage certificate of Eli Clegg and Sarah, about 1869. Look for the marriage in FreeBMD first."
+  },
+  {
+   "person": "eli-clegg-1838",
+   "missing": "mother",
+   "nextRecord": "Eli Clegg's English baptism, about September 1838, once his home parish is known."
+  },
+  {
+   "person": "sarah-g-clegg-1841",
+   "missing": "father",
+   "nextRecord": "The same English marriage certificate, which would give her maiden name and father."
+  },
+  {
+   "person": "sarah-g-clegg-1841",
+   "missing": "mother",
+   "nextRecord": "Sarah Clegg's English birth certificate, about December 1841, once her maiden name is known."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Who was Arthur Bright?",
+   "checked": "Internet Archive full-text search, phrases \"Barbara Bright\", \"Arthur Clegg Bright\", \"Arthur C. Bright\", \"Beatrice Bright\"; Cumberland News issues 1951-04-25, 1955-09-03, 1955-11-19, 1956-06-15, 1956-07-03 read in OCR text",
+   "result": "found",
+   "detail": "Engagement and wedding notices give his full name, Arthur Clegg Bright."
+  },
+  {
+   "question": "Obituary of Beatrice (Bright) Kelley",
+   "checked": "Web searches on her married and maiden names; Legacy.com list of people named Beatrice Kelley (dates only, individual notices not opened)",
+   "result": "not found",
+   "detail": "No notice naming Bright, Hubbard, Newark or Cumberland was seen."
+  },
+  {
+   "question": "Graves of Arthur and Anna Bright",
+   "checked": "Find a Grave memorial search",
+   "result": "blocked",
+   "detail": "The site returned 403. Owner: search findagrave.com by hand for Arthur Bright and Anna Bright in Pennsylvania and Connecticut."
+  },
+  {
+   "question": "Cumberland newspapers at the Library of Congress",
+   "checked": "loc.gov Chronicling America search for \"Arthur Bright\" and \"Barbara Bright\", Maryland",
+   "result": "blocked",
+   "detail": "The site returned 403 to the search script. The Internet Archive copy of the Cumberland News was used instead."
+  },
+  {
+   "question": "Arthur Clegg Bright's parents",
+   "checked": "1910 Philadelphia index cards, soundex1910pa541, every B623 card on leaves n660-n833",
+   "result": "found",
+   "detail": "Only one Arthur C. Bright of the right age, with Arthur T. and Lily A. (leaf n679). The one other boy named Arthur Bright was Arthur G., 16, son of Alfred and Phoebe."
+  },
+  {
+   "question": "The same family in 1900",
+   "checked": "1900 Pennsylvania Soundex B623, soundex1900pa054, leaves n260-n299, then 12thcensusofpopu1474unit leaves n917-n924",
+   "result": "found",
+   "detail": "Arthur, Lily and Arthur C. are with Eli Clegg, ED 847, sheet 3A."
+  },
+  {
+   "question": "Arthur and Anna Bright in 1950",
+   "checked": "1950 census name search, Bright, Chester County, Pennsylvania",
+   "result": "found",
+   "detail": "ED 15-48, sheet 75, lines 10-11."
+  },
+  {
+   "question": "The Clegg family in 1880",
+   "checked": "1880 Pennsylvania Soundex C420, soundex1880pa024, sample leaves n110-n262, then n141-n142",
+   "result": "found",
+   "detail": "Philadelphia, ED 578, sheet 33. The census page itself was not read."
+  },
+  {
+   "question": "The Bright family in 1920",
+   "checked": "1920 Pennsylvania Soundex B623, soundex1920pa063, leaves n427-n442",
+   "result": "found",
+   "detail": "Arthur, Lily and Lydia at 7115 Chew Street. No card for Arthur C. was seen under Arthur; he may have been outside the state."
+  },
+  {
+   "question": "Anna Clark's parents",
+   "checked": "No census or marriage search made for the Clark family this round",
+   "result": "not found",
+   "detail": "Clark is too common to pick a household without a parent's name. The DAR application is the safest route."
+  }
+ ]
+}

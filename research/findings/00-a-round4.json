@@ -1,0 +1,2264 @@
+{
+ "people": [
+  {
+   "id": "mercy-delano-1686",
+   "story": "Mercy married Joseph Hatch about January 1713 and went with him to the new settlement at Tolland. Her father remembered her in his will of 1720 as “my Daughter Mercy Hatch”.",
+   "notes": "The Delano genealogy calls her Mary. The will settles it, though the clerk first left her name out and wrote it in above the line. The marriage entry has not been found; the date comes from compiled sources."
+  },
+  {
+   "id": "richard-warren-mayflower",
+   "story": "Richard Warren came on the Mayflower in 1620. Bradford wrote that “his wife and children were lefte behind and came afterwards”."
+  },
+  {
+   "id": "jonathan-delano-1648",
+   "death": {
+    "date": "Dec 1720",
+    "place": "Dartmouth, Massachusetts",
+    "sources": [
+     "src-r4-delano-will",
+     "src-r3-delano-page"
+    ]
+   }
+  },
+  {
+   "id": "agnes-houle",
+   "name": "Agnès Granger",
+   "notes": "The 1826 register was hard to read. Her own marriage in 1798 gives her surname clearly. She is descended from the same Lanoue couple as Joseph Lanoue, her mother’s brother."
+  },
+  {
+   "id": "pierre-lanoue",
+   "name": "Pierre Lanoue",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "5 Sep 1733",
+    "place": "Annapolis Royal, Nova Scotia, Canada",
+    "sources": [
+     "src-r4-pierre-b-1733"
+    ]
+   },
+   "story": "Pierre was baptised at Annapolis Royal in 1733 and married Ursule Brun by 1754. The Acadians were deported the next year. In June 1773 the family was in New England, where he saw his daughter Marie give her consent to marry. By February 1775 they were at Saint-Philippe, near Montreal.",
+   "notes": "One modern history puts the family’s exile in Connecticut. No record from there has been read."
+  },
+  {
+   "id": "ursule-brun",
+   "name": "Ursule Brun",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "21 Jun 1724",
+    "place": "Annapolis Royal, Nova Scotia, Canada",
+    "sources": [
+     "src-r4-ursule-b-1724"
+    ]
+   },
+   "death": {
+    "date": "10 Jul 1783",
+    "place": "Saint-Philippe, Quebec, Canada",
+    "sources": [
+     "src-r4-ursule-brun-1783"
+    ]
+   },
+   "notes": "Her burial says she was sixty, which fits the baptism of 1724. She was nine years older than Pierre."
+  },
+  {
+   "id": "silvain-dupuis",
+   "name": "Silvain Dupuis",
+   "sex": "M",
+   "living": false,
+   "death": {
+    "date": "before 28 Sep 1801",
+    "place": "",
+    "sources": [
+     "src-r4-leblanc-m-1801"
+    ]
+   },
+   "occupation": "Clog-maker (sabotier)"
+  },
+  {
+   "id": "michel-boucher",
+   "name": "Michel Boucher",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "louise-bourassa",
+   "name": "Louise Bourassa",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "jacques-benoit",
+   "name": "Jacques Benoit",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "marguerite-davignon",
+   "name": "Marguerite Davignon",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "joseph-houle-laprairie",
+   "name": "Joseph Houle",
+   "sex": "M",
+   "living": false,
+   "occupation": "Labourer (laboureur)"
+  },
+  {
+   "id": "marie-desanges-bissonnet",
+   "name": "Marie Desanges Bissonnet",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "pierre-dumas-saint-denis",
+   "name": "Pierre Dumas",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "marie-charlotte-boutin",
+   "name": "Marie Charlotte Périnne Boutin",
+   "sex": "F",
+   "living": false,
+   "notes": "She signed the 1792 register “m c p boutin”."
+  },
+  {
+   "id": "pierre-phaneuf-1729",
+   "name": "Pierre Phaneuf",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "23 Mar 1729",
+    "place": "Rivière-des-Prairies, Quebec, Canada",
+    "sources": [
+     "src-r4-gfan-farnsworth"
+    ]
+   }
+  },
+  {
+   "id": "catherine-blais",
+   "name": "Catherine Blais",
+   "sex": "F",
+   "living": false,
+   "notes": "Written “Bloy” in her son’s 1792 marriage."
+  },
+  {
+   "id": "mathias-farnsworth-1690",
+   "name": "Claude Mathias Farnsworth, later Phaneuf",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "6 Aug 1690",
+    "place": "Groton, Massachusetts",
+    "sources": [
+     "src-r4-gfan-farnsworth",
+     "src-r4-farnsworth-page"
+    ]
+   },
+   "death": {
+    "date": "7 Aug 1773",
+    "place": "Saint-Antoine-sur-Richelieu, Quebec, Canada",
+    "sources": [
+     "src-r4-gfan-farnsworth"
+    ]
+   },
+   "story": "Mathias was a boy of fourteen at Groton, Massachusetts, when he was taken in a raid in August 1704 and carried to Canada. He was baptised there in 1706, married a French-Canadian and never went back. His surname became Phaneuf."
+  },
+  {
+   "id": "catherine-charpentier",
+   "name": "Catherine Charpentier",
+   "sex": "F",
+   "living": false,
+   "death": {
+    "date": "29 Jun 1777",
+    "place": "Saint-Antoine-sur-Richelieu, Quebec, Canada",
+    "sources": [
+     "src-r4-gfan-farnsworth"
+    ]
+   }
+  },
+  {
+   "id": "mathias-farnsworth-senior",
+   "name": "Mathias Farnsworth",
+   "sex": "M",
+   "living": false,
+   "occupation": "Weaver"
+  },
+  {
+   "id": "sarah-nutting",
+   "name": "Sarah Nutting",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "jean-charpentier",
+   "name": "Jean Charpentier",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "francoise-huneault",
+   "name": "Françoise Huneault",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "charles-granger-1749",
+   "name": "Charles Granger",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "21 Apr 1749",
+    "place": "Annapolis Royal, Nova Scotia, Canada",
+    "sources": [
+     "src-r4-charles-b-1749"
+    ]
+   },
+   "occupation": "Labourer (laboureur)"
+  },
+  {
+   "id": "marie-lanoue-1757",
+   "name": "Marie Lanoue",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1757",
+    "place": "New England",
+    "sources": [
+     "src-r4-granger-m-1775"
+    ]
+   },
+   "notes": "She was about eighteen when she was baptised conditionally at Saint-Philippe on the day her marriage was blessed. The birthplace is inferred from the deportation of 1755."
+  },
+  {
+   "id": "charles-granger-senior",
+   "name": "Charles Granger",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "marguerite-belliveau-granger",
+   "name": "Marguerite Belliveau",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "claude-granger",
+   "name": "Claude Granger",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "jeanne-guilbeau",
+   "name": "Jeanne Guilbeau",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "pierre-guilbeau",
+   "name": "Pierre Guilbeau",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "catherine-terriot",
+   "name": "Catherine Terriot",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "pierre-belliveau",
+   "name": "Pierre Belliveau",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "jeanne-godet",
+   "name": "Jeanne Godet",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "joseph-lanoue-1703",
+   "name": "Joseph Lanoue",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "4 Oct 1703",
+    "place": "Annapolis Royal, Nova Scotia, Canada",
+    "sources": [
+     "src-r4-joseph-b-1703"
+    ]
+   }
+  },
+  {
+   "id": "marguerite-belliveau-1705",
+   "name": "Marguerite Belliveau",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1705",
+    "place": "",
+    "sources": [
+     "src-r4-lanoue-m-1725"
+    ]
+   }
+  },
+  {
+   "id": "charles-belliveau",
+   "name": "Charles Belliveau",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "marie-melancon",
+   "name": "Marie Melançon",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "pierre-lanoue-junior",
+   "name": "Pierre Lanoue",
+   "sex": "M",
+   "living": false,
+   "notes": "He signed his own name at his marriage in 1702."
+  },
+  {
+   "id": "marie-granger-lanoue",
+   "name": "Marie Granger",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "pierre-lanoue-senior",
+   "name": "Pierre Lanoue",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "jeanne-gautrot",
+   "name": "Jeanne Gautrot",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "laurent-granger",
+   "name": "Laurent Granger",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "marie-landry-granger",
+   "name": "Marie Landry",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "antoine-brun",
+   "name": "Antoine Brun",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "francoise-comeau",
+   "name": "Françoise Comeau",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "sebastien-brun",
+   "name": "Sébastien Brun",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "huguette-bourg",
+   "name": "Huguette Bourg",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "pierre-comeau",
+   "name": "Pierre Comeau, called Loups Marins",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "jeanne-bourgeois",
+   "name": "Jeanne Bourgeois",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "pierre-leblanc-grand-pre",
+   "name": "Pierre Leblanc",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "francoise-landry-leblanc",
+   "name": "Françoise Landry",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "jonathan-delano-junior",
+   "name": "Jonathan Delano Jr.",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "amy-hatch-1687",
+   "name": "Amy Hatch",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "10 Jul 1687",
+    "place": "",
+    "sources": [
+     "src-r4-thomas-hatch"
+    ]
+   }
+  },
+  {
+   "id": "susanna-delano-1724",
+   "name": "Susanna Delano",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "23 Jun 1724",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r4-thomas-hatch"
+    ]
+   }
+  },
+  {
+   "id": "noah-grant-captain",
+   "name": "Captain Noah Grant",
+   "sex": "M",
+   "living": false,
+   "death": {
+    "date": "20 Sep 1756",
+    "place": "",
+    "sources": [
+     "src-r4-thomas-hatch"
+    ]
+   }
+  },
+  {
+   "id": "noah-grant-1748",
+   "name": "Captain Noah Grant",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "20 Jun 1748",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r4-thomas-hatch"
+    ]
+   }
+  },
+  {
+   "id": "jesse-root-grant",
+   "name": "Jesse Root Grant",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "ulysses-s-grant",
+   "name": "Ulysses S. Grant",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "27 Apr 1822",
+    "place": "",
+    "sources": [
+     "src-r4-thomas-hatch"
+    ]
+   },
+   "occupation": "General; President of the United States",
+   "story": "President Grant and the Rev. Isaac Hubbard of Claremont were fourth cousins twice over. A Delano brother and sister had married a Hatch sister and brother.",
+   "notes": "The degree of cousinship was worked out for this archive from the lines shown here."
+  },
+  {
+   "id": "thomas-delano-1704",
+   "name": "Thomas Delano",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1704",
+    "place": "Dartmouth, Massachusetts",
+    "sources": [
+     "src-r3-delano-gen"
+    ]
+   }
+  },
+  {
+   "id": "ephraim-delano",
+   "name": "Ephraim Delano",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "warren-delano-senior",
+   "name": "Warren Delano",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "warren-delano-1809",
+   "name": "Warren Delano",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1809",
+    "place": "",
+    "sources": [
+     "src-r3-delano-gen"
+    ]
+   },
+   "death": {
+    "date": "1898",
+    "place": "",
+    "sources": [
+     "src-r3-delano-gen"
+    ]
+   }
+  },
+  {
+   "id": "sara-delano",
+   "name": "Sara Delano",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "21 Sep 1854",
+    "place": "",
+    "sources": [
+     "src-r3-delano-gen"
+    ]
+   }
+  },
+  {
+   "id": "franklin-d-roosevelt",
+   "name": "Franklin D. Roosevelt",
+   "sex": "M",
+   "living": false,
+   "occupation": "President of the United States",
+   "story": "By this line, President Roosevelt and Dr. William Stimpson Hubbard were fifth cousins. Both descended from Jonathan Delano and Mercy Warren.",
+   "notes": "The degree of cousinship was worked out for this archive from the lines shown here."
+  }
+ ],
+ "parentage": [
+  {
+   "child": "mercy-delano-1686",
+   "father": "jonathan-delano-1648",
+   "mother": "mercy-warren-1658",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Jonathan’s will leaves twenty shillings to his daughter Mercy Hatch. It also names his wife Mercy, and Dartmouth records their marriage in 1678 and Mercy’s birth in 1686.",
+   "sources": [
+    "src-r4-delano-will",
+    "src-hub-dartmouth",
+    "src-r3-dartmouth-m"
+   ]
+  },
+  {
+   "child": "jonathan-hatch-1718",
+   "father": "joseph-hatch-1689",
+   "mother": "mercy-delano-1686",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Tolland lists Jonathan as a child of Joseph, born in 1718. A Coventry record names Joseph and Mercy as parents of his brother Joseph, born on the same day in 1715 as in the Tolland list. Her father’s 1720 will calls her Mercy Hatch. The Tolland list itself does not name the mother.",
+   "sources": [
+    "src-r4-tolland-hatch",
+    "src-r4-coventry-card",
+    "src-r4-delano-will",
+    "src-hub-manwaring"
+   ]
+  },
+  {
+   "child": "nathaniel-warren-1624",
+   "father": "richard-warren-mayflower",
+   "mother": "elizabeth-warren",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "In a deed of 1653 Elizabeth Warren disputes land with “her sonn Nathaniell”, who claims it as heir to Richard Warren, deceased.",
+   "sources": [
+    "src-r4-warren-deed",
+    "src-r3-warren-will"
+   ]
+  },
+  {
+   "child": "mercy-warren-1658",
+   "father": "nathaniel-warren-1624",
+   "mother": "sarah-walker-warren",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Her marriage entry names her father, his will names his wife Sarah, and the colony records have his marriage to Sarah Walker in 1645.",
+   "sources": [
+    "src-r3-dartmouth-m",
+    "src-r3-warren-will",
+    "src-r4-warren-m-1645"
+   ]
+  },
+  {
+   "child": "john-hubbard-of-hadley",
+   "father": "george-hubbard-of-guilford",
+   "mother": "mary-bishop-hubbard",
+   "fatherGrade": "Proven",
+   "motherGrade": "Possible",
+   "why": "George’s 1682 will names “my son John Hubbard”. Judd, Jacobus and Day all identify that son as John of Hadley. Mary Bishop as mother is stated only by Day (1895), a book Jacobus calls “confused and in part inaccurate”. The will names no wife.",
+   "sources": [
+    "src-r4-hubbard-will",
+    "src-hub-judd",
+    "src-hub-jacobus",
+    "src-hub-day"
+   ]
+  },
+  {
+   "child": "hannah-hubbard-melyn",
+   "father": "george-hubbard-of-guilford",
+   "mother": null,
+   "fatherGrade": "Proven",
+   "motherGrade": "Unresolved",
+   "why": "George’s will leaves five shillings to “my daughter Hanah Molynes”.",
+   "sources": [
+    "src-r4-hubbard-will",
+    "src-r3-sunderland"
+   ]
+  },
+  {
+   "child": "francois-boucher",
+   "father": "michel-boucher",
+   "mother": "louise-bourassa",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in his 1794 marriage. His father was present.",
+   "sources": [
+    "src-r4-boucher-m-1794"
+   ]
+  },
+  {
+   "child": "marguerite-benoit-livernois",
+   "father": "jacques-benoit",
+   "mother": "marguerite-davignon",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in her 1794 marriage; both had died.",
+   "sources": [
+    "src-r4-boucher-m-1794"
+   ]
+  },
+  {
+   "child": "jean-louis-houle",
+   "father": "joseph-houle-laprairie",
+   "mother": "marie-desanges-bissonnet",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in his 1798 marriage. His father was present.",
+   "sources": [
+    "src-r4-houle-m-1798"
+   ]
+  },
+  {
+   "child": "agnes-houle",
+   "father": "charles-granger-1749",
+   "mother": "marie-lanoue-1757",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in her 1798 marriage, where both parents consent.",
+   "sources": [
+    "src-r4-houle-m-1798"
+   ]
+  },
+  {
+   "child": "joseph-phaneuf",
+   "father": "pierre-phaneuf-1729",
+   "mother": "catherine-blais",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in his 1792 marriage. His father was present.",
+   "sources": [
+    "src-r4-phaneuf-m-1792"
+   ]
+  },
+  {
+   "child": "marie-marthe-dumas",
+   "father": "pierre-dumas-saint-denis",
+   "mother": "marie-charlotte-boutin",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in her 1792 marriage, which her mother signed.",
+   "sources": [
+    "src-r4-phaneuf-m-1792"
+   ]
+  },
+  {
+   "child": "pierre-phaneuf-1729",
+   "father": "mathias-farnsworth-1690",
+   "mother": "catherine-charpentier",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Two compiled genealogies agree that Mathias’s son Pierre married Catherine Blais, the couple named as Joseph’s parents in 1792. Joseph’s uncle Paul Phaneuf was a witness, and Mathias had a son Paul. Pierre’s own 1754 marriage has not been read.",
+   "sources": [
+    "src-r4-gfan-farnsworth",
+    "src-r4-farnsworth-page",
+    "src-r4-phaneuf-m-1792"
+   ]
+  },
+  {
+   "child": "mathias-farnsworth-1690",
+   "father": "mathias-farnsworth-senior",
+   "mother": "sarah-nutting",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "His 1706 baptism names them, as quoted in a modern biography. The entry itself has not been read.",
+   "sources": [
+    "src-r4-farnsworth-page",
+    "src-r4-gfan-farnsworth"
+   ]
+  },
+  {
+   "child": "catherine-charpentier",
+   "father": "jean-charpentier",
+   "mother": "francoise-huneault",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Compiled genealogy.",
+   "sources": [
+    "src-r4-gfan-farnsworth"
+   ]
+  },
+  {
+   "child": "charles-granger-1749",
+   "father": "charles-granger-senior",
+   "mother": "marguerite-belliveau-granger",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "His 1775 entry names them, and so does his baptism at Annapolis Royal in 1749.",
+   "sources": [
+    "src-r4-granger-m-1775",
+    "src-r4-charles-b-1749"
+   ]
+  },
+  {
+   "child": "marie-lanoue-1757",
+   "father": "pierre-lanoue",
+   "mother": "ursule-brun",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Her 1775 entry names both parents. Charles Granger was also at Ursule’s burial.",
+   "sources": [
+    "src-r4-granger-m-1775",
+    "src-r4-ursule-brun-1783"
+   ]
+  },
+  {
+   "child": "charles-granger-senior",
+   "father": "claude-granger",
+   "mother": "jeanne-guilbeau",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in his 1748 marriage.",
+   "sources": [
+    "src-r4-granger-m-1748"
+   ]
+  },
+  {
+   "child": "marguerite-belliveau-granger",
+   "father": "pierre-belliveau",
+   "mother": "jeanne-godet",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in her 1748 marriage.",
+   "sources": [
+    "src-r4-granger-m-1748"
+   ]
+  },
+  {
+   "child": "claude-granger",
+   "father": "laurent-granger",
+   "mother": "marie-landry-granger",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in his 1703 marriage.",
+   "sources": [
+    "src-r4-granger-m-1703"
+   ]
+  },
+  {
+   "child": "jeanne-guilbeau",
+   "father": "pierre-guilbeau",
+   "mother": "catherine-terriot",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in her 1703 marriage.",
+   "sources": [
+    "src-r4-granger-m-1703"
+   ]
+  },
+  {
+   "child": "pierre-lanoue",
+   "father": "joseph-lanoue-1703",
+   "mother": "marguerite-belliveau-1705",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "His baptism in 1733 names them. Two things in the 1775 entry show that this is the right Pierre: he had a brother François, as this couple did, and the couple needed a dispensation for kinship in the third to fourth degree, which is exactly what descent from Laurent Granger gives. No other Pierre Lanoue in the register was free and old enough.",
+   "sources": [
+    "src-r4-pierre-b-1733",
+    "src-r4-francois-b-1739",
+    "src-r4-granger-m-1775"
+   ]
+  },
+  {
+   "child": "ursule-brun",
+   "father": "antoine-brun",
+   "mother": "francoise-comeau",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The only Ursule Brun found in the Annapolis Royal register was born in June 1724, and Ursule was said to be sixty when she died in 1783. No record of her marriage names her parents.",
+   "sources": [
+    "src-r4-ursule-b-1724",
+    "src-r4-ursule-brun-1783"
+   ]
+  },
+  {
+   "child": "joseph-lanoue-1703",
+   "father": "pierre-lanoue-junior",
+   "mother": "marie-granger-lanoue",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in his baptism and in his 1725 marriage.",
+   "sources": [
+    "src-r4-joseph-b-1703",
+    "src-r4-lanoue-m-1725"
+   ]
+  },
+  {
+   "child": "marguerite-belliveau-1705",
+   "father": "charles-belliveau",
+   "mother": "marie-melancon",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in her 1725 marriage, with her father present.",
+   "sources": [
+    "src-r4-lanoue-m-1725"
+   ]
+  },
+  {
+   "child": "pierre-lanoue-junior",
+   "father": "pierre-lanoue-senior",
+   "mother": "jeanne-gautrot",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in his 1702 marriage.",
+   "sources": [
+    "src-r4-lanoue-m-1702"
+   ]
+  },
+  {
+   "child": "marie-granger-lanoue",
+   "father": "laurent-granger",
+   "mother": "marie-landry-granger",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in her 1702 marriage.",
+   "sources": [
+    "src-r4-lanoue-m-1702"
+   ]
+  },
+  {
+   "child": "antoine-brun",
+   "father": "sebastien-brun",
+   "mother": "huguette-bourg",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in his 1709 marriage.",
+   "sources": [
+    "src-r4-brun-m-1709"
+   ]
+  },
+  {
+   "child": "francoise-comeau",
+   "father": "pierre-comeau",
+   "mother": "jeanne-bourgeois",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in her 1709 marriage.",
+   "sources": [
+    "src-r4-brun-m-1709"
+   ]
+  },
+  {
+   "child": "francoise-leblanc",
+   "father": "pierre-leblanc-grand-pre",
+   "mother": "francoise-landry-leblanc",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Compiled database, which matches her 1801 remarriage. A Joseph Landry was present then as a first cousin, though the entry does not say whose.",
+   "sources": [
+    "src-r4-gfan-leblanc",
+    "src-r4-leblanc-m-1801"
+   ]
+  },
+  {
+   "child": "jonathan-delano-junior",
+   "father": "jonathan-delano-1648",
+   "mother": "mercy-warren-1658",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in his father’s will.",
+   "sources": [
+    "src-r4-delano-will",
+    "src-r4-thomas-hatch"
+   ]
+  },
+  {
+   "child": "amy-hatch-1687",
+   "father": "joseph-hatch-1654",
+   "mother": "amy-allen-hatch",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogies.",
+   "sources": [
+    "src-r4-thomas-hatch",
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "susanna-delano-1724",
+   "father": "jonathan-delano-junior",
+   "mother": "amy-hatch-1687",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-r4-thomas-hatch"
+   ]
+  },
+  {
+   "child": "noah-grant-1748",
+   "father": "noah-grant-captain",
+   "mother": "susanna-delano-1724",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-r4-thomas-hatch"
+   ]
+  },
+  {
+   "child": "jesse-root-grant",
+   "father": "noah-grant-1748",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-r4-thomas-hatch"
+   ]
+  },
+  {
+   "child": "ulysses-s-grant",
+   "father": "jesse-root-grant",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-r4-thomas-hatch"
+   ]
+  },
+  {
+   "child": "thomas-delano-1704",
+   "father": "jonathan-delano-1648",
+   "mother": "mercy-warren-1658",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in his father’s will.",
+   "sources": [
+    "src-r4-delano-will"
+   ]
+  },
+  {
+   "child": "ephraim-delano",
+   "father": "thomas-delano-1704",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Compiled genealogy.",
+   "sources": [
+    "src-r4-fdr"
+   ]
+  },
+  {
+   "child": "warren-delano-senior",
+   "father": "ephraim-delano",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Compiled genealogy.",
+   "sources": [
+    "src-r4-fdr"
+   ]
+  },
+  {
+   "child": "warren-delano-1809",
+   "father": "warren-delano-senior",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Compiled genealogy.",
+   "sources": [
+    "src-r4-fdr",
+    "src-r3-delano-gen"
+   ]
+  },
+  {
+   "child": "sara-delano",
+   "father": "warren-delano-1809",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Delano genealogy.",
+   "sources": [
+    "src-r3-delano-gen",
+    "src-r4-fdr"
+   ]
+  },
+  {
+   "child": "franklin-d-roosevelt",
+   "father": null,
+   "mother": "sara-delano",
+   "fatherGrade": "Unresolved",
+   "motherGrade": "Probable",
+   "why": "Presidential library genealogy. The Delano genealogy lists her son Franklin, born in 1882.",
+   "sources": [
+    "src-r4-fdr",
+    "src-r3-delano-gen"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "nathaniel-warren-1624",
+   "b": "sarah-walker-warren",
+   "date": "19 Nov 1645",
+   "place": "Plymouth, Massachusetts",
+   "grade": "Proven",
+   "why": "Printed Plymouth Colony records.",
+   "sources": [
+    "src-r4-warren-m-1645"
+   ]
+  },
+  {
+   "a": "pierre-lanoue",
+   "b": "ursule-brun",
+   "date": "before Oct 1754",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple at the baptism of their daughter Félicité, born 20 October 1754, and at her burial.",
+   "sources": [
+    "src-r4-felicite-b-1755",
+    "src-r4-ursule-brun-1783",
+    "src-r2-joseph-m-1794"
+   ]
+  },
+  {
+   "a": "francois-boucher",
+   "b": "marguerite-benoit-livernois",
+   "date": "24 Feb 1794",
+   "place": "Longueuil, Quebec, Canada",
+   "grade": "Proven",
+   "why": "Read in the parish register.",
+   "sources": [
+    "src-r4-boucher-m-1794"
+   ]
+  },
+  {
+   "a": "jean-louis-houle",
+   "b": "agnes-houle",
+   "date": "26 Nov 1798",
+   "place": "L’Acadie, Quebec, Canada",
+   "grade": "Proven",
+   "why": "Read in the parish register.",
+   "sources": [
+    "src-r4-houle-m-1798"
+   ]
+  },
+  {
+   "a": "joseph-phaneuf",
+   "b": "marie-marthe-dumas",
+   "date": "13 Feb 1792",
+   "place": "Saint-Denis, Quebec, Canada",
+   "grade": "Proven",
+   "why": "Read in the parish register.",
+   "sources": [
+    "src-r4-phaneuf-m-1792"
+   ]
+  },
+  {
+   "a": "michel-boucher",
+   "b": "louise-bourassa",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple in their son’s 1794 marriage.",
+   "sources": [
+    "src-r4-boucher-m-1794"
+   ]
+  },
+  {
+   "a": "jacques-benoit",
+   "b": "marguerite-davignon",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple in their daughter’s 1794 marriage.",
+   "sources": [
+    "src-r4-boucher-m-1794"
+   ]
+  },
+  {
+   "a": "joseph-houle-laprairie",
+   "b": "marie-desanges-bissonnet",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple in their son’s 1798 marriage.",
+   "sources": [
+    "src-r4-houle-m-1798"
+   ]
+  },
+  {
+   "a": "pierre-dumas-saint-denis",
+   "b": "marie-charlotte-boutin",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple in their daughter’s 1792 marriage.",
+   "sources": [
+    "src-r4-phaneuf-m-1792"
+   ]
+  },
+  {
+   "a": "pierre-phaneuf-1729",
+   "b": "catherine-blais",
+   "date": "18 Feb 1754",
+   "place": "Pointe-aux-Trembles, Quebec, Canada",
+   "grade": "Proven",
+   "why": "Named as a couple in 1792. The date is from a compiled database.",
+   "sources": [
+    "src-r4-phaneuf-m-1792",
+    "src-r4-gfan-farnsworth"
+   ]
+  },
+  {
+   "a": "mathias-farnsworth-1690",
+   "b": "catherine-charpentier",
+   "date": "2 Oct 1713",
+   "place": "Rivière-des-Prairies, Quebec, Canada",
+   "grade": "Probable",
+   "why": "Two compiled genealogies.",
+   "sources": [
+    "src-r4-gfan-farnsworth",
+    "src-r4-farnsworth-page"
+   ]
+  },
+  {
+   "a": "mathias-farnsworth-senior",
+   "b": "sarah-nutting",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Compiled genealogies.",
+   "sources": [
+    "src-r4-farnsworth-page",
+    "src-r4-gfan-farnsworth"
+   ]
+  },
+  {
+   "a": "jean-charpentier",
+   "b": "francoise-huneault",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Compiled genealogy.",
+   "sources": [
+    "src-r4-gfan-farnsworth"
+   ]
+  },
+  {
+   "a": "charles-granger-1749",
+   "b": "marie-lanoue-1757",
+   "date": "16 Feb 1775",
+   "place": "Saint-Philippe, Quebec, Canada",
+   "grade": "Proven",
+   "why": "They first gave consent in New England on 20 June 1773. The priest at Saint-Philippe made the marriage regular in 1775.",
+   "sources": [
+    "src-r4-granger-m-1775"
+   ]
+  },
+  {
+   "a": "charles-granger-senior",
+   "b": "marguerite-belliveau-granger",
+   "date": "5 Feb 1748",
+   "place": "Annapolis Royal, Nova Scotia, Canada",
+   "grade": "Proven",
+   "why": "Read in the parish register.",
+   "sources": [
+    "src-r4-granger-m-1748"
+   ]
+  },
+  {
+   "a": "claude-granger",
+   "b": "jeanne-guilbeau",
+   "date": "27 Nov 1703",
+   "place": "Annapolis Royal, Nova Scotia, Canada",
+   "grade": "Proven",
+   "why": "Parish register, archive transcription.",
+   "sources": [
+    "src-r4-granger-m-1703"
+   ]
+  },
+  {
+   "a": "pierre-guilbeau",
+   "b": "catherine-terriot",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named in their daughter’s 1703 marriage.",
+   "sources": [
+    "src-r4-granger-m-1703"
+   ]
+  },
+  {
+   "a": "pierre-belliveau",
+   "b": "jeanne-godet",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named in their daughter’s 1748 marriage.",
+   "sources": [
+    "src-r4-granger-m-1748"
+   ]
+  },
+  {
+   "a": "joseph-lanoue-1703",
+   "b": "marguerite-belliveau-1705",
+   "date": "16 Oct 1725",
+   "place": "Annapolis Royal, Nova Scotia, Canada",
+   "grade": "Proven",
+   "why": "Parish register, archive transcription.",
+   "sources": [
+    "src-r4-lanoue-m-1725"
+   ]
+  },
+  {
+   "a": "charles-belliveau",
+   "b": "marie-melancon",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named in their daughter’s 1725 marriage.",
+   "sources": [
+    "src-r4-lanoue-m-1725"
+   ]
+  },
+  {
+   "a": "pierre-lanoue-junior",
+   "b": "marie-granger-lanoue",
+   "date": "21 Nov 1702",
+   "place": "Annapolis Royal, Nova Scotia, Canada",
+   "grade": "Proven",
+   "why": "Read in the parish register.",
+   "sources": [
+    "src-r4-lanoue-m-1702"
+   ]
+  },
+  {
+   "a": "pierre-lanoue-senior",
+   "b": "jeanne-gautrot",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named in their son’s 1702 marriage.",
+   "sources": [
+    "src-r4-lanoue-m-1702"
+   ]
+  },
+  {
+   "a": "laurent-granger",
+   "b": "marie-landry-granger",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named in two children’s marriages, 1702 and 1703.",
+   "sources": [
+    "src-r4-lanoue-m-1702",
+    "src-r4-granger-m-1703"
+   ]
+  },
+  {
+   "a": "antoine-brun",
+   "b": "francoise-comeau",
+   "date": "29 Oct 1709",
+   "place": "Annapolis Royal, Nova Scotia, Canada",
+   "grade": "Proven",
+   "why": "Parish register, archive transcription.",
+   "sources": [
+    "src-r4-brun-m-1709"
+   ]
+  },
+  {
+   "a": "sebastien-brun",
+   "b": "huguette-bourg",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named in their son’s 1709 marriage.",
+   "sources": [
+    "src-r4-brun-m-1709"
+   ]
+  },
+  {
+   "a": "pierre-comeau",
+   "b": "jeanne-bourgeois",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named in their daughter’s 1709 marriage.",
+   "sources": [
+    "src-r4-brun-m-1709"
+   ]
+  },
+  {
+   "a": "pierre-leblanc-grand-pre",
+   "b": "francoise-landry-leblanc",
+   "date": "16 Feb 1711",
+   "place": "Grand-Pré, Nova Scotia, Canada",
+   "grade": "Probable",
+   "why": "Compiled database.",
+   "sources": [
+    "src-r4-gfan-leblanc"
+   ]
+  },
+  {
+   "a": "jonathan-delano-junior",
+   "b": "amy-hatch-1687",
+   "date": "24 Jun 1704",
+   "place": "Falmouth, Massachusetts",
+   "grade": "Probable",
+   "why": "Hatch genealogy. The Dartmouth records say 20 June, with the year partly worn away.",
+   "sources": [
+    "src-r4-thomas-hatch"
+   ]
+  },
+  {
+   "a": "noah-grant-captain",
+   "b": "susanna-delano-1724",
+   "date": "5 Nov 1746",
+   "place": "Tolland, Connecticut",
+   "grade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-r4-thomas-hatch"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-r4-mayflower",
+   "type": "migration",
+   "date": "1620",
+   "year": 1620,
+   "place": "Plymouth, Massachusetts",
+   "people": [
+    "richard-warren-mayflower"
+   ],
+   "title": "Richard Warren sails on the Mayflower",
+   "text": "Bradford listed him among the passengers and noted that his family came later.",
+   "sources": [
+    "src-r4-bradford-list"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r4-warren",
+   "type": "court",
+   "date": "11 Jun 1653",
+   "year": 1653,
+   "place": "Plymouth, Massachusetts",
+   "people": [
+    "elizabeth-warren",
+    "nathaniel-warren-1624"
+   ],
+   "title": "Mother and son disagree over land",
+   "text": "Elizabeth and Nathaniel Warren let four men settle their dispute, Myles Standish among them.",
+   "sources": [
+    "src-r4-warren-deed"
+   ],
+   "artifact": "art-r4-wd",
+   "story": true
+  },
+  {
+   "id": "ev-r4-gwill",
+   "type": "will",
+   "date": "23 May 1682",
+   "year": 1682,
+   "place": "Guilford, Connecticut",
+   "people": [
+    "george-hubbard-of-guilford",
+    "john-hubbard-of-hadley",
+    "hannah-hubbard-melyn"
+   ],
+   "title": "George Hubbard makes his will",
+   "text": "He names John, Hannah and the rest of his family.",
+   "sources": [
+    "src-r4-hubbard-will"
+   ],
+   "artifact": "art-r4-gw",
+   "story": true
+  },
+  {
+   "id": "ev-r4-captive",
+   "type": "other",
+   "date": "Aug 1704",
+   "year": 1704,
+   "place": "Groton, Massachusetts",
+   "people": [
+    "mathias-farnsworth-1690"
+   ],
+   "title": "Mathias Farnsworth is taken to Canada",
+   "text": "He was fourteen. He stayed, married, and became the first Phaneuf. His link to this family is probable.",
+   "sources": [
+    "src-r4-farnsworth-page",
+    "src-r4-gfan-farnsworth"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r4-dwill",
+   "type": "will",
+   "date": "17 Dec 1720",
+   "year": 1720,
+   "place": "Dartmouth, Massachusetts",
+   "people": [
+    "jonathan-delano-1648",
+    "mercy-delano-1686"
+   ],
+   "title": "“My Daughter Mercy Hatch”",
+   "text": "Jonathan Delano’s will ties the Hatches, and so the Hubbards, to the Mayflower.",
+   "sources": [
+    "src-r4-delano-will"
+   ],
+   "artifact": "art-r4-dw",
+   "story": true
+  },
+  {
+   "id": "ev-r4-exile",
+   "type": "migration",
+   "date": "20 Jun 1773",
+   "year": 1773,
+   "place": "New England",
+   "people": [
+    "pierre-lanoue",
+    "marie-lanoue-1757",
+    "charles-granger-1749"
+   ],
+   "title": "A promise made in exile",
+   "text": "Marie Lanoue and Charles Granger gave their consent in New England before her father and uncle. Within two years they were in Quebec.",
+   "sources": [
+    "src-r4-granger-m-1775"
+   ],
+   "artifact": "art-r4-gl",
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r4-delano-will",
+   "title": "Will of Jonathan Delano of Dartmouth",
+   "type": "will",
+   "date": "17 Dec 1720, codicil 22 Dec 1720, proved Mar 1721",
+   "repository": "FamilySearch",
+   "reference": "Bristol County Probate vol. 3, pt. 2, p. 707; film 7706113, images 606–607",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9Y1-3W2P-6",
+   "level": "original image (record-book copy)",
+   "quote": "“Item I give to my Daughter ^Mercy^ Hatch the sum of Twenty shillings Together with what I have Allready given her”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-delano-newsletter",
+   "title": "Delano Kindred Newsletter 86",
+   "type": "newsletter",
+   "date": "Mar–Apr 2018",
+   "repository": "Delano Kindred",
+   "reference": "Transcript of the original will, Bristol probate file 8352",
+   "url": "https://delanokindred.us/media/newsletter-86-march-april-2018",
+   "level": "published transcript",
+   "quote": "A transcript made from the damaged original will, with notes on Jonathan’s children.",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-tolland-hatch",
+   "title": "Births of Joseph Hatch’s children",
+   "type": "vital record",
+   "date": "1713–1718",
+   "repository": "FamilySearch",
+   "reference": "Tolland, Connecticut, register copy, p. 20; film 7619770, image 526",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89K7-17GP",
+   "level": "original image (register copy)",
+   "quote": "“Amey daughter of Joseph Hatch was born Oct 10 1713; Joseph … Sept 12 1715; Mary … Aug 23 1717; Jonathan son of the above was born Sept 29 1718”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-coventry-card",
+   "title": "Birth card of Joseph, son of Joseph and Mercy",
+   "type": "vital record",
+   "date": "12 Sep 1715",
+   "repository": "FamilySearch",
+   "reference": "Connecticut vital records cards; Coventry vol. D, p. 109; film 8143425, image 6389",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSKJ-WSQN-J",
+   "level": "derivative image",
+   "quote": "“[STACK], Joseph [s. Joseph & Mercy], b. Sept. 12, 1715, Coventry Vital Records Vol. D Page 109”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-warren-deed",
+   "title": "Agreement between Elizabeth Warren and Nathaniel Warren",
+   "type": "deed",
+   "date": "11 Jun 1653",
+   "repository": "Internet Archive",
+   "reference": "Plymouth Colony Deeds II:73, printed in The Mayflower Descendant, vol. 2 (1900), p. 64",
+   "url": "https://archive.org/details/mayflowerdescendv2mass",
+   "level": "published transcript",
+   "quote": "“… betwixt Mis Elizabeth warren and her sonn Nathaniell Warren about certaine lands which the said Nathaniell conceiveth hee hath right unto as heire unto the lands of Mr Richard Warren Deceased”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-warren-m-1645",
+   "title": "Marriage of Nathaniel Warren and Sarah Walker",
+   "type": "court record",
+   "date": "19 Nov 1645",
+   "repository": "Internet Archive",
+   "reference": "Records of the Colony of New Plymouth, vol. 2, p. 94",
+   "url": "https://archive.org/details/recordsofcolonyo0102newp",
+   "level": "published transcript",
+   "quote": "“Nathaniell Warren & Sarah Walker marryed the xix Nouemb, 1645”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-bradford-list",
+   "title": "William Bradford’s list of Mayflower passengers",
+   "type": "passenger list",
+   "date": "about 1651",
+   "repository": "Internet Archive",
+   "reference": "Printed in The Mayflower Descendant, vol. 1 (1899)",
+   "url": "https://archive.org/details/mayflowerdescend00mass",
+   "level": "published transcript",
+   "quote": "“mr Richard Warren, but his wife and children were lefte behind and came afterwards”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-hubbard-will",
+   "title": "Will of George Hubbard of Guilford",
+   "type": "will",
+   "date": "23 May 1682, codicil 30 Dec 1682",
+   "repository": "FamilySearch",
+   "reference": "New Haven Probate vol. 1, pt. 2, pp. 96–97; film 7626739, image 195",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L92K-G9NF-Y",
+   "level": "original image (record-book copy)",
+   "quote": "“I give unto my son John Hubbard five shillings, as an addition to what I have given him formerly … my daughter Hanah Molynes five shillings”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-thomas-hatch",
+   "title": "Thomas Hatch of Barnstable and Some of His Descendants",
+   "type": "book",
+   "date": "1930",
+   "repository": "Internet Archive",
+   "reference": "pp. 87–88",
+   "url": "https://archive.org/details/thomashatchofbar00pack",
+   "level": "published book",
+   "quote": "Amy Hatch “became the great-great-grandmother of General U. S. Grant”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-fdr",
+   "title": "Franklin D. Roosevelt’s family",
+   "type": "web page",
+   "date": "",
+   "repository": "Franklin D. Roosevelt Presidential Library",
+   "reference": "Genealogy page, read through a search summary only",
+   "url": "https://www.fdrlibrary.marist.edu/archives/resources/genealogy.html",
+   "level": "compiled web page",
+   "quote": "Gives his mother’s line through Warren, Warren and Ephraim Delano to Thomas Delano.",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-boucher-m-1794",
+   "title": "Marriage of François Boucher and Marguerite Benoit",
+   "type": "church register",
+   "date": "24 Feb 1794",
+   "repository": "FamilySearch",
+   "reference": "Saint-Antoine-de-Longueuil, 1784–1802; image 285 of 500",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-8993-DWD8",
+   "level": "original image",
+   "quote": "“françois Boucher fils de Michel Boucher et de Louise Bourassa … Marguerite Benoit fille de defunt Jacques Benoit et de defunte Marguerite Davignon”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-houle-m-1798",
+   "title": "Marriage of Jean Louis Houle and Agnès Granger",
+   "type": "church register",
+   "date": "26 Nov 1798",
+   "repository": "FamilySearch",
+   "reference": "Sainte-Marguerite-de-Blairfindie, L’Acadie, 1796–1813; image 106 of 610",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G993-ZZS1",
+   "level": "original image",
+   "quote": "“jean Louis houle, fils majeur de joseph houle Laboureur, et de marie desanges bissonnet … et agnes granger, fille mineure de charles granger Laboureur, et de marie Lanoue”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-phaneuf-m-1792",
+   "title": "Marriage of Joseph Phaneuf and Marie Marthe Dumas",
+   "type": "church register",
+   "date": "13 Feb 1792",
+   "repository": "FamilySearch",
+   "reference": "Saint-Denis, 1754–1796; image 547 of 716",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899W-GHQ7",
+   "level": "original image",
+   "quote": "“joseph faneuf agé de vingt un ans environ fils legitime de Pierre faneuf, & de defunte Catherine Bloy … marie marthe Dumas agée de dix neuf ans environ fille legitime de defunt pierre Dumas, & de marie Charlotte Perinne Boutin”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-granger-m-1775",
+   "title": "Marriage of Charles Granger and Marie Lanoue made regular",
+   "type": "church register",
+   "date": "16 Feb 1775",
+   "repository": "FamilySearch",
+   "reference": "Saint-Philippe, 1753–1784; image 455 of 645",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-8993-NZ7M",
+   "level": "original image",
+   "quote": "“la dispense du troisieme degré de parenté au quatrieme … entre charle grangé fils de charle grangé et de defunte marguerite belivo … et marie lanouë fille de pierre lanouë … ”; consent first given 20 June 1773 in “nouvelle angleterre”, before “pierre lanouë pere et francois lanouë”, her uncle",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-ursule-brun-1783",
+   "title": "Burial of Ursule Brun",
+   "type": "church register",
+   "date": "11 Jul 1783",
+   "repository": "FamilySearch",
+   "reference": "Saint-Philippe, 1753–1784; image 612 of 645",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-8993-NCXZ",
+   "level": "original image",
+   "quote": "“ursule brun femme de pierre lanouë, decedée le jour precedent, munie des sacrements, agée de soixante ans. etoient presents charle grangé, olivier hebert”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-leblanc-m-1801",
+   "title": "Marriage of Antoine Boudreau and Françoise Leblanc",
+   "type": "church register",
+   "date": "28 Sep 1801",
+   "repository": "FamilySearch",
+   "reference": "Sainte-Marguerite-de-Blairfindie, L’Acadie, 1796–1813; image 223 of 610",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-8993-Z8FZ",
+   "level": "original image",
+   "quote": "“francoise Leblanc, veuve majeure en premieres noces de silvain dupuis sabottier … en presence d’olivier dupui beaufrere, joseph Landry cousin germain”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-gfan-leblanc",
+   "title": "Pierre Leblanc and Françoise Landry",
+   "type": "web page",
+   "date": "",
+   "repository": "Généalogie des Français d’Amérique du Nord",
+   "reference": "Family no. 85023",
+   "url": "https://francogene.com/genealogie-quebec-genealogy/085/085023.php",
+   "level": "compiled database",
+   "quote": "Lists Françoise, married about 1745 to Louis Sylvain Dupuis and on 28 September 1801 at L’Acadie, among the children of Pierre Leblanc and Françoise Landry, married at Grand-Pré on 16 February 1711.",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-gfan-farnsworth",
+   "title": "Claude Mathias Farnsworth, then Phaneuf",
+   "type": "web page",
+   "date": "",
+   "repository": "Généalogie des Français d’Amérique du Nord",
+   "reference": "Family no. 14887",
+   "url": "https://www.francogene.com/ymtx/gfangfna.php?no=014887",
+   "level": "compiled database",
+   "quote": "“FARNSWORTH puis PHANEUF, Claude Mathias … captif anglais (1704)”; child 9, Pierre, born 23 March 1729, married Catherine Blais on 18 February 1754 at Pointe-aux-Trembles",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-farnsworth-page",
+   "title": "Claude Mathias Fanef and Catherine Charpentier",
+   "type": "web page",
+   "date": "2026",
+   "repository": "The French-Canadian Genealogist",
+   "reference": "Biography citing the parish registers and notarial acts",
+   "url": "https://www.tfcg.ca/claudemathiasfanef-and-catherinecharpentier",
+   "level": "compiled web page",
+   "quote": "Quotes his 1706 baptism, which names “the late Mathias Farneth, weaver, and Sara Nutting”, and says he was brought to Canada in August 1704.",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-lanoue-m-1702",
+   "title": "Marriage of Pierre Lanoue and Marie Granger",
+   "type": "church register",
+   "date": "21 Nov 1702",
+   "repository": "Nova Scotia Archives",
+   "reference": "Register of St. Jean-Baptiste, Annapolis Royal, RG 1 vol. 26, p. 263",
+   "url": "https://archives.novascotia.ca/acadian/archives/?ID=1179",
+   "level": "original image",
+   "quote": "“pierre lanoüe fils de pierre lanoüe et de jeanne gautrot de cette paroisse et marie granger fille de laurent granger et de marie landry”; signed “Pierre Lanoue”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-granger-m-1703",
+   "title": "Marriage of Claude Granger and Jeanne Guilbeau",
+   "type": "church register",
+   "date": "27 Nov 1703",
+   "repository": "Nova Scotia Archives",
+   "reference": "Register of St. Jean-Baptiste, Annapolis Royal, RG 1 vol. 26, p. 268",
+   "url": "https://archives.novascotia.ca/acadian/archives/?ID=1189",
+   "level": "archive transcription",
+   "quote": "Claude, son of Laurent Granger and Marie Landry; Jeanne, daughter of the late Pierre Guilbaut and Catherine Terriot",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-brun-m-1709",
+   "title": "Marriage of Antoine Brun and Françoise Comeau",
+   "type": "church register",
+   "date": "29 Oct 1709",
+   "repository": "Nova Scotia Archives",
+   "reference": "Register of St. Jean-Baptiste, Annapolis Royal, RG 1 vol. 26, p. 293",
+   "url": "https://archives.novascotia.ca/acadian/archives/?ID=1251",
+   "level": "archive transcription",
+   "quote": "Antoine, son of Sebastien Brun and Huguette Bourg; Françoise, daughter of Pierre Comeau le Jeune, called Loups Marins, and Jeanne Bourgeois",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-ursule-b-1724",
+   "title": "Baptism of Ursule Brun",
+   "type": "church register",
+   "date": "25 Jul 1724",
+   "repository": "Nova Scotia Archives",
+   "reference": "Register of St. Jean-Baptiste, Annapolis Royal, RG 1 vol. 26, p. 199",
+   "url": "https://archives.novascotia.ca/acadian/archives/?ID=996",
+   "level": "original image",
+   "quote": "“ursule Brun né le vingt et unieme du mois de juin de la presente année 1724 et ondoyé le meme jour par Guillaume Blanchard fille d’antoine Brun et de francoise Comeau”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-lanoue-m-1725",
+   "title": "Marriage of Joseph Lanoue and Marguerite Belliveau",
+   "type": "church register",
+   "date": "16 Oct 1725",
+   "repository": "Nova Scotia Archives",
+   "reference": "Register of St. Jean-Baptiste, Annapolis Royal, RG 1 vol. 26, p. 223",
+   "url": "https://archives.novascotia.ca/acadian/archives/?ID=1059",
+   "level": "archive transcription",
+   "quote": "Joseph, 22, son of Pierre La Noue and Marie Granger; Marguerite, 20, daughter of Charles Belliveau and Marie Melançon",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-pierre-b-1733",
+   "title": "Baptism of Pierre Lanoue",
+   "type": "church register",
+   "date": "6 Sep 1733",
+   "repository": "Nova Scotia Archives",
+   "reference": "Register of St. Jean-Baptiste, Annapolis Royal, RG 1 vol. 26a, p. 111",
+   "url": "https://archives.novascotia.ca/acadian/archives/?ID=1948",
+   "level": "original image",
+   "quote": "“Le sixieme septembre mil sept cent trente trois … a eté baptisé pierre né le jour precedent du legitime mariage de Joseph Lanoux et de Marguerite Beliveau”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-francois-b-1739",
+   "title": "Baptism of François Lanoue",
+   "type": "church register",
+   "date": "27 Mar 1739",
+   "repository": "Nova Scotia Archives",
+   "reference": "Register of St. Jean-Baptiste, Annapolis Royal, RG 1 vol. 26a",
+   "url": "https://archives.novascotia.ca/acadian/archives/?ID=2333",
+   "level": "archive transcription",
+   "quote": "François, born 26 March 1739, son of Joseph Lanoue and Marguerite Beliveau",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-granger-m-1748",
+   "title": "Marriage of Charles Granger and Marguerite Belliveau",
+   "type": "church register",
+   "date": "5 Feb 1748",
+   "repository": "Nova Scotia Archives",
+   "reference": "Register of St. Jean-Baptiste, Annapolis Royal, RG 1 vol. 26a, p. 351",
+   "url": "https://archives.novascotia.ca/acadian/archives/?ID=2984",
+   "level": "original image",
+   "quote": "“charles granger fils de claude granger et de jeanne guillebeau … et marguerite belliveau fille de pierre belliveau et de jeanne godet”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-charles-b-1749",
+   "title": "Baptism of Charles Granger",
+   "type": "church register",
+   "date": "27 Apr 1749",
+   "repository": "Nova Scotia Archives",
+   "reference": "Register of St. Jean-Baptiste, Annapolis Royal, RG 1 vol. 26a, p. 382",
+   "url": "https://archives.novascotia.ca/acadian/archives/?ID=3085",
+   "level": "original image",
+   "quote": "“charles né du vingt un du dit mois fils legitime de charles granger et de marguerite belliveau”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-felicite-b-1755",
+   "title": "Baptism of Félicité Lanoue",
+   "type": "church register",
+   "date": "21 Jan 1755",
+   "repository": "Nova Scotia Archives",
+   "reference": "Register of St. Jean-Baptiste, Annapolis Royal, RG 1 vol. 26a, p. 523",
+   "url": "https://archives.novascotia.ca/acadian/archives/?ID=3560",
+   "level": "original image",
+   "quote": "“felicité née du vingtieme octobre dernier … fille legitime de Pierre Lanoue et de Ursulle Brun … le parain a eté joseph Lanoue et la maraine Magdeleine Brun”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r4-joseph-b-1703",
+   "title": "Baptism of Joseph Lanoue",
+   "type": "church register",
+   "date": "18 Nov 1703",
+   "repository": "Nova Scotia Archives",
+   "reference": "Register of St. Jean-Baptiste, Annapolis Royal, RG 1 vol. 26",
+   "url": "https://archives.novascotia.ca/acadian/archives/?ID=37",
+   "level": "archive transcription",
+   "quote": "Joseph La Noue, born 4 October 1703, son of Pierre La Noue and Marie Granger",
+   "accessed": "2026-12-24"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r4-dw",
+   "file": "hubbard-delano-will-1720.jpg",
+   "title": "“My Daughter Mercy Hatch”",
+   "date": "17 Dec 1720",
+   "reference": "Bristol County Probate vol. 3, pt. 2, p. 707; film 7706113, images 606–607",
+   "imageNumber": "3:1:3Q9M-C9Y1-3W2P-6",
+   "summary": "The line that proves the way to the Mayflower. The clerk left out Mercy’s name, then wrote it in above.",
+   "facts": [
+    "She receives twenty shillings",
+    "The will also names her mother, Mercy"
+   ],
+   "transcription": "“Item I give to my Daughter ^Mercy^ Hatch the sum of Twenty shillings Together with what I have Allready given her”",
+   "translation": null,
+   "people": [
+    "jonathan-delano-1648",
+    "mercy-delano-1686",
+    "mercy-warren-1658"
+   ],
+   "place": "Dartmouth, Massachusetts",
+   "source": "src-r4-delano-will",
+   "related": []
+  },
+  {
+   "id": "art-r4-wd",
+   "file": "hubbard-warren-deed-1653.jpg",
+   "title": "Elizabeth Warren and her son Nathaniel",
+   "date": "11 Jun 1653",
+   "reference": "Plymouth Colony Deeds II:73, printed in The Mayflower Descendant, vol. 2 (1900), p. 64",
+   "imageNumber": "mayflowerdescendv2mass",
+   "summary": "A family quarrel over land proves that Nathaniel was Richard Warren’s son.",
+   "facts": [
+    "Four arbitrators were chosen, among them Myles Standish",
+    "Elizabeth signed with a mark"
+   ],
+   "transcription": "“… betwixt Mis Elizabeth warren and her sonn Nathaniell Warren about certaine lands which the said Nathaniell conceiveth hee hath right unto as heire unto the lands of Mr Richard Warren Deceased”",
+   "translation": null,
+   "people": [
+    "elizabeth-warren",
+    "nathaniel-warren-1624",
+    "richard-warren-mayflower",
+    "sarah-walker-warren"
+   ],
+   "place": "Plymouth, Massachusetts",
+   "source": "src-r4-warren-deed",
+   "related": []
+  },
+  {
+   "id": "art-r4-gw",
+   "file": "hubbard-george-will-1682.jpg",
+   "title": "George Hubbard’s will",
+   "date": "23 May 1682",
+   "reference": "New Haven Probate vol. 1, pt. 2, pp. 96–97; film 7626739, image 195",
+   "imageNumber": "3:1:3QS7-L92K-G9NF-Y",
+   "summary": "The first and last parts of the will. It names his son John and his daughter “Hanah Molynes”.",
+   "facts": [
+    "John receives five shillings on top of what he had already been given",
+    "His son Daniel is executor",
+    "A codicil of 30 December 1682 provides a room for his daughter Elizabeth"
+   ],
+   "transcription": "“I give unto my son John Hubbard five shillings, as an addition to what I have given him formerly … my daughter Hanah Molynes five shillings”",
+   "translation": null,
+   "people": [
+    "george-hubbard-of-guilford",
+    "john-hubbard-of-hadley",
+    "hannah-hubbard-melyn"
+   ],
+   "place": "Guilford, Connecticut",
+   "source": "src-r4-hubbard-will",
+   "related": []
+  },
+  {
+   "id": "art-r4-to",
+   "file": "hubbard-hatch-births-tolland.jpg",
+   "title": "The Hatch children at Tolland",
+   "date": "1713–1718",
+   "reference": "Tolland, Connecticut, register copy, p. 20; film 7619770, image 526",
+   "imageNumber": "3:1:3QS7-89K7-17GP",
+   "summary": "Joseph Hatch’s first four children. Jonathan is the last.",
+   "facts": [
+    "Jonathan was born on 29 September 1718",
+    "The mother is not named here"
+   ],
+   "transcription": "“Amey daughter of Joseph Hatch was born Oct 10 1713; Joseph … Sept 12 1715; Mary … Aug 23 1717; Jonathan son of the above was born Sept 29 1718”",
+   "translation": null,
+   "people": [
+    "joseph-hatch-1689",
+    "jonathan-hatch-1718",
+    "mercy-delano-1686"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-r4-tolland-hatch",
+   "related": []
+  },
+  {
+   "id": "art-r4-n1",
+   "file": "boucher-lanoue-granger-marriage-1702.jpg",
+   "title": "Pierre Lanoue signs his name",
+   "date": "21 Nov 1702",
+   "reference": "Register of St. Jean-Baptiste, Annapolis Royal, RG 1 vol. 26, p. 263",
+   "imageNumber": "1179",
+   "summary": "The oldest original parish entry read for this archive. It comes from Port Royal, the old name of Annapolis Royal.",
+   "facts": [
+    "Groom’s parents: Pierre Lanoue and Jeanne Gautrot",
+    "Bride’s parents: Laurent Granger and Marie Landry",
+    "She made a mark; he signed"
+   ],
+   "transcription": "“pierre lanoüe fils de pierre lanoüe et de jeanne gautrot de cette paroisse et marie granger fille de laurent granger et de marie landry”; signed “Pierre Lanoue”",
+   "translation": "Pierre Lanoue, son of Pierre Lanoue and Jeanne Gautrot of this parish, and Marie Granger, daughter of Laurent Granger and Marie Landry.",
+   "people": [
+    "pierre-lanoue-junior",
+    "marie-granger-lanoue",
+    "pierre-lanoue-senior",
+    "jeanne-gautrot",
+    "laurent-granger",
+    "marie-landry-granger"
+   ],
+   "place": "Annapolis Royal, Nova Scotia, Canada",
+   "source": "src-r4-lanoue-m-1702",
+   "related": []
+  },
+  {
+   "id": "art-r4-n6",
+   "file": "boucher-pierre-lanoue-baptism-1733.jpg",
+   "title": "Pierre Lanoue is baptised",
+   "date": "6 Sep 1733",
+   "reference": "Register of St. Jean-Baptiste, Annapolis Royal, RG 1 vol. 26a, p. 111",
+   "imageNumber": "1948",
+   "summary": "Born the day before to Joseph Lanoue and Marguerite Belliveau, twenty-two years before the deportation.",
+   "facts": [
+    "Godparents: Michel Lanoue and Anne Belliveau"
+   ],
+   "transcription": "“Le sixieme septembre mil sept cent trente trois … a eté baptisé pierre né le jour precedent du legitime mariage de Joseph Lanoux et de Marguerite Beliveau”",
+   "translation": "On 6 September 1733 was baptised Pierre, born the day before of the lawful marriage of Joseph Lanoue and Marguerite Belliveau.",
+   "people": [
+    "pierre-lanoue",
+    "joseph-lanoue-1703",
+    "marguerite-belliveau-1705"
+   ],
+   "place": "Annapolis Royal, Nova Scotia, Canada",
+   "source": "src-r4-pierre-b-1733",
+   "related": []
+  },
+  {
+   "id": "art-r4-gl",
+   "file": "boucher-granger-lanoue-1775.jpg",
+   "title": "A marriage begun in exile",
+   "date": "16 Feb 1775",
+   "reference": "Saint-Philippe, 1753–1784; image 455 of 645",
+   "imageNumber": "3:1:3QS7-8993-NZ7M",
+   "summary": "Charles Granger and Marie Lanoue had promised themselves to each other in New England in 1773, before her father and uncle. In 1775 a priest near Montreal made it regular.",
+   "facts": [
+    "They were cousins and needed a dispensation",
+    "The place in New England is hard to read"
+   ],
+   "transcription": "“la dispense du troisieme degré de parenté au quatrieme … entre charle grangé fils de charle grangé et de defunte marguerite belivo … et marie lanouë fille de pierre lanouë … ”; consent first given 20 June 1773 in “nouvelle angleterre”, before “pierre lanouë pere et francois lanouë”, her uncle",
+   "translation": "A dispensation for kinship in the third to fourth degree, between Charles Granger, son of Charles Granger and the late Marguerite Belliveau, and Marie Lanoue, daughter of Pierre Lanoue and Ursule Brun.",
+   "people": [
+    "charles-granger-1749",
+    "marie-lanoue-1757",
+    "pierre-lanoue",
+    "ursule-brun",
+    "charles-granger-senior",
+    "marguerite-belliveau-granger"
+   ],
+   "place": "Saint-Philippe, Quebec, Canada",
+   "source": "src-r4-granger-m-1775",
+   "related": []
+  },
+  {
+   "id": "art-r4-ub",
+   "file": "boucher-ursule-brun-burial-1783.jpg",
+   "title": "Ursule Brun is buried",
+   "date": "11 Jul 1783",
+   "reference": "Saint-Philippe, 1753–1784; image 612 of 645",
+   "imageNumber": "3:1:3QS7-8993-NCXZ",
+   "summary": "Born in Acadia, she died near Montreal, aged sixty.",
+   "facts": [
+    "Charles Granger, her son-in-law, was there"
+   ],
+   "transcription": "“ursule brun femme de pierre lanouë, decedée le jour precedent, munie des sacrements, agée de soixante ans. etoient presents charle grangé, olivier hebert”",
+   "translation": "Ursule Brun, wife of Pierre Lanoue, who died the day before, having received the sacraments, aged sixty.",
+   "people": [
+    "ursule-brun",
+    "pierre-lanoue",
+    "charles-granger-1749"
+   ],
+   "place": "Saint-Philippe, Quebec, Canada",
+   "source": "src-r4-ursule-brun-1783",
+   "related": []
+  },
+  {
+   "id": "art-r4-ph",
+   "file": "boucher-phaneuf-dumas-1792.jpg",
+   "title": "Joseph Phaneuf and Marie Marthe Dumas",
+   "date": "13 Feb 1792",
+   "reference": "Saint-Denis, 1754–1796; image 547 of 716",
+   "imageNumber": "3:1:3QS7-899W-GHQ7",
+   "summary": "The witnesses include the groom’s father Pierre and his uncle Paul, a clue to the Farnsworth family.",
+   "facts": [
+    "Groom’s parents: Pierre Phaneuf and the late Catherine Blais",
+    "Bride’s parents: the late Pierre Dumas and Marie Charlotte Périnne Boutin"
+   ],
+   "transcription": "“joseph faneuf agé de vingt un ans environ fils legitime de Pierre faneuf, & de defunte Catherine Bloy … marie marthe Dumas agée de dix neuf ans environ fille legitime de defunt pierre Dumas, & de marie Charlotte Perinne Boutin”",
+   "translation": "Joseph Phaneuf, aged about 21, son of Pierre Phaneuf and the late Catherine Blais, and Marie Marthe Dumas, aged about 19, daughter of the late Pierre Dumas and Marie Charlotte Périnne Boutin.",
+   "people": [
+    "joseph-phaneuf",
+    "marie-marthe-dumas",
+    "pierre-phaneuf-1729",
+    "catherine-blais",
+    "pierre-dumas-saint-denis",
+    "marie-charlotte-boutin"
+   ],
+   "place": "Saint-Denis, Quebec, Canada",
+   "source": "src-r4-phaneuf-m-1792",
+   "related": []
+  },
+  {
+   "id": "art-r4-bo",
+   "file": "boucher-boucher-benoit-1794.jpg",
+   "title": "François Boucher and Marguerite Benoit",
+   "date": "24 Feb 1794",
+   "reference": "Saint-Antoine-de-Longueuil, 1784–1802; image 285 of 500",
+   "imageNumber": "3:1:3QS7-8993-DWD8",
+   "summary": "Takes the Boucher name back one more generation.",
+   "facts": [
+    "Groom’s parents: Michel Boucher and Louise Bourassa",
+    "Bride’s parents: the late Jacques Benoit and the late Marguerite Davignon"
+   ],
+   "transcription": "“françois Boucher fils de Michel Boucher et de Louise Bourassa … Marguerite Benoit fille de defunt Jacques Benoit et de defunte Marguerite Davignon”",
+   "translation": "François Boucher, son of Michel Boucher and Louise Bourassa, and Marguerite Benoit, daughter of the late Jacques Benoit and the late Marguerite Davignon.",
+   "people": [
+    "francois-boucher",
+    "marguerite-benoit-livernois",
+    "michel-boucher",
+    "louise-bourassa",
+    "jacques-benoit",
+    "marguerite-davignon"
+   ],
+   "place": "Longueuil, Quebec, Canada",
+   "source": "src-r4-boucher-m-1794",
+   "related": []
+  },
+  {
+   "id": "art-r4-ho",
+   "file": "boucher-houle-granger-1798.jpg",
+   "title": "Jean Louis Houle and Agnès Granger",
+   "date": "26 Nov 1798",
+   "reference": "Sainte-Marguerite-de-Blairfindie, L’Acadie, 1796–1813; image 106 of 610",
+   "imageNumber": "3:1:3QSQ-G993-ZZS1",
+   "summary": "Settles Agnès’s surname and shows that her mother was a Lanoue.",
+   "facts": [
+    "Groom’s parents: Joseph Houle and Marie Desanges Bissonnet",
+    "Bride’s parents: Charles Granger and Marie Lanoue"
+   ],
+   "transcription": "“jean Louis houle, fils majeur de joseph houle Laboureur, et de marie desanges bissonnet … et agnes granger, fille mineure de charles granger Laboureur, et de marie Lanoue”",
+   "translation": "Jean Louis Houle, adult son of Joseph Houle, labourer, and Marie Desanges Bissonnet, and Agnès Granger, minor daughter of Charles Granger, labourer, and Marie Lanoue.",
+   "people": [
+    "jean-louis-houle",
+    "agnes-houle",
+    "joseph-houle-laprairie",
+    "marie-desanges-bissonnet",
+    "charles-granger-1749",
+    "marie-lanoue-1757"
+   ],
+   "place": "L’Acadie, Quebec, Canada",
+   "source": "src-r4-houle-m-1798",
+   "related": []
+  }
+ ],
+ "leads": [
+  {
+   "id": "lead-r4-dupuis",
+   "grade": "Possible",
+   "child": "silvain-dupuis",
+   "role": "father",
+   "name": "Jean Dupuis",
+   "dates": "",
+   "claim": "Silvain Dupuis may have been a son of Jean Dupuis and Marguerite Richard.",
+   "caution": "This comes from summaries of online trees. No record has been read.",
+   "settle": "A baptism at Annapolis Royal or Grand-Pré, or a dispensation in Quebec that shows the kinship.",
+   "sources": [
+    "src-r4-gfan-leblanc"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Longueuil, Quebec, Canada",
+   "lat": 45.53,
+   "lon": -73.51
+  },
+  {
+   "name": "Saint-Denis, Quebec, Canada",
+   "lat": 45.78,
+   "lon": -73.15
+  },
+  {
+   "name": "Saint-Philippe, Quebec, Canada",
+   "lat": 45.36,
+   "lon": -73.47
+  },
+  {
+   "name": "Annapolis Royal, Nova Scotia, Canada",
+   "lat": 44.74,
+   "lon": -65.52
+  },
+  {
+   "name": "Grand-Pré, Nova Scotia, Canada",
+   "lat": 45.1,
+   "lon": -64.31
+  },
+  {
+   "name": "Groton, Massachusetts",
+   "lat": 42.61,
+   "lon": -71.57
+  },
+  {
+   "name": "Saint-Antoine-sur-Richelieu, Quebec, Canada",
+   "lat": 45.77,
+   "lon": -73.18
+  },
+  {
+   "name": "Rivière-des-Prairies, Quebec, Canada",
+   "lat": 45.65,
+   "lon": -73.56
+  },
+  {
+   "name": "Pointe-aux-Trembles, Quebec, Canada",
+   "lat": 45.64,
+   "lon": -73.5
+  },
+  {
+   "name": "New England",
+   "lat": 42.4,
+   "lon": -71.9
+  }
+ ],
+ "openSlots": [
+  {
+   "person": "pierre-phaneuf-1729",
+   "missing": "proof of the line",
+   "nextRecord": "His marriage to Catherine Blais, 18 February 1754, Pointe-aux-Trembles, which should name his parents."
+  },
+  {
+   "person": "ursule-brun",
+   "missing": "proof of the line",
+   "nextRecord": "Her marriage to Pierre Lanoue, about 1753, if any copy survives."
+  },
+  {
+   "person": "michel-boucher",
+   "missing": "father and mother",
+   "nextRecord": "His marriage to Louise Bourassa, probably near La Prairie or Chambly before about 1773."
+  },
+  {
+   "person": "jacques-benoit",
+   "missing": "father and mother",
+   "nextRecord": "His marriage to Marguerite Davignon, probably at Longueuil or Chambly."
+  },
+  {
+   "person": "joseph-houle-laprairie",
+   "missing": "father and mother",
+   "nextRecord": "His marriage to Marie Desanges Bissonnet, probably at La Prairie."
+  },
+  {
+   "person": "pierre-dumas-saint-denis",
+   "missing": "father and mother",
+   "nextRecord": "His marriage to Marie Charlotte Boutin, probably at Saint-Denis before about 1773."
+  },
+  {
+   "person": "george-hubbard-of-guilford",
+   "missing": "father and mother",
+   "nextRecord": "English parish registers; no parish is known."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Does Jonathan Delano’s will name Mercy Hatch?",
+   "checked": "Bristol County Probate vol. 3, pt. 2, images 606–607",
+   "result": "found",
+   "detail": "Yes: “my Daughter Mercy Hatch”. This rules out William Spooner as her husband."
+  },
+  {
+   "question": "What does George Hubbard’s 1682 will say?",
+   "checked": "New Haven Probate vol. 1, pt. 2, pp. 96–97",
+   "result": "found",
+   "detail": "It names John and Hannah among his children. It names no wife."
+  },
+  {
+   "question": "When did Captain Isaac Hall die?",
+   "checked": "Printed Medford deaths to 1850",
+   "result": "not found",
+   "detail": "No adult Isaac Hall is listed. The dates of 1789 and 1805 still conflict. Middlesex probate was not checked."
+  },
+  {
+   "question": "Marriage of Joseph Hatch and Mercy Delano, about 1713",
+   "checked": "Printed Dartmouth marriages",
+   "result": "not found",
+   "detail": "Compiled sources disagree on the day and the place."
+  },
+  {
+   "question": "Marriage of Pierre Phaneuf and Catherine Blais",
+   "checked": "FamilySearch index search, marriages 1750–1772",
+   "result": "not found",
+   "detail": "The parish register at Pointe-aux-Trembles was not browsed."
+  },
+  {
+   "question": "Marriage of Pierre Lanoue and Ursule Brun",
+   "checked": "Annapolis Royal register index under Lanoue and Brun, 1702–1755",
+   "result": "not found",
+   "detail": "Their daughter was baptised there in January 1755, so they married before October 1754, perhaps in another parish."
+  },
+  {
+   "question": "Marriage of Joseph Lariviere and Parmelia Phaneuf",
+   "checked": "FamilySearch, 1897–1906, first page of results",
+   "result": "not found",
+   "detail": "Only their children’s Vermont records came up."
+  }
+ ]
+}

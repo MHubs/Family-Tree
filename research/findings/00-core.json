@@ -1,0 +1,326 @@
+{
+ "people": [
+  {
+   "id": "maxwell-stimpson-hubbard",
+   "name": "Maxwell Stimpson Hubbard",
+   "sex": "M",
+   "living": true
+  },
+  {
+   "id": "maeve-teresa-kilbride",
+   "name": "Maeve Teresa Kilbride",
+   "sex": "F",
+   "living": true
+  },
+  {
+   "id": "savannah-jane-hubbard",
+   "name": "Savannah Jane Hubbard",
+   "sex": "F",
+   "living": true
+  },
+  {
+   "id": "stimpson-bright-hubbard",
+   "name": "Stimpson “Tim” Bright Hubbard",
+   "sex": "M",
+   "living": true
+  },
+  {
+   "id": "jane-louise-bemis",
+   "name": "Jane Louise Bemis",
+   "sex": "F",
+   "living": true
+  },
+  {
+   "id": "john-stimpson-hubbard-1930",
+   "name": "John Stimpson Hubbard",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "15 Mar 1930",
+    "place": "Brooklyn, New York",
+    "sources": [
+     "src-obit-john-hubbard-2021",
+     "src-owner"
+    ]
+   },
+   "death": {
+    "date": "25 Oct 2021",
+    "place": "St. Johnsbury, Vermont",
+    "sources": [
+     "src-obit-john-hubbard-2021",
+     "src-owner"
+    ]
+   },
+   "occupation": "Telecommunications manager, AT&T",
+   "story": "John was born in Brooklyn and went to high school in Westfield, New Jersey. He took a geology degree at Trinity College in Hartford in 1952, served in the Army during the Korean War, and made his career in telecommunications, retiring from AT&T. He sang all his life: in church choirs, the University Glee Club of New Haven, the Shoreline Chorale and the Yankee Male Chorus. He once paddled the whole Connecticut River, from its headwaters in Pittsburg, New Hampshire, to Long Island Sound.",
+   "notes": "The obituary says he would be buried in Wellfleet, Massachusetts. A gravestone there has not been seen yet."
+  },
+  {
+   "id": "barbara-jean-bright-1930",
+   "name": "Barbara Jean Bright",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "14 Dec 1930",
+    "place": "Newark, New Jersey",
+    "sources": [
+     "src-obit-barbara-hubbard-2019",
+     "src-owner"
+    ]
+   },
+   "death": {
+    "date": "6 Apr 2019",
+    "place": "St. Johnsbury, Vermont",
+    "sources": [
+     "src-obit-barbara-hubbard-2019",
+     "src-owner"
+    ]
+   },
+   "occupation": "Library paraprofessional",
+   "story": "Barbara was born in Newark and finished high school in Cumberland, Maryland. She studied home economics at Penn State, and at sixty she earned a master’s in library science. She worked in the library of the Academy Street elementary school in Madison, Connecticut. She sang with the Handel Choir of Baltimore and the New Haven Chorale, toured Europe with the Cappella Cantorum, and kept Rough Collies, one of them a therapy dog named Laddie.",
+   "notes": "Her middle name, Jean, comes from the family; the obituary does not give it. The obituary spells her school “Allegheny High School in Cumberland, MD”. She was active in the Daughters of the American Revolution, which normally means a documented line to a Revolutionary War patriot."
+  },
+  {
+   "id": "hugh-raymond-bemis-1935",
+   "name": "Hugh Raymond Bemis",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "4 Jul 1935",
+    "place": "",
+    "sources": [
+     "src-owner"
+    ]
+   },
+   "death": {
+    "date": "21 Apr 2023",
+    "place": "",
+    "sources": [
+     "src-owner"
+    ]
+   }
+  },
+  {
+   "id": "claire-lorrine-boucher",
+   "name": "Claire Lorrine Boucher",
+   "sex": "F",
+   "living": true
+  }
+ ],
+ "parentage": [
+  {
+   "child": "maxwell-stimpson-hubbard",
+   "father": "stimpson-bright-hubbard",
+   "mother": "jane-louise-bemis",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "First-hand family knowledge. Both grandparents’ obituaries name Maxwell and Savannah among the grandchildren.",
+   "sources": [
+    "src-owner",
+    "src-obit-john-hubbard-2021",
+    "src-obit-barbara-hubbard-2019"
+   ]
+  },
+  {
+   "child": "savannah-jane-hubbard",
+   "father": "stimpson-bright-hubbard",
+   "mother": "jane-louise-bemis",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "First-hand family knowledge, consistent with both obituaries.",
+   "sources": [
+    "src-owner",
+    "src-obit-john-hubbard-2021"
+   ]
+  },
+  {
+   "child": "stimpson-bright-hubbard",
+   "father": "john-stimpson-hubbard-1930",
+   "mother": "barbara-jean-bright-1930",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Family knowledge, and both parents’ obituaries independently name their son Stimpson, with wife Jane.",
+   "sources": [
+    "src-owner",
+    "src-obit-john-hubbard-2021",
+    "src-obit-barbara-hubbard-2019"
+   ]
+  },
+  {
+   "child": "jane-louise-bemis",
+   "father": "hugh-raymond-bemis-1935",
+   "mother": "claire-lorrine-boucher",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "First-hand family knowledge.",
+   "sources": [
+    "src-owner"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "maxwell-stimpson-hubbard",
+   "b": "maeve-teresa-kilbride",
+   "grade": "Proven",
+   "why": "First-hand family knowledge.",
+   "sources": [
+    "src-owner"
+   ]
+  },
+  {
+   "a": "stimpson-bright-hubbard",
+   "b": "jane-louise-bemis",
+   "grade": "Proven",
+   "why": "First-hand family knowledge, and both obituaries pair Stimpson with Jane.",
+   "sources": [
+    "src-owner",
+    "src-obit-john-hubbard-2021"
+   ]
+  },
+  {
+   "a": "john-stimpson-hubbard-1930",
+   "b": "barbara-jean-bright-1930",
+   "grade": "Proven",
+   "why": "Newspaper report of the wedding, and each obituary names the other as spouse.",
+   "sources": [
+    "src-obit-barbara-hubbard-2019",
+    "src-obit-john-hubbard-2021",
+    "src-bright-wedding-1956"
+   ],
+   "date": "30 Jun 1956",
+   "place": "Darien, Connecticut"
+  },
+  {
+   "a": "hugh-raymond-bemis-1935",
+   "b": "claire-lorrine-boucher",
+   "grade": "Proven",
+   "why": "First-hand family knowledge.",
+   "sources": [
+    "src-owner"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-john-trinity",
+   "type": "other",
+   "date": "1952",
+   "year": 1952,
+   "place": "Hartford, Connecticut",
+   "people": [
+    "john-stimpson-hubbard-1930"
+   ],
+   "title": "A geology degree, then the Army",
+   "text": "John graduated from Trinity College in Hartford with a degree in geology. After college he served in the Army during the Korean War.",
+   "sources": [
+    "src-obit-john-hubbard-2021"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-barbara-mls",
+   "type": "other",
+   "date": "1991",
+   "year": 1991,
+   "place": "New Haven, Connecticut",
+   "people": [
+    "barbara-jean-bright-1930"
+   ],
+   "title": "A master’s degree at sixty",
+   "text": "Barbara received her master’s in library science from Southern Connecticut State University. She worked in the library of an elementary school in Madison.",
+   "sources": [
+    "src-obit-barbara-hubbard-2019"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-vermont",
+   "type": "migration",
+   "date": "2010",
+   "year": 2010,
+   "place": "Lyndonville, Vermont",
+   "people": [
+    "john-stimpson-hubbard-1930",
+    "barbara-jean-bright-1930"
+   ],
+   "title": "North for good",
+   "text": "After years of family vacations in Vermont, John moved there permanently. He and Barbara joined the choir of the Lyndonville Congregational Church.",
+   "sources": [
+    "src-obit-john-hubbard-2021"
+   ],
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-owner",
+   "title": "Family knowledge supplied by Maxwell Hubbard",
+   "type": "family testimony",
+   "date": "2026",
+   "repository": "This archive",
+   "reference": "Opening statement for the project",
+   "url": "",
+   "level": "testimony",
+   "quote": "",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-obit-john-hubbard-2021",
+   "title": "Obituary of John S. Hubbard",
+   "type": "obituary",
+   "date": "Oct 2021",
+   "repository": "Guibord-Pearsons & Sayles Funeral Home, Lyndonville, Vermont",
+   "reference": "Online obituary; copy saved in research/sources",
+   "url": "https://www.caledonialifeservices.com/obituaries/john-hubbard",
+   "level": "web page",
+   "quote": "John was born on March 15, 1930 in Brooklyn, NY the son of Stimpson and Katherine (Hay) Hubbard.",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-obit-barbara-hubbard-2019",
+   "title": "Obituary of Barbara Bright Hubbard",
+   "type": "obituary",
+   "date": "Apr 2019",
+   "repository": "Guibord-Pearsons & Sayles Funeral Home, Lyndonville, Vermont",
+   "reference": "Online obituary; copy saved in research/sources",
+   "url": "https://www.caledonialifeservices.com/obituaries/barbara-hubbard",
+   "level": "web page",
+   "quote": "She was born in Newark, NJ on December 14, 1930, the daughter of Arthur and Anna (Clark) Bright.",
+   "accessed": "2026-12-23"
+  }
+ ],
+ "places": [
+  {
+   "name": "Brooklyn, New York",
+   "lat": 40.678,
+   "lon": -73.944
+  },
+  {
+   "name": "Newark, New Jersey",
+   "lat": 40.7357,
+   "lon": -74.1724
+  },
+  {
+   "name": "St. Johnsbury, Vermont",
+   "lat": 44.4193,
+   "lon": -72.0151
+  },
+  {
+   "name": "Lyndonville, Vermont",
+   "lat": 44.5337,
+   "lon": -72.0032
+  },
+  {
+   "name": "Hartford, Connecticut",
+   "lat": 41.7637,
+   "lon": -72.6851
+  },
+  {
+   "name": "New Haven, Connecticut",
+   "lat": 41.3083,
+   "lon": -72.9279
+  }
+ ],
+ "openSlots": []
+}

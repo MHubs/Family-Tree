@@ -1,0 +1,2578 @@
+{
+ "people": [
+  {
+   "id": "jane-louise-bemis",
+   "name": "Jane Louise Bemis",
+   "sex": "F",
+   "living": true
+  },
+  {
+   "id": "claire-lorrine-boucher",
+   "name": "Claire Lorrine Boucher",
+   "sex": "F",
+   "living": true
+  },
+  {
+   "id": "hugh-raymond-bemis-1935",
+   "name": "Hugh Raymond Bemis",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "4 Jul 1935",
+    "place": "Westminster, Vermont",
+    "sources": [
+     "src-owner",
+     "src-obit-hugh-bemis-2023"
+    ]
+   },
+   "death": {
+    "date": "21 Apr 2023",
+    "place": "",
+    "sources": [
+     "src-owner",
+     "src-obit-hugh-bemis-2023"
+    ]
+   },
+   "occupation": "Funeral director and embalmer; inspector; realtor and appraiser",
+   "story": "Hugh was born in Westminster, Vermont, the son of Hugh F. and Emma Bemis. He went to Bellows Falls High School and took a degree in horticulture at the University of Vermont in 1957. He worked as a funeral director for Boucher & Son, the business founded by his wife’s grandfather, and later in insurance inspection, real estate and appraisal. His obituary remembers a Red Sox fan who loved hunting, fishing and classical music.",
+   "notes": "The obituary says he lived in Colchester and died at Birchwood Terrace Healthcare; it does not name the town of the facility, so the place of death is left blank until a death record is seen."
+  },
+  {
+   "id": "hugh-f-bemis-1914",
+   "name": "Hugh F. Bemis",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1913–1914",
+    "place": "Vermont",
+    "sources": [
+     "src-1930-westminster-bemis",
+     "src-1950-westminster-bemis"
+    ]
+   },
+   "occupation": "Driver-salesman, farm implements (1950)",
+   "story": "Hugh F. was 6 in the 1920 census index, 16 in Westminster in 1930 and 36 there in 1950. In 1950 he sold and delivered farm implements and lived with Emma and their sons.",
+   "notes": "The middle initial F may stand for his mother’s surname, Fontaine; no record seen says so. He is a different man from Hugh E. Bemis, son of Ernest and Lucy."
+  },
+  {
+   "id": "emma-bemis-1915",
+   "name": "Emma Lucretia Metcalf",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1914–1915",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-westminster-metcalf",
+     "src-1950-westminster-bemis"
+    ]
+   },
+   "occupation": "Town clerk (last job reported, 1950)",
+   "story": "Emma spent her early childhood on her parents’ farm on School Street, Westminster, in a house she shared with two small brothers and her 79-year-old grandmother Lucretia, whose name she carried. In 1950 she was 35 and still in Westminster, married to Hugh F. Bemis. As a sample-line respondent she gave her last job as town clerk, and said she had been married 15 years and had two children.",
+   "notes": "Full maiden name given by the owner. The 1920 census has her as Emma L.; her son’s obituary also gives L. The 1950 census gives the initial as M, perhaps for Metcalf."
+  },
+  {
+   "id": "arthur-h-bemis-1891",
+   "name": "Arthur H. Bemis",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1890–1892",
+    "place": "Vermont",
+    "sources": [
+     "src-1930-westminster-bemis",
+     "src-1920-soundex-bemis"
+    ]
+   },
+   "story": "Arthur was living in Windsor County in 1920 with Mary, Hugh and Jean. By April 1930 the family rented a home in Westminster for $15 a month, and Mary’s widowed father lived with them.",
+   "notes": "Both parents were born in Vermont (1930). Their names are not established; see leads."
+  },
+  {
+   "id": "mary-l-fontaine-1896",
+   "name": "Mary L. Fontaine",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "Oct 1896",
+    "place": "Vermont",
+    "sources": [
+     "src-1900-soundex-fontaine",
+     "src-1930-westminster-bemis"
+    ]
+   },
+   "story": "Mary was the youngest child listed with Dennis and Josephine Fontaine in Windham in 1900. She married Arthur H. Bemis at 17, and by 1930 had four children at home."
+  },
+  {
+   "id": "dennis-b-fontaine-1861",
+   "name": "Dennis B. Fontaine",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Jul 1861",
+    "place": "Massachusetts",
+    "sources": [
+     "src-1900-soundex-fontaine"
+    ]
+   },
+   "story": "Dennis was born in Massachusetts to a French-Canadian father and a Vermont-born mother. His children’s birthplaces show the family in Kansas from about 1884 to 1892 and in Vermont by 1894. In 1930 he was a widower of 68 living with his daughter Mary in Westminster."
+  },
+  {
+   "id": "josephine-fontaine-1862",
+   "name": "Josephine (surname unknown) Fontaine",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "Sep 1862",
+    "place": "Wisconsin",
+    "sources": [
+     "src-1900-soundex-fontaine"
+    ]
+   },
+   "story": "Josephine was born in Wisconsin and was 37 when the 1900 census found the family in Windham, Vermont. She had died by April 1930, when Dennis was recorded as a widower.",
+   "notes": "Maiden name not found."
+  },
+  {
+   "id": "jean-m-bemis-1917",
+   "name": "Jean M. Bemis",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1917",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-soundex-bemis",
+     "src-1930-westminster-bemis"
+    ]
+   },
+   "notes": "Later Jean Bemis Preston; dead before October 2021 (brother’s obituary)."
+  },
+  {
+   "id": "dennis-g-bemis-1925",
+   "name": "Dennis G. Bemis",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1924–1925",
+    "place": "Vermont",
+    "sources": [
+     "src-1930-westminster-bemis"
+    ]
+   },
+   "notes": "Dead before October 2021 (brother’s obituary)."
+  },
+  {
+   "id": "arthur-h-bemis-jr-1928",
+   "name": "Arthur H. Bemis Jr.",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "13 May 1928",
+    "place": "Rockingham, Vermont",
+    "sources": [
+     "src-obit-arthur-bemis-jr-2021"
+    ]
+   },
+   "death": {
+    "date": "8 Oct 2021",
+    "place": "",
+    "sources": [
+     "src-obit-arthur-bemis-jr-2021"
+    ]
+   },
+   "occupation": "Tinsmith",
+   "story": "Arthur Jr. was the youngest child of Arthur and Mary (Fontaine) Bemis. He was an Army veteran of the Korean conflict and worked as a tinsmith. His obituary supplies his mother’s maiden name."
+  },
+  {
+   "id": "gordon-p-bemis",
+   "name": "Gordon P. Bemis",
+   "sex": "M",
+   "living": true
+  },
+  {
+   "id": "rene-g-boucher-1906",
+   "name": "René G. Boucher",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1906–1907",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-burlington-boucher",
+     "src-1950-burlington-boucher"
+    ]
+   },
+   "death": {
+    "date": "2 Dec 1992",
+    "place": "",
+    "sources": [
+     "src-mt-calvary-list"
+    ]
+   },
+   "burial": {
+    "date": "5 Dec 1992",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-mt-calvary-list"
+    ]
+   },
+   "occupation": "Mortician, own undertaking business",
+   "story": "René grew up at 169 North Street, Burlington, over the years his father ran an undertaking business there. By 1950 he was a mortician himself, living next door at number 165. A later history of the firm credits him with moving it to North Winooski Avenue in the late 1960s."
+  },
+  {
+   "id": "ursula-henrietta-boucher-1909",
+   "name": "Henrietta Ursula Lariviere",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1909–1910",
+    "place": "Vermont",
+    "sources": [
+     "src-1950-burlington-boucher",
+     "src-1920-burlington-lariviere"
+    ]
+   },
+   "death": {
+    "date": "25 Aug 1962",
+    "place": "",
+    "sources": [
+     "src-mt-calvary-list"
+    ]
+   },
+   "burial": {
+    "date": "28 Aug 1962",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-mt-calvary-list"
+    ]
+   },
+   "story": "Henrietta Ursula grew up in a large French-Canadian household on Rose Street, Burlington, where her father was a carpenter; the 1920 index lists her as “U Ursula”, aged 10. By 1950 she was Henrietta U., wife of René Boucher. She is Ursula H. Boucher in the Mount Calvary burial list, in the lot owned by René.",
+   "notes": "Maiden name given by the owner. Records use both given names, in either order."
+  },
+  {
+   "id": "arsene-boucher-1865",
+   "name": "Arsène Boucher",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1865–1866",
+    "place": "Canada",
+    "sources": [
+     "src-1920-burlington-boucher"
+    ]
+   },
+   "occupation": "Barber, then undertaker",
+   "story": "Arsène was born in French Canada, came to the United States in 1883 and was naturalised in 1888. He ran a barbershop and then an undertaking business at 169 North Street, Burlington. The firm he founded later became Boucher & Pritchard.",
+   "notes": "Immigration and naturalisation years are as given in the 1920 census."
+  },
+  {
+   "id": "hattie-d-boucher-1875",
+   "name": "Hattie D. Ward",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1873–1876",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-burlington-boucher",
+     "src-1950-burlington-boucher",
+     "src-1880-burlington-ward"
+    ]
+   },
+   "death": {
+    "date": "15 May 1956",
+    "place": "",
+    "sources": [
+     "src-mt-calvary-list"
+    ]
+   },
+   "burial": {
+    "date": "18 May 1956",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-mt-calvary-list"
+    ]
+   },
+   "story": "Hattie was born in Vermont to a Vermont-born father and a French-Canadian mother. In 1880 she is most likely the five-year-old daughter of Henry Ward, a Burlington barber; her future husband Arsène also began as a barber. She was widowed by 1950 and still living at 169 North Street, next door to René.",
+   "notes": "Surname Ward confirmed by the owner; it also appears in an online tree (Nos Origines)."
+  },
+  {
+   "id": "arlene-u-boucher",
+   "name": "Arlene U. Boucher",
+   "sex": "F",
+   "living": true
+  },
+  {
+   "id": "elizabeth-m-boucher",
+   "name": "Elizabeth M. Boucher",
+   "sex": "F",
+   "living": true
+  },
+  {
+   "id": "frederick-j-boucher-1894",
+   "name": "Frederick J. Boucher",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1894–1895",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-burlington-boucher"
+    ]
+   }
+  },
+  {
+   "id": "claudia-boucher-1898",
+   "name": "Claudia Boucher",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1898–1899",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-burlington-boucher"
+    ]
+   }
+  },
+  {
+   "id": "paulita-boucher-1910",
+   "name": "Paulita Boucher",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1910–1911",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-burlington-boucher"
+    ]
+   }
+  },
+  {
+   "id": "lorraine-boucher-1915",
+   "name": "Lorraine Boucher",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1915–1916",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-burlington-boucher"
+    ]
+   }
+  },
+  {
+   "id": "john-f-fontaine-1884",
+   "name": "John F. Fontaine",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Apr 1884",
+    "place": "Kansas",
+    "sources": [
+     "src-1900-soundex-fontaine"
+    ]
+   }
+  },
+  {
+   "id": "charles-a-fontaine-1886",
+   "name": "Charles A. Fontaine",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Aug 1886",
+    "place": "Kansas",
+    "sources": [
+     "src-1900-soundex-fontaine"
+    ]
+   }
+  },
+  {
+   "id": "peter-e-fontaine-1889",
+   "name": "Peter E. Fontaine",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Dec 1889",
+    "place": "Kansas",
+    "sources": [
+     "src-1900-soundex-fontaine"
+    ]
+   }
+  },
+  {
+   "id": "margaret-m-fontaine-1892",
+   "name": "Margaret M. Fontaine",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "Feb 1892",
+    "place": "Kansas",
+    "sources": [
+     "src-1900-soundex-fontaine"
+    ]
+   }
+  },
+  {
+   "id": "dennis-fontaine-1894",
+   "name": "Dennis Fontaine",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Jun 1894",
+    "place": "Vermont",
+    "sources": [
+     "src-1900-soundex-fontaine"
+    ]
+   }
+  },
+  {
+   "id": "raymond-d-metcalf-1886",
+   "name": "Raymond D. Metcalf",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Sep 1886",
+    "place": "Vermont",
+    "sources": [
+     "src-1900-soundex-metcalf",
+     "src-1920-westminster-metcalf"
+    ]
+   },
+   "occupation": "Farmer",
+   "story": "Raymond was the youngest son at home when the 1900 census reached Westminster, listed as Ray D. By 1920 he was farming there, with his wife Marjory, three small children and his widowed mother.",
+   "notes": "Not seen in the 1930 Westminster census pages viewed."
+  },
+  {
+   "id": "marjory-metcalf-1892",
+   "name": "Marjory (surname unknown) Metcalf",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1892–1893",
+    "place": "Connecticut",
+    "sources": [
+     "src-1920-westminster-metcalf"
+    ]
+   },
+   "notes": "Her middle initial is A on her marriage licence and death card."
+  },
+  {
+   "id": "raymond-metcalf-1915",
+   "name": "Raymond O. Metcalf",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1915–1916",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-westminster-metcalf"
+    ]
+   },
+   "notes": "Middle initial read as O on the census page; uncertain."
+  },
+  {
+   "id": "eugene-k-metcalf-1917",
+   "name": "Eugene K. Metcalf",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1917–1918",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-westminster-metcalf"
+    ]
+   }
+  },
+  {
+   "id": "george-w-metcalf-1836",
+   "name": "George W. Metcalf",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Dec 1836",
+    "place": "New Hampshire",
+    "sources": [
+     "src-1900-soundex-metcalf"
+    ]
+   },
+   "notes": "The 1900 card gives December 1836 and age 64; those disagree by a year. He had died by January 1920, when Lucretia was a widow."
+  },
+  {
+   "id": "lucretia-metcalf-1840",
+   "name": "Lucretia R. (surname unknown) Metcalf",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "Jul 1840",
+    "place": "Vermont",
+    "sources": [
+     "src-1900-soundex-metcalf",
+     "src-1920-westminster-metcalf"
+    ]
+   },
+   "story": "Lucretia was 46 when Raymond was born. In 1920, a widow of 79, she was living on his farm in Westminster with a five-year-old granddaughter named Emma L.",
+   "notes": "Peck is given as her maiden name on her son’s 1913 marriage licence and her own death card."
+  },
+  {
+   "id": "herbert-metcalf-1876",
+   "name": "Herbert G. Metcalf",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Mar 1876",
+    "place": "Vermont",
+    "sources": [
+     "src-1900-soundex-metcalf"
+    ]
+   },
+   "notes": "Middle initial uncertain."
+  },
+  {
+   "id": "wallace-metcalf-1880",
+   "name": "Wallace Metcalf",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Jul 1880",
+    "place": "Vermont",
+    "sources": [
+     "src-1900-soundex-metcalf"
+    ]
+   }
+  },
+  {
+   "id": "henry-ward-1856",
+   "name": "Henry Ward",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Nov 1856",
+    "place": "Vermont",
+    "sources": [
+     "src-1900-soundex-ward",
+     "src-1880-burlington-ward"
+    ]
+   },
+   "occupation": "Barber",
+   "story": "Henry was a 24-year-old barber in Burlington in 1880, already the father of three. By 1900 the family lived at 18 Poplar Street.",
+   "notes": "Ward may be an anglicised French surname; his parents’ birthplaces are blank in 1880. Probably dead by 1920, when a Mrs Ward with daughter Clara was a widow."
+  },
+  {
+   "id": "delima-ward-1856",
+   "name": "Delima (surname unknown) Ward",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "Aug 1856",
+    "place": "Canada",
+    "sources": [
+     "src-1900-soundex-ward"
+    ]
+   },
+   "story": "Delima was born in French Canada. In 1920 she is most likely the widowed Mrs Ward living with her daughter Clara at 165 North Street, beside the Bouchers.",
+   "notes": "The 1880 census puts ditto marks under Vermont for her birthplace; 1900 and 1920 both say French Canada. The age of 52 read in 1920 does not fit 1856."
+  },
+  {
+   "id": "clara-ward-1878",
+   "name": "Clara Ward",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "Apr 1878",
+    "place": "Vermont",
+    "sources": [
+     "src-1900-soundex-ward",
+     "src-1880-burlington-ward"
+    ]
+   },
+   "notes": "Written “Cora” in 1880."
+  },
+  {
+   "id": "joseph-h-ward-1880",
+   "name": "Joseph H. Ward",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Jan 1880",
+    "place": "Vermont",
+    "sources": [
+     "src-1900-soundex-ward",
+     "src-1880-burlington-ward"
+    ]
+   }
+  },
+  {
+   "id": "evelyn-ward-1889",
+   "name": "Evelyn Ward",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "Apr 1889",
+    "place": "Vermont",
+    "sources": [
+     "src-1900-soundex-ward"
+    ]
+   }
+  },
+  {
+   "id": "joseph-lariviere-1879",
+   "name": "Joseph Lariviere",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1879–1880",
+    "place": "Canada",
+    "sources": [
+     "src-1920-burlington-lariviere"
+    ]
+   },
+   "occupation": "Carpenter",
+   "story": "Joseph was born in French Canada and came to the United States in 1900. By 1920 he was a carpenter at 87 Rose Street, Burlington, with a wife and eight children.",
+   "notes": "In 1920 he had taken out first papers for citizenship."
+  },
+  {
+   "id": "pamelia-lariviere-1881",
+   "name": "Pamelia (surname unknown) Lariviere",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1881–1882",
+    "place": "Canada",
+    "sources": [
+     "src-1920-burlington-lariviere"
+    ]
+   },
+   "death": {
+    "date": "1 Jun 1969",
+    "place": "",
+    "sources": [
+     "src-mt-calvary-list"
+    ]
+   },
+   "burial": {
+    "date": "3 Jun 1969",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-mt-calvary-list"
+    ]
+   },
+   "notes": "Her burial entry is for “Parmelia Lariviere”, 16 Murray Street, Burlington. That is also Ursula’s address on her 1933 marriage licence, which gives the maiden name Phaneuf."
+  },
+  {
+   "id": "bernadette-lariviere",
+   "name": "Bernadette Lariviere",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1903–1904",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-burlington-lariviere"
+    ]
+   }
+  },
+  {
+   "id": "beatrice-lariviere",
+   "name": "Beatrice Lariviere",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1904–1905",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-burlington-lariviere"
+    ]
+   }
+  },
+  {
+   "id": "irene-lariviere",
+   "name": "Irene Lariviere",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1907–1908",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-burlington-lariviere"
+    ]
+   }
+  },
+  {
+   "id": "cecile-lariviere",
+   "name": "Cecile Lariviere",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1911–1912",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-burlington-lariviere"
+    ]
+   }
+  },
+  {
+   "id": "phillip-lariviere",
+   "name": "Phillip Lariviere",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1913–1914",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-burlington-lariviere"
+    ]
+   }
+  },
+  {
+   "id": "oscar-lariviere",
+   "name": "Oscar Lariviere",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1915",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-burlington-lariviere"
+    ]
+   }
+  },
+  {
+   "id": "martha-lariviere",
+   "name": "Martha Lariviere",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1917",
+    "place": "Vermont",
+    "sources": [
+     "src-1920-burlington-lariviere"
+    ]
+   }
+  }
+ ],
+ "parentage": [
+  {
+   "child": "jane-louise-bemis",
+   "father": "hugh-raymond-bemis-1935",
+   "mother": "claire-lorrine-boucher",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Stated by the owner, and independently by Hugh’s obituary, which names Jane Hubbard and her husband Tim among his and Claire’s children and Savannah and Maxwell among the grandchildren.",
+   "sources": [
+    "src-owner",
+    "src-obit-hugh-bemis-2023"
+   ]
+  },
+  {
+   "child": "hugh-raymond-bemis-1935",
+   "father": "hugh-f-bemis-1914",
+   "mother": "emma-bemis-1915",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Hugh’s obituary names his parents as Hugh F. and Emma, and the 1950 census lists Hugh R., 14, as son of Hugh F. and Emma in Westminster, the town the obituary gives. The owner gives his mother’s maiden name as Metcalf.",
+   "sources": [
+    "src-obit-hugh-bemis-2023",
+    "src-1950-westminster-bemis",
+    "src-owner"
+   ]
+  },
+  {
+   "child": "gordon-p-bemis",
+   "father": "hugh-f-bemis-1914",
+   "mother": "emma-bemis-1915",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Listed as son in the 1950 household and named as Hugh Raymond’s brother in the obituary.",
+   "sources": [
+    "src-obit-hugh-bemis-2023",
+    "src-1950-westminster-bemis"
+   ]
+  },
+  {
+   "child": "hugh-f-bemis-1914",
+   "father": "arthur-h-bemis-1891",
+   "mother": "mary-l-fontaine-1896",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The 1930 census lists him as son of Arthur H. and Mary L. in Westminster. The Hugh F. of 1950 has the same initial, matching age and the same small town; every B520 card for Vermont in the 1920 index was viewed and only one Bemis child was named Hugh. Arthur Jr.’s obituary lists a brother Hugh. It is Probable, not Proven, because no single record joins the boy of 1930 to the father of 1950.",
+   "sources": [
+    "src-1930-westminster-bemis",
+    "src-1950-westminster-bemis",
+    "src-1920-soundex-bemis",
+    "src-obit-arthur-bemis-jr-2021"
+   ]
+  },
+  {
+   "child": "jean-m-bemis-1917",
+   "father": "arthur-h-bemis-1891",
+   "mother": "mary-l-fontaine-1896",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Listed as a child in the 1930 household and named among the siblings in Arthur Jr.’s obituary, which names both parents.",
+   "sources": [
+    "src-1930-westminster-bemis",
+    "src-1920-soundex-bemis",
+    "src-obit-arthur-bemis-jr-2021"
+   ]
+  },
+  {
+   "child": "dennis-g-bemis-1925",
+   "father": "arthur-h-bemis-1891",
+   "mother": "mary-l-fontaine-1896",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Listed as a child in the 1930 household and named among the siblings in Arthur Jr.’s obituary, which names both parents.",
+   "sources": [
+    "src-1930-westminster-bemis",
+    "src-obit-arthur-bemis-jr-2021"
+   ]
+  },
+  {
+   "child": "arthur-h-bemis-jr-1928",
+   "father": "arthur-h-bemis-1891",
+   "mother": "mary-l-fontaine-1896",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Listed as a child in the 1930 household and named among the siblings in Arthur Jr.’s obituary, which names both parents.",
+   "sources": [
+    "src-1930-westminster-bemis",
+    "src-obit-arthur-bemis-jr-2021"
+   ]
+  },
+  {
+   "child": "mary-l-fontaine-1896",
+   "father": "dennis-b-fontaine-1861",
+   "mother": "josephine-fontaine-1862",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "In 1930 Dennis Fontaine lives with Arthur and Mary Bemis as father-in-law, and Arthur Jr.’s obituary gives Mary’s maiden name as Fontaine. The 1900 card lists daughter Mary L., born Oct 1896, with Dennis and wife Josephine. Mary’s mother was born in Wisconsin (1930), as was Josephine; no record seen names Josephine outright as Mary’s mother.",
+   "sources": [
+    "src-1930-westminster-bemis",
+    "src-1900-soundex-fontaine",
+    "src-obit-arthur-bemis-jr-2021"
+   ]
+  },
+  {
+   "child": "john-f-fontaine-1884",
+   "father": "dennis-b-fontaine-1861",
+   "mother": "josephine-fontaine-1862",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed as a child on the family’s 1900 census index cards; the census page itself has not been read.",
+   "sources": [
+    "src-1900-soundex-fontaine"
+   ]
+  },
+  {
+   "child": "charles-a-fontaine-1886",
+   "father": "dennis-b-fontaine-1861",
+   "mother": "josephine-fontaine-1862",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed as a child on the family’s 1900 census index cards; the census page itself has not been read.",
+   "sources": [
+    "src-1900-soundex-fontaine"
+   ]
+  },
+  {
+   "child": "peter-e-fontaine-1889",
+   "father": "dennis-b-fontaine-1861",
+   "mother": "josephine-fontaine-1862",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed as a child on the family’s 1900 census index cards; the census page itself has not been read.",
+   "sources": [
+    "src-1900-soundex-fontaine"
+   ]
+  },
+  {
+   "child": "margaret-m-fontaine-1892",
+   "father": "dennis-b-fontaine-1861",
+   "mother": "josephine-fontaine-1862",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed as a child on the family’s 1900 census index cards; the census page itself has not been read.",
+   "sources": [
+    "src-1900-soundex-fontaine"
+   ]
+  },
+  {
+   "child": "dennis-fontaine-1894",
+   "father": "dennis-b-fontaine-1861",
+   "mother": "josephine-fontaine-1862",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed as a child on the family’s 1900 census index cards; the census page itself has not been read.",
+   "sources": [
+    "src-1900-soundex-fontaine"
+   ]
+  },
+  {
+   "child": "claire-lorrine-boucher",
+   "father": "rene-g-boucher-1906",
+   "mother": "ursula-henrietta-boucher-1909",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "The 1950 census lists Claire L. as daughter of Rene G. and Henrietta U. Boucher. The identity rests on the maiden name given by the owner, sisters Arlene and Elizabeth matching the in-laws in Hugh’s obituary, and Hugh’s own work for the Boucher funeral business. The owner gives her mother’s full name as Henrietta Ursula Lariviere.",
+   "sources": [
+    "src-owner",
+    "src-1950-burlington-boucher",
+    "src-obit-hugh-bemis-2023"
+   ]
+  },
+  {
+   "child": "arlene-u-boucher",
+   "father": "rene-g-boucher-1906",
+   "mother": "ursula-henrietta-boucher-1909",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Listed as daughter in the 1950 household.",
+   "sources": [
+    "src-1950-burlington-boucher"
+   ]
+  },
+  {
+   "child": "elizabeth-m-boucher",
+   "father": "rene-g-boucher-1906",
+   "mother": "ursula-henrietta-boucher-1909",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Listed as daughter in the 1950 household.",
+   "sources": [
+    "src-1950-burlington-boucher"
+   ]
+  },
+  {
+   "child": "rene-g-boucher-1906",
+   "father": "arsene-boucher-1865",
+   "mother": "hattie-d-boucher-1875",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The 1920 census lists Rene, 13, as son of Arsene, undertaker, at 169 North Street. In 1950 Rene G., 43, mortician, lives at 165 with Hattie D. at 169, and the firm’s history calls Rene “Arsene’s son”. Hattie is Arsene’s wife in 1920 and René’s mother’s Vermont birthplace fits, but no record seen names her as his mother.",
+   "sources": [
+    "src-1920-burlington-boucher",
+    "src-1950-burlington-boucher",
+    "src-imortuary-boucher"
+   ]
+  },
+  {
+   "child": "frederick-j-boucher-1894",
+   "father": "arsene-boucher-1865",
+   "mother": "hattie-d-boucher-1875",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as a child of the head of household in 1920; Hattie is the head’s wife but is not named as mother.",
+   "sources": [
+    "src-1920-burlington-boucher"
+   ]
+  },
+  {
+   "child": "claudia-boucher-1898",
+   "father": "arsene-boucher-1865",
+   "mother": "hattie-d-boucher-1875",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as a child of the head of household in 1920; Hattie is the head’s wife but is not named as mother.",
+   "sources": [
+    "src-1920-burlington-boucher"
+   ]
+  },
+  {
+   "child": "paulita-boucher-1910",
+   "father": "arsene-boucher-1865",
+   "mother": "hattie-d-boucher-1875",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as a child of the head of household in 1920; Hattie is the head’s wife but is not named as mother.",
+   "sources": [
+    "src-1920-burlington-boucher"
+   ]
+  },
+  {
+   "child": "lorraine-boucher-1915",
+   "father": "arsene-boucher-1865",
+   "mother": "hattie-d-boucher-1875",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as a child of the head of household in 1920; Hattie is the head’s wife but is not named as mother.",
+   "sources": [
+    "src-1920-burlington-boucher"
+   ]
+  },
+  {
+   "child": "emma-bemis-1915",
+   "father": "raymond-d-metcalf-1886",
+   "mother": "marjory-metcalf-1892",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The 1920 census of Westminster lists Emma L., 5, as daughter of Raymond D. Metcalf, with wife Marjory and mother Lucretia in the house. The owner gives Emma’s full name as Emma Lucretia Metcalf; age, birthplace, initial and the same small town fit the Emma of 1950. No other Metcalf Emma of that age was seen in the Vermont index cards viewed. Probable, not Proven, because no record seen names the parents of Hugh Bemis’s wife. The 1920 page calls Marjory the wife, not outright the children’s mother, but it gives the children’s mother’s birthplace as Connecticut, which is Marjory’s own.",
+   "sources": [
+    "src-owner",
+    "src-1920-westminster-metcalf",
+    "src-1950-westminster-bemis"
+   ]
+  },
+  {
+   "child": "raymond-metcalf-1915",
+   "father": "raymond-d-metcalf-1886",
+   "mother": "marjory-metcalf-1892",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as son of the head in 1920, with mother’s birthplace Connecticut matching Marjory; she is not named outright as mother.",
+   "sources": [
+    "src-1920-westminster-metcalf"
+   ]
+  },
+  {
+   "child": "eugene-k-metcalf-1917",
+   "father": "raymond-d-metcalf-1886",
+   "mother": "marjory-metcalf-1892",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as son of the head in 1920, with mother’s birthplace Connecticut matching Marjory; she is not named outright as mother.",
+   "sources": [
+    "src-1920-westminster-metcalf"
+   ]
+  },
+  {
+   "child": "raymond-d-metcalf-1886",
+   "father": "george-w-metcalf-1836",
+   "mother": "lucretia-metcalf-1840",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "The 1900 card lists Ray D., born Sept 1886, as son of Geo. W. Metcalf and wife Lucretia in Westminster. In 1920 Raymond D., 33, of Westminster has his mother Lucretia, 79, in the house and gives his father’s birthplace as New Hampshire, which matches George.",
+   "sources": [
+    "src-1900-soundex-metcalf",
+    "src-1920-westminster-metcalf"
+   ]
+  },
+  {
+   "child": "herbert-metcalf-1876",
+   "father": "george-w-metcalf-1836",
+   "mother": "lucretia-metcalf-1840",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed as son on the family’s 1900 census index card; the census page has not been read.",
+   "sources": [
+    "src-1900-soundex-metcalf"
+   ]
+  },
+  {
+   "child": "wallace-metcalf-1880",
+   "father": "george-w-metcalf-1836",
+   "mother": "lucretia-metcalf-1840",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed as son on the family’s 1900 census index card; the census page has not been read.",
+   "sources": [
+    "src-1900-soundex-metcalf"
+   ]
+  },
+  {
+   "child": "hattie-d-boucher-1875",
+   "father": "henry-ward-1856",
+   "mother": "delima-ward-1856",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The 1880 census lists Hattie, 5, as daughter of Henry Ward and wife Delima in Burlington. The owner confirms the maiden name Ward. Age fits, and so do the birthplaces Hattie gave for her parents: father Vermont, mother French Canada (Henry and Delima in 1900). In 1920 a widowed Mrs Ward, read as “Delema”, born in French Canada, with a daughter Clara, lived at 165 North Street beside Hattie at 169. Probable, not Proven, because no record names the parents of Arsène Boucher’s wife.",
+   "sources": [
+    "src-owner",
+    "src-1880-burlington-ward",
+    "src-1900-soundex-ward",
+    "src-1920-burlington-boucher"
+   ]
+  },
+  {
+   "child": "clara-ward-1878",
+   "father": "henry-ward-1856",
+   "mother": "delima-ward-1856",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as child of the head in 1880 and on the 1900 index card; Delima is the head’s wife.",
+   "sources": [
+    "src-1880-burlington-ward",
+    "src-1900-soundex-ward"
+   ]
+  },
+  {
+   "child": "joseph-h-ward-1880",
+   "father": "henry-ward-1856",
+   "mother": "delima-ward-1856",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as child of the head in 1880 and on the 1900 index card; Delima is the head’s wife.",
+   "sources": [
+    "src-1880-burlington-ward",
+    "src-1900-soundex-ward"
+   ]
+  },
+  {
+   "child": "evelyn-ward-1889",
+   "father": "henry-ward-1856",
+   "mother": "delima-ward-1856",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed as daughter on the 1900 index card; the census page has not been read.",
+   "sources": [
+    "src-1900-soundex-ward"
+   ]
+  },
+  {
+   "child": "ursula-henrietta-boucher-1909",
+   "father": "joseph-lariviere-1879",
+   "mother": "pamelia-lariviere-1881",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The owner gives her maiden name as Lariviere. The 1920 census has “U Ursula”, 10, born in Vermont, in the household of Joseph and Pamelia Lariviere of Burlington, both born in French Canada. René’s wife was Henrietta U., 40, in Burlington in 1950, born in Vermont with both parents born in French Canada, and is buried as Ursula H. Name, age, city and parents’ origin all fit. Probable, not Proven, because no record joins the girl of 1920 to René’s wife, and not every Lariviere family in Vermont was ruled out.",
+   "sources": [
+    "src-owner",
+    "src-1920-burlington-lariviere",
+    "src-1950-burlington-boucher",
+    "src-mt-calvary-list"
+   ]
+  },
+  {
+   "child": "bernadette-lariviere",
+   "father": "joseph-lariviere-1879",
+   "mother": "pamelia-lariviere-1881",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as a child of the head in the 1920 census; Pamelia is the head’s wife but is not named outright as mother.",
+   "sources": [
+    "src-1920-burlington-lariviere"
+   ]
+  },
+  {
+   "child": "beatrice-lariviere",
+   "father": "joseph-lariviere-1879",
+   "mother": "pamelia-lariviere-1881",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as a child of the head in the 1920 census; Pamelia is the head’s wife but is not named outright as mother.",
+   "sources": [
+    "src-1920-burlington-lariviere"
+   ]
+  },
+  {
+   "child": "irene-lariviere",
+   "father": "joseph-lariviere-1879",
+   "mother": "pamelia-lariviere-1881",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as a child of the head in the 1920 census; Pamelia is the head’s wife but is not named outright as mother.",
+   "sources": [
+    "src-1920-burlington-lariviere"
+   ]
+  },
+  {
+   "child": "cecile-lariviere",
+   "father": "joseph-lariviere-1879",
+   "mother": "pamelia-lariviere-1881",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as a child of the head in the 1920 census; Pamelia is the head’s wife but is not named outright as mother.",
+   "sources": [
+    "src-1920-burlington-lariviere"
+   ]
+  },
+  {
+   "child": "phillip-lariviere",
+   "father": "joseph-lariviere-1879",
+   "mother": "pamelia-lariviere-1881",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as a child of the head in the 1920 census; Pamelia is the head’s wife but is not named outright as mother.",
+   "sources": [
+    "src-1920-burlington-lariviere"
+   ]
+  },
+  {
+   "child": "oscar-lariviere",
+   "father": "joseph-lariviere-1879",
+   "mother": "pamelia-lariviere-1881",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as a child of the head in the 1920 census; Pamelia is the head’s wife but is not named outright as mother.",
+   "sources": [
+    "src-1920-burlington-lariviere"
+   ]
+  },
+  {
+   "child": "martha-lariviere",
+   "father": "joseph-lariviere-1879",
+   "mother": "pamelia-lariviere-1881",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as a child of the head in the 1920 census; Pamelia is the head’s wife but is not named outright as mother.",
+   "sources": [
+    "src-1920-burlington-lariviere"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "hugh-raymond-bemis-1935",
+   "b": "claire-lorrine-boucher",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Owner’s statement and Hugh’s obituary.",
+   "sources": [
+    "src-owner",
+    "src-obit-hugh-bemis-2023"
+   ]
+  },
+  {
+   "a": "hugh-f-bemis-1914",
+   "b": "emma-bemis-1915",
+   "date": "about 1934–1935",
+   "place": "",
+   "grade": "Proven",
+   "why": "Owner names Hugh’s mother as Emma Lucretia Metcalf. Husband and wife in 1950; Emma reported 15 years of marriage. No marriage record seen.",
+   "sources": [
+    "src-1950-westminster-bemis",
+    "src-obit-hugh-bemis-2023",
+    "src-owner"
+   ]
+  },
+  {
+   "a": "arthur-h-bemis-1891",
+   "b": "mary-l-fontaine-1896",
+   "date": "about 1913–1914",
+   "place": "",
+   "grade": "Proven",
+   "why": "Husband and wife in 1920 and 1930, and named as a couple in their son’s obituary. The date is worked out from ages at first marriage, 22 and 17. No marriage record seen.",
+   "sources": [
+    "src-1930-westminster-bemis",
+    "src-1920-soundex-bemis",
+    "src-obit-arthur-bemis-jr-2021"
+   ]
+  },
+  {
+   "a": "dennis-b-fontaine-1861",
+   "b": "josephine-fontaine-1862",
+   "date": "before 1900",
+   "place": "",
+   "grade": "Proven",
+   "why": "Head and wife on the 1900 census index card. No marriage record seen.",
+   "sources": [
+    "src-1900-soundex-fontaine"
+   ]
+  },
+  {
+   "a": "rene-g-boucher-1906",
+   "b": "ursula-henrietta-boucher-1909",
+   "date": "before 1950",
+   "place": "",
+   "grade": "Proven",
+   "why": "Owner names Claire’s mother as Henrietta Ursula Lariviere. Head and wife in 1950, and buried in the same lot. No marriage record seen.",
+   "sources": [
+    "src-1950-burlington-boucher",
+    "src-mt-calvary-list",
+    "src-owner"
+   ]
+  },
+  {
+   "a": "arsene-boucher-1865",
+   "b": "hattie-d-boucher-1875",
+   "date": "before 1920",
+   "place": "",
+   "grade": "Proven",
+   "why": "Owner names Arsène’s wife as Hattie Ward. Head and wife in 1920. No marriage record seen.",
+   "sources": [
+    "src-1920-burlington-boucher",
+    "src-owner"
+   ]
+  },
+  {
+   "a": "raymond-d-metcalf-1886",
+   "b": "marjory-metcalf-1892",
+   "date": "before 1915",
+   "place": "",
+   "grade": "Proven",
+   "why": "Head and wife in 1920. The date is inferred from the eldest child. No marriage record seen.",
+   "sources": [
+    "src-1920-westminster-metcalf"
+   ]
+  },
+  {
+   "a": "george-w-metcalf-1836",
+   "b": "lucretia-metcalf-1840",
+   "date": "before 1900",
+   "place": "",
+   "grade": "Proven",
+   "why": "Head and wife on the 1900 index card. No marriage record seen.",
+   "sources": [
+    "src-1900-soundex-metcalf"
+   ]
+  },
+  {
+   "a": "henry-ward-1856",
+   "b": "delima-ward-1856",
+   "date": "before 1880",
+   "place": "",
+   "grade": "Proven",
+   "why": "Head and wife in 1880 and 1900. No marriage record seen.",
+   "sources": [
+    "src-1880-burlington-ward",
+    "src-1900-soundex-ward"
+   ]
+  },
+  {
+   "a": "joseph-lariviere-1879",
+   "b": "pamelia-lariviere-1881",
+   "date": "before 1920",
+   "place": "",
+   "grade": "Proven",
+   "why": "Head and wife in 1920. No marriage record seen.",
+   "sources": [
+    "src-1920-burlington-lariviere"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-fontaine-1900",
+   "type": "census",
+   "date": "1900",
+   "year": 1900,
+   "place": "Windham, Vermont",
+   "people": [
+    "dennis-b-fontaine-1861",
+    "josephine-fontaine-1862",
+    "mary-l-fontaine-1896",
+    "john-f-fontaine-1884",
+    "charles-a-fontaine-1886",
+    "peter-e-fontaine-1889",
+    "margaret-m-fontaine-1892",
+    "dennis-fontaine-1894"
+   ],
+   "title": "The Fontaines, back from Kansas",
+   "text": "Four of the Fontaine children on the 1900 cards were born in Kansas, the last in February 1892. The next two, Dennis and Mary, were born in Vermont.",
+   "sources": [
+    "src-1900-soundex-fontaine"
+   ],
+   "artifact": "art-fontaine-1900",
+   "story": true
+  },
+  {
+   "id": "ev-bemis-1920",
+   "type": "census",
+   "date": "1920",
+   "year": 1920,
+   "place": "Windsor County, Vermont",
+   "people": [
+    "arthur-h-bemis-1891",
+    "mary-l-fontaine-1896",
+    "hugh-f-bemis-1914",
+    "jean-m-bemis-1917"
+   ],
+   "title": "Arthur and Mary Bemis with two small children",
+   "text": "The 1920 census index finds Arthur, 29, and Mary, 23, in Windsor County. Their son is indexed as “F. Hugh”, aged 6.",
+   "sources": [
+    "src-1920-soundex-bemis"
+   ],
+   "artifact": "art-bemis-1920",
+   "story": false
+  },
+  {
+   "id": "ev-bemis-1930",
+   "type": "census",
+   "date": "2 Apr 1930",
+   "year": 1930,
+   "place": "Westminster, Vermont",
+   "people": [
+    "arthur-h-bemis-1891",
+    "mary-l-fontaine-1896",
+    "hugh-f-bemis-1914",
+    "jean-m-bemis-1917",
+    "dennis-g-bemis-1925",
+    "arthur-h-bemis-jr-1928",
+    "dennis-b-fontaine-1861"
+   ],
+   "title": "Three generations in a rented house",
+   "text": "Arthur and Mary Bemis were renting in Westminster for $15 a month with four children. Mary’s father, Dennis Fontaine, a widower of 68, lived with them, which is what ties the Bemis and Fontaine families together.",
+   "sources": [
+    "src-1930-westminster-bemis"
+   ],
+   "artifact": "art-bemis-1930",
+   "story": true
+  },
+  {
+   "id": "ev-bemis-1950",
+   "type": "census",
+   "date": "31 Mar 1950",
+   "year": 1950,
+   "place": "Westminster, Vermont",
+   "people": [
+    "hugh-f-bemis-1914",
+    "emma-bemis-1915",
+    "hugh-raymond-bemis-1935"
+   ],
+   "title": "A driver-salesman and a former town clerk",
+   "text": "Hugh F. Bemis worked 48 hours a week selling and delivering farm implements. Emma gave her last job as town clerk. Their son Hugh was 14.",
+   "sources": [
+    "src-1950-westminster-bemis"
+   ],
+   "artifact": "art-bemis-1950",
+   "story": true
+  },
+  {
+   "id": "ev-hugh-birth",
+   "type": "birth",
+   "date": "4 Jul 1935",
+   "year": 1935,
+   "place": "Westminster, Vermont",
+   "people": [
+    "hugh-raymond-bemis-1935",
+    "hugh-f-bemis-1914",
+    "emma-bemis-1915"
+   ],
+   "title": "Hugh Raymond Bemis is born on the Fourth of July",
+   "text": "Hugh was born in Westminster, Vermont, to Hugh F. and Emma Bemis.",
+   "sources": [
+    "src-owner",
+    "src-obit-hugh-bemis-2023"
+   ],
+   "artifact": null,
+   "story": true
+  },
+  {
+   "id": "ev-hugh-uvm",
+   "type": "other",
+   "date": "1957",
+   "year": 1957,
+   "place": "",
+   "people": [
+    "hugh-raymond-bemis-1935"
+   ],
+   "title": "A degree in horticulture",
+   "text": "Hugh graduated from the University of Vermont in 1957 with a bachelor’s degree in horticulture.",
+   "sources": [
+    "src-obit-hugh-bemis-2023"
+   ],
+   "artifact": null,
+   "story": false
+  },
+  {
+   "id": "ev-hugh-death",
+   "type": "death",
+   "date": "21 Apr 2023",
+   "year": 2023,
+   "place": "",
+   "people": [
+    "hugh-raymond-bemis-1935"
+   ],
+   "title": "Hugh Raymond Bemis dies",
+   "text": "Hugh died on 21 April 2023, aged 87. Calling hours were held at the Boucher & Pritchard chapel.",
+   "sources": [
+    "src-owner",
+    "src-obit-hugh-bemis-2023"
+   ],
+   "artifact": null,
+   "story": true
+  },
+  {
+   "id": "ev-boucher-1883",
+   "type": "migration",
+   "date": "1883",
+   "year": 1883,
+   "place": "",
+   "people": [
+    "arsene-boucher-1865"
+   ],
+   "title": "Arsène Boucher leaves French Canada",
+   "text": "The 1920 census says Arsène came to the United States in 1883, when he was 18 or 19, and was naturalised in 1888.",
+   "sources": [
+    "src-1920-burlington-boucher"
+   ],
+   "artifact": "art-boucher-1920",
+   "story": true
+  },
+  {
+   "id": "ev-boucher-1920",
+   "type": "census",
+   "date": "Jan 1920",
+   "year": 1920,
+   "place": "Burlington, Vermont",
+   "people": [
+    "arsene-boucher-1865",
+    "hattie-d-boucher-1875",
+    "rene-g-boucher-1906",
+    "frederick-j-boucher-1894",
+    "claudia-boucher-1898",
+    "paulita-boucher-1910",
+    "lorraine-boucher-1915"
+   ],
+   "title": "The undertaker at 169 North Street",
+   "text": "Arsène Boucher and his eldest son Frederick were both undertakers in 1920. René, who would later take on the business, was 13.",
+   "sources": [
+    "src-1920-burlington-boucher",
+    "src-uvm-boucher",
+    "src-imortuary-boucher"
+   ],
+   "artifact": "art-boucher-1920",
+   "story": true
+  },
+  {
+   "id": "ev-boucher-1950",
+   "type": "census",
+   "date": "Apr 1950",
+   "year": 1950,
+   "place": "Burlington, Vermont",
+   "people": [
+    "rene-g-boucher-1906",
+    "ursula-henrietta-boucher-1909",
+    "hattie-d-boucher-1875"
+   ],
+   "title": "René Boucher takes up his father’s trade",
+   "text": "René was a self-employed mortician on North Street in 1950. Hattie, a widow of 76, lived next door at number 169.",
+   "sources": [
+    "src-1950-burlington-boucher",
+    "src-imortuary-boucher"
+   ],
+   "artifact": "art-boucher-1950",
+   "story": true
+  },
+  {
+   "id": "ev-hattie-death",
+   "type": "death",
+   "date": "15 May 1956",
+   "year": 1956,
+   "place": "",
+   "people": [
+    "hattie-d-boucher-1875"
+   ],
+   "title": "Hattie D. Boucher dies",
+   "text": "She was buried at Mount Calvary, Burlington, on 18 May 1956.",
+   "sources": [
+    "src-mt-calvary-list"
+   ],
+   "artifact": null,
+   "story": false
+  },
+  {
+   "id": "ev-ursula-death",
+   "type": "death",
+   "date": "25 Aug 1962",
+   "year": 1962,
+   "place": "",
+   "people": [
+    "ursula-henrietta-boucher-1909"
+   ],
+   "title": "Ursula H. Boucher dies",
+   "text": "She was buried at Mount Calvary, Burlington, on 28 August 1962, in René’s lot.",
+   "sources": [
+    "src-mt-calvary-list"
+   ],
+   "artifact": null,
+   "story": false
+  },
+  {
+   "id": "ev-rene-death",
+   "type": "death",
+   "date": "2 Dec 1992",
+   "year": 1992,
+   "place": "",
+   "people": [
+    "rene-g-boucher-1906"
+   ],
+   "title": "René Boucher dies",
+   "text": "He was buried at Mount Calvary, Burlington, on 5 December 1992.",
+   "sources": [
+    "src-mt-calvary-list"
+   ],
+   "artifact": null,
+   "story": false
+  },
+  {
+   "id": "ev-metcalf-1920",
+   "type": "census",
+   "date": "Jan 1920",
+   "year": 1920,
+   "place": "Westminster, Vermont",
+   "people": [
+    "emma-bemis-1915",
+    "raymond-d-metcalf-1886",
+    "marjory-metcalf-1892",
+    "raymond-metcalf-1915",
+    "eugene-k-metcalf-1917",
+    "lucretia-metcalf-1840"
+   ],
+   "title": "Emma and her grandmother Lucretia",
+   "text": "Raymond Metcalf was farming on School Street with his wife Marjory and three children under six. His widowed mother Lucretia, 79, lived with them. The eldest child was Emma L., Emma Lucretia, who married Hugh F. Bemis in 1934.",
+   "sources": [
+    "src-1920-westminster-metcalf",
+    "src-owner"
+   ],
+   "artifact": "art-metcalf-1920",
+   "story": true
+  },
+  {
+   "id": "ev-metcalf-1900",
+   "type": "census",
+   "date": "1900",
+   "year": 1900,
+   "place": "Westminster, Vermont",
+   "people": [
+    "george-w-metcalf-1836",
+    "lucretia-metcalf-1840",
+    "herbert-metcalf-1876",
+    "wallace-metcalf-1880",
+    "raymond-d-metcalf-1886"
+   ],
+   "title": "The Metcalfs of Westminster",
+   "text": "George W. Metcalf, born in New Hampshire, and Lucretia had three sons at home. The youngest, Ray D., was 13.",
+   "sources": [
+    "src-1900-soundex-metcalf"
+   ],
+   "artifact": "art-metcalf-1900",
+   "story": true
+  },
+  {
+   "id": "ev-ward-1880",
+   "type": "census",
+   "date": "5 Jun 1880",
+   "year": 1880,
+   "place": "Burlington, Vermont",
+   "people": [
+    "henry-ward-1856",
+    "delima-ward-1856",
+    "hattie-d-boucher-1875",
+    "clara-ward-1878",
+    "joseph-h-ward-1880"
+   ],
+   "title": "A barber’s family in Burlington",
+   "text": "Henry Ward, 24, was a barber with a wife, Delima, and three children. The eldest, Hattie, was five; she married Arsène Boucher, another barber.",
+   "sources": [
+    "src-1880-burlington-ward"
+   ],
+   "artifact": "art-ward-1880",
+   "story": true
+  },
+  {
+   "id": "ev-ward-1900",
+   "type": "census",
+   "date": "1900",
+   "year": 1900,
+   "place": "Burlington, Vermont",
+   "people": [
+    "henry-ward-1856",
+    "delima-ward-1856",
+    "clara-ward-1878",
+    "joseph-h-ward-1880",
+    "evelyn-ward-1889"
+   ],
+   "title": "The Wards on Poplar Street",
+   "text": "Henry and Delima Ward were at 18 Poplar Street with Clara, Joseph and Evelyn.",
+   "sources": [
+    "src-1900-soundex-ward"
+   ],
+   "artifact": "art-ward-1900",
+   "story": true
+  },
+  {
+   "id": "ev-lariviere-1920",
+   "type": "census",
+   "date": "Jan 1920",
+   "year": 1920,
+   "place": "Burlington, Vermont",
+   "people": [
+    "joseph-lariviere-1879",
+    "pamelia-lariviere-1881",
+    "ursula-henrietta-boucher-1909",
+    "bernadette-lariviere",
+    "beatrice-lariviere",
+    "irene-lariviere",
+    "cecile-lariviere",
+    "phillip-lariviere",
+    "oscar-lariviere",
+    "martha-lariviere"
+   ],
+   "title": "Eight children on Rose Street",
+   "text": "Joseph Lariviere, a carpenter who had come from Canada in 1900, lived at 87 Rose Street with his wife Pamelia and eight children, all born in Vermont. One was “U Ursula”, 10, René Boucher’s future wife.",
+   "sources": [
+    "src-1920-burlington-lariviere"
+   ],
+   "artifact": "art-lariviere-1920",
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-owner",
+   "title": "Family knowledge supplied by Maxwell Hubbard",
+   "type": "family testimony",
+   "date": "2026",
+   "repository": "This archive",
+   "reference": "Opening statement for the project",
+   "url": "",
+   "level": "testimony",
+   "quote": "",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-obit-hugh-bemis-2023",
+   "title": "Obituary of Hugh R. Bemis",
+   "type": "obituary",
+   "date": "Apr 2023",
+   "repository": "Ready Funeral and Cremation Services, Burlington, Vermont",
+   "reference": "Online obituary",
+   "url": "https://www.readyfuneral.com/obituaries/Hugh-R-Bemis?obId=27774574",
+   "level": "web page",
+   "quote": "born on July 4th, 1935, in Westminster Vermont, the son of Hugh F. Bemis and Emma L. Bemis … survived by his wife of 63 years, Claire L. Bemis, and their three children, … Jane Hubbard and her husband Tim",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-1950-westminster-bemis",
+   "title": "1950 U.S. census, Westminster, Vermont: Hugh F. Bemis household",
+   "type": "census",
+   "date": "31 Mar 1950",
+   "repository": "U.S. National Archives, 1950 Census website",
+   "reference": "Windham County, ED 13-41, sheet 1, lines 28-30 (line 29 is also a sample line); image 43290879-Vermont-161064-0002; continued on sheet 2, image 0003",
+   "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Vermont%2F43290879-Vermont-161064%2F43290879-Vermont-161064-0002.jpg/full/3000,/0/default.jpg",
+   "level": "original image",
+   "quote": "Bemis, Hugh F., Head, 36, Mar, Vermont, driver-salesman, farm implements; Emma M., Wife, 35; Hugh R., Son, 14. Sample line 29: town clerk; married 15 years; 2 children",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-1930-westminster-bemis",
+   "title": "1930 U.S. census, Westminster, Vermont: Arthur H. Bemis household",
+   "type": "census",
+   "date": "2 Apr 1930",
+   "repository": "National Archives microfilm T626, digitised by Internet Archive (15thcensus2432unit)",
+   "reference": "Windham County, ED 13-31, sheet 1A, lines 13-19; leaf n1071",
+   "url": "https://archive.org/download/15thcensus2432unit/page/n1071_w3600.jpg",
+   "level": "original image",
+   "quote": "Bemis Arthur H, Head, 38; Mary L., Wife, 33; Hugh F., son, 16; Jean M, daughter, 12; Dennis G., son, 5; Arthur H. Jr., son; Fontaine Dennis, father-in-law, 68, wd, Massachusetts, [father] Canada French",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-1920-soundex-bemis",
+   "title": "1920 U.S. census Soundex card: Arthur H. Bemis",
+   "type": "census index card",
+   "date": "1920",
+   "repository": "National Archives microfilm M1591, digitised by Internet Archive (soundex1920vt003)",
+   "reference": "B520, Vermont; vol. 7, ED 138, sheet 6, line 39; leaf n1862",
+   "url": "https://archive.org/download/soundex1920vt003/page/n1862_w1600.jpg",
+   "level": "index",
+   "quote": "Bemis, Arthur H, 29, Vermont, Windsor [County]; Mary L., W, 23; F. Hugh, S, 6; Jean M, D, 2 5/12",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-1900-soundex-fontaine",
+   "title": "1900 U.S. census Soundex cards: Dennis B. Fontaine",
+   "type": "census index card",
+   "date": "1900",
+   "repository": "National Archives microfilm T1075, digitised by Internet Archive (soundex1900vt014)",
+   "reference": "F535, Vermont; vol. 12, ED 254, sheet 1, line 66; leaves n259 and n260",
+   "url": "https://archive.org/download/soundex1900vt014/page/n259_w1600.jpg",
+   "level": "index",
+   "quote": "Fontaine, Dennis B., July 1861, 38, Massachusetts, Windham town; Josephine, W, Sept. 1862, 37, Wisconsin; … Mary L, D, Oct 1896, 3, Vermont",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-obit-arthur-bemis-jr-2021",
+   "title": "Obituary of Arthur H. Bemis Jr.",
+   "type": "obituary",
+   "date": "Oct 2021",
+   "repository": "Forastiere Family Funeral & Cremation",
+   "reference": "Online obituary",
+   "url": "https://www.forastiere.com/tributes/Arthur-Bemis",
+   "level": "web page",
+   "quote": "a son of the late Arthur H. Bemis Sr. and Mary (Fontaine) Bemis … predeceased by his siblings, Hugh Bemis, Jean Bemis Preston and Dennis Bemis",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-1950-burlington-boucher",
+   "title": "1950 U.S. census, Burlington, Vermont: Rene G. Boucher and Hattie D. Boucher households",
+   "type": "census",
+   "date": "Apr 1950",
+   "repository": "U.S. National Archives, 1950 Census website",
+   "reference": "Chittenden County, ED 4-17, sheet 24, lines 9-13 and 16; sample line 10; image 43290879-Vermont-160953-0025",
+   "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Vermont%2F43290879-Vermont-160953%2F43290879-Vermont-160953-0025.jpg/full/3000,/0/default.jpg",
+   "level": "original image",
+   "quote": "165 [North St]: Boucher, Rene G, Head, 43, mortician, undertaker; Henrietta U, wife, 40; Arlene U, daughter; Claire L, daughter; Elizabeth M, daughter. 169: Boucher, Hattie D, Head, 76, Wd. Sample line 10 (Henrietta): father and mother born Canada-French",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-1920-burlington-boucher",
+   "title": "1920 U.S. census, Burlington, Vermont: Arsene Boucher household",
+   "type": "census",
+   "date": "Jan 1920",
+   "repository": "National Archives microfilm T625, digitised by Internet Archive (14thcensusofpopu1871unit)",
+   "reference": "Chittenden County, ED 46, sheet 3B, lines 57-63; leaf n718. Soundex card for the same entry: soundex1920vt002, leaf n1300",
+   "url": "https://archive.org/download/14thcensusofpopu1871unit/page/n718_w3600.jpg",
+   "level": "original image",
+   "quote": "169 [North Street], Boucher Arsene, Head, 54, [immigrated] 1883, Na 1888, Canada, French, Undertaker; Hattie D, Wife, 44, Vermont; Frederick J, Son, 25, Undertaker; Claudia, 21; Rene, Son, 13; Paulita, 9; Lorraine, 4",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-1920-burlington-lariviere",
+   "title": "1920 U.S. census, Burlington, Vermont: Joseph Lariviere household",
+   "type": "census",
+   "date": "Jan 1920",
+   "repository": "National Archives microfilm T625 (14thcensusofpopu1871unit) and Soundex M1591 (soundex1920vt018), digitised by Internet Archive",
+   "reference": "Chittenden County, ED 47, sheet 14, from line 46; schedule leaf n765; Soundex L616 leaves n1808-n1809. Card and schedule count as one source.",
+   "url": "https://archive.org/download/14thcensusofpopu1871unit/page/n765_w3600.jpg",
+   "level": "original image",
+   "quote": "87 [Rose], Lariviere Joseph, Head, 40, 1900, Pa, Canada, French, Carpenter; Pamelia, Wife, 38. Soundex: Bernadette 16, Beatrice 15, Irene 12, U Ursula 10, Cecile 8, Phillip 6, Oscar, Martha",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-mt-calvary-list",
+   "title": "Mt. Calvary Cemeteries of St. Joseph, Burlington, Vermont: burials by name",
+   "type": "cemetery index",
+   "date": "n.d.",
+   "repository": "Vermont Genealogy Library",
+   "reference": "PDF list by name; entries under Boucher, lots 1-A-683 and 1-A-684",
+   "url": "https://vtgenlib.org/general/vtResearchInfo/Mt_Calvary_Cemeteries_of_St_Joseph_BurlingtonVT_byNAME.pdf",
+   "level": "index",
+   "quote": "Boucher, Rene, 1-A-684, 12/2/1992; Boucher, Ursula H., 1-A-684, 8/25/1962, lot owner Rene Boucher; Boucher, Ha[tti]e D., 1-A-683, 5/15/1956, 169 North St",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-imortuary-boucher",
+   "title": "Boucher & Pritchard Funeral Home: business history",
+   "type": "web page",
+   "date": "n.d.",
+   "repository": "iMortuary",
+   "reference": "Funeral home directory entry",
+   "url": "https://www.imortuary.com/funeral-homes/vermont/burlington/boucher-pritchard-funeral-home/",
+   "level": "web page",
+   "quote": "Arsene Boucher originally founded the then-named Boucher Funeral Home on North Street … by Rene Boucher, Arsene's son",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-uvm-boucher",
+   "title": "Historic Burlington: 169 North Street",
+   "type": "web page",
+   "date": "2005",
+   "repository": "University of Vermont, Historic Preservation Program",
+   "reference": "Old North End paired photographs, page 4",
+   "url": "https://www.uvm.edu/~hp206/2005oldnorthend/Evans/paired4.html",
+   "level": "web page",
+   "quote": "A. Boucher – Funeral Director",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-nosorigines-lanoue",
+   "title": "Genealogy of Mathilde Lanoue",
+   "type": "online compiled tree",
+   "date": "n.d.",
+   "repository": "Nos Origines (Genealogy of Canada)",
+   "reference": "ID 381300; spouse Louis Boucher ID 381282",
+   "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?pid=381300&lng=en",
+   "level": "web page",
+   "quote": "Marriage or Union … 23 February 1857, Saint-Georges, Iberville … Arsene Boucher, 13 Apr 1864, 22 Mar 1938, Louis Boucher, Mathilde Lanoue, Ward Hattie",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-1950-sullivan-bemis",
+   "title": "1950 U.S. census, Sullivan County, New Hampshire: Ernest E. Bemis household",
+   "type": "census",
+   "date": "1950",
+   "repository": "U.S. National Archives, 1950 Census website",
+   "reference": "ED 10-3, lines 3-7; image 43290879-New_Hampshire-193045-0011",
+   "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-New_Hampshire%2F43290879-New_Hampshire-193045%2F43290879-New_Hampshire-193045-0011.jpg/full/3000,/0/default.jpg",
+   "level": "original image",
+   "quote": "Ernest E., 58; Lucy T., 55; son Hugh E., 21",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-1910-rockingham-bemis",
+   "title": "1910 U.S. census, Rockingham, Vermont: Bemis households",
+   "type": "census",
+   "date": "Apr-May 1910",
+   "repository": "National Archives microfilm T624, digitised by Internet Archive (13thcensus1910po1618unit)",
+   "reference": "Windham County, ED 257; leaves n1066, n1080, n1094",
+   "url": "https://archive.org/download/13thcensus1910po1618unit/page/n1066_w1600.jpg",
+   "level": "original image",
+   "quote": "Bemis David J., Head, 69; Ellen L., Wife, 60; Annie M; Mabel E. / Bemis David L., Head, 75; Jane S., Wife, 75 / Bemis Emma J., Head, widow, 73",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-1920-westminster-metcalf",
+   "title": "1920 U.S. census, Westminster, Vermont: Raymond D. Metcalf household",
+   "type": "census",
+   "date": "Jan 1920",
+   "repository": "National Archives microfilm T625 (14thcensusofpopu1876unit) and Soundex M1591 (soundex1920vt020, leaf n117), digitised by Internet Archive",
+   "reference": "Windham County, ED 128, sheet 1B, lines 73–78, School Street; schedule leaf n496. Card and schedule count as one source.",
+   "url": "https://archive.org/download/14thcensusofpopu1876unit/page/n496_w3600.jpg",
+   "level": "original image",
+   "quote": "Metcalf, Raymond D, Head, 33, Vermont [father b. New Hampshire, mother b. Vermont], Farmer; Marjory, Wife, 27, Connecticut; Emma L, Daughter, 5; Raymond O[?], Son, 4; Eugene K, Son, 2; Lucretia, Mother, 79, Wd",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-1900-soundex-metcalf",
+   "title": "1900 U.S. census Soundex card: Geo. W. Metcalf",
+   "type": "census index card",
+   "date": "1900",
+   "repository": "National Archives microfilm T1075, digitised by Internet Archive (soundex1900vt025)",
+   "reference": "M324, Vermont; vol. 12, ED 262, sheet 7, line 94; leaf n1188",
+   "url": "https://archive.org/download/soundex1900vt025/page/n1188_w1600.jpg",
+   "level": "index",
+   "quote": "Metcalf, Geo. W, Dec 1836, 64, New Hampshire, Windham, Westminster Town; Lucritia R, W, July 1840, 59, Vermont; Herbert G[?], S, March 1876, 24; Wallace [?], S, July 1880, 19; Ray D, S, Sept 1886, 13",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-1880-burlington-ward",
+   "title": "1880 U.S. census, Burlington, Vermont: Henry Ward household",
+   "type": "census",
+   "date": "5 Jun 1880",
+   "repository": "National Archives microfilm T9 (10thcensus1343unit), digitised by Internet Archive",
+   "reference": "Chittenden County, ED 65, page 12, dwelling 108, family 117; leaf n85",
+   "url": "https://archive.org/download/10thcensus1343unit/page/n85_w4000.jpg",
+   "level": "original image",
+   "quote": "Ward Henry, M, 24, Head, Barber, Vermont; Delima, F, 24, Wife, Keepinghouse; Hattie, F, 5, Daughter; Cora, F, 2, Daughter; Joseph H, M, [?]/12, Jan, Son",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-1900-soundex-ward",
+   "title": "1900 U.S. census Soundex card: Henry Ward",
+   "type": "census index card",
+   "date": "1900",
+   "repository": "National Archives microfilm T1075, digitised by Internet Archive (soundex1900vt040)",
+   "reference": "W630, Vermont; vol. 4, ED 68, sheet 20[?], line 55; leaf n2540",
+   "url": "https://archive.org/download/soundex1900vt040/page/n2540_w1600.jpg",
+   "level": "index",
+   "quote": "Ward, Henry, Nov 1856, 43, Vermont, Burlington, Poplar 18; Delima, W, Aug 1856, 43, Canada (Fr); Clara, D, Apr 1878, 22, Vermont; Joseph H, S, Jan 1880, 20; Evelyn, D, Apr 1889, 11",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-1880-rockingham-bemis",
+   "title": "1880 U.S. census, Rockingham, Vermont: David J. Bemis household",
+   "type": "census",
+   "date": "Jun 1880",
+   "repository": "National Archives microfilm T9 (10thcensus1349unit), digitised by Internet Archive",
+   "reference": "Windham County, ED 235; leaf n467",
+   "url": "https://archive.org/download/10thcensus1349unit/page/n467_w1600.jpg",
+   "level": "original image",
+   "quote": "Bemis David J., 38; Nellie L., wife, 30; Annie M., 9; Corinne[?] E., 7, daughter; Mabel E., 5, daughter",
+   "accessed": "2026-12-23"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-bemis-1950",
+   "file": "bemis-1950-census-westminster.jpg",
+   "title": "Hugh F. Bemis household, 1950 census",
+   "date": "31 Mar 1950",
+   "reference": "Windham County, ED 13-41, sheet 1, lines 28-30 (line 29 is also a sample line); image 43290879-Vermont-161064-0002; continued on sheet 2, image 0003",
+   "imageNumber": "43290879-Vermont-161064-0002",
+   "summary": "The page heading and the three Bemis lines, joined into one crop. The household continues on the next sheet. The image joins the sheet heading to the family’s lines; intervening lines are left out, some because they show living people.",
+   "facts": [
+    "Hugh F., 36, driver-salesman, farm implements",
+    "Emma M., 35",
+    "Hugh R., 14"
+   ],
+   "transcription": "Bemis, Hugh F. | Head | W | M | 36 | Mar | Vermont | WK | 48 | driver-salesman | farm implements | P\n— Emma M. | Wife | W | F | 35 | Mar | Vermont | H\n— Hugh R. | Son | W | M | 14 | Nev | Vermont | OT",
+   "translation": null,
+   "people": [
+    "hugh-f-bemis-1914",
+    "emma-bemis-1915",
+    "hugh-raymond-bemis-1935"
+   ],
+   "place": "Westminster, Vermont",
+   "source": "src-1950-westminster-bemis",
+   "related": [
+    "art-bemis-1930"
+   ]
+  },
+  {
+   "id": "art-bemis-1930",
+   "file": "bemis-1930-census-westminster.jpg",
+   "title": "Arthur H. Bemis household, 1930 census",
+   "date": "2 Apr 1930",
+   "reference": "Windham County, ED 13-31, sheet 1A, lines 13-19; leaf n1071",
+   "imageNumber": "n1071",
+   "summary": "Lines 13 to 19 of the sheet: Arthur and Mary Bemis, four children, and Mary’s father Dennis Fontaine.",
+   "facts": [
+    "Rent $15 a month",
+    "Ages at first marriage: 22 and 17",
+    "Dennis Fontaine is the father-in-law, a widower"
+   ],
+   "transcription": "Bemis Arthur H | Head | R | 15 | M | W | 38 | M | 22 | Vermont | Vermont | Vermont\nMary L. | Wife | F | W | 33 | M | 17 | Vermont | Massachusetts | Wisconsin\nHugh F. | son | 16 | S | Vermont\nJean M | daughter | 12 | S | Vermont\nDennis G. | son | 5 | S | Vermont\nArthur H. Jr. | son | 2 10/12 [age uncertain?] | S | Vermont\nFontaine Dennis | father in law | 68 | wd | Massachusetts | Canada French | Vermont",
+   "translation": null,
+   "people": [
+    "arthur-h-bemis-1891",
+    "mary-l-fontaine-1896",
+    "hugh-f-bemis-1914",
+    "jean-m-bemis-1917",
+    "dennis-g-bemis-1925",
+    "arthur-h-bemis-jr-1928",
+    "dennis-b-fontaine-1861"
+   ],
+   "place": "Westminster, Vermont",
+   "source": "src-1930-westminster-bemis",
+   "related": [
+    "art-bemis-1920",
+    "art-fontaine-1900",
+    "art-bemis-1950"
+   ]
+  },
+  {
+   "id": "art-bemis-1920",
+   "file": "bemis-1920-soundex-arthur.jpg",
+   "title": "Arthur H. Bemis, 1920 census index card",
+   "date": "1920",
+   "reference": "B520, Vermont; vol. 7, ED 138, sheet 6, line 39; leaf n1862",
+   "imageNumber": "n1862",
+   "summary": "An index card made from the 1920 census. The census page itself has not been read.",
+   "facts": [
+    "Windsor County",
+    "Son indexed as “F. Hugh”, 6"
+   ],
+   "transcription": "B520. Bemis, Arthur H | W | 29 | Vermont | Windsor [County] | Vol. 7, E.D. 138, Sheet 6, Line 39\nBemis, Mary L. | W | 23 | Vermont\n— F. Hugh | S | 6 | Vermont\n— Jean M | D | 2 5/12 | Vermont",
+   "translation": null,
+   "people": [
+    "arthur-h-bemis-1891",
+    "mary-l-fontaine-1896",
+    "hugh-f-bemis-1914",
+    "jean-m-bemis-1917"
+   ],
+   "place": "Windsor County, Vermont",
+   "source": "src-1920-soundex-bemis",
+   "related": [
+    "art-bemis-1930"
+   ]
+  },
+  {
+   "id": "art-fontaine-1900",
+   "file": "bemis-fontaine-1900-soundex.jpg",
+   "title": "Dennis B. Fontaine family, 1900 census index cards",
+   "date": "1900",
+   "reference": "F535, Vermont; vol. 12, ED 254, sheet 1, line 66; leaves n259 and n260",
+   "imageNumber": "n259-n260",
+   "summary": "Two index cards for one household, joined into one image.",
+   "facts": [
+    "Dennis born July 1861, Massachusetts",
+    "Josephine born Sept 1862, Wisconsin",
+    "Mary L. born Oct 1896, Vermont"
+   ],
+   "transcription": "Fontaine, Dennis B. | W | July 1861 | 38 | Massachusetts | Windham [County] | Windham town | Vol. 12, E.D. 254, Sheet 1, Line 66\nJosephine | W | Sept. 1862 | 37 | Wisconsin\nJohn F. | S | Apr. 1884 | 16 | Kansas\nCharles A. | S | Aug. 1886 | 13 | Kansas\nPeter E. | S | Dec. 1889 | 10 | Kansas\nMargaret M. | D | Feb. 1892 | 8 | Kansas\n[Card 2] Dennis | S | June 1894 | 5 | Vermont\nMary L | D | Oct 1896 | 3 | Vermont",
+   "translation": null,
+   "people": [
+    "dennis-b-fontaine-1861",
+    "josephine-fontaine-1862",
+    "mary-l-fontaine-1896",
+    "john-f-fontaine-1884",
+    "charles-a-fontaine-1886",
+    "peter-e-fontaine-1889",
+    "margaret-m-fontaine-1892",
+    "dennis-fontaine-1894"
+   ],
+   "place": "Windham, Vermont",
+   "source": "src-1900-soundex-fontaine",
+   "related": [
+    "art-bemis-1930"
+   ]
+  },
+  {
+   "id": "art-boucher-1920",
+   "file": "boucher-1920-census-burlington.jpg",
+   "title": "Arsène Boucher household, 1920 census",
+   "date": "Jan 1920",
+   "reference": "Chittenden County, ED 46, sheet 3B, lines 57-63; leaf n718. Soundex card for the same entry: soundex1920vt002, leaf n1300",
+   "imageNumber": "n718",
+   "summary": "Lines 57 to 63 of the sheet: the Boucher family at 169 North Street.",
+   "facts": [
+    "Arsène immigrated 1883, naturalised 1888",
+    "Arsène and Frederick both undertakers",
+    "Hattie’s mother born in French Canada"
+   ],
+   "transcription": "169 | Boucher Arsene | Head | O M | M W | 54 | M | 1883 | Na | 1888 | Canada | French | … | Undertaker | Undertaking\nHattie D | Wife | F W | 44 | M | Vermont | [father] Vermont | [mother] Canada, French | None\nFrederick J. | Son | 25 | S | Vermont | Undertaker\nClaudia | Daughter | 21 | S | Stenographer | Drug Co.\nRene | Son | 13 | S\nPaulita | Daughter | 9 | S\nLorraine | Daughter | 4 | S",
+   "translation": null,
+   "people": [
+    "arsene-boucher-1865",
+    "hattie-d-boucher-1875",
+    "rene-g-boucher-1906",
+    "frederick-j-boucher-1894",
+    "claudia-boucher-1898",
+    "paulita-boucher-1910",
+    "lorraine-boucher-1915"
+   ],
+   "place": "Burlington, Vermont",
+   "source": "src-1920-burlington-boucher",
+   "related": [
+    "art-boucher-1950"
+   ]
+  },
+  {
+   "id": "art-boucher-1950",
+   "file": "boucher-1950-census-burlington.jpg",
+   "title": "René and Hattie Boucher, 1950 census",
+   "date": "Apr 1950",
+   "reference": "Chittenden County, ED 4-17, sheet 24, lines 9-13 and 16; sample line 10; image 43290879-Vermont-160953-0025",
+   "imageNumber": "43290879-Vermont-160953-0025",
+   "summary": "The page heading with lines 9, 10 and 16, joined into one crop. Lines naming people who may be living were left out. The image joins the sheet heading to the family’s lines; intervening lines are left out, some because they show living people.",
+   "facts": [
+    "René, 43, mortician, own business",
+    "Henrietta U., 40",
+    "Hattie D., 76, widow, next door"
+   ],
+   "transcription": "165 | Boucher, Rene G | Head | W | M | 43 | Mar | Vt | mortician | undertaker | O\n— Henrietta U | wife | W | F | 40 | Mar | Vt\n169 | Boucher, Hattie D | Head | W | F | 76 | Wd | Vt",
+   "translation": null,
+   "people": [
+    "rene-g-boucher-1906",
+    "ursula-henrietta-boucher-1909",
+    "hattie-d-boucher-1875"
+   ],
+   "place": "Burlington, Vermont",
+   "source": "src-1950-burlington-boucher",
+   "related": [
+    "art-boucher-1920"
+   ]
+  },
+  {
+   "id": "art-lariviere-1920",
+   "file": "boucher-lariviere-1920-soundex.jpg",
+   "title": "Joseph Lariviere family, 1920 census index cards",
+   "date": "Jan 1920",
+   "reference": "Chittenden County, ED 47, sheet 14, from line 46; schedule leaf n765; Soundex L616 leaves n1808-n1809. Card and schedule count as one source.",
+   "imageNumber": "n1808-n1809",
+   "summary": "Index cards for a Burlington family with a daughter “U Ursula”, 10, who is probably René Boucher’s future wife. The image joins parts of two microfilm frames.",
+   "facts": [
+    "87 Rose Street",
+    "Immigrated 1900",
+    "Link to René’s wife graded Probable"
+   ],
+   "transcription": "L616. Lariviere Joseph | W | 40 | Canada | 1900 Pa | Chittenden | Burlington | Rose 87 | Vol. 4, E.D. 47, Sheet 14, Line 46\nPamelia | W | 38 | Canada | Pa\nBernadette | D | 16\nBeatrice | D | 15\nIrene | D | 12\nU Ursula | D | 10\n[Card 2] Cecile | D | 8\nPhillip | S | 6\nOscar | S | 4 6/12\nMartha | D | 2 [?]/12\n(all children born in Vermont)",
+   "translation": null,
+   "people": [
+    "joseph-lariviere-1879",
+    "pamelia-lariviere-1881",
+    "ursula-henrietta-boucher-1909",
+    "bernadette-lariviere",
+    "beatrice-lariviere",
+    "irene-lariviere",
+    "cecile-lariviere",
+    "phillip-lariviere",
+    "oscar-lariviere",
+    "martha-lariviere"
+   ],
+   "place": "Burlington, Vermont",
+   "source": "src-1920-burlington-lariviere",
+   "related": [
+    "art-boucher-1950"
+   ]
+  },
+  {
+   "id": "art-metcalf-1920",
+   "file": "bemis-metcalf-1920-census.jpg",
+   "title": "Raymond D. Metcalf household, 1920 census",
+   "date": "Jan 1920",
+   "reference": "Windham County, ED 128, sheet 1B, lines 73–78, School Street; schedule leaf n496. Card and schedule count as one source.",
+   "imageNumber": "n496",
+   "summary": "Emma L. Metcalf, 5, on her parents’ farm in Westminster, with her grandmother Lucretia.",
+   "facts": [
+    "School Street, Westminster",
+    "Raymond’s father was born in New Hampshire",
+    "Lucretia, 79, was a widow"
+   ],
+   "transcription": "Metcalf, Raymond D | Head | 33 | Vermont | Farmer, General farm\n( — ) Marjory | Wife | 27 | Connecticut\n( — ) Emma L | Daughter | 5 | Vermont\n( — ) Raymond O[?] | Son | 4 | Vermont\n( — ) Eugene K | Son | 2 | Vermont\n( — ) Lucretia | Mother | 79 | Wd",
+   "translation": null,
+   "people": [
+    "emma-bemis-1915",
+    "raymond-d-metcalf-1886",
+    "marjory-metcalf-1892",
+    "raymond-metcalf-1915",
+    "eugene-k-metcalf-1917",
+    "lucretia-metcalf-1840"
+   ],
+   "place": "Westminster, Vermont",
+   "source": "src-1920-westminster-metcalf",
+   "related": [
+    "art-metcalf-1900"
+   ]
+  },
+  {
+   "id": "art-metcalf-1900",
+   "file": "bemis-metcalf-1900-soundex.jpg",
+   "title": "George W. Metcalf family, 1900 census index card",
+   "date": "1900",
+   "reference": "M324, Vermont; vol. 12, ED 262, sheet 7, line 94; leaf n1188",
+   "imageNumber": "n1188",
+   "summary": "Index card that names both of Raymond’s parents.",
+   "facts": [
+    "Raymond is listed as Ray D., born Sept 1886"
+   ],
+   "transcription": "M324. Metcalf, Geo. W | W | Dec 1836 | 64 | New Hampshire | Windham | Westminster Town | Vol. 12, E.D. 262, Sheet 7, Line 94\nLucritia R | W | July 1840 | 59 | Vermont\nHerbert G[?] | S | March 1876 | 24 | Vermont\nWallace [?] | S | July 1880 | 19 | Vermont\nRay D | S | Sept 1886 | 13 | Vermont",
+   "translation": null,
+   "people": [
+    "george-w-metcalf-1836",
+    "lucretia-metcalf-1840",
+    "herbert-metcalf-1876",
+    "wallace-metcalf-1880",
+    "raymond-d-metcalf-1886"
+   ],
+   "place": "Westminster, Vermont",
+   "source": "src-1900-soundex-metcalf",
+   "related": [
+    "art-metcalf-1920"
+   ]
+  },
+  {
+   "id": "art-ward-1880",
+   "file": "boucher-ward-1880-census.jpg",
+   "title": "Henry Ward household, 1880 census",
+   "date": "5 Jun 1880",
+   "reference": "Chittenden County, ED 65, page 12, dwelling 108, family 117; leaf n85",
+   "imageNumber": "n85",
+   "summary": "A young Burlington barber with his wife Delima and a daughter Hattie, 5.",
+   "facts": [
+    "Henry was a barber, the trade Arsène Boucher later followed",
+    "Parents’ birthplaces were left blank"
+   ],
+   "transcription": "Ward Henry | M | 24 | Head | Barber | Vermont\n— Delima | F | 24 | Wife | Keepinghouse | \"\n— Hattie | F | 5 | Daughter | \"\n— Cora | F | 2 | Daughter | \"\n— Joseph H | M | [?]/12 Jan | Son | \"",
+   "translation": null,
+   "people": [
+    "henry-ward-1856",
+    "delima-ward-1856",
+    "hattie-d-boucher-1875",
+    "clara-ward-1878",
+    "joseph-h-ward-1880"
+   ],
+   "place": "Burlington, Vermont",
+   "source": "src-1880-burlington-ward",
+   "related": [
+    "art-ward-1900"
+   ]
+  },
+  {
+   "id": "art-ward-1900",
+   "file": "boucher-ward-1900-soundex.jpg",
+   "title": "Henry Ward family, 1900 census index card",
+   "date": "1900",
+   "reference": "W630, Vermont; vol. 4, ED 68, sheet 20[?], line 55; leaf n2540",
+   "imageNumber": "n2540",
+   "summary": "The Wards at 18 Poplar Street, Burlington. Hattie is no longer at home.",
+   "facts": [
+    "Delima born in French Canada, Aug 1856"
+   ],
+   "transcription": "W630. Ward, Henry | W | Nov 1856 | 43 | Vermont | Chittenden | Burlington | Poplar 18 | Vol. 4, E.D. 68, Sheet 20[?], Line 55\nDelima | W | Aug 1856 | 43 | Canada (Fr) | NR\nClara | D | Apr 1878 | 22 | Vermont\nJoseph H | S | Jan 1880 | 20 | Vermont\nEvelyn | D | Apr 1889 | 11 | Vermont",
+   "translation": null,
+   "people": [
+    "henry-ward-1856",
+    "delima-ward-1856",
+    "clara-ward-1878",
+    "joseph-h-ward-1880",
+    "evelyn-ward-1889"
+   ],
+   "place": "Burlington, Vermont",
+   "source": "src-1900-soundex-ward",
+   "related": [
+    "art-ward-1880"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "id": "lead-ernest-lucy-disproven",
+   "child": "hugh-f-bemis-1914",
+   "role": "father",
+   "name": "Ernest E. Bemis",
+   "dates": "",
+   "claim": "Ernest and Lucy (Thurber) Bemis also had a son Hugh and a son Gordon, so they were tested as Hugh F.’s parents.",
+   "caution": "Disproved: in 1950 their son Hugh E. was 21 and at home in New Hampshire, while Hugh F. was 36 in Westminster.",
+   "settle": "Settled.",
+   "grade": "Disproven",
+   "sources": [
+    "src-1950-sullivan-bemis",
+    "src-1950-westminster-bemis"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Westminster, Vermont",
+   "lat": 43.0681,
+   "lon": -72.4543
+  },
+  {
+   "name": "Burlington, Vermont",
+   "lat": 44.4759,
+   "lon": -73.2121
+  },
+  {
+   "name": "Colchester, Vermont",
+   "lat": 44.5439,
+   "lon": -73.1479
+  },
+  {
+   "name": "Windham, Vermont",
+   "lat": 43.1745,
+   "lon": -72.727
+  },
+  {
+   "name": "Rockingham, Vermont",
+   "lat": 43.187,
+   "lon": -72.488
+  },
+  {
+   "name": "Windsor County, Vermont",
+   "lat": 43.58,
+   "lon": -72.59
+  },
+  {
+   "name": "Vermont",
+   "lat": 44,
+   "lon": -72.7
+  },
+  {
+   "name": "Massachusetts",
+   "lat": 42.3,
+   "lon": -71.8
+  },
+  {
+   "name": "Wisconsin",
+   "lat": 44.5,
+   "lon": -89.5
+  },
+  {
+   "name": "Kansas",
+   "lat": 38.5,
+   "lon": -98
+  },
+  {
+   "name": "Canada",
+   "lat": 56.1,
+   "lon": -106.3
+  },
+  {
+   "name": "Connecticut",
+   "lat": 41.6,
+   "lon": -72.7
+  },
+  {
+   "name": "New Hampshire",
+   "lat": 43.7,
+   "lon": -71.6
+  }
+ ],
+ "openSlots": [
+  {
+   "person": "arthur-h-bemis-1891",
+   "missing": "father",
+   "nextRecord": "His birth (about 1891) or marriage (about 1913–14) in FamilySearch “Vermont, Vital Records, 1760–2008” (free sign-in)."
+  },
+  {
+   "person": "arthur-h-bemis-1891",
+   "missing": "mother",
+   "nextRecord": "Same records."
+  },
+  {
+   "person": "dennis-b-fontaine-1861",
+   "missing": "father",
+   "nextRecord": "His death record after 1930 in FamilySearch “Vermont, Vital Records, 1760–2008” (free sign-in), and Massachusetts births, July 1861."
+  },
+  {
+   "person": "dennis-b-fontaine-1861",
+   "missing": "mother",
+   "nextRecord": "Same records."
+  },
+  {
+   "person": "josephine-fontaine-1862",
+   "missing": "father",
+   "nextRecord": "Her Vermont death record between 1900 and 1930; Kansas marriage about 1883."
+  },
+  {
+   "person": "josephine-fontaine-1862",
+   "missing": "mother",
+   "nextRecord": "Same records."
+  },
+  {
+   "person": "arsene-boucher-1865",
+   "missing": "father",
+   "nextRecord": "Marriage to Hattie about 1893–94 in FamilySearch “Vermont, Vital Records, 1760–2008” (free sign-in); then baptism at Henryville, Quebec."
+  },
+  {
+   "person": "arsene-boucher-1865",
+   "missing": "mother",
+   "nextRecord": "Same records."
+  },
+  {
+   "person": "marjory-metcalf-1892",
+   "missing": "father",
+   "nextRecord": "Marriage to Raymond Metcalf, about 1913–14, or Emma’s 1914–15 birth, in FamilySearch “Vermont, Vital Records, 1760–2008” (free sign-in)."
+  },
+  {
+   "person": "marjory-metcalf-1892",
+   "missing": "mother",
+   "nextRecord": "Marriage to Raymond Metcalf, about 1913–14, or Emma’s 1914–15 birth, in FamilySearch “Vermont, Vital Records, 1760–2008” (free sign-in)."
+  },
+  {
+   "person": "george-w-metcalf-1836",
+   "missing": "father",
+   "nextRecord": "His Vermont death record, 1900–1920, in FamilySearch “Vermont, Vital Records, 1760–2008” (free sign-in); then New Hampshire births, 1836."
+  },
+  {
+   "person": "george-w-metcalf-1836",
+   "missing": "mother",
+   "nextRecord": "His Vermont death record, 1900–1920, in FamilySearch “Vermont, Vital Records, 1760–2008” (free sign-in); then New Hampshire births, 1836."
+  },
+  {
+   "person": "lucretia-metcalf-1840",
+   "missing": "father",
+   "nextRecord": "Her Vermont death record, after 1920, in FamilySearch “Vermont, Vital Records, 1760–2008” (free sign-in)."
+  },
+  {
+   "person": "lucretia-metcalf-1840",
+   "missing": "mother",
+   "nextRecord": "Her Vermont death record, after 1920, in FamilySearch “Vermont, Vital Records, 1760–2008” (free sign-in)."
+  },
+  {
+   "person": "henry-ward-1856",
+   "missing": "father",
+   "nextRecord": "His death record, 1900–1920, in FamilySearch “Vermont, Vital Records, 1760–2008” (free sign-in); 1860 and 1870 Burlington censuses."
+  },
+  {
+   "person": "henry-ward-1856",
+   "missing": "mother",
+   "nextRecord": "His death record, 1900–1920, in FamilySearch “Vermont, Vital Records, 1760–2008” (free sign-in); 1860 and 1870 Burlington censuses."
+  },
+  {
+   "person": "delima-ward-1856",
+   "missing": "father",
+   "nextRecord": "Marriage to Henry Ward, about 1873–75, in FamilySearch “Vermont, Vital Records, 1760–2008” (free sign-in)."
+  },
+  {
+   "person": "delima-ward-1856",
+   "missing": "mother",
+   "nextRecord": "Marriage to Henry Ward, about 1873–75, in FamilySearch “Vermont, Vital Records, 1760–2008” (free sign-in)."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Hugh R. Bemis’s parents",
+   "checked": "Ready Funeral obituary page, full text",
+   "result": "found",
+   "detail": "Names Hugh F. and Emma L. Bemis, and Jane and Tim Hubbard."
+  },
+  {
+   "question": "Hugh F. Bemis as a child",
+   "checked": "1920 Vermont Soundex B520, soundex1920vt003, leaves about n1857–n1934",
+   "result": "found",
+   "detail": "Only one Bemis child named Hugh, in Arthur H.’s household. The schedule itself (ED 138) was not read."
+  },
+  {
+   "question": "Arthur H. Bemis in 1900",
+   "checked": "1900 Vermont Soundex B520, soundex1900vt004, leaves n2524–n2651 except n2596–n2603",
+   "result": "not found",
+   "detail": "Neither Arthur nor a Hugh A. Bemis as head. Heads J–Z after n2651 not viewed."
+  },
+  {
+   "question": "Arthur H. or Hugh A. Bemis in Rockingham in 1910",
+   "checked": "13thcensus1910po1618unit, leaves n1063–n1179 (ED 257 onward, Saxtons River and Bellows Falls), name columns only; some frames are blurred, including n1067, n1105, n1112, n1118 and n1142",
+   "result": "not found",
+   "detail": "Three Bemis households seen, headed by David J., David L. and Emma J.; no Arthur or Hugh."
+  },
+  {
+   "question": "Hugh A. Bemis in printed genealogies",
+   "checked": "Draper, Bemis History and Genealogy (1900), text search; Hayes, Rockingham (1907); Lovell, Rockingham (1958)",
+   "result": "not found",
+   "detail": "No chain to the published Bemis genealogy, so the Watertown Bemises are not attached."
+  },
+  {
+   "question": "Arsène Boucher in 1900",
+   "checked": "1900 Vermont Soundex B260, soundex1900vt003, heads beginning A, leaves about n747–n762",
+   "result": "not found",
+   "detail": "No Arsene card."
+  },
+  {
+   "question": "Emma Bemis’s maiden name; Fontaine and Penor families",
+   "checked": "Web searches for obituaries, town reports and genealogies",
+   "result": "not found",
+   "detail": "Westminster town reports of the 1940s may name her as clerk. The owner has since given the name as Metcalf."
+  },
+  {
+   "question": "Find a Grave memorials 17384489 (Ursula Boucher), 19359516 and 19359525 (Lariviere)",
+   "checked": "findagrave.com",
+   "result": "blocked",
+   "detail": "403. Owner: open the pages in a browser and save the family links and stone photograph."
+  },
+  {
+   "question": "Lariviere–Phaneuf marriage, 1902",
+   "checked": "websites.umich.edu/~bobwolfe/gen/mn/m5597x5601.htm and person pages g5601, g5597; mytrees.com",
+   "result": "blocked",
+   "detail": "Browser check on the Michigan site; timeout on mytrees. Owner: open the Michigan page by hand. It appears to quote the parish entries."
+  },
+  {
+   "question": "Arthur Hugh Bemis index line",
+   "checked": "ancestry.com records page",
+   "result": "blocked",
+   "detail": "403."
+  },
+  {
+   "question": "Bemis, Boucher and Couillard obituaries",
+   "checked": "legacy.com, tributearchive.com, obits.masslive.com, billiongraves.com",
+   "result": "blocked",
+   "detail": "403 on each."
+  },
+  {
+   "question": "Vermont newspapers",
+   "checked": "Chronicling America / loc.gov",
+   "result": "blocked",
+   "detail": "Server error 520 when tried. Not yet searched."
+  },
+  {
+   "question": "Vermont birth, marriage and death records",
+   "checked": "FamilySearch, Vermont Vital Records 1760–2008",
+   "result": "blocked",
+   "detail": "Sign-in needed. Owner: sign in, then look up the records listed under open slots."
+  },
+  {
+   "question": "Quebec parish registers for Boucher, Lanoue, Lariviere and Phaneuf",
+   "checked": "Not searched",
+   "result": "blocked",
+   "detail": "Held back until a marriage record names the parents. Drouin (Généalogie Québec) and PRDH need a subscription; FamilySearch has the Quebec Catholic registers free with sign-in."
+  },
+  {
+   "question": "Emma Metcalf’s parents",
+   "checked": "1920 Vermont Soundex M324, soundex1920vt020, leaves about n15–n124, and Westminster ED 128 sheet 1B",
+   "result": "found",
+   "detail": "Emma L., 5, daughter of Raymond D. and Marjory. Cards after n124 were not viewed."
+  },
+  {
+   "question": "Raymond Metcalf’s father",
+   "checked": "1900 Vermont Soundex M324, soundex1900vt025, leaves n1090–n1339",
+   "result": "found",
+   "detail": "Ray D. with Geo. W. and Lucretia R., leaf n1188."
+  },
+  {
+   "question": "Raymond Metcalf in 1930",
+   "checked": "1930 Westminster, 15thcensus2432unit, name columns on leaves n1061–n1100",
+   "result": "not found",
+   "detail": "Rollo, Harry P. and Florence E. Metcalf were there; no link to Raymond has been shown."
+  },
+  {
+   "question": "Hattie Ward’s parents",
+   "checked": "1900 Vermont Soundex W630, soundex1900vt040, leaves n2476–n2670; 1880 Burlington, 10thcensus1343unit, name columns at reduced size on leaves n54–n233 and n282–n329",
+   "result": "found",
+   "detail": "Henry and Delima Ward with Hattie, 5, leaf n85. No other Ward family there with a Hattie of the right age was seen; leaves n234–n281 were not viewed. 1900 Ward cards before n2476 were not viewed."
+  },
+  {
+   "question": "David J. Bemis with a son Hugh, 1880",
+   "checked": "1880 Rockingham, 10thcensus1349unit, leaves n440–n479",
+   "result": "not found",
+   "detail": "David J. had three daughters. No Hugh Bemis on these leaves."
+  },
+  {
+   "question": "Lariviere and Phaneuf families of Saint-Barnabé-Sud",
+   "checked": "University of Michigan family pages by Bob Wolfe; mytrees.com",
+   "result": "blocked",
+   "detail": "Bot check on the first, time-out on the second. Owner: open the pages in a normal browser, or look up the October 1902 marriage on FamilySearch."
+  },
+  {
+   "question": "Metcalf and Peck family pages",
+   "checked": "Ancestry and MyHeritage search-result snippets; davismemorialchapel.net obituary",
+   "result": "blocked",
+   "detail": "Ancestry was seen only as a snippet and the obituary page was not found. Owner: view the Ancestry entry if you have an account."
+  },
+  {
+   "question": "Arsène Boucher’s parents, independent of Nos Origines",
+   "checked": "Open web search; Find a Grave",
+   "result": "not found",
+   "detail": "Find a Grave refused access. No record naming his parents was opened. Owner: search his marriage to Hattie Ward, about 1893–94, in FamilySearch “Vermont, Vital Records, 1760–2008” (free sign-in)."
+  }
+ ]
+}

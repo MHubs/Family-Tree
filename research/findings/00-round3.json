@@ -1,0 +1,1603 @@
+{
+ "people": [
+  {
+   "id": "william-cutler-stimpson",
+   "name": "William Cutter Stimpson",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "26 Mar 1797",
+    "place": "Virginia",
+    "sources": [
+     "src-r3-hall-gen",
+     "src-r3-stimpson-d-1875"
+    ]
+   },
+   "death": {
+    "date": "4 Jul 1875",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-r3-stimpson-d-1875",
+     "src-r3-hall-gen"
+    ]
+   },
+   "occupation": "Clerk in a missionary house",
+   "story": "William was born in Virginia to Boston parents and spent most of his life in Massachusetts. He was a clerk in a missionary house. His death was reported from Claremont, where his daughter had married the Rev. Isaac Hubbard.",
+   "notes": "The 1906 Native Ministry spells his middle name Cutler. His marriage record and the Hall genealogy both have Cutter, his grandmother’s maiden name. His death card gives the birthplace as “Peterboro, Virginia”, probably Petersburg."
+  },
+  {
+   "id": "elizabeth-call-stimpson",
+   "name": "Elizabeth Call Davis",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "Aug 1802",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r3-stimpson-d-1869"
+    ]
+   },
+   "death": {
+    "date": "1 Mar 1869",
+    "place": "Cambridge, Massachusetts",
+    "sources": [
+     "src-r3-stimpson-d-1869"
+    ]
+   },
+   "notes": "Davis was her maiden name and Call her middle name. Birth month worked out from her age at death: 66 years, 6 months, 14 days."
+  },
+  {
+   "id": "elizabeth-davis-stimpson",
+   "name": "Elizabeth Davis Stimpson",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1831",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r3-stimpson-m-1852"
+    ]
+   },
+   "notes": "She gave her age as 21 in April 1852."
+  },
+  {
+   "id": "charles-stimpson-1766",
+   "name": "Charles Stimpson",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "9 Nov 1766",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "29 Jul 1840",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   }
+  },
+  {
+   "id": "eleanor-hall-1764",
+   "name": "Eleanor Hall",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "23 Jul 1764",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r3-medford-vr",
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "21 Aug 1853",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r3-hall-d-1853",
+     "src-r3-hall-gen"
+    ]
+   },
+   "story": "Eleanor was ten when Paul Revere rode through Medford in April 1775 and woke the captain of the minutemen, generally taken to be her father.",
+   "notes": "The typed Boston register gives her age as 81 and spells her family name Hull. The family record has the same death date with age 89, which fits her Medford birth record."
+  },
+  {
+   "id": "charles-davis-boston",
+   "name": "Charles Davis",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "hannah-davis-boston",
+   "name": "Hannah (surname unknown) Davis",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "recompense-stimpson",
+   "name": "Recompense Wadsworth Stimpson",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "isaac-hall-1740",
+   "name": "Captain Isaac Hall",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "24 Jan 1740",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r3-medford-vr",
+     "src-r3-cutter-gen"
+    ]
+   },
+   "occupation": "Probably a distiller; militia captain",
+   "story": "Isaac Hall commanded Medford’s company in 1775. Paul Revere wrote that on his ride to Lexington he “awaked the Captain of the Minute men” in Medford, and the Paul Revere House links that line to Isaac Hall’s home. The Hall genealogy says he led his company at Bunker Hill.",
+   "notes": "Born in January 1739 by the old calendar, 1740 by the new. His death is in conflict: 24 November 1789 in the Hall genealogy, 24 November 1805 aged 66 in a family Bible copied in the Cutter genealogy."
+  },
+  {
+   "id": "abigail-cutter-1742",
+   "name": "Abigail Cutter",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "12 Feb 1742",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r3-cutter-gen"
+    ]
+   },
+   "death": {
+    "date": "25 Sep 1825",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   }
+  },
+  {
+   "id": "andrew-hall-1698",
+   "name": "Andrew Hall",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "5 May 1698",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "22 Jun 1750",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   }
+  },
+  {
+   "id": "abigail-walker-hall",
+   "name": "Abigail Walker",
+   "sex": "F",
+   "living": false,
+   "death": {
+    "date": "26 Aug 1785",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   }
+  },
+  {
+   "id": "timothy-walker-woburn",
+   "name": "Timothy Walker",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "elizabeth-fowle-walker",
+   "name": "Elizabeth Fowle",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "ebenezer-cutter",
+   "name": "Ebenezer Cutter",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "sarah-cutter-cutter",
+   "name": "Sarah Cutter",
+   "sex": "F",
+   "living": false,
+   "notes": "Both her maiden and married names were Cutter."
+  },
+  {
+   "id": "jonathan-delano-1648",
+   "name": "Lt. Jonathan Delano",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1648",
+    "place": "",
+    "sources": [
+     "src-r3-delano-page"
+    ]
+   },
+   "death": {
+    "date": "Dec 1720",
+    "place": "Dartmouth, Massachusetts",
+    "sources": [
+     "src-r3-delano-page",
+     "src-r3-delano-gen"
+    ]
+   },
+   "story": "Jonathan settled at Dartmouth and served under Benjamin Church in King Philip’s War. Church’s account mentions a “Mr. Dillano, who was acquainted with the ground and the Indian language”."
+  },
+  {
+   "id": "mercy-warren-1658",
+   "name": "Mercy Warren",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "20 Feb 1658",
+    "place": "",
+    "sources": [
+     "src-r3-warren-will"
+    ]
+   },
+   "death": {
+    "date": "after 6 Nov 1727",
+    "place": "",
+    "sources": [
+     "src-r3-delano-gen"
+    ]
+   },
+   "notes": "Her son Jabez mentions her as living in a letter of 6 November 1727."
+  },
+  {
+   "id": "nathaniel-warren-1624",
+   "name": "Nathaniel Warren",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1624",
+    "place": "Plymouth, Massachusetts",
+    "sources": [
+     "src-r3-warren-will"
+    ]
+   },
+   "death": {
+    "date": "1667",
+    "place": "Plymouth, Massachusetts",
+    "sources": [
+     "src-r3-warren-will"
+    ]
+   }
+  },
+  {
+   "id": "sarah-walker-warren",
+   "name": "Sarah Walker",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "richard-warren-mayflower",
+   "name": "Richard Warren",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "",
+    "place": "England",
+    "sources": [
+     "src-r3-delano-gen"
+    ]
+   },
+   "death": {
+    "date": "1628",
+    "place": "Plymouth, Massachusetts",
+    "sources": [
+     "src-r3-delano-gen"
+    ]
+   },
+   "story": "Richard Warren was a passenger on the Mayflower in 1620."
+  },
+  {
+   "id": "elizabeth-warren",
+   "name": "Elizabeth (surname unproven) Warren",
+   "sex": "F",
+   "living": false,
+   "notes": "The Delano genealogy gives her surname as Juatt or Ivatt. That has not been checked against a modern source."
+  },
+  {
+   "id": "philip-delano",
+   "name": "Philip Delano (de la Noye)",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "hannah-hubbard-melyn",
+   "name": "Hannah Hubbard",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1637",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-r3-sunderland"
+    ]
+   },
+   "death": {
+    "date": "1717",
+    "place": "",
+    "sources": [
+     "src-r3-sunderland"
+    ]
+   }
+  },
+  {
+   "id": "jacob-melyn",
+   "name": "Jacob Melyn",
+   "sex": "M",
+   "living": false,
+   "occupation": "Leather merchant"
+  },
+  {
+   "id": "joanna-melyn",
+   "name": "Joanna Melyn",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "jonathan-dickinson-1688",
+   "name": "Rev. Jonathan Dickinson",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "22 Apr 1688",
+    "place": "Hatfield, Massachusetts",
+    "sources": [
+     "src-r3-dickinson-gen"
+    ]
+   },
+   "death": {
+    "date": "Oct 1747",
+    "place": "Elizabeth, New Jersey",
+    "sources": [
+     "src-r3-dickinson-gen"
+    ]
+   },
+   "occupation": "Minister",
+   "story": "Jonathan Dickinson was the first president of the College of New Jersey, now Princeton. His wife Joanna was a granddaughter of George Hubbard of Guilford. He was a first cousin of Ebenezer Dickinson, the great-great-great-grandfather of the poet Emily.",
+   "notes": "Sources differ on whether he died on 7 or 17 October."
+  },
+  {
+   "id": "isaac-hubbard-1667",
+   "name": "Deacon Isaac Hubbard",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "16 Jan 1667",
+    "place": "",
+    "sources": [
+     "src-r3-sunderland",
+     "src-r3-hatfield"
+    ]
+   },
+   "death": {
+    "date": "Aug 1750",
+    "place": "Sunderland, Massachusetts",
+    "sources": [
+     "src-r3-sunderland",
+     "src-r3-hatfield"
+    ]
+   }
+  },
+  {
+   "id": "anna-warner-hubbard",
+   "name": "Anna Warner",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "17 Nov 1669",
+    "place": "",
+    "sources": [
+     "src-r3-sunderland"
+    ]
+   },
+   "death": {
+    "date": "26 Jun 1750",
+    "place": "",
+    "sources": [
+     "src-r3-sunderland"
+    ]
+   }
+  },
+  {
+   "id": "isaac-hubbard-1695",
+   "name": "Isaac Hubbard of Sunderland",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "14 Jan 1695",
+    "place": "Hatfield, Massachusetts",
+    "sources": [
+     "src-r3-sunderland"
+    ]
+   },
+   "death": {
+    "date": "5 Jul 1763",
+    "place": "",
+    "sources": [
+     "src-r3-sunderland"
+    ]
+   }
+  },
+  {
+   "id": "christian-gunn",
+   "name": "Christian Gunn",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "5 Sep 1702",
+    "place": "Hatfield, Massachusetts",
+    "sources": [
+     "src-r3-sunderland"
+    ]
+   },
+   "death": {
+    "date": "5 Feb 1744",
+    "place": "",
+    "sources": [
+     "src-r3-sunderland"
+    ]
+   },
+   "notes": "Sister of Nathaniel Gunn, whose great-granddaughter Lucretia Gunn married Samuel Fowler Dickinson in 1802. They were the grandparents of the poet Emily Dickinson."
+  },
+  {
+   "id": "daniel-hubbard-1699",
+   "name": "Daniel Hubbard of Sunderland",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "30 Apr 1699",
+    "place": "Hatfield, Massachusetts",
+    "sources": [
+     "src-r3-sunderland"
+    ]
+   },
+   "death": {
+    "date": "30 May 1779",
+    "place": "",
+    "sources": [
+     "src-r3-sunderland"
+    ]
+   }
+  },
+  {
+   "id": "mary-gunn-hubbard",
+   "name": "Mary Gunn",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "9 Aug 1698",
+    "place": "Hatfield, Massachusetts",
+    "sources": [
+     "src-r3-sunderland"
+    ]
+   },
+   "death": {
+    "date": "14 Jan 1790",
+    "place": "",
+    "sources": [
+     "src-r3-sunderland"
+    ]
+   },
+   "notes": "Sister of Nathaniel Gunn, whose great-granddaughter Lucretia Gunn married Samuel Fowler Dickinson in 1802. They were the grandparents of the poet Emily Dickinson."
+  },
+  {
+   "id": "john-hubbard-1693",
+   "name": "Deacon John Hubbard of Hatfield",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "20 Apr 1693",
+    "place": "Hatfield, Massachusetts",
+    "sources": [
+     "src-r3-hatfield"
+    ]
+   },
+   "death": {
+    "date": "25 Aug 1778",
+    "place": "",
+    "sources": [
+     "src-r3-hatfield"
+    ]
+   }
+  },
+  {
+   "id": "elisha-hubbard-1721",
+   "name": "Elisha Hubbard",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "4 Sep 1721",
+    "place": "",
+    "sources": [
+     "src-r3-hatfield"
+    ]
+   },
+   "death": {
+    "date": "11 Apr 1768",
+    "place": "",
+    "sources": [
+     "src-r3-hatfield"
+    ]
+   }
+  },
+  {
+   "id": "john-hubbard-1764",
+   "name": "John Hubbard of Hatfield",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "1764",
+    "place": "",
+    "sources": [
+     "src-r3-hatfield"
+    ]
+   },
+   "death": {
+    "date": "22 Jul 1804",
+    "place": "",
+    "sources": [
+     "src-r3-hatfield"
+    ]
+   },
+   "story": "John married Ruth Dickinson in 1790. He was a third cousin of Isaac Hubbard of Claremont."
+  },
+  {
+   "id": "ruth-dickinson-1765",
+   "name": "Ruth Dickinson",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "25 Feb 1765",
+    "place": "",
+    "sources": [
+     "src-r3-dickinson-gen"
+    ]
+   },
+   "death": {
+    "date": "24 Nov 1837",
+    "place": "",
+    "sources": [
+     "src-r3-dickinson-gen",
+     "src-r3-hatfield"
+    ]
+   }
+  }
+ ],
+ "parentage": [
+  {
+   "child": "elizabeth-davis-stimpson",
+   "father": "william-cutler-stimpson",
+   "mother": "elizabeth-call-stimpson",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Her 1852 marriage record names her father, William C. Stimpson. Native Ministry (1906) names both parents, and they married in Boston in 1823.",
+   "sources": [
+    "src-r3-stimpson-m-1852",
+    "src-r3-stimpson-m-1823",
+    "src-hub-ministry"
+   ]
+  },
+  {
+   "child": "william-cutler-stimpson",
+   "father": "charles-stimpson-1766",
+   "mother": "eleanor-hall-1764",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "His death card names Charles and Elenor, born in Boston and Medford. The Hall genealogy, copied from a Stimpson family record, lists William Cutter among their children with the same death date, 4 July 1875.",
+   "sources": [
+    "src-r3-stimpson-d-1875",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "elizabeth-call-stimpson",
+   "father": "charles-davis-boston",
+   "mother": "hannah-davis-boston",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named only in her 1869 death record.",
+   "sources": [
+    "src-r3-stimpson-d-1869"
+   ]
+  },
+  {
+   "child": "charles-stimpson-1766",
+   "father": "recompense-stimpson",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Hall genealogy, from a family record. No birth record has been read.",
+   "sources": [
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "eleanor-hall-1764",
+   "father": "isaac-hall-1740",
+   "mother": "abigail-cutter-1742",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Medford’s vital records name her parents. Her death record, the Hall genealogy and a family Bible all agree.",
+   "sources": [
+    "src-r3-medford-vr",
+    "src-r3-hall-d-1853",
+    "src-r3-hall-gen",
+    "src-r3-cutter-gen"
+   ]
+  },
+  {
+   "child": "isaac-hall-1740",
+   "father": "andrew-hall-1698",
+   "mother": "abigail-walker-hall",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Medford’s vital records name his parents as Andrew and Abigail. The Hall genealogy cites the settlement of Andrew’s estate, with a share for Isaac.",
+   "sources": [
+    "src-r3-medford-vr",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "abigail-walker-hall",
+   "father": "timothy-walker-woburn",
+   "mother": "elizabeth-fowle-walker",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hall genealogy only.",
+   "sources": [
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "abigail-cutter-1742",
+   "father": "ebenezer-cutter",
+   "mother": "sarah-cutter-cutter",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Cutter and Hall genealogies agree. No original entry has been read.",
+   "sources": [
+    "src-r3-cutter-gen",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "mercy-delano-1686",
+   "father": "jonathan-delano-1648",
+   "mother": "mercy-warren-1658",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Dartmouth records the birth of Mercy, daughter of Jonathan, on 27 October 1686, eight years after he married Mercy Warren. The Delano and Hatch genealogies join Jonathan’s daughter to Joseph Hatch, though the Delano book calls her Mary. Jonathan’s will is reported to name a “daughter Mercy Hatch”. The will itself has not been read; it would make this Proven.",
+   "sources": [
+    "src-hub-dartmouth",
+    "src-r3-dartmouth-m",
+    "src-r3-delano-gen",
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "jonathan-delano-1648",
+   "father": "philip-delano",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Philip’s will does not name him. The case rests on the rare surname and land at Dartmouth.",
+   "sources": [
+    "src-r3-delano-page",
+    "src-r3-delano-gen"
+   ]
+  },
+  {
+   "child": "mercy-warren-1658",
+   "father": "nathaniel-warren-1624",
+   "mother": "sarah-walker-warren",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Her marriage entry calls her daughter of Nathaniel, deceased, of Plymouth. Her birth is listed among his children, and his will names his wife Sarah.",
+   "sources": [
+    "src-r3-dartmouth-m",
+    "src-r3-warren-will"
+   ]
+  },
+  {
+   "child": "nathaniel-warren-1624",
+   "father": "richard-warren-mayflower",
+   "mother": "elizabeth-warren",
+   "fatherGrade": "Probable",
+   "motherGrade": "Proven",
+   "why": "His will names his mother, “Mistress Elizabeth Warren”, and his brother and sisters. That Richard was his father comes from the Delano genealogy; no original record has been read for it here.",
+   "sources": [
+    "src-r3-warren-will",
+    "src-r3-delano-gen"
+   ]
+  },
+  {
+   "child": "hannah-hubbard-melyn",
+   "father": "george-hubbard-of-guilford",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Sunderland town history. George’s will has not been read.",
+   "sources": [
+    "src-r3-sunderland"
+   ]
+  },
+  {
+   "child": "joanna-melyn",
+   "father": "jacob-melyn",
+   "mother": "hannah-hubbard-melyn",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Dickinson genealogy calls her daughter of “Jacobeth and Hannah (Hubbard) Melyn”. The Sunderland history separately gives Hannah Hubbard’s husband as Jacob Melyn.",
+   "sources": [
+    "src-r3-dickinson-gen",
+    "src-r3-sunderland"
+   ]
+  },
+  {
+   "child": "isaac-hubbard-1667",
+   "father": "john-hubbard-of-hadley",
+   "mother": "mary-unknown-hubbard-of-hadley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Sunderland and Hatfield town histories.",
+   "sources": [
+    "src-r3-sunderland",
+    "src-r3-hatfield",
+    "src-hub-judd"
+   ]
+  },
+  {
+   "child": "isaac-hubbard-1695",
+   "father": "isaac-hubbard-1667",
+   "mother": "anna-warner-hubbard",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Sunderland and Hatfield town histories.",
+   "sources": [
+    "src-r3-sunderland",
+    "src-r3-hatfield"
+   ]
+  },
+  {
+   "child": "daniel-hubbard-1699",
+   "father": "isaac-hubbard-1667",
+   "mother": "anna-warner-hubbard",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Sunderland and Hatfield town histories.",
+   "sources": [
+    "src-r3-sunderland",
+    "src-r3-hatfield"
+   ]
+  },
+  {
+   "child": "john-hubbard-1693",
+   "father": "isaac-hubbard-1667",
+   "mother": "anna-warner-hubbard",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Sunderland and Hatfield town histories.",
+   "sources": [
+    "src-r3-sunderland",
+    "src-r3-hatfield"
+   ]
+  },
+  {
+   "child": "elisha-hubbard-1721",
+   "father": "john-hubbard-1693",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Hatfield town history.",
+   "sources": [
+    "src-r3-hatfield"
+   ]
+  },
+  {
+   "child": "john-hubbard-1764",
+   "father": "elisha-hubbard-1721",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Hatfield town history.",
+   "sources": [
+    "src-r3-hatfield"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "isaac-george-hubbard-1818",
+   "b": "elizabeth-davis-stimpson",
+   "date": "13 Apr 1852",
+   "place": "Boston, Massachusetts",
+   "grade": "Proven",
+   "why": "Read in the Boston register; the date matches the newspaper notice and Native Ministry.",
+   "sources": [
+    "src-r3-stimpson-m-1852",
+    "src-hub-gleason",
+    "src-hub-ministry"
+   ]
+  },
+  {
+   "a": "william-cutler-stimpson",
+   "b": "elizabeth-call-stimpson",
+   "date": "7 Jan 1823",
+   "place": "Boston, Massachusetts",
+   "grade": "Proven",
+   "why": "Read in the Boston register.",
+   "sources": [
+    "src-r3-stimpson-m-1823"
+   ]
+  },
+  {
+   "a": "charles-stimpson-1766",
+   "b": "eleanor-hall-1764",
+   "date": "24 Apr 1791",
+   "place": "Boston, Massachusetts",
+   "grade": "Proven",
+   "why": "Read in the Boston register, where she is Ellen. The Hall genealogy has the same day in 1790; their first child was born in January 1792.",
+   "sources": [
+    "src-r3-stimpson-m-1791",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "a": "charles-davis-boston",
+   "b": "hannah-davis-boston",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Named as a couple in their daughter’s death record.",
+   "sources": [
+    "src-r3-stimpson-d-1869"
+   ]
+  },
+  {
+   "a": "isaac-hall-1740",
+   "b": "abigail-cutter-1742",
+   "date": "8 Oct 1761",
+   "place": "Medford, Massachusetts",
+   "grade": "Proven",
+   "why": "Medford vital records and two genealogies.",
+   "sources": [
+    "src-r3-medford-vr",
+    "src-r3-hall-gen",
+    "src-r3-cutter-gen"
+   ]
+  },
+  {
+   "a": "andrew-hall-1698",
+   "b": "abigail-walker-hall",
+   "date": "27 Nov 1722",
+   "place": "",
+   "grade": "Probable",
+   "why": "Hall genealogy.",
+   "sources": [
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "a": "timothy-walker-woburn",
+   "b": "elizabeth-fowle-walker",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Hall genealogy.",
+   "sources": [
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "a": "ebenezer-cutter",
+   "b": "sarah-cutter-cutter",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Cutter and Hall genealogies.",
+   "sources": [
+    "src-r3-cutter-gen",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "a": "jonathan-delano-1648",
+   "b": "mercy-warren-1658",
+   "date": "28 Feb 1678",
+   "place": "Dartmouth, Massachusetts",
+   "grade": "Proven",
+   "why": "Printed vital records. The year is written 1677-8.",
+   "sources": [
+    "src-r3-dartmouth-m"
+   ]
+  },
+  {
+   "a": "nathaniel-warren-1624",
+   "b": "sarah-walker-warren",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "His will names his wife Sarah. Her surname is from compiled sources.",
+   "sources": [
+    "src-r3-warren-will",
+    "src-r3-delano-gen"
+   ]
+  },
+  {
+   "a": "richard-warren-mayflower",
+   "b": "elizabeth-warren",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Delano genealogy.",
+   "sources": [
+    "src-r3-delano-gen"
+   ]
+  },
+  {
+   "a": "hannah-hubbard-melyn",
+   "b": "jacob-melyn",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Sunderland town history and Dickinson genealogy.",
+   "sources": [
+    "src-r3-sunderland",
+    "src-r3-dickinson-gen"
+   ]
+  },
+  {
+   "a": "joanna-melyn",
+   "b": "jonathan-dickinson-1688",
+   "date": "about 1708",
+   "place": "",
+   "grade": "Probable",
+   "why": "Dickinson genealogy.",
+   "sources": [
+    "src-r3-dickinson-gen"
+   ]
+  },
+  {
+   "a": "isaac-hubbard-1667",
+   "b": "anna-warner-hubbard",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Sunderland and Hatfield town histories.",
+   "sources": [
+    "src-r3-sunderland",
+    "src-r3-hatfield"
+   ]
+  },
+  {
+   "a": "isaac-hubbard-1695",
+   "b": "christian-gunn",
+   "date": "4 Jul 1723",
+   "place": "",
+   "grade": "Probable",
+   "why": "Sunderland town history, under both families.",
+   "sources": [
+    "src-r3-sunderland"
+   ]
+  },
+  {
+   "a": "daniel-hubbard-1699",
+   "b": "mary-gunn-hubbard",
+   "date": "16 Nov 1732",
+   "place": "",
+   "grade": "Probable",
+   "why": "Sunderland town history, under both families.",
+   "sources": [
+    "src-r3-sunderland"
+   ]
+  },
+  {
+   "a": "john-hubbard-1764",
+   "b": "ruth-dickinson-1765",
+   "date": "9 Aug 1790",
+   "place": "Hatfield, Massachusetts",
+   "grade": "Proven",
+   "why": "Read in the Hatfield marriage register. The Hatfield history and Dickinson genealogy agree.",
+   "sources": [
+    "src-r3-dickinson-m-1790",
+    "src-r3-hatfield",
+    "src-r3-dickinson-gen"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-r3-revere",
+   "type": "military",
+   "date": "19 Apr 1775",
+   "year": 1775,
+   "place": "Medford, Massachusetts",
+   "people": [
+    "isaac-hall-1740",
+    "eleanor-hall-1764"
+   ],
+   "title": "“I awaked the Captain of the Minute men”",
+   "text": "Paul Revere used those words for his stop in Medford on the way to Lexington. He gave no name, but the Paul Revere House links the line to Isaac Hall’s home.",
+   "sources": [
+    "src-r3-revere",
+    "src-r3-hall-gen"
+   ],
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r3-stimpson-m-1852",
+   "title": "Marriage of Isaac G. Hubbard and Elizabeth D. Stimpson",
+   "type": "vital record",
+   "date": "13 Apr 1852",
+   "repository": "FamilySearch",
+   "reference": "Boston Marriages 1852, no. 763; image 528 of 690",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9Q1-73KY",
+   "level": "typed copy of the register (image)",
+   "quote": "“Isaac G Hubbard … 34 … Claremont N H … Clergyman … Isaac Hubbard”; “Elizabeth D Stimpson … 21 … Boston … William C Stimpson”; “Charles Mason Rector … Grace Church”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-stimpson-m-1823",
+   "title": "Marriage of William Cutter Stimpson and Elizabeth Call Davis",
+   "type": "vital record",
+   "date": "7 Jan 1823",
+   "repository": "FamilySearch",
+   "reference": "Boston Marriages 1800–1849, vol. 2; image 249 of 475",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9Q1-79WV",
+   "level": "typed copy of the register (image)",
+   "quote": "“1823 Jan 7 Stimpson William Cutter / Davis Elizabeth Call … Rev James Freeman”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-stimpson-d-1875",
+   "title": "Death card of William C. Stimpson",
+   "type": "vital record",
+   "date": "4 Jul 1875",
+   "repository": "FamilySearch",
+   "reference": "New Hampshire Death Records, card reported from Claremont; image 4299 of 5,116",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DT22-8Y",
+   "level": "derivative image",
+   "quote": "“William C. Stimpson … July 4 1875 … 78 … Peterboro, Virginia … Widower … Clerk in Missionary House … Charles Stimpson … Elenor Stimpson … Boston Mass … Medford Mass … Claremont N.H.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-stimpson-d-1869",
+   "title": "Death of Elizabeth C. (Davis) Stimpson",
+   "type": "vital record",
+   "date": "1 Mar 1869",
+   "repository": "FamilySearch",
+   "reference": "Boston Deaths 1869, out of town, no. 11; image 437 of 663",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L975-97CD",
+   "level": "typed copy of the register (image)",
+   "quote": "“Mar 1 1869 Elizabeth C Stimpson / William Stimpson / M N Davis … 66 [y] 6 [m] 14 [d] … Cambridge … Boston … Charles Davis / Hannah”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-stimpson-m-1791",
+   "title": "Marriage of Charles Stimpson and Ellen Hall",
+   "type": "vital record",
+   "date": "24 Apr 1791",
+   "repository": "FamilySearch",
+   "reference": "Boston Publishments and Marriages 1646–1799; image 363 of 388",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99Q1-QQCV",
+   "level": "typed copy of the register (image)",
+   "quote": "“1791 Apr 24 Charles Stimpson / Ellen Hall … Rev Peter Thacher”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-hall-d-1853",
+   "title": "Death of Eleanor (Hall) Stimpson",
+   "type": "vital record",
+   "date": "21 Aug 1853",
+   "repository": "FamilySearch",
+   "reference": "Boston Deaths 1853, no. 2694; image 551 of 708",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-8975-M9NM",
+   "level": "typed copy of the register (image)",
+   "quote": "“Aug 21 Eleanor Stimpson / Charles Stimpson / M N Hull … 81 … 46 Pinckney St … Medford … Isaac Hull / Abigail”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-hall-gen",
+   "title": "The Halls of New England",
+   "type": "book",
+   "date": "1883",
+   "repository": "Internet Archive",
+   "reference": "pp. 321–324, Medford families 9, 55 and 61",
+   "url": "https://archive.org/details/hallsofnewengl00hall/page/324",
+   "level": "published book",
+   "quote": "“Eleanor Hall, Isaac, Andrew: b. July 23, 1764; d. Aug. 21, 1853 … m. … Charles, son of Recompense Wadsworth Stimpson … William Cutter, b. March 26, 1797; d. July 4, 1875”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-cutter-gen",
+   "title": "A History of the Cutter Family of New England",
+   "type": "book",
+   "date": "1871–1875",
+   "repository": "Internet Archive",
+   "reference": "p. 90 and appendix",
+   "url": "https://archive.org/details/ahistorycutterf01cuttgoog",
+   "level": "published book",
+   "quote": "“Abigail, b. in Medford, 12 Feb. 1741-2 … m. Oct. 8, 1761, Isaac Hall, of Medford”; the appendix copies a family Bible: “Eleanor, b. 1764, m. Chas. Stimpson”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-medford-vr",
+   "title": "Vital Records of Medford, Massachusetts, to 1850",
+   "type": "book",
+   "date": "1907",
+   "repository": "Internet Archive",
+   "reference": "Births: Hall; Marriages: Cutter",
+   "url": "https://archive.org/details/cu31924028816093",
+   "level": "published book",
+   "quote": "“Elinor, d. Isaac and Abigail, July 23, 1764”; “Isaac, s. Andrew and Abigail, Jan. 24, 1739”; “Abigail and Isaac Hall, Oct. 8, 1761”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-revere",
+   "title": "Letter from Paul Revere to Jeremy Belknap",
+   "type": "letter",
+   "date": "about 1798",
+   "repository": "Massachusetts Historical Society; Paul Revere House",
+   "reference": "Quoted on the Paul Revere House page for the Isaac Hall House, Medford",
+   "url": "https://www.paulreverehouse.org/the-real-story/isaac-hall/",
+   "level": "published transcript",
+   "quote": "“In Medford, I awaked the Captain of the Minute men.” The letter gives no name; the museum links it to Isaac Hall’s house.",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-dartmouth-m",
+   "title": "Vital Records of Dartmouth, Massachusetts, vol. 2, Marriages",
+   "type": "book",
+   "date": "1930",
+   "repository": "Internet Archive",
+   "reference": "p. 155",
+   "url": "https://archive.org/details/vitalrecordsofdaunse_2/page/155",
+   "level": "published book",
+   "quote": "“Jonathan and Mercy Warren, d. Nathaniel dec’d of Plimouth, Feb. 28, 1677-8.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-delano-gen",
+   "title": "The Genealogy, History and Alliances of the American House of Delano",
+   "type": "book",
+   "date": "1899",
+   "repository": "Internet Archive",
+   "reference": "pp. 293–296 and 419",
+   "url": "https://archive.org/details/genealogyhistory46dela",
+   "level": "published book",
+   "quote": "“Jonathan Delano … m … Feb 28th 1678 Mercy Warren, dau of Nathaniel … (s. of Richard …) of the Mayflower”; “Mary, dau of Lt Jon. D’o … m Joseph Hatch 2d”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-warren-will",
+   "title": "Will of Nathaniel Warren of Plymouth",
+   "type": "will",
+   "date": "29 Jun 1667, supplement 15 Jul 1667",
+   "repository": "Doug Sinclair’s Archives",
+   "reference": "Transcript, citing Plymouth Colony Probate vol. 2, pt. 2, pp. 46–47; births from Plymouth Colony Records vol. 8",
+   "url": "https://dougsinclairsarchives.com/warren/nathanielwarren.htm",
+   "level": "published transcript",
+   "quote": "“the land my mother Mistress Elizabeth Warren hath instated and possessed, my beloved brother Joseph Warren and my sisters …”; Mercy listed as born 20 Feb 1657[/8]",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-delano-page",
+   "title": "Jonathan Delano (about 1648–1720)",
+   "type": "web page",
+   "date": "",
+   "repository": "Doug Sinclair’s Archives",
+   "reference": "Compiled page, citing Dartmouth vital records and his gravestone",
+   "url": "https://dougsinclairsarchives.com/delano/jonathandelano.htm",
+   "level": "compiled web page",
+   "quote": "“Although Jonathan isn’t in Philip’s will, circumstantial evidence leaves little doubt they were father and son.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-dickinson-gen",
+   "title": "Descendants of Nathaniel Dickinson",
+   "type": "book",
+   "date": "1955",
+   "repository": "Internet Archive",
+   "reference": "pp. 77, 171 and 323",
+   "url": "https://archive.org/details/descendantsofnat00dick/page/323",
+   "level": "published book",
+   "quote": "“Jonathan (Hezekiah, Nathaniel) … Married in 1708 to Joanna dau. Jacobeth and Hannah (Hubbard) Melyn … First president of the College of New Jersey. (Princeton)”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-sunderland",
+   "title": "History of the Town of Sunderland, Massachusetts",
+   "type": "book",
+   "date": "1899",
+   "repository": "Internet Archive",
+   "reference": "Genealogies: Gunn, pp. 383–386; Hubbard, pp. 403–405",
+   "url": "https://archive.org/details/historytownsund00montgoog",
+   "level": "published book",
+   "quote": "“Hannah, b. 1637 … m. Jacob Melyn or Mayless; a native of Holland”; “Mary, b. Aug. 9, 1698; m. … Daniel Hubbard”; “Christian … m. … Isaac Hubbard. Jr.”; “Lucretia, b. Oct. 3, 1775; m. … Samuel Fowler Dickinson”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-hatfield",
+   "title": "A History of Hatfield, Massachusetts",
+   "type": "book",
+   "date": "1910",
+   "repository": "Internet Archive",
+   "reference": "pp. 420–421",
+   "url": "https://archive.org/details/historyofhatfiel00well",
+   "level": "published book",
+   "quote": "“John, s. of Elisha … b. in 1764; d. July 22, 1804; m. Ruth, dau. of Elijah Dickinson.”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-hadley-gen",
+   "title": "Genealogies of Hadley Families",
+   "type": "book",
+   "date": "1862",
+   "repository": "Internet Archive",
+   "reference": "Dickinson, pp. 36–48",
+   "url": "https://archive.org/details/genealogiesofhad00bolt",
+   "level": "published book",
+   "quote": "“Hon. Samuel Fowler [Dickinson] … M. March 31, 1802, Lucretia Gunn of Montague … Children—Edward, b. Jan. 1, 1803”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-dickinson-m-1790",
+   "title": "Marriage of John Hubbard and Ruth Dickinson",
+   "type": "vital record",
+   "date": "9 Aug 1790",
+   "repository": "FamilySearch",
+   "reference": "Hatfield marriages as certified by other towns; image 183 of 230",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-DRM3-QV",
+   "level": "original image",
+   "quote": "“1790 Hubbard Dickinson John, Ruth both of Hatfield Aug 9”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-wethersfield-gen",
+   "title": "The History of Ancient Wethersfield, vol. 2",
+   "type": "book",
+   "date": "1904",
+   "repository": "Internet Archive",
+   "reference": "Elsen, Hilliard, Belding and Wright families",
+   "url": "https://archive.org/details/historyofancient0002henr_r8i9",
+   "level": "published book",
+   "quote": "Thomas Wright “m. (2) May, 1647, Margaret, wid. of the John Elsen”; his granddaughter “Mary, b. 4 Mch., 1664; m. Jona. Belding”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r3-horace-1900",
+   "title": "Horace S. Hubbard, 1900 and 1910 census index",
+   "type": "census",
+   "date": "1900–1910",
+   "repository": "FamilySearch",
+   "reference": "Cromwell, Middlesex County, Connecticut; index entries only",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:M9Q1-R7G",
+   "level": "index",
+   "quote": "Horace S Hubbard, born August 1894 Connecticut; parents Samuel V and Florence C Hubbard",
+   "accessed": "2026-12-23"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r3-hall",
+   "file": "hubbard-hall-genealogy-p324.jpg",
+   "title": "The page that joins the Stimpsons to Captain Hall",
+   "date": "1883",
+   "reference": "pp. 321–324, Medford families 9, 55 and 61",
+   "imageNumber": "324",
+   "summary": "This page was copied from a Stimpson family record.",
+   "facts": [
+    "William Cutter Stimpson: born 1797, died 4 July 1875",
+    "His mother was Eleanor Hall, daughter of Isaac"
+   ],
+   "transcription": "“Eleanor Hall, Isaac, Andrew: b. July 23, 1764; d. Aug. 21, 1853 … m. … Charles, son of Recompense Wadsworth Stimpson … William Cutter, b. March 26, 1797; d. July 4, 1875”",
+   "translation": null,
+   "people": [
+    "eleanor-hall-1764",
+    "charles-stimpson-1766",
+    "william-cutler-stimpson",
+    "isaac-hall-1740",
+    "recompense-stimpson"
+   ],
+   "place": "Boston, Massachusetts",
+   "source": "src-r3-hall-gen",
+   "related": []
+  },
+  {
+   "id": "art-r3-d75",
+   "file": "hubbard-stimpson-death-1875.jpg",
+   "title": "William Stimpson’s death card",
+   "date": "4 Jul 1875",
+   "reference": "New Hampshire Death Records, card reported from Claremont; image 4299 of 5,116",
+   "imageNumber": "3:1:S3HT-DT22-8Y",
+   "summary": "Names his parents, which settled a lead left open in round 1.",
+   "facts": [
+    "Born in Virginia",
+    "Clerk in a missionary house"
+   ],
+   "transcription": "“William C. Stimpson … July 4 1875 … 78 … Peterboro, Virginia … Widower … Clerk in Missionary House … Charles Stimpson … Elenor Stimpson … Boston Mass … Medford Mass … Claremont N.H.”",
+   "translation": null,
+   "people": [
+    "william-cutler-stimpson",
+    "charles-stimpson-1766",
+    "eleanor-hall-1764"
+   ],
+   "place": "Claremont, New Hampshire",
+   "source": "src-r3-stimpson-d-1875",
+   "related": []
+  },
+  {
+   "id": "art-r3-m23",
+   "file": "hubbard-stimpson-davis-marriage-1823.jpg",
+   "title": "William Cutter Stimpson and Elizabeth Call Davis",
+   "date": "7 Jan 1823",
+   "reference": "Boston Marriages 1800–1849, vol. 2; image 249 of 475",
+   "imageNumber": "3:1:3QS7-L9Q1-79WV",
+   "summary": "Shows that Davis was her maiden name and Call her middle name.",
+   "facts": [
+    "Married by the Rev. James Freeman"
+   ],
+   "transcription": "“1823 Jan 7 Stimpson William Cutter / Davis Elizabeth Call … Rev James Freeman”",
+   "translation": null,
+   "people": [
+    "william-cutler-stimpson",
+    "elizabeth-call-stimpson"
+   ],
+   "place": "Boston, Massachusetts",
+   "source": "src-r3-stimpson-m-1823",
+   "related": []
+  },
+  {
+   "id": "art-r3-m52",
+   "file": "hubbard-stimpson-marriage-1852.jpg",
+   "title": "Isaac Hubbard and Elizabeth Stimpson",
+   "date": "13 Apr 1852",
+   "reference": "Boston Marriages 1852, no. 763; image 528 of 690",
+   "imageNumber": "3:1:3QSQ-G9Q1-73KY",
+   "summary": "The Boston register names both fathers.",
+   "facts": [
+    "He was 34, a clergyman",
+    "She was 21"
+   ],
+   "transcription": "“Isaac G Hubbard … 34 … Claremont N H … Clergyman … Isaac Hubbard”; “Elizabeth D Stimpson … 21 … Boston … William C Stimpson”; “Charles Mason Rector … Grace Church”",
+   "translation": null,
+   "people": [
+    "isaac-george-hubbard-1818",
+    "elizabeth-davis-stimpson",
+    "isaac-hubbard-1770",
+    "william-cutler-stimpson"
+   ],
+   "place": "Boston, Massachusetts",
+   "source": "src-r3-stimpson-m-1852",
+   "related": []
+  },
+  {
+   "id": "art-r3-d69",
+   "file": "hubbard-elizabeth-stimpson-death-1869.jpg",
+   "title": "Elizabeth Stimpson’s death",
+   "date": "1 Mar 1869",
+   "reference": "Boston Deaths 1869, out of town, no. 11; image 437 of 663",
+   "imageNumber": "3:1:3QS7-L975-97CD",
+   "summary": "Names her parents, Charles and Hannah Davis.",
+   "facts": [
+    "Died in Cambridge, aged 66"
+   ],
+   "transcription": "“Mar 1 1869 Elizabeth C Stimpson / William Stimpson / M N Davis … 66 [y] 6 [m] 14 [d] … Cambridge … Boston … Charles Davis / Hannah”",
+   "translation": null,
+   "people": [
+    "elizabeth-call-stimpson",
+    "charles-davis-boston",
+    "hannah-davis-boston"
+   ],
+   "place": "Cambridge, Massachusetts",
+   "source": "src-r3-stimpson-d-1869",
+   "related": []
+  },
+  {
+   "id": "art-r3-m91",
+   "file": "hubbard-stimpson-hall-marriage-1791.jpg",
+   "title": "Charles Stimpson and Ellen Hall",
+   "date": "24 Apr 1791",
+   "reference": "Boston Publishments and Marriages 1646–1799; image 363 of 388",
+   "imageNumber": "3:1:3QS7-99Q1-QQCV",
+   "summary": "Ellen is Eleanor, daughter of Captain Isaac Hall.",
+   "facts": [
+    "Married by the Rev. Peter Thacher"
+   ],
+   "transcription": "“1791 Apr 24 Charles Stimpson / Ellen Hall … Rev Peter Thacher”",
+   "translation": null,
+   "people": [
+    "charles-stimpson-1766",
+    "eleanor-hall-1764"
+   ],
+   "place": "Boston, Massachusetts",
+   "source": "src-r3-stimpson-m-1791",
+   "related": []
+  },
+  {
+   "id": "art-r3-d53",
+   "file": "hubbard-eleanor-hall-death-1853.jpg",
+   "title": "Eleanor Stimpson’s death",
+   "date": "21 Aug 1853",
+   "reference": "Boston Deaths 1853, no. 2694; image 551 of 708",
+   "imageNumber": "3:1:3QS7-8975-M9NM",
+   "summary": "She was born in Medford, daughter of Isaac and Abigail. The typed copy spells the name Hull.",
+   "facts": [
+    "Lived at 46 Pinckney Street"
+   ],
+   "transcription": "“Aug 21 Eleanor Stimpson / Charles Stimpson / M N Hull … 81 … 46 Pinckney St … Medford … Isaac Hull / Abigail”",
+   "translation": null,
+   "people": [
+    "eleanor-hall-1764",
+    "isaac-hall-1740",
+    "abigail-cutter-1742"
+   ],
+   "place": "Boston, Massachusetts",
+   "source": "src-r3-hall-d-1853",
+   "related": []
+  },
+  {
+   "id": "art-r3-dm",
+   "file": "hubbard-delano-warren-marriage-1678.jpg",
+   "title": "Jonathan Delano and Mercy Warren",
+   "date": "28 Feb 1678",
+   "reference": "p. 155",
+   "imageNumber": "155",
+   "summary": "Five words here lead toward the Mayflower: “d. Nathaniel dec’d of Plimouth”.",
+   "facts": [
+    "The year is written 1677-8"
+   ],
+   "transcription": "“Jonathan and Mercy Warren, d. Nathaniel dec’d of Plimouth, Feb. 28, 1677-8.”",
+   "translation": null,
+   "people": [
+    "jonathan-delano-1648",
+    "mercy-warren-1658",
+    "nathaniel-warren-1624"
+   ],
+   "place": "Dartmouth, Massachusetts",
+   "source": "src-r3-dartmouth-m",
+   "related": []
+  },
+  {
+   "id": "art-r3-dick",
+   "file": "hubbard-dickinson-genealogy-p323.jpg",
+   "title": "A Dickinson who did marry into the Hubbards",
+   "date": "1955",
+   "reference": "pp. 77, 171 and 323",
+   "imageNumber": "323",
+   "summary": "Jonathan Dickinson, first president of what became Princeton, married a granddaughter of George Hubbard of Guilford.",
+   "facts": [
+    "Joanna was daughter of Hannah (Hubbard) Melyn"
+   ],
+   "transcription": "“Jonathan (Hezekiah, Nathaniel) … Married in 1708 to Joanna dau. Jacobeth and Hannah (Hubbard) Melyn … First president of the College of New Jersey. (Princeton)”",
+   "translation": null,
+   "people": [
+    "jonathan-dickinson-1688",
+    "joanna-melyn",
+    "hannah-hubbard-melyn",
+    "jacob-melyn"
+   ],
+   "place": "Hatfield, Massachusetts",
+   "source": "src-r3-dickinson-gen",
+   "related": []
+  },
+  {
+   "id": "art-r3-m90",
+   "file": "hubbard-dickinson-marriage-1790.jpg",
+   "title": "John Hubbard and Ruth Dickinson",
+   "date": "9 Aug 1790",
+   "reference": "Hatfield marriages as certified by other towns; image 183 of 230",
+   "imageNumber": "3:1:S3HT-DRM3-QV",
+   "summary": "One line in the Hatfield marriages: a Hubbard cousin marries a Dickinson.",
+   "facts": [
+    "Both of Hatfield"
+   ],
+   "transcription": "“1790 Hubbard Dickinson John, Ruth both of Hatfield Aug 9”",
+   "translation": null,
+   "people": [
+    "john-hubbard-1764",
+    "ruth-dickinson-1765"
+   ],
+   "place": "Hatfield, Massachusetts",
+   "source": "src-r3-dickinson-m-1790",
+   "related": []
+  }
+ ],
+ "leads": [],
+ "places": [
+  {
+   "name": "Medford, Massachusetts",
+   "lat": 42.418,
+   "lon": -71.106
+  },
+  {
+   "name": "Cambridge, Massachusetts",
+   "lat": 42.374,
+   "lon": -71.11
+  },
+  {
+   "name": "Plymouth, Massachusetts",
+   "lat": 41.958,
+   "lon": -70.667
+  },
+  {
+   "name": "Sunderland, Massachusetts",
+   "lat": 42.467,
+   "lon": -72.579
+  },
+  {
+   "name": "Virginia",
+   "lat": 37.5,
+   "lon": -78
+  },
+  {
+   "name": "Elizabeth, New Jersey",
+   "lat": 40.664,
+   "lon": -74.211
+  }
+ ],
+ "openSlots": [
+  {
+   "person": "isaac-hall-1740",
+   "missing": "death",
+   "nextRecord": "Medford deaths, 1789 and 1805, and Middlesex County probate."
+  },
+  {
+   "person": "charles-stimpson-1766",
+   "missing": "mother",
+   "nextRecord": "Boston births, 1766, and Recompense Stimpson’s marriage."
+  },
+  {
+   "person": "charles-davis-boston",
+   "missing": "father and mother",
+   "nextRecord": "Boston records about 1800 for Charles and Hannah Davis; the name Call may be a family surname."
+  },
+  {
+   "person": "ebenezer-cutter",
+   "missing": "father and mother",
+   "nextRecord": "The Cutter genealogy, pp. 80–90."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Did a Hubbard marry a Dickinson?",
+   "checked": "Sunderland, Hatfield and Hadley genealogies, Dickinson genealogy, FamilySearch marriage index for Massachusetts 1680–1860 (first page)",
+   "result": "found",
+   "detail": "Two on the Hubbard side: Joanna Melyn, a Hubbard granddaughter, about 1708; and John Hubbard of Hatfield, 1790. Neither couple are ancestors."
+  },
+  {
+   "question": "Is Emily Dickinson descended from a Hubbard?",
+   "checked": "Her father’s side in the Hadley and Sunderland genealogies: Dickinson, Gunn, Marsh, Montague (part)",
+   "result": "not found",
+   "detail": "No Hubbard ancestor seen. The link is by marriage: two sisters of her ancestor Nathaniel Gunn married Hubbards. Her mother’s family, the Norcrosses, was not checked."
+  },
+  {
+   "question": "Did John Hubbard marry Mary Wright?",
+   "checked": "Wethersfield genealogies: Wright, Elsen, Hilliard, Belding; Connecticut probate digest vol. 1",
+   "result": "not found",
+   "detail": "Thomas Wright’s known granddaughter Mary married Jonathan Belding."
+  }
+ ]
+}

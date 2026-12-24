@@ -1,0 +1,157 @@
+# The Hubbards and their kin
+
+This is the story as the records tell it after four rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
+
+## John and Barbara
+
+[John Stimpson Hubbard](@john-stimpson-hubbard-1930) was born in Brooklyn on 15 March 1930. He studied geology at Trinity College in Hartford, served in the Army during the Korean War, and worked in telecommunications until he retired from AT&T.[^src-obit-john-hubbard-2021] He was the fourth generation of his family at Trinity. When he died, the college magazine listed the others: his father in the class of 1926, his grandfather in 1888 and his great-grandfather in 1839.[^src-hub-trinity]
+
+[Barbara Jean Bright](@barbara-jean-bright-1930) was born in Newark on 14 December 1930, finished high school in Cumberland, Maryland, and graduated from Penn State.[^src-obit-barbara-hubbard-2019] They married on 30 June 1956 at Noroton Presbyterian Church in Darien, Connecticut. Her father gave the reception at the Silvermine Tavern.[^src-bright-wedding-1956]
+
+Both of them sang for most of their lives. John once paddled the length of the Connecticut River, from its headwaters to Long Island Sound. Much of his family’s history lies along it: Wethersfield, Glastonbury, Hadley and Claremont are all river towns.
+
+## Down the Hubbard line
+
+John’s father, [Stimpson Hubbard](@stimpson-hubbard-1904), was born on a leap day, 29 February 1904.[^src-hub-weaver] He married [Katherine Hay](@katherine-hay-hubbard) at St. Luke’s Church in Catskill, New York, on 28 July 1928.[^src-hub-nyt-1928] She was the daughter of [John Arch Hay](@j-arch-hay) and his wife [Lulu](@lulu-hay), and was four when the 1910 census found the family on Thompson Street.[^src-r2-hay-1910]
+
+![The New York Times, 29 July 1928.](art-hub-wedding-1928)
+
+Stimpson’s father was [Dr. William Stimpson Hubbard](@william-stimpson-hubbard-1866), who practised medicine in Brooklyn.[^src-hub-medicine] William’s father was the [Rev. Isaac George Hubbard](@isaac-george-hubbard-1818), an Episcopal priest in New Hampshire. On his 34th birthday, in Boston, the Rev. Isaac married [Elizabeth Davis Stimpson](@elizabeth-davis-stimpson).[^src-hub-ministry] That is where the name Stimpson comes from. It has been carried down through every generation since.
+
+![“Rev. Isaac G. Hubbard to Miss Elizabeth D. Stimpson.” A Boston paper, 1 May 1852.](art-hub-marriage-notice-1852)
+
+The Rev. Isaac grew up on a farm at Claremont, New Hampshire. His father, [Isaac Hubbard](@isaac-hubbard-1770), had come there as a boy of about eight. He served the town as selectman and representative.[^src-hub-waite]
+
+![Isaac Hubbard, 1770–1861, from the Claremont town history.](art-hub-isaac-portrait)
+
+## An ensign for Washington
+
+The man who brought them to Claremont was [Captain George Hubbard](@george-hubbard-1739), born at Tolland, Connecticut, in 1739. The family has long said that an ancestor fought in George Washington’s army. George is that ancestor.
+
+Connecticut’s printed record of its Revolutionary soldiers lists “Ensign, George Hubbard, Tolland” in the Fourth Company of Colonel Comfort Sage’s battalion. The battalion was raised in June 1776 “to reinforce Washington at N. Y.” It was caught in the retreat from the city on 15 September and fought at White Plains on 28 October.[^src-hub-rosc] The roll gives George’s rank and company. It does not say where he stood on either day.
+
+![The Fourth Company: Captain Jonathan Birge, wounded at White Plains, and Ensign George Hubbard of Tolland.](art-hub-sage-battalion-1776)
+
+Two years later he took his family to a property at Claremont known as the Governor’s Farm. The town history says that when agents tried to put him off it, he told them that “neither the Governor nor His Majesty King George shall drive me from this soil.”[^src-hub-waite]
+
+His wife was [Thankful Hatch](@thankful-hatch-1742). In 1750, when she was seven, her grandfather left her a small Bible in his will. He noted that he had already given her late father his share.[^src-hub-manwaring] That single line is what ties her to the Hatch family.
+
+## Captain Hall and the Mayflower
+
+Elizabeth’s father was [William Cutter Stimpson](@william-cutler-stimpson), a clerk in a missionary house. His death card names his parents as Charles and Elenor.[^src-r3-stimpson-d-1875] A family record printed in 1883 identifies them: [Charles Stimpson](@charles-stimpson-1766) of Boston and [Eleanor Hall](@eleanor-hall-1764) of Medford.[^src-r3-hall-gen]
+
+Eleanor’s father was [Captain Isaac Hall](@isaac-hall-1740). In April 1775 Paul Revere rode through Medford. “I awaked the Captain of the Minute men,” he wrote later.[^src-r3-revere] He did not give the captain’s name, but the Paul Revere House links the line to Isaac Hall’s home. Eleanor was ten.
+
+![The family record that joins the Stimpsons to the Halls.](art-r3-hall)
+
+There is also a line to the Mayflower. George Hubbard’s wife, [Thankful Hatch](@thankful-hatch-1742), was a granddaughter of [Mercy Delano](@mercy-delano-1686). In December 1720 Mercy’s father, [Jonathan Delano](@jonathan-delano-1648), made his will and left twenty shillings to “my Daughter Mercy Hatch”.[^src-r4-delano-will] The clerk had missed out her name and wrote it in above the line.
+
+![“My Daughter Mercy Hatch”, 1720.](art-r4-dw)
+
+Her mother was [Mercy Warren](@mercy-warren-1658), whose marriage entry calls her daughter of Nathaniel, deceased, of Plymouth.[^src-r3-dartmouth-m] In 1653 [Nathaniel](@nathaniel-warren-1624) quarrelled with his mother Elizabeth over land he claimed as heir to “Mr Richard Warren Deceased”.[^src-r4-warren-deed] Myles Standish was one of the men chosen to settle it. [Richard Warren](@richard-warren-mayflower) had come on the Mayflower in 1620. His wife and children, William Bradford wrote, “were lefte behind and came afterwards”.[^src-r4-bradford-list] Every link from Maxwell to Richard is now proven.
+
+![Elizabeth Warren and her son Nathaniel, 1653.](art-r4-wd)
+
+The Delanos bring two presidents into the wider family. Mercy’s brother [Jonathan](@jonathan-delano-junior) married her husband’s sister [Amy Hatch](@amy-hatch-1687), and their descendant was [Ulysses S. Grant](@ulysses-s-grant).[^src-r4-thomas-hatch] Grant and the Rev. Isaac Hubbard were fourth cousins twice over. Mercy’s youngest brother, [Thomas](@thomas-delano-1704), was an ancestor of [Franklin D. Roosevelt](@franklin-d-roosevelt), a fifth cousin of Dr. William Hubbard.[^src-r4-fdr] The later steps in both presidents’ lines come from published genealogies.
+
+![Jonathan Delano and Mercy Warren, 1678.](art-r3-dm)
+
+## The Dickinson question
+
+The family also says that an Isaac Hubbard married into the family of Emily Dickinson. The story has been in print since 1895. *One Thousand Years of Hubbard History* says that an Isaac Hubbard of Glastonbury married Hannah Dickinson about 1700, and that they were the parents of [Captain Isaac Hubbard](@isaac-hubbard-1701), George’s father.[^src-hub-day]
+
+![The claim as printed in 1895.](art-hub-day-dickinson-claim)
+
+The land records say otherwise. In 1951 the genealogist Donald Lines Jacobus published what he had found in the Glastonbury deeds. [John Hubbard](@john-hubbard-1655) gave land “for love” to his son Isaac in 1725. In 1735 Captain Isaac named his father as John Hubbard, Sr., and his brothers as David and Ephraim.[^src-hub-jacobus] So Captain Isaac was John’s son, and there is no room for a Dickinson marriage between them. The older story also stumbles over its own dates. It has this Isaac receiving land in 1725, but Hannah Dickinson married Benjamin Church in 1714.[^src-hub-judd]
+
+On present evidence, then, Hannah Dickinson was not an ancestor. But the two families did marry, among the cousins.
+
+About 1708 the [Rev. Jonathan Dickinson](@jonathan-dickinson-1688), later the first president of the college that became Princeton, married [Joanna Melyn](@joanna-melyn). Her mother was a Hubbard, a daughter of [George Hubbard of Guilford](@george-hubbard-of-guilford).[^src-r3-dickinson-gen][^src-r3-sunderland] George’s will confirms it, with five shillings for “my daughter Hanah Molynes”.[^src-r4-hubbard-will] Jonathan was a first cousin of Emily Dickinson’s great-great-great-grandfather Ebenezer. In 1790 [John Hubbard of Hatfield](@john-hubbard-1764) married [Ruth Dickinson](@ruth-dickinson-1765).[^src-r3-dickinson-m-1790]
+
+![“1790 Hubbard, Dickinson: John, Ruth, both of Hatfield.”](art-r3-m90)
+
+Emily’s own family comes closer still. Her grandmother was Lucretia Gunn.[^src-r3-hadley-gen] Two sisters of Lucretia’s great-grandfather Nathaniel Gunn, [Christian](@christian-gunn) and [Mary](@mary-gunn-hubbard), married two Hubbard brothers in Sunderland.[^src-r3-sunderland] So the tie to the poet is one of marriage, through cousins. No shared ancestor has been found.
+
+## Back to the 1630s
+
+John of Glastonbury was the son of an older [John Hubbard](@john-hubbard-of-hadley), who left Wethersfield for the new settlement of Hadley, Massachusetts, about 1660.[^src-hub-judd] He in turn was a son of [George Hubbard](@george-hubbard-of-guilford), who came from England about 1634 and died at Guilford, Connecticut, in January 1683.[^src-hub-steiner]
+
+George’s will of 1682 survives in the New Haven probate books. It gives “my son John Hubbard five shillings, as an addition to what I have given him formerly”.[^src-r4-hubbard-will] That makes the older link proven. The step from John of Hadley to John of Glastonbury is still only probable. If it holds, the Hubbards have been in New England for about 390 years.
+
+![George Hubbard’s will, 1682.](art-r4-gw)
+
+## The Brights of Philadelphia
+
+Barbara’s father was [Arthur Clegg Bright](@arthur-clegg-bright), known at Penn State as “Arky”. He studied electro-chemical engineering, played in the Mandolin Club and sang in the Glee Club.[^src-bright-lavie-1918] In 1950 he was a chemical engineer with Du Pont.[^src-bright-1950]
+
+![“Arky” in the Penn State yearbook, 1918.](art-bright-lavie-1918)
+
+His middle name was his mother’s surname. In 1900 he was three years old and living in the Philadelphia house of his grandfather [Eli Clegg](@eli-clegg-1838), a cloth weaver who had come from England with his wife Sarah in 1870. Arthur’s other grandparents were born in Scotland.[^src-bright-clegg-1900]
+
+Barbara’s mother, [Anna Clark](@anna-clark-bright), was a secretary in Reading, Pennsylvania. She married Arthur in Philadelphia on 5 October 1918, when he was a soldier. The application names her parents as Harry Clark and Bell Russell.[^src-r2-bright-m-1918]
+
+![The marriage application of Arthur Bright and Anna Clark, 1918.](art-r2-bright)
+
+[Harry Clark](@harry-e-clark) was a hatter, born in Camden, New Jersey. He had married [Belle Russell](@belle-russell), from Lancaster County, in Reading in 1895. That record names their parents in turn: Charles and Emma Clark, and George W. and Margaret Russell.[^src-r2-clark-m-1895]
+
+Barbara and her sister Beatrice belonged to the Daughters of the American Revolution,[^src-bright-kelley-1955] which requires a documented line to a patriot. Their father’s grandparents were all born in Britain, so the line almost certainly runs through the Clarks or the Russells. The patriot has not been identified yet.
+
+## A Vermont village
+
+[Hugh Raymond Bemis](@hugh-raymond-bemis-1935) was born at Westminster, Vermont, on the Fourth of July, 1935.[^src-obit-hugh-bemis-2023] In 1930 his father, [Hugh F. Bemis](@hugh-f-bemis-1914), had been a sixteen-year-old in the same town, living with his parents Arthur and Mary, three younger children and his widowed grandfather, [Dennis Fontaine](@dennis-b-fontaine-1861).[^src-1930-westminster-bemis]
+
+![Three generations in one rented house, 1930.](art-bemis-1930)
+
+The Fontaines had been further afield. Dennis was born in Massachusetts and his wife Josephine in Wisconsin. Four of their children were born in Kansas before the family came to Vermont.[^src-1900-soundex-fontaine]
+
+Arthur Bemis and May Fontaine took out their licence at Chester on Christmas Eve 1912. He was a stage driver.[^src-r2-arthur-m-1912] He had lost his father young. [Hugh A. Bemis](@hugh-a-bemis), a cheesemaker, died at Chester on 8 March 1901, and Hugh’s own father [Loring](@loring-bemis) died five days later.[^src-r2-hugha-d-1901][^src-r2-loring-d-1901] Loring was born at Troy, New Hampshire, in 1828, probably the son of [Elijah Bemis](@elijah-bemis) and [Lucy Butler](@lucy-butler).
+
+![Arthur Bemis and May Fontaine, Christmas Eve 1912.](art-r2-arthur-m)
+
+Hugh Raymond’s mother was [Emma Lucretia Metcalf](@emma-bemis-1915), and her two names were those of her grandmothers. [Lucretia Peck](@lucretia-metcalf-1840) was born at Weston, Vermont, in 1840 and married the blacksmith [George Metcalf](@george-w-metcalf-1836).[^src-r2-lucretia-d-1920][^src-r2-george-d-1907] [Emma Parker](@emma-parker) was the mother of [Marjorie Fuller](@marjory-metcalf-1892), who died in 1927, aged 34, when her daughter was about twelve.[^src-r2-marjorie-d-1927]
+
+![Hugh and Emma’s licence, 1934, which names both sets of parents.](art-r2-hughf)
+
+## The undertakers of North Street
+
+Hugh’s wife was [Claire Lorrine Boucher](@claire-lorrine-boucher), and her family buried Burlington’s dead. Her grandfather [Arsène Boucher](@arsene-boucher-1865) was born in French Canada and told the census he had come to the United States in 1883.[^src-1920-burlington-boucher] He founded a funeral home on North Street, and his son [René](@rene-g-boucher-1906) followed him in it.[^src-imortuary-boucher] So, for a time, did Hugh.[^src-obit-hugh-bemis-2023]
+
+![The Bouchers of 169 North Street, 1920.](art-boucher-1920)
+
+He did not begin as an undertaker. When he married [Hattie Ward](@hattie-d-boucher-1875) on 14 July 1891 he was a barber, and so, in 1880, was her father [Henry](@henry-ward-1856).[^src-r2-arsene-m-1891][^src-1880-burlington-ward] Hattie was 17 and needed her father’s consent.
+
+René married [Henrietta Ursula Lariviere](@ursula-henrietta-boucher-1909) in 1933. Her parents, [Joseph Lariviere](@joseph-lariviere-1879) and [Parmelia Phaneuf](@pamelia-lariviere-1881), came from two Quebec villages, Saint-Jude and Saint-Barnabé.[^src-r2-rene-m-1933]
+
+## Henryville and L’Acadie
+
+Arsène’s marriage certificate gives his birthplace as Henryville, Quebec. The parish register there has his baptism, on 14 April 1864, “né hier” to [Louis Boucher](@louis-boucher-henryville) and [Mathilde Lanoue](@mathilde-lanoue).[^src-r2-arsene-b-1864]
+
+![Arsène’s baptism at Henryville, 1864.](art-r2-arsene-b)
+
+Louis and Mathilde had married in 1857. The priest named her parents but not his, because Louis was a widower.[^src-r2-louis-m-1857] His first marriage, two years earlier, fills the gap: he was the son of the late [Alexandre Boucher](@alexandre-boucher) and [Desanges Houle](@desanges-houle).[^src-r2-louis-m-1855] They had married in 1826, and that entry names their parents too.[^src-r2-alex-m-1826]
+
+Mathilde’s line goes back further still. Her parents, [Médard Lanoue](@medard-lanoue) and [Ursule Phaneuf](@ursule-phaneuf), married at L’Acadie in 1834.[^src-r2-medard-m-1834] His parents, [Joseph Lanoue](@joseph-lanoue) and [Anastasie Dupuis](@anastasie-dupuis), married in the same parish on 6 October 1794.[^src-r2-joseph-m-1794]
+
+![Joseph Lanoue and Anastasie Dupuis, L’Acadie, 1794.](art-r2-joseph)
+
+## The Acadians
+
+[Pierre Lanoue](@pierre-lanoue) and [Ursule Brun](@ursule-brun), Joseph’s parents, were Acadians. Pierre was baptised at Annapolis Royal, Nova Scotia, on 6 September 1733.[^src-r4-pierre-b-1733] Ursule was probably the girl of that name born there in June 1724.[^src-r4-ursule-b-1724] They had a daughter in October 1754.[^src-r4-felicite-b-1755] The next year the British began to deport the Acadians.
+
+![Pierre Lanoue’s baptism, 1733.](art-r4-n6)
+
+They next appear in New England. On 20 June 1773 their daughter [Marie](@marie-lanoue-1757) and [Charles Granger](@charles-granger-1749) gave their consent to marry, before her father and her uncle François. By February 1775 the family was near Montreal, where a priest made the marriage regular.[^src-r4-granger-m-1775] Charles and Marie were cousins and needed a dispensation. Ursule died in 1783, aged sixty, and Charles was at her burial.[^src-r4-ursule-brun-1783]
+
+![A marriage begun in exile, 1775.](art-r4-gl)
+
+Charles and Marie’s daughter [Agnès](@agnes-houle) was the mother of Desanges Houle.[^src-r4-houle-m-1798] So when Louis Boucher’s son Arsène was born, Pierre and Ursule stood on both sides of his family, once through his father and once through his mother.
+
+The Annapolis Royal register carries the Lanoues back further. Pierre’s grandfather, also [Pierre](@pierre-lanoue-junior), married [Marie Granger](@marie-granger-lanoue) there on 21 November 1702 and signed his own name.[^src-r4-lanoue-m-1702]
+
+![Pierre Lanoue signs the register, 1702.](art-r4-n1)
+
+## The boy from Groton
+
+[Ursule Phaneuf](@ursule-phaneuf)’s name was probably not French at all. Her father [Joseph](@joseph-phaneuf) married in 1792 with his father [Pierre](@pierre-phaneuf-1729) and his uncle Paul beside him.[^src-r4-phaneuf-m-1792] Two genealogies make Pierre a son of [Mathias Farnsworth](@mathias-farnsworth-1690), an English boy taken at Groton, Massachusetts, in August 1704, when he was fourteen.[^src-r4-gfan-farnsworth][^src-r4-farnsworth-page] He was carried to Canada, baptised as Claude Mathias, and stayed. Farnsworth became Phaneuf.
+
+That link is probable. Pierre’s marriage at Pointe-aux-Trembles in 1754 should name his parents and settle it.

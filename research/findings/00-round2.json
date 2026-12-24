@@ -1,0 +1,3190 @@
+{
+ "people": [
+  {
+   "id": "rene-g-boucher-1906",
+   "name": "René Gérard Boucher",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "5 Nov 1906",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-r2-rene-ssdi",
+     "src-r2-rene-m-1933"
+    ]
+   },
+   "story": "René was working as an embalmer in Northfield, Vermont, when he married in 1933. He later ran the family funeral home in Burlington."
+  },
+  {
+   "id": "ursula-henrietta-boucher-1909",
+   "name": "Henrietta Ursula Lariviere",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1909",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-r2-rene-m-1933"
+    ]
+   }
+  },
+  {
+   "id": "arsene-boucher-1865",
+   "name": "Louis Arsène Boucher",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "13 Apr 1864",
+    "place": "Henryville, Quebec, Canada",
+    "sources": [
+     "src-r2-arsene-b-1864"
+    ]
+   },
+   "death": {
+    "date": "22 Mar 1938",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-r2-arsene-d-1938"
+    ]
+   },
+   "occupation": "Barber, then undertaker",
+   "story": "Baptised Louis Arsène at Henryville, Quebec, the day after he was born. He was a barber in Burlington when he married at 27, and an undertaker for some forty years after that.",
+   "notes": "His death card gives 14 April as his birthday; the baptism of 14 April says he was born “hier”, yesterday. The 1920 census age was about two years too young."
+  },
+  {
+   "id": "hattie-d-boucher-1875",
+   "name": "Hattie D. Ward",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1874",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-r2-arsene-m-1891"
+    ]
+   },
+   "notes": "Aged 17 at her marriage in July 1891. Her father’s consent was noted in the margin."
+  },
+  {
+   "id": "louis-boucher-henryville",
+   "name": "Louis Boucher",
+   "sex": "M",
+   "living": false,
+   "death": {
+    "date": "Nov 1871",
+    "place": "Henryville, Quebec, Canada",
+    "sources": [
+     "src-r2-louis-bur-1871"
+    ]
+   },
+   "story": "Louis married twice at Henryville. His first wife, Odile Thuot, had died by February 1857, when he married Mathilde Lanoue. He could sign his name in 1855.",
+   "notes": "The registers spell the name Bouché. The death date is the month of burial, 23 November 1871, from an index."
+  },
+  {
+   "id": "mathilde-lanoue",
+   "name": "Mathilde Lanoue",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "odile-thuot",
+   "name": "Odile Thuot dit Duval",
+   "sex": "F",
+   "living": false,
+   "death": {
+    "date": "before 23 Feb 1857",
+    "place": "",
+    "sources": [
+     "src-r2-louis-m-1857"
+    ]
+   }
+  },
+  {
+   "id": "alexandre-boucher",
+   "name": "Alexandre Boucher",
+   "sex": "M",
+   "living": false,
+   "death": {
+    "date": "before 15 Jan 1855",
+    "place": "",
+    "sources": [
+     "src-r2-louis-m-1855"
+    ]
+   }
+  },
+  {
+   "id": "desanges-houle",
+   "name": "Desanges Houle",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "francois-boucher",
+   "name": "François Boucher",
+   "sex": "M",
+   "living": false,
+   "occupation": "Farmer (cultivateur)"
+  },
+  {
+   "id": "marguerite-benoit-livernois",
+   "name": "Marguerite Benoit dite Livernois",
+   "sex": "F",
+   "living": false,
+   "death": {
+    "date": "before 12 Apr 1826",
+    "place": "",
+    "sources": [
+     "src-r2-alex-m-1826"
+    ]
+   }
+  },
+  {
+   "id": "jean-louis-houle",
+   "name": "Jean Louis Houle",
+   "sex": "M",
+   "living": false,
+   "occupation": "Farmer (cultivateur)"
+  },
+  {
+   "id": "agnes-houle",
+   "name": "Agnès (Grangé?) Houle",
+   "sex": "F",
+   "living": false,
+   "notes": "Her surname is hard to read in the 1826 register. “Grangé” is the best reading so far."
+  },
+  {
+   "id": "medard-lanoue",
+   "name": "Médard Lanoue",
+   "sex": "M",
+   "living": false,
+   "occupation": "Farmer (cultivateur)"
+  },
+  {
+   "id": "ursule-phaneuf",
+   "name": "Ursule Phaneuf",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "joseph-lanoue",
+   "name": "Joseph Lanoue",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "anastasie-dupuis",
+   "name": "Anastasie Dupuis",
+   "sex": "F",
+   "living": false,
+   "death": {
+    "date": "before 23 Sep 1834",
+    "place": "",
+    "sources": [
+     "src-r2-medard-m-1834"
+    ]
+   }
+  },
+  {
+   "id": "joseph-phaneuf",
+   "name": "Joseph Phaneuf",
+   "sex": "M",
+   "living": false,
+   "death": {
+    "date": "May 1830",
+    "place": "L’Acadie, Quebec, Canada",
+    "sources": [
+     "src-r2-joseph-phaneuf-1830"
+    ]
+   },
+   "notes": "Month of burial, from an index. The 1834 marriage of his daughter confirms he was dead by then."
+  },
+  {
+   "id": "marie-marthe-dumas",
+   "name": "Marie Marthe Dumas",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "pierre-lanoue",
+   "name": "Pierre Lanoue",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "ursule-brun",
+   "name": "Ursule Brun",
+   "sex": "F",
+   "living": false,
+   "death": {
+    "date": "before 6 Oct 1794",
+    "place": "",
+    "sources": [
+     "src-r2-joseph-m-1794"
+    ]
+   },
+   "notes": "The priest wrote “bran”. Read here as Brun."
+  },
+  {
+   "id": "silvain-dupuis",
+   "name": "Silvain Dupuis",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "francoise-leblanc",
+   "name": "Françoise Leblanc",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "henry-ward-1856",
+   "name": "Henry Ward",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1856",
+    "place": "",
+    "sources": [
+     "src-r2-henry-m-1874"
+    ]
+   },
+   "notes": "The 1874 marriage card says he was born in Ireland. The 1880 and 1900 censuses say Vermont, and his father is indexed as born in Canada. Ireland is probably a mistake."
+  },
+  {
+   "id": "delima-ward-1856",
+   "name": "Delima (Fregeon) Ward",
+   "sex": "F",
+   "living": false,
+   "notes": "Her surname is written Fregeon in 1874 and something like Frageo in 1891. The French original has not been found."
+  },
+  {
+   "id": "gabriel-ward",
+   "name": "Gabriel Ward",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1827–1832",
+    "place": "Canada",
+    "sources": [
+     "src-r2-gabriel-census"
+    ]
+   },
+   "death": {
+    "date": "28 Oct 1898",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-r2-gabriel-census"
+    ]
+   }
+  },
+  {
+   "id": "delia-ward",
+   "name": "Delia (Benoit?) Ward",
+   "sex": "F",
+   "living": false,
+   "notes": "The 1874 card looks like “Benott”, perhaps for Benoit."
+  },
+  {
+   "id": "joseph-lariviere-1879",
+   "name": "Joseph Lariviere",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1879–1880",
+    "place": "Saint-Jude, Quebec, Canada",
+    "sources": [
+     "src-r2-rene-m-1933",
+     "src-1920-burlington-lariviere"
+    ]
+   }
+  },
+  {
+   "id": "pamelia-lariviere-1881",
+   "name": "Parmelia Phaneuf",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1881–1882",
+    "place": "Saint-Barnabé, Quebec, Canada",
+    "sources": [
+     "src-r2-rene-m-1933",
+     "src-1920-burlington-lariviere"
+    ]
+   }
+  },
+  {
+   "id": "hugh-f-bemis-1914",
+   "name": "Hugh Fenwick Bemis",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "14 Sep 1913",
+    "place": "Chester, Vermont",
+    "sources": [
+     "src-r2-hughf-d-1979",
+     "src-r2-hughf-m-1934"
+    ]
+   },
+   "death": {
+    "date": "31 Dec 1979",
+    "place": "Rockingham, Vermont",
+    "sources": [
+     "src-r2-hughf-d-1979"
+    ]
+   },
+   "notes": "Died in Bellows Falls, a village in Rockingham, according to the death index."
+  },
+  {
+   "id": "emma-bemis-1915",
+   "name": "Emma Lucretia Metcalf",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1914",
+    "place": "Westminster, Vermont",
+    "sources": [
+     "src-r2-hughf-m-1934"
+    ]
+   },
+   "story": "Emma Lucretia shares her names with her two grandmothers, Emma Parker and Lucretia Peck. She was about twelve when her mother died."
+  },
+  {
+   "id": "arthur-h-bemis-1891",
+   "name": "Arthur Hugh Bemis",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "23 Nov 1890",
+    "place": "Rockingham, Vermont",
+    "sources": [
+     "src-r2-arthur-b-1890"
+    ]
+   },
+   "death": {
+    "date": "21 Oct 1977",
+    "place": "Rockingham, Vermont",
+    "sources": [
+     "src-r2-arthur-d-1977"
+    ]
+   },
+   "story": "Arthur was ten when his father and grandfather died within a week of each other. He was driving a stage at Chester when he married at 22.",
+   "notes": "Died at Saxtons River, a village in Rockingham, according to the death index."
+  },
+  {
+   "id": "mary-l-fontaine-1896",
+   "name": "Mary Louise “May” Fontaine",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "dennis-b-fontaine-1861",
+   "name": "Dennis Bert Fontaine",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "7 Jul 1861",
+    "place": "Massachusetts",
+    "sources": [
+     "src-r2-dennis-d-1942"
+    ]
+   },
+   "death": {
+    "date": "17 Aug 1942",
+    "place": "Londonderry, Vermont",
+    "sources": [
+     "src-r2-dennis-d-1942"
+    ]
+   },
+   "notes": "His death card says he was born at Ashland, Massachusetts. His daughter’s 1912 licence says Athol."
+  },
+  {
+   "id": "josephine-fontaine-1862",
+   "name": "Josephine (Loren?) Fontaine",
+   "sex": "F",
+   "living": false,
+   "notes": "Her surname appears as Larron on her husband’s death card and as Loren, Lorren and Loring in her children’s index entries. The 1912 licence calls her Jeanette Lazzor, born in Kansas City; the 1900 census says Wisconsin."
+  },
+  {
+   "id": "hugh-a-bemis",
+   "name": "Hugh A. Bemis",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1869",
+    "place": "Chester, Vermont",
+    "sources": [
+     "src-r2-hugha-m-1890"
+    ]
+   },
+   "death": {
+    "date": "8 Mar 1901",
+    "place": "Chester, Vermont",
+    "sources": [
+     "src-r2-hugha-d-1901"
+    ]
+   },
+   "occupation": "Cheesemaker"
+  },
+  {
+   "id": "malena-penor",
+   "name": "Malena J. “Lena” Penor",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "20 Jan 1871",
+    "place": "Andover, Vermont",
+    "sources": [
+     "src-r2-lena-index"
+    ]
+   },
+   "death": {
+    "date": "4 Aug 1908",
+    "place": "Andover, Vermont",
+    "sources": [
+     "src-r2-lena-index"
+    ]
+   },
+   "notes": "Widowed in 1901, she married Hugh W. Miller in 1905."
+  },
+  {
+   "id": "loring-bemis",
+   "name": "Loring Bemis",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Apr 1828",
+    "place": "Troy, New Hampshire",
+    "sources": [
+     "src-r2-loring-d-1901"
+    ]
+   },
+   "death": {
+    "date": "13 Mar 1901",
+    "place": "Chester, Vermont",
+    "sources": [
+     "src-r2-loring-d-1901"
+    ]
+   },
+   "occupation": "Cheesemaker",
+   "notes": "Birth month worked out from his age at death: 72 years, 11 months, 7 days."
+  },
+  {
+   "id": "ellen-hall",
+   "name": "Ellen H. Hall",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "elijah-bemis",
+   "name": "Elijah Bemis",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "lucy-butler",
+   "name": "Lucy Butler",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "peter-penor",
+   "name": "Peter Penor",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "",
+    "place": "Canada",
+    "sources": [
+     "src-r2-lena-m-1905"
+    ]
+   }
+  },
+  {
+   "id": "mary-lessard",
+   "name": "Marie Lessard",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "",
+    "place": "Canada",
+    "sources": [
+     "src-r2-lena-m-1905"
+    ]
+   },
+   "notes": "Written Layzard, Lassard and Lazzard in Vermont records. Lessard is the likely French form."
+  },
+  {
+   "id": "george-bert-fontaine",
+   "name": "George Bert Fontaine",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "",
+    "place": "Trois-Rivières, Quebec, Canada",
+    "sources": [
+     "src-r2-dennis-d-1942"
+    ]
+   }
+  },
+  {
+   "id": "julia-snow",
+   "name": "Julia Snow",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "",
+    "place": "Spencer, Massachusetts",
+    "sources": [
+     "src-r2-dennis-d-1942"
+    ]
+   }
+  },
+  {
+   "id": "marjory-metcalf-1892",
+   "name": "Marjorie A. Fuller",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "30 Jun 1892",
+    "place": "Hartford, Connecticut",
+    "sources": [
+     "src-r2-marjorie-d-1927"
+    ]
+   },
+   "death": {
+    "date": "26 Mar 1927",
+    "place": "Westminster, Vermont",
+    "sources": [
+     "src-r2-marjorie-d-1927"
+    ]
+   },
+   "story": "Marjorie died at 34 of a streptococcal infection, after a week’s illness."
+  },
+  {
+   "id": "raymond-d-metcalf-1886",
+   "name": "Raymond D. Metcalf",
+   "sex": "M",
+   "living": false,
+   "occupation": "Farmer"
+  },
+  {
+   "id": "fred-c-fuller",
+   "name": "Fred C. Fuller",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Sep 1857",
+    "place": "Putney, Vermont",
+    "sources": [
+     "src-r2-fuller-index",
+     "src-r2-marjorie-d-1927"
+    ]
+   }
+  },
+  {
+   "id": "emma-parker",
+   "name": "Emma J. Parker",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "",
+    "place": "Danby, Vermont",
+    "sources": [
+     "src-r2-ray-m-1913",
+     "src-r2-marjorie-d-1927"
+    ]
+   }
+  },
+  {
+   "id": "george-w-metcalf-1836",
+   "name": "George W. Metcalf",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Dec 1835",
+    "place": "Gilsum, New Hampshire",
+    "sources": [
+     "src-r2-george-d-1907"
+    ]
+   },
+   "death": {
+    "date": "29 May 1907",
+    "place": "Westminster, Vermont",
+    "sources": [
+     "src-r2-george-d-1907"
+    ]
+   },
+   "occupation": "Blacksmith",
+   "notes": "Birth month worked out from his age at death. The 1900 census says December 1836."
+  },
+  {
+   "id": "lucretia-metcalf-1840",
+   "name": "Lucretia Rhoda Peck",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "28 Jul 1840",
+    "place": "Weston, Vermont",
+    "sources": [
+     "src-r2-lucretia-d-1920"
+    ]
+   },
+   "death": {
+    "date": "11 Jan 1920",
+    "place": "Westminster, Vermont",
+    "sources": [
+     "src-r2-lucretia-d-1920"
+    ]
+   }
+  },
+  {
+   "id": "zenas-metcalf",
+   "name": "Zenas D. Metcalf",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1808",
+    "place": "",
+    "sources": [
+     "src-r2-zenas-d-1860"
+    ]
+   },
+   "death": {
+    "date": "23 May 1860",
+    "place": "Westminster, Vermont",
+    "sources": [
+     "src-r2-zenas-d-1860"
+    ]
+   }
+  },
+  {
+   "id": "martha-temple",
+   "name": "Martha H. Temple",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "oliver-peck",
+   "name": "Oliver Peck",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "",
+    "place": "Vermont",
+    "sources": [
+     "src-r2-lucretia-d-1920"
+    ]
+   }
+  },
+  {
+   "id": "lucy-foster",
+   "name": "Lucy Foster",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "",
+    "place": "New Hampshire",
+    "sources": [
+     "src-r2-lucretia-d-1920"
+    ]
+   }
+  },
+  {
+   "id": "arthur-clegg-bright",
+   "name": "Arthur Clegg Bright",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "29 Mar 1897",
+    "place": "Philadelphia, Pennsylvania",
+    "sources": [
+     "src-r2-bright-m-1918"
+    ]
+   },
+   "death": {
+    "date": "1985",
+    "place": "Madison, Connecticut",
+    "sources": [
+     "src-r2-bright-d-1985"
+    ]
+   }
+  },
+  {
+   "id": "anna-clark-bright",
+   "name": "Anna E. Clark",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "27 Jul 1896",
+    "place": "Pennsylvania",
+    "sources": [
+     "src-r2-bright-m-1918"
+    ]
+   },
+   "story": "Anna was a secretary in Reading when she married a soldier in October 1918. Her father had already died, according to the application.",
+   "notes": "The last digit of her birth year runs off the form. 1896 fits her parents’ marriage in July 1895."
+  },
+  {
+   "id": "harry-e-clark",
+   "name": "Harry E. Clark",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1874",
+    "place": "Camden, New Jersey",
+    "sources": [
+     "src-r2-clark-m-1895"
+    ]
+   },
+   "occupation": "Hatter",
+   "notes": "His own application says he was born in Camden, New Jersey. His daughter’s says Reading. Hers also says he was dead by October 1918, but a cemetery index lists a Harry E. Clark, 1874–1931. That may be a different man."
+  },
+  {
+   "id": "belle-russell",
+   "name": "Belle E. Russell",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1875",
+    "place": "Lancaster County, Pennsylvania",
+    "sources": [
+     "src-r2-clark-m-1895"
+    ]
+   },
+   "notes": "Born at Beartown, Lancaster County, according to her marriage application."
+  },
+  {
+   "id": "charles-clark",
+   "name": "Charles Clark",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "emma-clark",
+   "name": "Emma (surname unknown) Clark",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "george-w-russell",
+   "name": "George W. Russell",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "Aug 1847",
+    "place": "Pennsylvania",
+    "sources": [
+     "src-r2-russell-census"
+    ]
+   }
+  },
+  {
+   "id": "margaret-russell",
+   "name": "Margaret L. (surname unknown) Russell",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "katherine-hay-hubbard",
+   "name": "Katherine Hay",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1906",
+    "place": "New York",
+    "sources": [
+     "src-r2-hay-1910"
+    ]
+   }
+  },
+  {
+   "id": "j-arch-hay",
+   "name": "John Arch Hay",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "3 Jun 1876",
+    "place": "Durham, New York",
+    "sources": [
+     "src-r2-hay-graves",
+     "src-r2-hay-1880"
+    ]
+   },
+   "death": {
+    "date": "26 Oct 1945",
+    "place": "",
+    "sources": [
+     "src-r2-hay-graves"
+    ]
+   }
+  },
+  {
+   "id": "lulu-hay",
+   "name": "Lulu (Lamb) Hay",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "27 Jun 1882",
+    "place": "New York",
+    "sources": [
+     "src-r2-hay-graves",
+     "src-r2-hay-1910"
+    ]
+   },
+   "death": {
+    "date": "20 Apr 1967",
+    "place": "",
+    "sources": [
+     "src-r2-hay-graves"
+    ]
+   },
+   "notes": "The surname Lamb comes only from a cemetery index."
+  },
+  {
+   "id": "george-l-hay",
+   "name": "George L. Hay",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1908",
+    "place": "New York",
+    "sources": [
+     "src-r2-hay-1910"
+    ]
+   }
+  },
+  {
+   "id": "louis-hay",
+   "name": "Louis Hay",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "lucinda-hay",
+   "name": "Lucinda (surname unknown) Hay",
+   "sex": "F",
+   "living": false
+  }
+ ],
+ "parentage": [
+  {
+   "child": "rene-g-boucher-1906",
+   "father": "arsene-boucher-1865",
+   "mother": "hattie-d-boucher-1875",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "His 1933 marriage licence, which he signed, names Arsene Louis Boucher and Hattie Ward as his parents. He was the informant on Arsène’s death card.",
+   "sources": [
+    "src-r2-rene-m-1933",
+    "src-r2-arsene-d-1938"
+   ]
+  },
+  {
+   "child": "ursula-henrietta-boucher-1909",
+   "father": "joseph-lariviere-1879",
+   "mother": "pamelia-lariviere-1881",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Her 1933 marriage licence names Joseph Lariviere and Parmelia Phaneuf as her parents. They match the 1920 household in Burlington.",
+   "sources": [
+    "src-r2-rene-m-1933",
+    "src-1920-burlington-lariviere"
+   ]
+  },
+  {
+   "child": "arsene-boucher-1865",
+   "father": "louis-boucher-henryville",
+   "mother": "mathilde-lanoue",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Three records agree: his 1864 baptism at Henryville, his 1891 marriage certificate in Burlington and his 1938 death card. The last two give Henryville as his birthplace, which ties the Burlington undertaker to the Henryville baptism.",
+   "sources": [
+    "src-r2-arsene-b-1864",
+    "src-r2-arsene-m-1891",
+    "src-r2-arsene-d-1938"
+   ]
+  },
+  {
+   "child": "hattie-d-boucher-1875",
+   "father": "henry-ward-1856",
+   "mother": "delima-ward-1856",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Her 1891 marriage certificate names Henry Ward and his wife Delina, and notes her father’s consent.",
+   "sources": [
+    "src-r2-arsene-m-1891",
+    "src-1880-burlington-ward"
+   ]
+  },
+  {
+   "child": "henry-ward-1856",
+   "father": "gabriel-ward",
+   "mother": "delia-ward",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The 1874 marriage card names his parents. A Gabriel Ward with wife Delia is indexed in Burlington in 1880. Her surname is unclear, and the original certificate has not been read.",
+   "sources": [
+    "src-r2-henry-m-1874",
+    "src-r2-gabriel-census"
+   ]
+  },
+  {
+   "child": "louis-boucher-henryville",
+   "father": "alexandre-boucher",
+   "mother": "desanges-houle",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in his first marriage, in 1855. The 1857 marriage calls him widower of Odille Thuot, the first wife, in the same parish with the same priest, so the two Louis Bouchés are one man.",
+   "sources": [
+    "src-r2-louis-m-1855",
+    "src-r2-louis-m-1857"
+   ]
+  },
+  {
+   "child": "mathilde-lanoue",
+   "father": "medard-lanoue",
+   "mother": "ursule-phaneuf",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in her 1857 marriage at Henryville.",
+   "sources": [
+    "src-r2-louis-m-1857"
+   ]
+  },
+  {
+   "child": "alexandre-boucher",
+   "father": "francois-boucher",
+   "mother": "marguerite-benoit-livernois",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in his 1826 marriage to Desanges Houle, the same couple named as Louis’s parents in 1855.",
+   "sources": [
+    "src-r2-alex-m-1826",
+    "src-r2-louis-m-1855"
+   ]
+  },
+  {
+   "child": "desanges-houle",
+   "father": "jean-louis-houle",
+   "mother": "agnes-houle",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in her 1826 marriage. Her mother’s surname is uncertain.",
+   "sources": [
+    "src-r2-alex-m-1826"
+   ]
+  },
+  {
+   "child": "medard-lanoue",
+   "father": "joseph-lanoue",
+   "mother": "anastasie-dupuis",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in his 1834 marriage to Ursule Phaneuf, the same couple named as Mathilde’s parents in 1857.",
+   "sources": [
+    "src-r2-medard-m-1834",
+    "src-r2-louis-m-1857"
+   ]
+  },
+  {
+   "child": "ursule-phaneuf",
+   "father": "joseph-phaneuf",
+   "mother": "marie-marthe-dumas",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in her 1834 marriage.",
+   "sources": [
+    "src-r2-medard-m-1834"
+   ]
+  },
+  {
+   "child": "joseph-lanoue",
+   "father": "pierre-lanoue",
+   "mother": "ursule-brun",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in his 1794 marriage to Anastasie Dupuis, the same couple named as Médard’s parents in 1834, in the same parish.",
+   "sources": [
+    "src-r2-joseph-m-1794",
+    "src-r2-medard-m-1834"
+   ]
+  },
+  {
+   "child": "anastasie-dupuis",
+   "father": "silvain-dupuis",
+   "mother": "francoise-leblanc",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in her 1794 marriage.",
+   "sources": [
+    "src-r2-joseph-m-1794"
+   ]
+  },
+  {
+   "child": "hugh-f-bemis-1914",
+   "father": "arthur-h-bemis-1891",
+   "mother": "mary-l-fontaine-1896",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "His 1934 marriage licence, which he signed, names Arthur H. Bemis and May Fountain.",
+   "sources": [
+    "src-r2-hughf-m-1934",
+    "src-1930-westminster-bemis"
+   ]
+  },
+  {
+   "child": "emma-bemis-1915",
+   "father": "raymond-d-metcalf-1886",
+   "mother": "marjory-metcalf-1892",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Her 1934 marriage licence names Ray D. Metcalf and Marjory Fuller. They match the 1920 household.",
+   "sources": [
+    "src-r2-hughf-m-1934",
+    "src-1920-westminster-metcalf"
+   ]
+  },
+  {
+   "child": "arthur-h-bemis-1891",
+   "father": "hugh-a-bemis",
+   "mother": "malena-penor",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "His 1890 birth card and his 1912 marriage licence both name them.",
+   "sources": [
+    "src-r2-arthur-b-1890",
+    "src-r2-arthur-m-1912"
+   ]
+  },
+  {
+   "child": "mary-l-fontaine-1896",
+   "father": "dennis-b-fontaine-1861",
+   "mother": "josephine-fontaine-1862",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Father: named on her 1912 licence and living in her home in 1930. Mother: Josephine was Dennis’s wife in 1900 with Mary in the house, but the 1912 licence writes her as Jeanette Lazzor, born in Kansas City. This is probably the same woman, garbled.",
+   "sources": [
+    "src-r2-arthur-m-1912",
+    "src-1900-soundex-fontaine",
+    "src-1930-westminster-bemis"
+   ]
+  },
+  {
+   "child": "dennis-b-fontaine-1861",
+   "father": "george-bert-fontaine",
+   "mother": "julia-snow",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named only on his 1942 death card. The informant, Peter Fontaine, has the same name as his son and was reporting grandparents’ names decades later.",
+   "sources": [
+    "src-r2-dennis-d-1942"
+   ]
+  },
+  {
+   "child": "hugh-a-bemis",
+   "father": "loring-bemis",
+   "mother": "ellen-hall",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "His 1890 marriage card names both. The 1880 census and 1901 death indexes agree.",
+   "sources": [
+    "src-r2-hugha-m-1890",
+    "src-r2-hugha-d-1901"
+   ]
+  },
+  {
+   "child": "malena-penor",
+   "father": "peter-penor",
+   "mother": "mary-lessard",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Her 1905 marriage card names both. The 1908 death index agrees.",
+   "sources": [
+    "src-r2-lena-m-1905",
+    "src-r2-lena-index"
+   ]
+  },
+  {
+   "child": "loring-bemis",
+   "father": "elijah-bemis",
+   "mother": "lucy-butler",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "His 1901 death card names Elijah Bemis and Lucy “Buller” and says he was born at Troy, New Hampshire. An Elijah Bemis married Lucy Butler at Troy in 1822. No birth record has been read.",
+   "sources": [
+    "src-r2-loring-d-1901",
+    "src-r2-elijah-m-1822"
+   ]
+  },
+  {
+   "child": "marjory-metcalf-1892",
+   "father": "fred-c-fuller",
+   "mother": "emma-parker",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Her 1913 marriage licence and 1927 death card both name them.",
+   "sources": [
+    "src-r2-ray-m-1913",
+    "src-r2-marjorie-d-1927"
+   ]
+  },
+  {
+   "child": "raymond-d-metcalf-1886",
+   "father": "george-w-metcalf-1836",
+   "mother": "lucretia-metcalf-1840",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "His 1913 marriage licence names George W. and Lucretia (Peck).",
+   "sources": [
+    "src-r2-ray-m-1913",
+    "src-1920-westminster-metcalf"
+   ]
+  },
+  {
+   "child": "george-w-metcalf-1836",
+   "father": "zenas-metcalf",
+   "mother": "martha-temple",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named on his 1907 death card. A Zenas D. Metcalf married Martha Temple at Gilsum, where George was born, a few years before. No birth record has been read.",
+   "sources": [
+    "src-r2-george-d-1907",
+    "src-r2-zenas-m-1834"
+   ]
+  },
+  {
+   "child": "lucretia-metcalf-1840",
+   "father": "oliver-peck",
+   "mother": "lucy-foster",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Her 1920 death card names both, and an indexed birth entry lists Lucretia as a child of Oliver and Lucy Peck.",
+   "sources": [
+    "src-r2-lucretia-d-1920",
+    "src-r2-lucretia-b"
+   ]
+  },
+  {
+   "child": "barbara-jean-bright-1930",
+   "father": "arthur-clegg-bright",
+   "mother": "anna-clark-bright",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "The 1955 and 1956 notices and her obituary name her parents. The 1918 marriage application independently joins Arthur C. Bright, son of Arthur and Lillie Clegg, to Anna E. Clark.",
+   "sources": [
+    "src-obit-barbara-hubbard-2019",
+    "src-bright-wedding-1956",
+    "src-r2-bright-m-1918"
+   ]
+  },
+  {
+   "child": "anna-clark-bright",
+   "father": "harry-e-clark",
+   "mother": "belle-russell",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Her 1918 marriage application names Harry and Bell Russell. An index of Social Security applications names the same parents for Anne Clark Bright.",
+   "sources": [
+    "src-r2-bright-m-1918",
+    "src-r2-anna-parents"
+   ]
+  },
+  {
+   "child": "harry-e-clark",
+   "father": "charles-clark",
+   "mother": "emma-clark",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named on his 1895 marriage application, which he signed.",
+   "sources": [
+    "src-r2-clark-m-1895"
+   ]
+  },
+  {
+   "child": "belle-russell",
+   "father": "george-w-russell",
+   "mother": "margaret-russell",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named on her 1895 marriage application. In 1900 and 1910 Belle E. Clark is indexed in the home of George W. and Margaret Russell.",
+   "sources": [
+    "src-r2-clark-m-1895",
+    "src-r2-russell-census"
+   ]
+  },
+  {
+   "child": "katherine-hay-hubbard",
+   "father": "j-arch-hay",
+   "mother": "lulu-hay",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "The 1910 census lists Katherine, 4, as daughter of John A. Hay, with wife Lulu, in Catskill. The 1928 wedding report names J. Arch Hay. The 1915 and 1920 census indexes show the same family.",
+   "sources": [
+    "src-r2-hay-1910",
+    "src-hub-nyt-1928"
+   ]
+  },
+  {
+   "child": "george-l-hay",
+   "father": "j-arch-hay",
+   "mother": "lulu-hay",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Listed as son in 1910.",
+   "sources": [
+    "src-r2-hay-1910"
+   ]
+  },
+  {
+   "child": "j-arch-hay",
+   "father": "louis-hay",
+   "mother": "lucinda-hay",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "An index to the 1880 census lists Arch Hay, born 1876, with Louis and Lucinda at Durham, the town given for his birth. The page has not been read.",
+   "sources": [
+    "src-r2-hay-1880",
+    "src-r2-hay-graves"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "rene-g-boucher-1906",
+   "b": "ursula-henrietta-boucher-1909",
+   "date": "1 Sep 1933",
+   "place": "Northfield, Vermont",
+   "grade": "Proven",
+   "why": "Licence of 26 August 1933, read in the original. The wedding date comes from the state index.",
+   "sources": [
+    "src-r2-rene-m-1933",
+    "src-r2-rene-m-index"
+   ]
+  },
+  {
+   "a": "arsene-boucher-1865",
+   "b": "hattie-d-boucher-1875",
+   "date": "14 Jul 1891",
+   "place": "Burlington, Vermont",
+   "grade": "Proven",
+   "why": "Town certificate and state card, both read. A Catholic priest, Jerome Cloarec, officiated.",
+   "sources": [
+    "src-r2-arsene-m-1891",
+    "src-r2-arsene-m-card"
+   ]
+  },
+  {
+   "a": "louis-boucher-henryville",
+   "b": "odile-thuot",
+   "date": "15 Jan 1855",
+   "place": "Henryville, Quebec, Canada",
+   "grade": "Proven",
+   "why": "Read in the parish register.",
+   "sources": [
+    "src-r2-louis-m-1855"
+   ]
+  },
+  {
+   "a": "louis-boucher-henryville",
+   "b": "mathilde-lanoue",
+   "date": "23 Feb 1857",
+   "place": "Henryville, Quebec, Canada",
+   "grade": "Proven",
+   "why": "Read in the parish register.",
+   "sources": [
+    "src-r2-louis-m-1857"
+   ]
+  },
+  {
+   "a": "alexandre-boucher",
+   "b": "desanges-houle",
+   "date": "12 Apr 1826",
+   "place": "Saint-Jean-sur-Richelieu, Quebec, Canada",
+   "grade": "Proven",
+   "why": "Read in the register of Saint-Athanase, now part of Saint-Jean-sur-Richelieu.",
+   "sources": [
+    "src-r2-alex-m-1826"
+   ]
+  },
+  {
+   "a": "medard-lanoue",
+   "b": "ursule-phaneuf",
+   "date": "23 Sep 1834",
+   "place": "L’Acadie, Quebec, Canada",
+   "grade": "Proven",
+   "why": "Read in the parish register.",
+   "sources": [
+    "src-r2-medard-m-1834"
+   ]
+  },
+  {
+   "a": "joseph-lanoue",
+   "b": "anastasie-dupuis",
+   "date": "6 Oct 1794",
+   "place": "L’Acadie, Quebec, Canada",
+   "grade": "Proven",
+   "why": "Read in the parish register.",
+   "sources": [
+    "src-r2-joseph-m-1794"
+   ]
+  },
+  {
+   "a": "henry-ward-1856",
+   "b": "delima-ward-1856",
+   "date": "2 Feb 1874",
+   "place": "Burlington, Vermont",
+   "grade": "Proven",
+   "why": "State card, read.",
+   "sources": [
+    "src-r2-henry-m-1874"
+   ]
+  },
+  {
+   "a": "joseph-phaneuf",
+   "b": "marie-marthe-dumas",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple in their daughter’s 1834 marriage.",
+   "sources": [
+    "src-r2-medard-m-1834"
+   ]
+  },
+  {
+   "a": "pierre-lanoue",
+   "b": "ursule-brun",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple in their son’s 1794 marriage.",
+   "sources": [
+    "src-r2-joseph-m-1794"
+   ]
+  },
+  {
+   "a": "silvain-dupuis",
+   "b": "francoise-leblanc",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple in their daughter’s 1794 marriage.",
+   "sources": [
+    "src-r2-joseph-m-1794"
+   ]
+  },
+  {
+   "a": "francois-boucher",
+   "b": "marguerite-benoit-livernois",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple in their son’s 1826 marriage.",
+   "sources": [
+    "src-r2-alex-m-1826"
+   ]
+  },
+  {
+   "a": "jean-louis-houle",
+   "b": "agnes-houle",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple in their daughter’s 1826 marriage.",
+   "sources": [
+    "src-r2-alex-m-1826"
+   ]
+  },
+  {
+   "a": "gabriel-ward",
+   "b": "delia-ward",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Named as a couple in their son’s 1874 marriage.",
+   "sources": [
+    "src-r2-henry-m-1874"
+   ]
+  },
+  {
+   "a": "hugh-f-bemis-1914",
+   "b": "emma-bemis-1915",
+   "date": "7 Dec 1934",
+   "place": "Westminster, Vermont",
+   "grade": "Proven",
+   "why": "Licence of 2 December 1934, read in the original. The wedding date comes from the state index.",
+   "sources": [
+    "src-r2-hughf-m-1934",
+    "src-r2-hughf-m-index"
+   ]
+  },
+  {
+   "a": "arthur-h-bemis-1891",
+   "b": "mary-l-fontaine-1896",
+   "date": "25 Dec 1912",
+   "place": "Chester, Vermont",
+   "grade": "Proven",
+   "why": "Licence of 24 December 1912, read in the original. The Christmas Day wedding comes from the state index.",
+   "sources": [
+    "src-r2-arthur-m-1912",
+    "src-r2-arthur-m-index"
+   ]
+  },
+  {
+   "a": "hugh-a-bemis",
+   "b": "malena-penor",
+   "date": "1 May 1890",
+   "place": "Chester, Vermont",
+   "grade": "Proven",
+   "why": "State card, read.",
+   "sources": [
+    "src-r2-hugha-m-1890"
+   ]
+  },
+  {
+   "a": "loring-bemis",
+   "b": "ellen-hall",
+   "date": "2 Mar 1854",
+   "place": "Plymouth, Vermont",
+   "grade": "Proven",
+   "why": "Index entry. Their son’s marriage card names them as a couple.",
+   "sources": [
+    "src-r2-loring-m-1854",
+    "src-r2-hugha-m-1890"
+   ]
+  },
+  {
+   "a": "elijah-bemis",
+   "b": "lucy-butler",
+   "date": "11 Mar 1822",
+   "place": "Troy, New Hampshire",
+   "grade": "Proven",
+   "why": "State card, read. Another index gives 1824.",
+   "sources": [
+    "src-r2-elijah-m-1822"
+   ]
+  },
+  {
+   "a": "raymond-d-metcalf-1886",
+   "b": "marjory-metcalf-1892",
+   "date": "5 Mar 1913",
+   "place": "Westminster, Vermont",
+   "grade": "Proven",
+   "why": "Licence of 1 March 1913, read in the original. The wedding date comes from the state index.",
+   "sources": [
+    "src-r2-ray-m-1913",
+    "src-r2-ray-m-index"
+   ]
+  },
+  {
+   "a": "zenas-metcalf",
+   "b": "martha-temple",
+   "date": "about 1832–1834",
+   "place": "Gilsum, New Hampshire",
+   "grade": "Proven",
+   "why": "State card, read, but the year is too faint to be sure of.",
+   "sources": [
+    "src-r2-zenas-m-1834"
+   ]
+  },
+  {
+   "a": "fred-c-fuller",
+   "b": "emma-parker",
+   "date": "1879",
+   "place": "",
+   "grade": "Proven",
+   "why": "Index entry, Cheshire County, New Hampshire. Their daughter’s records name them as a couple.",
+   "sources": [
+    "src-r2-fuller-index",
+    "src-r2-ray-m-1913"
+   ]
+  },
+  {
+   "a": "peter-penor",
+   "b": "mary-lessard",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple in their daughter’s 1905 marriage record.",
+   "sources": [
+    "src-r2-lena-m-1905"
+   ]
+  },
+  {
+   "a": "oliver-peck",
+   "b": "lucy-foster",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple on their daughter’s death card.",
+   "sources": [
+    "src-r2-lucretia-d-1920"
+   ]
+  },
+  {
+   "a": "george-bert-fontaine",
+   "b": "julia-snow",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Named as a couple on their son’s death card.",
+   "sources": [
+    "src-r2-dennis-d-1942"
+   ]
+  },
+  {
+   "a": "arthur-clegg-bright",
+   "b": "anna-clark-bright",
+   "date": "5 Oct 1918",
+   "place": "Philadelphia, Pennsylvania",
+   "grade": "Proven",
+   "why": "Application sworn, and marriage indexed, on 5 October 1918.",
+   "sources": [
+    "src-r2-bright-m-1918"
+   ]
+  },
+  {
+   "a": "harry-e-clark",
+   "b": "belle-russell",
+   "date": "24 Jul 1895",
+   "place": "Reading, Pennsylvania",
+   "grade": "Proven",
+   "why": "Berks County record, read.",
+   "sources": [
+    "src-r2-clark-m-1895"
+   ]
+  },
+  {
+   "a": "charles-clark",
+   "b": "emma-clark",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple on their son’s marriage application.",
+   "sources": [
+    "src-r2-clark-m-1895"
+   ]
+  },
+  {
+   "a": "george-w-russell",
+   "b": "margaret-russell",
+   "date": "about 1871",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple on their daughter’s application. The year comes from the 1900 census index.",
+   "sources": [
+    "src-r2-clark-m-1895",
+    "src-r2-russell-census"
+   ]
+  },
+  {
+   "a": "j-arch-hay",
+   "b": "lulu-hay",
+   "date": "before 1905",
+   "place": "",
+   "grade": "Proven",
+   "why": "Husband and wife in 1910, and in the 1905 state census index.",
+   "sources": [
+    "src-r2-hay-1910"
+   ]
+  },
+  {
+   "a": "louis-hay",
+   "b": "lucinda-hay",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Listed together in the 1880 census index.",
+   "sources": [
+    "src-r2-hay-1880"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-r2-lanoue-1794",
+   "type": "marriage",
+   "date": "6 Oct 1794",
+   "year": 1794,
+   "place": "L’Acadie, Quebec, Canada",
+   "people": [
+    "joseph-lanoue",
+    "anastasie-dupuis"
+   ],
+   "title": "A marriage with a crowd of cousins",
+   "text": "Joseph Lanoue married Anastasie Dupuis at L’Acadie. The priest listed uncles, brothers, cousins and friends from both sides among the witnesses. None of those named, he wrote, could sign.",
+   "sources": [
+    "src-r2-joseph-m-1794"
+   ],
+   "artifact": "art-r2-joseph",
+   "story": true
+  },
+  {
+   "id": "ev-r2-louis-1857",
+   "type": "marriage",
+   "date": "23 Feb 1857",
+   "year": 1857,
+   "place": "Henryville, Quebec, Canada",
+   "people": [
+    "louis-boucher-henryville",
+    "mathilde-lanoue"
+   ],
+   "title": "Louis Boucher marries again",
+   "text": "Two years after his first wedding, Louis was a widower. He married Mathilde Lanoue in the same church. Seven years later François Thuot, the name of his first wife’s father, stood godfather to their son Arsène.",
+   "sources": [
+    "src-r2-louis-m-1857",
+    "src-r2-louis-m-1855",
+    "src-r2-arsene-b-1864"
+   ],
+   "artifact": "art-r2-louis-1857",
+   "story": true
+  },
+  {
+   "id": "ev-r2-arsene-1891",
+   "type": "marriage",
+   "date": "14 Jul 1891",
+   "year": 1891,
+   "place": "Burlington, Vermont",
+   "people": [
+    "arsene-boucher-1865",
+    "hattie-d-boucher-1875"
+   ],
+   "title": "The barber and Hattie Ward",
+   "text": "Arsène was a 27-year-old barber from Henryville. Hattie was 17, and her father’s consent was noted in the margin.",
+   "sources": [
+    "src-r2-arsene-m-1891"
+   ],
+   "artifact": "art-r2-arsene-m",
+   "story": true
+  },
+  {
+   "id": "ev-r2-bemis-1901",
+   "type": "death",
+   "date": "Mar 1901",
+   "year": 1901,
+   "place": "Chester, Vermont",
+   "people": [
+    "loring-bemis",
+    "hugh-a-bemis"
+   ],
+   "title": "Father and son, five days apart",
+   "text": "Hugh Bemis died at Chester on 8 March 1901, aged about 31. His father Loring, also a cheesemaker, died on the 13th. Hugh left a widow and a ten-year-old son, Arthur.",
+   "sources": [
+    "src-r2-hugha-d-1901",
+    "src-r2-loring-d-1901"
+   ],
+   "artifact": "art-r2-loring",
+   "story": true
+  },
+  {
+   "id": "ev-r2-bemis-1912",
+   "type": "marriage",
+   "date": "25 Dec 1912",
+   "year": 1912,
+   "place": "Chester, Vermont",
+   "people": [
+    "arthur-h-bemis-1891",
+    "mary-l-fontaine-1896"
+   ],
+   "title": "Married on Christmas Day",
+   "text": "The licence was issued on Christmas Eve to Arthur Bemis, stage driver, and May Fontaine. The state index dates the wedding to the next day.",
+   "sources": [
+    "src-r2-arthur-m-1912",
+    "src-r2-arthur-m-index"
+   ],
+   "artifact": "art-r2-arthur-m",
+   "story": true
+  },
+  {
+   "id": "ev-r2-bright-1918",
+   "type": "marriage",
+   "date": "5 Oct 1918",
+   "year": 1918,
+   "place": "Philadelphia, Pennsylvania",
+   "people": [
+    "arthur-clegg-bright",
+    "anna-clark-bright"
+   ],
+   "title": "The soldier and the secretary",
+   "text": "Arthur Bright gave his occupation as soldier and his address as Washington. Anna Clark was a secretary in Reading. They married five weeks before the Armistice.",
+   "sources": [
+    "src-r2-bright-m-1918"
+   ],
+   "artifact": "art-r2-bright",
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r2-arsene-m-1891",
+   "title": "Marriage of Arsène Boucher and Hattie Ward, Burlington certificate",
+   "type": "vital record",
+   "date": "14 Jul 1891",
+   "repository": "FamilySearch",
+   "reference": "Burlington marriage certificates 1883–1901, p. 501, no. 9032; image 947 of 1,353. Vermont, Town Clerk, Vital and Town Records, 1732–2005",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899D-CG72",
+   "level": "original image",
+   "quote": "“Arsene Boucher … 27 … Barber … Henryville Canada … Louis Boucher … Matilda Lanon”; “Hattie Ward … 17 … Burlington … Henry Ward … Delina [Frageo]”; margin “Consent of father of minor daughter endorsed on certificate”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-arsene-m-card",
+   "title": "State card for the Boucher–Ward marriage",
+   "type": "vital record",
+   "date": "14 Jul 1891",
+   "repository": "FamilySearch",
+   "reference": "State card, image 981 of 5,758. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-67KQ-WSK",
+   "level": "derivative image",
+   "quote": "“Boucher, Arsene … Ward, Hattie … July 14, 1891 … Barber … Canada … Louis … Matilda … Jerome M. Cloarec, Cath Priest”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-arsene-d-1938",
+   "title": "Death card of Arsène Louis Boucher",
+   "type": "vital record",
+   "date": "22 Mar 1938",
+   "repository": "FamilySearch",
+   "reference": "Vermont Vital Records 1909–1942, image 2134 of 3,168. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:939K-RQFX-L",
+   "level": "derivative image",
+   "quote": "“Arsene Louis Boucher … husband of Hattie Ward … 1864 Apl. 14 … Undertaker … Henryville P.Q. Can. … Louis Boucher … Matilda Lanoue … Informant Rene Boucher”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-arsene-b-1864",
+   "title": "Baptism of Louis Arsène Bouché",
+   "type": "church register",
+   "date": "14 Apr 1864",
+   "repository": "FamilySearch",
+   "reference": "Saint-Georges, Henryville (Iberville), B.64; image 425 of 658, Religious Records 1853–1876. Quebec Parish Registers, 1621–1979",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-7YY3",
+   "level": "original image",
+   "quote": "“Le quatorze Avril mil huit cent soixante quatre … baptisé Louis Arsène né hier du légitime mariage de Louis Bouché et de Mathilde Lanoue de cette paroisse”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-louis-m-1857",
+   "title": "Marriage of Louis Bouché and Mathilde Lanoue",
+   "type": "church register",
+   "date": "23 Feb 1857",
+   "repository": "FamilySearch",
+   "reference": "Saint-Georges, Henryville (Iberville), M.16; image 153 of 658, Religious Records 1853–1876. Quebec Parish Registers, 1621–1979",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-7T6V",
+   "level": "original image",
+   "quote": "“Louis Bouché … veuf majeur de feu Odille Thuot d’une part, et Matilde Lanoue … fille majeure de Médard Lanoue et de Ursule Faneuf de cette paroisse”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-louis-m-1855",
+   "title": "Marriage of Louis Bouché and Odille Thuot dit Duval",
+   "type": "church register",
+   "date": "15 Jan 1855",
+   "repository": "FamilySearch",
+   "reference": "Saint-Georges, Henryville (Iberville), M.3; image 74 of 658, Religious Records 1853–1876. Quebec Parish Registers, 1621–1979",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-71WV",
+   "level": "original image",
+   "quote": "“Louis Bouché domicilié en cette paroisse fils majeur de feu Alexandre Bouché et de Desanges Houle de cette paroisse d’une part, et Odille Thuot … fille mineure de François Thuot … et de Odille Plante”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-louis-bur-1871",
+   "title": "Burial of Louis Boucher",
+   "type": "vital record",
+   "date": "23 Nov 1871",
+   "repository": "FamilySearch",
+   "reference": "Saint-Georges, Henryville. Index entry only; image not read. Quebec Parish Registers, 1621–1979",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:X435-FFQX",
+   "level": "index",
+   "quote": "Louis Boucher, burial 23 November 1871, spouse Mathilde Lanoue",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-alex-m-1826",
+   "title": "Marriage of Alexandre Boucher and Desanges Houle",
+   "type": "church register",
+   "date": "12 Apr 1826",
+   "repository": "FamilySearch",
+   "reference": "Saint-Athanase (Iberville); image 336 of 609, Religious Records 1823–1831. Quebec Parish Registers, 1621–1979",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-79MK-6",
+   "level": "original image",
+   "quote": "“Alexandre Boucher, domicilié à St Athanase, fils majeur de François Boucher, cultivateur, et de feue Marguerite Benoit dite Livernois … et Desanges Houle … fille mineure de Jean Louis Houle, cultivateur, et de Agnès [Grangé?]”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-medard-m-1834",
+   "title": "Marriage of Médard Lanoue and Ursule Phaneuf",
+   "type": "church register",
+   "date": "23 Sep 1834",
+   "repository": "FamilySearch",
+   "reference": "Sainte-Marguerite-de-Blairfindie, L’Acadie, M.21; image 262 of 362, Religious Records 1830–1836. Quebec Parish Registers, 1621–1979",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-8993-ZDDX",
+   "level": "original image",
+   "quote": "“Médard Lanoue, cultivateur, fils mineur de Joseph Lanoue et de défunte Anastasie Dupuis, ses père et mère de la paroisse St Luc … Ursule Phaneuf, fille mineure de défunt Joseph Phaneuf et de Marie Marthe Dumas”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-joseph-m-1794",
+   "title": "Marriage of Joseph Lanoue and Anastasie Dupuis",
+   "type": "church register",
+   "date": "6 Oct 1794",
+   "repository": "FamilySearch",
+   "reference": "Sainte-Marguerite-de-Blairfindie, L’Acadie; image 454 of 521, Religious Records 1784–1795. Quebec Parish Registers, 1621–1979",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L993-C3NJ",
+   "level": "original image",
+   "quote": "“entre joseph Lanoue fils de pierre Lanoue et de defunte ursule bran [Brun] … et anastasie dupuy, fille de silvain dupuy et de francoise Lebland”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-joseph-phaneuf-1830",
+   "title": "Burial of Joseph Phaneuf",
+   "type": "vital record",
+   "date": "3 May 1830",
+   "repository": "FamilySearch",
+   "reference": "Sainte-Marguerite-de-Blairfindie, L’Acadie. Index entry only. Quebec Parish Registers, 1621–1979",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:X4Q4-LJD8",
+   "level": "index",
+   "quote": "Joseph Phaneuf, burial 3 May 1830, spouse Marie Marthe Dumas/Demers",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-rene-m-1933",
+   "title": "Marriage licence of René Gérard Boucher and Henrietta Ursula Lariviere",
+   "type": "vital record",
+   "date": "26 Aug 1933",
+   "repository": "FamilySearch",
+   "reference": "Northfield Marriage Records 1931–1947, image 98 of 1,035. Vermont, Town Clerk, Vital and Town Records, 1732–2005",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99D-Q96W-3",
+   "level": "original image",
+   "quote": "“Rene Gerard Boucher … Embalmer … Burlington … 26 … Arsene Louis Boucher, Henryville, Quebec … Hattie Ward”; “Henrietta Ursula Lariviere … 24 … Joseph Lariviere, St.Jude, Quebec … Parmelia Phaneuf, St.Barnabe, Quebec”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-rene-m-index",
+   "title": "Marriage of René Boucher and Ursula Lariviere, state index",
+   "type": "vital record",
+   "date": "1 Sep 1933",
+   "repository": "FamilySearch",
+   "reference": "Index entry only. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:2V31-1TB",
+   "level": "index",
+   "quote": "Marriage 1 September 1933, Northfield; bride’s parents Joseph Lariviere, Parmelia Phaneuf",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-rene-ssdi",
+   "title": "Death index entry for René G. Boucher",
+   "type": "vital record",
+   "date": "1992",
+   "repository": "FamilySearch",
+   "reference": "Social Security Death Index; index entry only",
+   "url": "https://www.familysearch.org/en/search/record/results",
+   "level": "index",
+   "quote": "Rene G Boucher, birth 5 November 1906, death 2 December 1992, Chittenden, Vermont",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-henry-m-1874",
+   "title": "Marriage of Henry Ward and Delina Fregeon",
+   "type": "vital record",
+   "date": "2 Feb 1874",
+   "repository": "FamilySearch",
+   "reference": "State card, image 1022 of 6,594. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6SJ9-KYV",
+   "level": "derivative image",
+   "quote": "“Ward, Henry … Fregeon, Delina … Burlington … Feb. 2, 1874 … 18 … Machinist … Ireland … Gabriel Ward … Delia [Benott?] … Audet, Cath. Priest”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-gabriel-census",
+   "title": "Gabriel Ward in the 1870 and 1880 censuses and the 1898 death index",
+   "type": "vital record",
+   "date": "1870–1898",
+   "repository": "FamilySearch",
+   "reference": "Index entries only: 1870 and 1880 census, Burlington; death 28 Oct 1898, Burlington",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:M8WC-LQ8",
+   "level": "index",
+   "quote": "1880: Gabriel Ward, Burlington, born Canada about 1832, wife Delia. 1870: born Canada about 1827. Death: 28 October 1898",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-hughf-m-1934",
+   "title": "Marriage licence of Hugh Fenwick Bemis and Emma L. Metcalf",
+   "type": "vital record",
+   "date": "2 Dec 1934",
+   "repository": "FamilySearch",
+   "reference": "Westminster Marriage Records 1906–1946, image 866 of 1,218. Vermont, Town Clerk, Vital and Town Records, 1732–2005",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99D-1RGC",
+   "level": "original image",
+   "quote": "“Hugh Fenwick Bemis … Salesman … Chester Vermont … 21 … Arthur H. Bemis, Chester Vt … May Fountain, Windham Vt”; “Emma L. Metcalf … Westminster Vt … 20 … Ray D. Metcalf, Westminster Vt … Marjory Fuller, Hartford Conn”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-hughf-m-index",
+   "title": "Marriage of Hugh F. Bemis and Emma Metcalf, state index",
+   "type": "vital record",
+   "date": "7 Dec 1934",
+   "repository": "FamilySearch",
+   "reference": "Index entry only. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XFKV-7LB",
+   "level": "index",
+   "quote": "Marriage 7 December 1934, North Westminster",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-hughf-d-1979",
+   "title": "Death index entry for Hugh Bemis",
+   "type": "vital record",
+   "date": "31 Dec 1979",
+   "repository": "FamilySearch",
+   "reference": "Index entry only. Vermont, Vital Records, 1760–2008",
+   "url": "https://www.familysearch.org/en/search/record/results",
+   "level": "index",
+   "quote": "Hugh Bemis, born 14 September 1913 Vermont, died 31 December 1979, Bellows Falls; parents Mary, Arthur H Bemis; spouse Emma Metcalf",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-arthur-m-1912",
+   "title": "Marriage licence of Arthur H. Bemis and May Fountaine",
+   "type": "vital record",
+   "date": "24 Dec 1912",
+   "repository": "FamilySearch",
+   "reference": "Chester Marriage Records 1904–1936, image 55 of 172. Vermont, Town Clerk, Vital and Town Records, 1732–2005",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899D-MH63",
+   "level": "original image",
+   "quote": "“Arthur H. Bemis … Stage Driver … Rockingham Vt. … 22 … Hugh A. Bemis, Chester Vt. … Malena Penor, Andover Vt.”; “May Fountaine … Londonderry … 18 … Windham Vt. … Dennis Fountaine, Athol Mass. … Jeanette Lazzor, Kansas City Mo.”; signed “Arthur Hugh Bemis”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-arthur-m-index",
+   "title": "Marriage of Arthur H. Bemis and May Fountaine, state index",
+   "type": "vital record",
+   "date": "25 Dec 1912",
+   "repository": "FamilySearch",
+   "reference": "Index entry only. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XFKV-7HY",
+   "level": "index",
+   "quote": "Marriage 25 December 1912, Chester",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-arthur-b-1890",
+   "title": "Birth card of Arthur Bemis",
+   "type": "vital record",
+   "date": "23 Nov 1890",
+   "repository": "FamilySearch",
+   "reference": "State card, image 1900 of 6,162. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-632S-RLG",
+   "level": "derivative image",
+   "quote": "“Bemis, Arthur … 1890 November 23 … Lena Penor … Andover … Rockingham … Hugh A. Bemis … Chester … Laborer”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-arthur-d-1977",
+   "title": "Death index entry for Arthur Bemis",
+   "type": "vital record",
+   "date": "21 Oct 1977",
+   "repository": "FamilySearch",
+   "reference": "Index entry only. Vermont, Vital Records, 1760–2008",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:KNSB-NSQ",
+   "level": "index",
+   "quote": "Arthur Bemis, born 23 November 1890, died 21 October 1977, Saxtons River; parents Hugh Bemis, Melena Penor",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-hugha-m-1890",
+   "title": "Marriage of Hugh A. Bemis and Malena J. Penor",
+   "type": "vital record",
+   "date": "1 May 1890",
+   "repository": "FamilySearch",
+   "reference": "State card, image 2063 of 6,162. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-632S-DQR",
+   "level": "derivative image",
+   "quote": "“Bemis, Hugh A. … Penor, Malena J. … Chester … May 1, 1890 … 21 … Cheesemaker … Chester … Loring Bemis … Ellen (Hall)”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-hugha-d-1901",
+   "title": "Death index entry for Hugh A. Bemis",
+   "type": "vital record",
+   "date": "8 Mar 1901",
+   "repository": "FamilySearch",
+   "reference": "Index entry only. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XFSM-WXZ",
+   "level": "index",
+   "quote": "Hugh A. Bemis, death 8 March 1901, born Chester 1870; parents Loring Bemis, Ellen Hall",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-lena-m-1905",
+   "title": "Second marriage of Lena J. (Penor) Bemis, to Hugh W. Miller",
+   "type": "vital record",
+   "date": "25 Feb 1905",
+   "repository": "FamilySearch",
+   "reference": "State card. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-632S-PPN",
+   "level": "derivative image",
+   "quote": "“Bemis, Lena J. … Miller, Hugh W. … Feb. 25, 1905 … 34 … [marriage] 2 … Widowed … Andover, Vt. … Peter Penor, Canada … Marie Layzard, Canada”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-lena-index",
+   "title": "Birth and death index entries for Malena Penor",
+   "type": "vital record",
+   "date": "1871–1908",
+   "repository": "FamilySearch",
+   "reference": "Index entries only. Vermont, Town Clerk, Vital and Town Records, 1732–2005",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:QPQ6-3MFK",
+   "level": "index",
+   "quote": "Malena Penor, birth 20 January 1871, Andover. Lena J Penor Miller, death 4 August 1908, Andover; parents Mary Lassard, Peter Penor",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-loring-d-1901",
+   "title": "Death card of Loring Bemis",
+   "type": "vital record",
+   "date": "13 Mar 1901",
+   "repository": "FamilySearch",
+   "reference": "State card. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-632S-4PR",
+   "level": "derivative image",
+   "quote": "“Bemis, Loring … Chester, Vt. … Age 72 Yrs 11 Mos 7 Days … cheese maker … Troy NH … Elijah Bemis … Lucy Buller … 1901 Mar 13”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-loring-m-1854",
+   "title": "Marriage of Loring Bemis and Ellen Hall, index",
+   "type": "vital record",
+   "date": "2 Mar 1854",
+   "repository": "FamilySearch",
+   "reference": "Index entry only. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:V8MN-HTV",
+   "level": "index",
+   "quote": "Loring Bemis, marriage 2 March 1854, Plymouth, Vermont; spouse Ellen Hall",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-elijah-m-1822",
+   "title": "Marriage of Elijah Bemis and Lucy Butler",
+   "type": "vital record",
+   "date": "11 Mar 1822",
+   "repository": "FamilySearch",
+   "reference": "State card, image 4652 of 5,020. New Hampshire, Marriage Records, 1637–1947",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6X99-Y48",
+   "level": "derivative image",
+   "quote": "“Elijah Bemis … Lucy Butler … Troy … Ezekiel Rich, Clergyman … Mar. 11, 1822 … Troy”. A separate town index gives 1824.",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-dennis-d-1942",
+   "title": "Death card of Dennis Bert Fountain",
+   "type": "vital record",
+   "date": "17 Aug 1942",
+   "repository": "FamilySearch",
+   "reference": "Vermont Vital Records 1942–1954, image 2414 of 3,202. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-951N-NJ8",
+   "level": "derivative image",
+   "quote": "“Dennis Bert Fountain … widowed … Josephine Larron … July 7 1861 … Ashland, Mass. … George Bert Fountaine, Three Rivers, Quebeck … Julia Snow, Spencer, Mass … Informant Peter Fontaine … Aug 17th 1942”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-ray-m-1913",
+   "title": "Marriage licence of Raymond D. Metcalf and Marjorie A. Fuller",
+   "type": "vital record",
+   "date": "1 Mar 1913",
+   "repository": "FamilySearch",
+   "reference": "Westminster Marriage Records 1906–1946, image 541 of 1,218. Vermont, Town Clerk, Vital and Town Records, 1732–2005",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99D-1TTJ",
+   "level": "original image",
+   "quote": "“Raymond D. Metcalf … Farmer … Westminster … 26 … George W., Gilsum N.H. … Lucretia (Peck), Weston Vt”; “Marjorie A. Fuller … 20 … Hartford Conn. … Fred C., Putney Vt … Emma J (Parker), Danby Vt”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-ray-m-index",
+   "title": "Marriage of Raymond Metcalf and Marjorie Fuller, state index",
+   "type": "vital record",
+   "date": "5 Mar 1913",
+   "repository": "FamilySearch",
+   "reference": "Index entry only. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:2VQ8-9JL",
+   "level": "index",
+   "quote": "Marriage 5 March 1913; parents Lucretia Peck, George W",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-marjorie-d-1927",
+   "title": "Death card of Marjorie A. Metcalf",
+   "type": "vital record",
+   "date": "26 Mar 1927",
+   "repository": "FamilySearch",
+   "reference": "Vermont Vital Records 1909–1942, image 3030 of 3,215. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9B2G-8RF",
+   "level": "derivative image",
+   "quote": "“Marjorie A. Metcalf … 34 Yrs. 8 Mos. 26 Days … Hartford Conn … June 30 1892 … Fred C. Fuller, Putney Vt … Emma A Parker, Danby Vt … March 26 1927”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-fuller-index",
+   "title": "Fred C. Fuller and Emma J. Parker: marriage and 1900 census index",
+   "type": "vital record",
+   "date": "1879–1900",
+   "repository": "FamilySearch",
+   "reference": "Index entries only: Cheshire County, New Hampshire, marriage 1879; 1900 census, Mount Holly, Vermont",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MMPQ-5LV",
+   "level": "index",
+   "quote": "1900: Fred C Fuller, born September 1857 Vermont, wife Emma J, children Leslie C, Margere, Floyd E M",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-george-d-1907",
+   "title": "Death card of George W. Metcalf",
+   "type": "vital record",
+   "date": "29 May 1907",
+   "repository": "FamilySearch",
+   "reference": "State card. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-67X7-NLF",
+   "level": "derivative image",
+   "quote": "“Metcalf, George W. … Age 71 Yrs 5 Mos 13 Days … Blacksmith … Gilsum, N. H. … Zenas D. Metcalf … Martha H. Temple … 1907 May 29 … apoplexy”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-zenas-m-1834",
+   "title": "Marriage of Zenas D. Metcalf and Martha Temple",
+   "type": "vital record",
+   "date": "March, early 1830s",
+   "repository": "FamilySearch",
+   "reference": "State card, image 1967 of 4,899; very faint. New Hampshire, Marriage Records, 1637–1947",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-67T9-XG5",
+   "level": "derivative image",
+   "quote": "“Zenas D. Metcalf … Martha Temple … Gilsum … Clergyman … March 25 [1832 or 1834]”. The index reads 1832.",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-zenas-d-1860",
+   "title": "Death index entry for Zenas D. Metcalf",
+   "type": "vital record",
+   "date": "23 May 1860",
+   "repository": "FamilySearch",
+   "reference": "Index entry only. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XFKQ-SF8",
+   "level": "index",
+   "quote": "Zenas D Metcalf, death 23 May 1860, Westminster; birth 1808; spouse Martha Temple",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-lucretia-d-1920",
+   "title": "Death card of Lucretia Rhoda (Peck) Metcalf",
+   "type": "vital record",
+   "date": "11 Jan 1920",
+   "repository": "FamilySearch",
+   "reference": "State card no. 23. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GB2G-DY4",
+   "level": "derivative image",
+   "quote": "“Lucretia Rhoda (Peck) Metcalf … Westminster … 79 Yrs. 5 Mos. 14 Days … Weston Vt … July 28-1840 … Oliver Peck … Lucy Foster … January 11 1920”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-lucretia-b",
+   "title": "Birth index entry for Lucretia Peck",
+   "type": "vital record",
+   "date": "1840",
+   "repository": "FamilySearch",
+   "reference": "Index entry only. Vermont, Vital Records, 1760–1954",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XFKD-497",
+   "level": "index",
+   "quote": "Lucretia Peck, child of Oliver Peck and Lucy",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-bright-m-1918",
+   "title": "Marriage application of Arthur C. Bright and Anna E. Clark",
+   "type": "vital record",
+   "date": "5 Oct 1918",
+   "repository": "FamilySearch",
+   "reference": "Philadelphia Marriage Records 1918, image 328 of 451. Pennsylvania, County Marriages, 1775–1991",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-XHTS-6T8",
+   "level": "original image",
+   "quote": "“Arthur C Bright … Soldier U.S.A. … Phila Pa … 29 Mch 1897 … Arthur … Lillie … Clegg”; “Anna E Clark … Sect … 1042 Penn st Reading Pa … 27 July 189[6] … Harry … Bell … Russell … [father] Dead … Reading Pa”; sworn 5 Oct 1918",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-bright-d-1985",
+   "title": "Connecticut death index entry for Arthur C. Bright",
+   "type": "vital record",
+   "date": "1985",
+   "repository": "FamilySearch",
+   "reference": "Connecticut Death Index, 1949–2001; index entry only",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:VZGH-6PG",
+   "level": "index",
+   "quote": "Arthur C Bright, birth 29 March 1897 Pennsylvania, death 1985 Madison, spouse Anna",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-clark-m-1895",
+   "title": "Marriage application of Harry E. Clark and Belle E. Russell",
+   "type": "vital record",
+   "date": "24 Jul 1895",
+   "repository": "FamilySearch",
+   "reference": "Berks County Marriage Records Dec 1894–Aug 1896, vol. 15, no. 675; image 341 of 762. Pennsylvania, County Marriages, 1775–1991",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9PXZ-9W67",
+   "level": "original image",
+   "quote": "“Harry E. Clark … Belle E. Russell … Twenty-one … Twenty … W Reading … Charles & Emma … George W & Margareth … Hatter … Camden N.J. … Beartown Lanc. Co Pa”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-anna-parents",
+   "title": "Index entry naming the parents of Anne Clark Bright",
+   "type": "vital record",
+   "date": "",
+   "repository": "FamilySearch",
+   "reference": "U.S. Social Security application index; index entry only",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6K9P-6JDC",
+   "level": "index",
+   "quote": "Anne Clark Bright; parents Harry E Clark, Belle E Russell",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-russell-census",
+   "title": "Russell household, 1900 and 1910 census index",
+   "type": "vital record",
+   "date": "1900–1910",
+   "repository": "FamilySearch",
+   "reference": "Index entries only: 1900 census, Alsace Township; 1910 census, Reading Ward 16, Berks County",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:M3M2-ZH3",
+   "level": "index",
+   "quote": "1900: George W Russell, born August 1847 Pennsylvania, married 1871, wife Margaret L, child Belle E Clark",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-hay-1910",
+   "title": "Hay household, 1910 census, Catskill",
+   "type": "census",
+   "date": "22 Apr 1910",
+   "repository": "FamilySearch",
+   "reference": "Greene County, ED 96, sheet 8A, Thompson Street; image 712 of 1,245",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GRJ5-HH",
+   "level": "original image",
+   "quote": "“Hay, John A. Head 3[4?] … Lulu Wife 2[8?] … 3 [children] 2 [living] … Katherine Daughter 4 … George L. Son 2”",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-hay-graves",
+   "title": "John Arch Hay and Lulu Lamb Hay, Catskill cemetery index",
+   "type": "vital record",
+   "date": "1945–1967",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave index on FamilySearch; index entries only",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:CKSZ-TK3Z",
+   "level": "index",
+   "quote": "John Arch Hay, 3 June 1876 – 26 October 1945; Lulu Lamb Hay, 27 June 1882 – 20 April 1967; Town of Catskill Cemetery",
+   "accessed": "2026-12-23"
+  },
+  {
+   "id": "src-r2-hay-1880",
+   "title": "Hay household, 1880 census index, Durham",
+   "type": "vital record",
+   "date": "1880",
+   "repository": "FamilySearch",
+   "reference": "Durham, Greene County; index entry only",
+   "url": "https://www.familysearch.org/en/search/record/results",
+   "level": "index",
+   "quote": "Arch Hay, born 1876; parents Louis Hay, Lucinda Hay; siblings Fred, Kate, Harry",
+   "accessed": "2026-12-23"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r2-arsene-m",
+   "file": "boucher-arsene-hattie-marriage-1891.jpg",
+   "title": "A barber marries in Burlington",
+   "date": "14 Jul 1891",
+   "reference": "Burlington marriage certificates 1883–1901, p. 501, no. 9032; image 947 of 1,353. Vermont, Town Clerk, Vital and Town Records, 1732–2005",
+   "imageNumber": "3:1:3QS7-899D-CG72",
+   "summary": "The town’s copy of Arsène and Hattie’s marriage certificate. It names all four parents and gives Henryville as his birthplace.",
+   "facts": [
+    "He was 27, a barber",
+    "She was 17; her father consented",
+    "Parents: Louis Boucher and Matilda Lanon; Henry Ward and Delina"
+   ],
+   "transcription": "“Arsene Boucher … 27 … Barber … Henryville Canada … Louis Boucher … Matilda Lanon”; “Hattie Ward … 17 … Burlington … Henry Ward … Delina [Frageo]”; margin “Consent of father of minor daughter endorsed on certificate”",
+   "translation": null,
+   "people": [
+    "arsene-boucher-1865",
+    "hattie-d-boucher-1875",
+    "louis-boucher-henryville",
+    "mathilde-lanoue",
+    "henry-ward-1856",
+    "delima-ward-1856"
+   ],
+   "place": "Burlington, Vermont",
+   "source": "src-r2-arsene-m-1891",
+   "related": []
+  },
+  {
+   "id": "art-r2-arsene-card",
+   "file": "boucher-arsene-hattie-marriage-1891-card.jpg",
+   "title": "The state’s card for the same marriage",
+   "date": "14 Jul 1891",
+   "reference": "State card, image 981 of 5,758. Vermont, Vital Records, 1760–1954",
+   "imageNumber": "3:1:S3HT-67KQ-WSK",
+   "summary": "A clerk’s later summary of the 1891 marriage.",
+   "facts": [
+    "Officiant: Jerome M. Cloarec, Catholic priest"
+   ],
+   "transcription": "“Boucher, Arsene … Ward, Hattie … July 14, 1891 … Barber … Canada … Louis … Matilda … Jerome M. Cloarec, Cath Priest”",
+   "translation": null,
+   "people": [
+    "arsene-boucher-1865",
+    "hattie-d-boucher-1875"
+   ],
+   "place": "Burlington, Vermont",
+   "source": "src-r2-arsene-m-card",
+   "related": []
+  },
+  {
+   "id": "art-r2-arsene-b",
+   "file": "boucher-arsene-baptism-1864.jpg",
+   "title": "Arsène’s baptism",
+   "date": "14 Apr 1864",
+   "reference": "Saint-Georges, Henryville (Iberville), B.64; image 425 of 658, Religious Records 1853–1876. Quebec Parish Registers, 1621–1979",
+   "imageNumber": "3:1:3QS7-L99Q-7YY3",
+   "summary": "The parish register of Saint-Georges, Henryville. Arsène was baptised the day after his birth. His father was present and did not sign.",
+   "facts": [
+    "Born 13 April 1864",
+    "Godfather: François Thuot"
+   ],
+   "transcription": "“Le quatorze Avril mil huit cent soixante quatre … baptisé Louis Arsène né hier du légitime mariage de Louis Bouché et de Mathilde Lanoue de cette paroisse” … “Parrain François Thuot et marraine [Lézarie Lamar…?] qui ainsi que le père présent, n’ont pu signer.”",
+   "translation": "The fourteenth of April 1864, baptised Louis Arsène, born yesterday of the lawful marriage of Louis Bouché and Mathilde Lanoue of this parish. Godfather François Thuot, godmother [unclear], who, like the father, present, could not sign.",
+   "people": [
+    "arsene-boucher-1865",
+    "louis-boucher-henryville",
+    "mathilde-lanoue"
+   ],
+   "place": "Henryville, Quebec, Canada",
+   "source": "src-r2-arsene-b-1864",
+   "related": []
+  },
+  {
+   "id": "art-r2-arsene-d",
+   "file": "boucher-arsene-death-1938.jpg",
+   "title": "Arsène’s death card",
+   "date": "22 Mar 1938",
+   "reference": "Vermont Vital Records 1909–1942, image 2134 of 3,168. Vermont, Vital Records, 1760–1954",
+   "imageNumber": "3:1:939K-RQFX-L",
+   "summary": "René gave the details of his father’s life for this card, including his grandparents’ names.",
+   "facts": [
+    "Lived at 169 North Street",
+    "Undertaker for 40 years",
+    "Informant: René Boucher"
+   ],
+   "transcription": "“Arsene Louis Boucher … husband of Hattie Ward … 1864 Apl. 14 … Undertaker … Henryville P.Q. Can. … Louis Boucher … Matilda Lanoue … Informant Rene Boucher”",
+   "translation": null,
+   "people": [
+    "arsene-boucher-1865",
+    "rene-g-boucher-1906",
+    "louis-boucher-henryville",
+    "mathilde-lanoue"
+   ],
+   "place": "Burlington, Vermont",
+   "source": "src-r2-arsene-d-1938",
+   "related": []
+  },
+  {
+   "id": "art-r2-louis-1857",
+   "file": "boucher-louis-mathilde-marriage-1857.jpg",
+   "title": "Louis Bouché marries again",
+   "date": "23 Feb 1857",
+   "reference": "Saint-Georges, Henryville (Iberville), M.16; image 153 of 658, Religious Records 1853–1876. Quebec Parish Registers, 1621–1979",
+   "imageNumber": "3:1:3QS7-L99Q-7T6V",
+   "summary": "Louis, a widower, marries Mathilde Lanoue at Henryville. The entry names her parents and his first wife, but not his own parents.",
+   "facts": [
+    "Widower of Odille Thuot",
+    "Bride’s parents: Médard Lanoue and Ursule Faneuf"
+   ],
+   "transcription": "“Louis Bouché … veuf majeur de feu Odille Thuot d’une part, et Matilde Lanoue … fille majeure de Médard Lanoue et de Ursule Faneuf de cette paroisse”",
+   "translation": "Louis Bouché, of age, widower of the late Odille Thuot, and Matilde Lanoue, daughter of age of Médard Lanoue and Ursule Faneuf of this parish.",
+   "people": [
+    "louis-boucher-henryville",
+    "mathilde-lanoue",
+    "medard-lanoue",
+    "ursule-phaneuf",
+    "odile-thuot"
+   ],
+   "place": "Henryville, Quebec, Canada",
+   "source": "src-r2-louis-m-1857",
+   "related": []
+  },
+  {
+   "id": "art-r2-louis-1855",
+   "file": "boucher-louis-odile-marriage-1855.jpg",
+   "title": "The first marriage, which names his parents",
+   "date": "15 Jan 1855",
+   "reference": "Saint-Georges, Henryville (Iberville), M.3; image 74 of 658, Religious Records 1853–1876. Quebec Parish Registers, 1621–1979",
+   "imageNumber": "3:1:3QS7-899Q-71WV",
+   "summary": "Louis’s earlier marriage supplies what the 1857 entry leaves out: his parents’ names.",
+   "facts": [
+    "Son of the late Alexandre Bouché and Desanges Houle",
+    "The groom signed"
+   ],
+   "transcription": "“Louis Bouché domicilié en cette paroisse fils majeur de feu Alexandre Bouché et de Desanges Houle de cette paroisse d’une part, et Odille Thuot … fille mineure de François Thuot … et de Odille Plante”",
+   "translation": "Louis Bouché, living in this parish, son of age of the late Alexandre Bouché and of Desanges Houle of this parish, and Odille Thuot, minor daughter of François Thuot and Odille Plante.",
+   "people": [
+    "louis-boucher-henryville",
+    "odile-thuot",
+    "alexandre-boucher",
+    "desanges-houle"
+   ],
+   "place": "Henryville, Quebec, Canada",
+   "source": "src-r2-louis-m-1855",
+   "related": []
+  },
+  {
+   "id": "art-r2-alex",
+   "file": "boucher-alexandre-desanges-marriage-1826.jpg",
+   "title": "Alexandre Boucher and Desanges Houle",
+   "date": "12 Apr 1826",
+   "reference": "Saint-Athanase (Iberville); image 336 of 609, Religious Records 1823–1831. Quebec Parish Registers, 1621–1979",
+   "imageNumber": "3:1:3QS7-899Q-79MK-6",
+   "summary": "Their marriage at Saint-Athanase names four more ancestors, both fathers farmers.",
+   "facts": [
+    "Groom’s parents: François Boucher and the late Marguerite Benoit dite Livernois",
+    "Bride’s parents: Jean Louis Houle and Agnès [Grangé?]"
+   ],
+   "transcription": "“Alexandre Boucher, domicilié à St Athanase, fils majeur de François Boucher, cultivateur, et de feue Marguerite Benoit dite Livernois … et Desanges Houle … fille mineure de Jean Louis Houle, cultivateur, et de Agnès [Grangé?]”",
+   "translation": "Alexandre Boucher, living at St Athanase, son of age of François Boucher, farmer, and the late Marguerite Benoit called Livernois; and Desanges Houle, minor daughter of Jean Louis Houle, farmer, and Agnès [Grangé?].",
+   "people": [
+    "alexandre-boucher",
+    "desanges-houle",
+    "francois-boucher",
+    "marguerite-benoit-livernois",
+    "jean-louis-houle",
+    "agnes-houle"
+   ],
+   "place": "Saint-Jean-sur-Richelieu, Quebec, Canada",
+   "source": "src-r2-alex-m-1826",
+   "related": []
+  },
+  {
+   "id": "art-r2-medard",
+   "file": "boucher-lanoue-phaneuf-marriage-1834.jpg",
+   "title": "Médard Lanoue and Ursule Phaneuf",
+   "date": "23 Sep 1834",
+   "reference": "Sainte-Marguerite-de-Blairfindie, L’Acadie, M.21; image 262 of 362, Religious Records 1830–1836. Quebec Parish Registers, 1621–1979",
+   "imageNumber": "3:1:3QS7-8993-ZDDX",
+   "summary": "Both were minors. His mother and her father had already died.",
+   "facts": [
+    "Groom’s parents: Joseph Lanoue and the late Anastasie Dupuis",
+    "Bride’s parents: the late Joseph Phaneuf and Marie Marthe Dumas"
+   ],
+   "transcription": "“Médard Lanoue, cultivateur, fils mineur de Joseph Lanoue et de défunte Anastasie Dupuis, ses père et mère de la paroisse St Luc … Ursule Phaneuf, fille mineure de défunt Joseph Phaneuf et de Marie Marthe Dumas”",
+   "translation": "Médard Lanoue, farmer, minor son of Joseph Lanoue and the late Anastasie Dupuis, of the parish of St Luc; and Ursule Phaneuf, minor daughter of the late Joseph Phaneuf and Marie Marthe Dumas.",
+   "people": [
+    "medard-lanoue",
+    "ursule-phaneuf",
+    "joseph-lanoue",
+    "anastasie-dupuis",
+    "joseph-phaneuf",
+    "marie-marthe-dumas"
+   ],
+   "place": "L’Acadie, Quebec, Canada",
+   "source": "src-r2-medard-m-1834",
+   "related": []
+  },
+  {
+   "id": "art-r2-joseph",
+   "file": "boucher-lanoue-dupuis-marriage-1794.jpg",
+   "title": "Joseph Lanoue and Anastasie Dupuis",
+   "date": "6 Oct 1794",
+   "reference": "Sainte-Marguerite-de-Blairfindie, L’Acadie; image 454 of 521, Religious Records 1784–1795. Quebec Parish Registers, 1621–1979",
+   "imageNumber": "3:1:3QS7-L993-C3NJ",
+   "summary": "Joseph Lanoue and Anastasie Dupuis marry at L’Acadie before a long list of named relatives.",
+   "facts": [
+    "Groom’s parents: Pierre Lanoue and the late Ursule Brun",
+    "Bride’s parents: Silvain Dupuis and Françoise Leblanc"
+   ],
+   "transcription": "“entre joseph Lanoue fils de pierre Lanoue et de defunte ursule bran [Brun] … et anastasie dupuy, fille de silvain dupuy et de francoise Lebland”",
+   "translation": "Joseph Lanoue, son of Pierre Lanoue and the late Ursule Brun, and Anastasie Dupuis, daughter of Silvain Dupuis and Françoise Leblanc.",
+   "people": [
+    "joseph-lanoue",
+    "anastasie-dupuis",
+    "pierre-lanoue",
+    "ursule-brun",
+    "silvain-dupuis",
+    "francoise-leblanc"
+   ],
+   "place": "L’Acadie, Quebec, Canada",
+   "source": "src-r2-joseph-m-1794",
+   "related": []
+  },
+  {
+   "id": "art-r2-rene-m",
+   "file": "boucher-rene-ursula-marriage-1933.jpg",
+   "title": "René and Ursula’s marriage licence",
+   "date": "26 Aug 1933",
+   "reference": "Northfield Marriage Records 1931–1947, image 98 of 1,035. Vermont, Town Clerk, Vital and Town Records, 1732–2005",
+   "imageNumber": "3:1:3QSQ-G99D-Q96W-3",
+   "summary": "One page gives four Quebec and Vermont birthplaces for their parents.",
+   "facts": [
+    "He was an embalmer, 26",
+    "Her father was born at St. Jude and her mother at St. Barnabé, Quebec"
+   ],
+   "transcription": "“Rene Gerard Boucher … Embalmer … Burlington … 26 … Arsene Louis Boucher, Henryville, Quebec … Hattie Ward”; “Henrietta Ursula Lariviere … 24 … Joseph Lariviere, St.Jude, Quebec … Parmelia Phaneuf, St.Barnabe, Quebec”",
+   "translation": null,
+   "people": [
+    "rene-g-boucher-1906",
+    "ursula-henrietta-boucher-1909",
+    "arsene-boucher-1865",
+    "hattie-d-boucher-1875",
+    "joseph-lariviere-1879",
+    "pamelia-lariviere-1881"
+   ],
+   "place": "Northfield, Vermont",
+   "source": "src-r2-rene-m-1933",
+   "related": []
+  },
+  {
+   "id": "art-r2-ward",
+   "file": "boucher-ward-marriage-1874.jpg",
+   "title": "Henry Ward and Delina Fregeon",
+   "date": "2 Feb 1874",
+   "reference": "State card, image 1022 of 6,594. Vermont, Vital Records, 1760–1954",
+   "imageNumber": "3:1:S3HT-6SJ9-KYV",
+   "summary": "The state’s card for the marriage of Hattie’s parents.",
+   "facts": [
+    "He was 18, a machinist",
+    "The card says born in Ireland; other records disagree"
+   ],
+   "transcription": "“Ward, Henry … Fregeon, Delina … Burlington … Feb. 2, 1874 … 18 … Machinist … Ireland … Gabriel Ward … Delia [Benott?] … Audet, Cath. Priest”",
+   "translation": null,
+   "people": [
+    "henry-ward-1856",
+    "delima-ward-1856",
+    "gabriel-ward",
+    "delia-ward"
+   ],
+   "place": "Burlington, Vermont",
+   "source": "src-r2-henry-m-1874",
+   "related": []
+  },
+  {
+   "id": "art-r2-hughf",
+   "file": "bemis-hugh-emma-marriage-1934.jpg",
+   "title": "Hugh and Emma’s marriage licence",
+   "date": "2 Dec 1934",
+   "reference": "Westminster Marriage Records 1906–1946, image 866 of 1,218. Vermont, Town Clerk, Vital and Town Records, 1732–2005",
+   "imageNumber": "3:1:3QSQ-G99D-1RGC",
+   "summary": "This page proves both sets of parents.",
+   "facts": [
+    "Hugh, 21, was a salesman",
+    "Emma, 20, was born in Westminster"
+   ],
+   "transcription": "“Hugh Fenwick Bemis … Salesman … Chester Vermont … 21 … Arthur H. Bemis, Chester Vt … May Fountain, Windham Vt”; “Emma L. Metcalf … Westminster Vt … 20 … Ray D. Metcalf, Westminster Vt … Marjory Fuller, Hartford Conn”",
+   "translation": null,
+   "people": [
+    "hugh-f-bemis-1914",
+    "emma-bemis-1915",
+    "arthur-h-bemis-1891",
+    "mary-l-fontaine-1896",
+    "raymond-d-metcalf-1886",
+    "marjory-metcalf-1892"
+   ],
+   "place": "Westminster, Vermont",
+   "source": "src-r2-hughf-m-1934",
+   "related": []
+  },
+  {
+   "id": "art-r2-arthur-m",
+   "file": "bemis-arthur-may-marriage-1912.jpg",
+   "title": "Arthur and May’s marriage licence",
+   "date": "24 Dec 1912",
+   "reference": "Chester Marriage Records 1904–1936, image 55 of 172. Vermont, Town Clerk, Vital and Town Records, 1732–2005",
+   "imageNumber": "3:1:3QS7-899D-MH63",
+   "summary": "Issued on Christmas Eve to a 22-year-old stage driver.",
+   "facts": [
+    "He signed “Arthur Hugh Bemis”",
+    "Her mother’s name is probably garbled"
+   ],
+   "transcription": "“Arthur H. Bemis … Stage Driver … Rockingham Vt. … 22 … Hugh A. Bemis, Chester Vt. … Malena Penor, Andover Vt.”; “May Fountaine … Londonderry … 18 … Windham Vt. … Dennis Fountaine, Athol Mass. … Jeanette Lazzor, Kansas City Mo.”; signed “Arthur Hugh Bemis”",
+   "translation": null,
+   "people": [
+    "arthur-h-bemis-1891",
+    "mary-l-fontaine-1896",
+    "hugh-a-bemis",
+    "malena-penor",
+    "dennis-b-fontaine-1861"
+   ],
+   "place": "Chester, Vermont",
+   "source": "src-r2-arthur-m-1912",
+   "related": []
+  },
+  {
+   "id": "art-r2-arthur-b",
+   "file": "bemis-arthur-birth-1890.jpg",
+   "title": "Arthur’s birth card",
+   "date": "23 Nov 1890",
+   "reference": "State card, image 1900 of 6,162. Vermont, Vital Records, 1760–1954",
+   "imageNumber": "3:1:S3HT-632S-RLG",
+   "summary": "The state’s card for his birth at Rockingham.",
+   "facts": [
+    "Father a labourer, born at Chester",
+    "Mother born at Andover"
+   ],
+   "transcription": "“Bemis, Arthur … 1890 November 23 … Lena Penor … Andover … Rockingham … Hugh A. Bemis … Chester … Laborer”",
+   "translation": null,
+   "people": [
+    "arthur-h-bemis-1891",
+    "hugh-a-bemis",
+    "malena-penor"
+   ],
+   "place": "Rockingham, Vermont",
+   "source": "src-r2-arthur-b-1890",
+   "related": []
+  },
+  {
+   "id": "art-r2-hugha",
+   "file": "bemis-hugh-malena-marriage-1890.jpg",
+   "title": "A cheesemaker’s marriage",
+   "date": "1 May 1890",
+   "reference": "State card, image 2063 of 6,162. Vermont, Vital Records, 1760–1954",
+   "imageNumber": "3:1:S3HT-632S-DQR",
+   "summary": "Hugh A. Bemis marries Malena Penor.",
+   "facts": [
+    "He was 21",
+    "Parents: Loring Bemis and Ellen (Hall)"
+   ],
+   "transcription": "“Bemis, Hugh A. … Penor, Malena J. … Chester … May 1, 1890 … 21 … Cheesemaker … Chester … Loring Bemis … Ellen (Hall)”",
+   "translation": null,
+   "people": [
+    "hugh-a-bemis",
+    "malena-penor",
+    "loring-bemis",
+    "ellen-hall"
+   ],
+   "place": "Chester, Vermont",
+   "source": "src-r2-hugha-m-1890",
+   "related": []
+  },
+  {
+   "id": "art-r2-lena",
+   "file": "bemis-lena-remarriage-1905.jpg",
+   "title": "Lena Bemis marries again",
+   "date": "25 Feb 1905",
+   "reference": "State card. Vermont, Vital Records, 1760–1954",
+   "imageNumber": "3:1:S3HT-632S-PPN",
+   "summary": "Hugh’s widow names her Canadian parents.",
+   "facts": [
+    "Widowed, 34",
+    "Parents Peter Penor and Marie Layzard, both born in Canada"
+   ],
+   "transcription": "“Bemis, Lena J. … Miller, Hugh W. … Feb. 25, 1905 … 34 … [marriage] 2 … Widowed … Andover, Vt. … Peter Penor, Canada … Marie Layzard, Canada”",
+   "translation": null,
+   "people": [
+    "malena-penor",
+    "peter-penor",
+    "mary-lessard"
+   ],
+   "place": "Rockingham, Vermont",
+   "source": "src-r2-lena-m-1905",
+   "related": []
+  },
+  {
+   "id": "art-r2-loring",
+   "file": "bemis-loring-death-1901.jpg",
+   "title": "Loring Bemis’s death card",
+   "date": "13 Mar 1901",
+   "reference": "State card. Vermont, Vital Records, 1760–1954",
+   "imageNumber": "3:1:S3HT-632S-4PR",
+   "summary": "He died five days after his son Hugh.",
+   "facts": [
+    "Cheesemaker",
+    "Born at Troy, New Hampshire"
+   ],
+   "transcription": "“Bemis, Loring … Chester, Vt. … Age 72 Yrs 11 Mos 7 Days … cheese maker … Troy NH … Elijah Bemis … Lucy Buller … 1901 Mar 13”",
+   "translation": null,
+   "people": [
+    "loring-bemis",
+    "elijah-bemis",
+    "lucy-butler"
+   ],
+   "place": "Chester, Vermont",
+   "source": "src-r2-loring-d-1901",
+   "related": []
+  },
+  {
+   "id": "art-r2-elijah",
+   "file": "bemis-elijah-lucy-marriage-1822.jpg",
+   "title": "Elijah Bemis and Lucy Butler",
+   "date": "11 Mar 1822",
+   "reference": "State card, image 4652 of 5,020. New Hampshire, Marriage Records, 1637–1947",
+   "imageNumber": "3:1:S3HT-6X99-Y48",
+   "summary": "A New Hampshire state card copied from the Troy records.",
+   "facts": [
+    "Married by Ezekiel Rich, clergyman"
+   ],
+   "transcription": "“Elijah Bemis … Lucy Butler … Troy … Ezekiel Rich, Clergyman … Mar. 11, 1822 … Troy”. A separate town index gives 1824.",
+   "translation": null,
+   "people": [
+    "elijah-bemis",
+    "lucy-butler"
+   ],
+   "place": "Troy, New Hampshire",
+   "source": "src-r2-elijah-m-1822",
+   "related": []
+  },
+  {
+   "id": "art-r2-dennis",
+   "file": "bemis-dennis-fontaine-death-1942.jpg",
+   "title": "Dennis Fontaine’s death card",
+   "date": "17 Aug 1942",
+   "reference": "Vermont Vital Records 1942–1954, image 2414 of 3,202. Vermont, Vital Records, 1760–1954",
+   "imageNumber": "3:1:33S7-951N-NJ8",
+   "summary": "The only record found that names his parents.",
+   "facts": [
+    "Father from Three Rivers, Quebec",
+    "Mother from Spencer, Massachusetts"
+   ],
+   "transcription": "“Dennis Bert Fountain … widowed … Josephine Larron … July 7 1861 … Ashland, Mass. … George Bert Fountaine, Three Rivers, Quebeck … Julia Snow, Spencer, Mass … Informant Peter Fontaine … Aug 17th 1942”",
+   "translation": null,
+   "people": [
+    "dennis-b-fontaine-1861",
+    "george-bert-fontaine",
+    "julia-snow",
+    "josephine-fontaine-1862"
+   ],
+   "place": "Londonderry, Vermont",
+   "source": "src-r2-dennis-d-1942",
+   "related": []
+  },
+  {
+   "id": "art-r2-ray",
+   "file": "bemis-metcalf-fuller-marriage-1913.jpg",
+   "title": "Raymond Metcalf and Marjorie Fuller",
+   "date": "1 Mar 1913",
+   "reference": "Westminster Marriage Records 1906–1946, image 541 of 1,218. Vermont, Town Clerk, Vital and Town Records, 1732–2005",
+   "imageNumber": "3:1:3QSQ-G99D-1TTJ",
+   "summary": "Their licence names all four parents and each one’s birthplace.",
+   "facts": [
+    "He was a farmer, 26",
+    "She was born in Hartford, Connecticut"
+   ],
+   "transcription": "“Raymond D. Metcalf … Farmer … Westminster … 26 … George W., Gilsum N.H. … Lucretia (Peck), Weston Vt”; “Marjorie A. Fuller … 20 … Hartford Conn. … Fred C., Putney Vt … Emma J (Parker), Danby Vt”",
+   "translation": null,
+   "people": [
+    "raymond-d-metcalf-1886",
+    "marjory-metcalf-1892",
+    "george-w-metcalf-1836",
+    "lucretia-metcalf-1840",
+    "fred-c-fuller",
+    "emma-parker"
+   ],
+   "place": "Westminster, Vermont",
+   "source": "src-r2-ray-m-1913",
+   "related": []
+  },
+  {
+   "id": "art-r2-marjorie",
+   "file": "bemis-marjorie-metcalf-death-1927.jpg",
+   "title": "Marjorie Metcalf’s death card",
+   "date": "26 Mar 1927",
+   "reference": "Vermont Vital Records 1909–1942, image 3030 of 3,215. Vermont, Vital Records, 1760–1954",
+   "imageNumber": "3:1:33S7-9B2G-8RF",
+   "summary": "She died at 34.",
+   "facts": [
+    "Born 30 June 1892",
+    "Parents: Fred C. Fuller and Emma Parker"
+   ],
+   "transcription": "“Marjorie A. Metcalf … 34 Yrs. 8 Mos. 26 Days … Hartford Conn … June 30 1892 … Fred C. Fuller, Putney Vt … Emma A Parker, Danby Vt … March 26 1927”",
+   "translation": null,
+   "people": [
+    "marjory-metcalf-1892",
+    "fred-c-fuller",
+    "emma-parker"
+   ],
+   "place": "Westminster, Vermont",
+   "source": "src-r2-marjorie-d-1927",
+   "related": []
+  },
+  {
+   "id": "art-r2-george",
+   "file": "bemis-george-metcalf-death-1907.jpg",
+   "title": "The blacksmith George Metcalf",
+   "date": "29 May 1907",
+   "reference": "State card. Vermont, Vital Records, 1760–1954",
+   "imageNumber": "3:1:S3HT-67X7-NLF",
+   "summary": "His death card names his New Hampshire parents.",
+   "facts": [
+    "Born at Gilsum, New Hampshire",
+    "Parents: Zenas D. Metcalf and Martha H. Temple"
+   ],
+   "transcription": "“Metcalf, George W. … Age 71 Yrs 5 Mos 13 Days … Blacksmith … Gilsum, N. H. … Zenas D. Metcalf … Martha H. Temple … 1907 May 29 … apoplexy”",
+   "translation": null,
+   "people": [
+    "george-w-metcalf-1836",
+    "zenas-metcalf",
+    "martha-temple"
+   ],
+   "place": "Westminster, Vermont",
+   "source": "src-r2-george-d-1907",
+   "related": []
+  },
+  {
+   "id": "art-r2-lucretia",
+   "file": "bemis-lucretia-peck-death-1920.jpg",
+   "title": "Lucretia Rhoda (Peck) Metcalf",
+   "date": "11 Jan 1920",
+   "reference": "State card no. 23. Vermont, Vital Records, 1760–1954",
+   "imageNumber": "3:1:33SQ-GB2G-DY4",
+   "summary": "The grandmother whose name Emma Lucretia shares.",
+   "facts": [
+    "Born at Weston, Vermont, 28 July 1840",
+    "Parents: Oliver Peck and Lucy Foster"
+   ],
+   "transcription": "“Lucretia Rhoda (Peck) Metcalf … Westminster … 79 Yrs. 5 Mos. 14 Days … Weston Vt … July 28-1840 … Oliver Peck … Lucy Foster … January 11 1920”",
+   "translation": null,
+   "people": [
+    "lucretia-metcalf-1840",
+    "oliver-peck",
+    "lucy-foster"
+   ],
+   "place": "Westminster, Vermont",
+   "source": "src-r2-lucretia-d-1920",
+   "related": []
+  },
+  {
+   "id": "art-r2-zenas",
+   "file": "bemis-metcalf-temple-marriage-1834.jpg",
+   "title": "Zenas Metcalf and Martha Temple",
+   "date": "about 1832–1834",
+   "reference": "State card, image 1967 of 4,899; very faint. New Hampshire, Marriage Records, 1637–1947",
+   "imageNumber": "3:1:S3HT-67T9-XG5",
+   "summary": "A very faint card from Gilsum. The year could be 1832 or 1834.",
+   "facts": [
+    "Both of Gilsum"
+   ],
+   "transcription": "“Zenas D. Metcalf … Martha Temple … Gilsum … Clergyman … March 25 [1832 or 1834]”. The index reads 1832.",
+   "translation": null,
+   "people": [
+    "zenas-metcalf",
+    "martha-temple"
+   ],
+   "place": "Gilsum, New Hampshire",
+   "source": "src-r2-zenas-m-1834",
+   "related": []
+  },
+  {
+   "id": "art-r2-bright",
+   "file": "bright-clark-marriage-1918.jpg",
+   "title": "A wartime marriage",
+   "date": "5 Oct 1918",
+   "reference": "Philadelphia Marriage Records 1918, image 328 of 451. Pennsylvania, County Marriages, 1775–1991",
+   "imageNumber": "3:1:S3HY-XHTS-6T8",
+   "summary": "Arthur Bright was a soldier with a Washington address when he applied to marry Anna Clark of Reading. It names her parents.",
+   "facts": [
+    "Anna was a secretary",
+    "Her parents: Harry Clark, dead, and Bell Russell"
+   ],
+   "transcription": "“Arthur C Bright … Soldier U.S.A. … Phila Pa … 29 Mch 1897 … Arthur … Lillie … Clegg”; “Anna E Clark … Sect … 1042 Penn st Reading Pa … 27 July 189[6] … Harry … Bell … Russell … [father] Dead … Reading Pa”; sworn 5 Oct 1918",
+   "translation": null,
+   "people": [
+    "arthur-clegg-bright",
+    "anna-clark-bright",
+    "harry-e-clark",
+    "belle-russell"
+   ],
+   "place": "Philadelphia, Pennsylvania",
+   "source": "src-r2-bright-m-1918",
+   "related": []
+  },
+  {
+   "id": "art-r2-clark",
+   "file": "bright-clark-russell-marriage-1895.jpg",
+   "title": "A hatter and his bride",
+   "date": "22–24 Jul 1895",
+   "reference": "Berks County Marriage Records Dec 1894–Aug 1896, vol. 15, no. 675; image 341 of 762. Pennsylvania, County Marriages, 1775–1991",
+   "imageNumber": "3:1:33S7-9PXZ-9W67",
+   "summary": "Harry Clark’s application to marry Belle Russell takes the line back another generation.",
+   "facts": [
+    "His parents: Charles and Emma",
+    "Her parents: George W. and Margaret"
+   ],
+   "transcription": "“Harry E. Clark … Belle E. Russell … Twenty-one … Twenty … W Reading … Charles & Emma … George W & Margareth … Hatter … Camden N.J. … Beartown Lanc. Co Pa”",
+   "translation": null,
+   "people": [
+    "harry-e-clark",
+    "belle-russell",
+    "charles-clark",
+    "emma-clark",
+    "george-w-russell",
+    "margaret-russell"
+   ],
+   "place": "Reading, Pennsylvania",
+   "source": "src-r2-clark-m-1895",
+   "related": []
+  },
+  {
+   "id": "art-r2-hay",
+   "file": "hubbard-hay-1910-census.jpg",
+   "title": "The Hays of Thompson Street, 1910",
+   "date": "22 Apr 1910",
+   "reference": "Greene County, ED 96, sheet 8A, Thompson Street; image 712 of 1,245",
+   "imageNumber": "3:1:33SQ-GRJ5-HH",
+   "summary": "Four lines from the census of Catskill village.",
+   "facts": [
+    "Katherine was 4",
+    "Lulu had borne three children; two were living"
+   ],
+   "transcription": "“Hay, John A. Head 3[4?] … Lulu Wife 2[8?] … 3 [children] 2 [living] … Katherine Daughter 4 … George L. Son 2”",
+   "translation": null,
+   "people": [
+    "katherine-hay-hubbard",
+    "j-arch-hay",
+    "lulu-hay",
+    "george-l-hay"
+   ],
+   "place": "Catskill, New York",
+   "source": "src-r2-hay-1910",
+   "related": []
+  }
+ ],
+ "leads": [],
+ "places": [
+  {
+   "name": "Henryville, Quebec, Canada",
+   "lat": 45.134,
+   "lon": -73.19
+  },
+  {
+   "name": "L’Acadie, Quebec, Canada",
+   "lat": 45.318,
+   "lon": -73.35
+  },
+  {
+   "name": "Saint-Jean-sur-Richelieu, Quebec, Canada",
+   "lat": 45.307,
+   "lon": -73.253
+  },
+  {
+   "name": "Saint-Jude, Quebec, Canada",
+   "lat": 45.767,
+   "lon": -72.983
+  },
+  {
+   "name": "Saint-Barnabé, Quebec, Canada",
+   "lat": 45.72,
+   "lon": -72.92
+  },
+  {
+   "name": "Trois-Rivières, Quebec, Canada",
+   "lat": 46.343,
+   "lon": -72.543
+  },
+  {
+   "name": "Northfield, Vermont",
+   "lat": 44.151,
+   "lon": -72.656
+  },
+  {
+   "name": "Chester, Vermont",
+   "lat": 43.263,
+   "lon": -72.595
+  },
+  {
+   "name": "Andover, Vermont",
+   "lat": 43.277,
+   "lon": -72.7
+  },
+  {
+   "name": "Londonderry, Vermont",
+   "lat": 43.227,
+   "lon": -72.807
+  },
+  {
+   "name": "Plymouth, Vermont",
+   "lat": 43.532,
+   "lon": -72.722
+  },
+  {
+   "name": "Weston, Vermont",
+   "lat": 43.291,
+   "lon": -72.793
+  },
+  {
+   "name": "Putney, Vermont",
+   "lat": 42.975,
+   "lon": -72.522
+  },
+  {
+   "name": "Danby, Vermont",
+   "lat": 43.346,
+   "lon": -72.996
+  },
+  {
+   "name": "Troy, New Hampshire",
+   "lat": 42.824,
+   "lon": -72.181
+  },
+  {
+   "name": "Gilsum, New Hampshire",
+   "lat": 43.048,
+   "lon": -72.263
+  },
+  {
+   "name": "Spencer, Massachusetts",
+   "lat": 42.244,
+   "lon": -71.992
+  },
+  {
+   "name": "Reading, Pennsylvania",
+   "lat": 40.336,
+   "lon": -75.927
+  },
+  {
+   "name": "Lancaster County, Pennsylvania",
+   "lat": 40.05,
+   "lon": -76.25
+  },
+  {
+   "name": "Camden, New Jersey",
+   "lat": 39.926,
+   "lon": -75.12
+  },
+  {
+   "name": "Madison, Connecticut",
+   "lat": 41.28,
+   "lon": -72.6
+  },
+  {
+   "name": "Durham, New York",
+   "lat": 42.4,
+   "lon": -74.172
+  }
+ ],
+ "openSlots": [
+  {
+   "person": "joseph-lariviere-1879",
+   "missing": "father and mother",
+   "nextRecord": "His marriage to Parmelia Phaneuf, about 1900–1903, in Vermont or at Saint-Barnabé or Saint-Jude, Quebec. It should name both sets of parents."
+  },
+  {
+   "person": "pamelia-lariviere-1881",
+   "missing": "father and mother",
+   "nextRecord": "The same marriage record."
+  },
+  {
+   "person": "pierre-lanoue",
+   "missing": "father and mother",
+   "nextRecord": "His marriage to Ursule Brun, before about 1774, and burial at L’Acadie."
+  },
+  {
+   "person": "silvain-dupuis",
+   "missing": "father and mother",
+   "nextRecord": "His marriage to Françoise Leblanc, before about 1776."
+  },
+  {
+   "person": "joseph-phaneuf",
+   "missing": "father and mother",
+   "nextRecord": "His marriage to Marie Marthe Dumas, about 1800–1815."
+  },
+  {
+   "person": "francois-boucher",
+   "missing": "father and mother",
+   "nextRecord": "His marriage to Marguerite Benoit dite Livernois, before about 1805."
+  },
+  {
+   "person": "jean-louis-houle",
+   "missing": "father and mother",
+   "nextRecord": "His marriage to Agnès, which should also settle her surname."
+  },
+  {
+   "person": "elijah-bemis",
+   "missing": "father and mother",
+   "nextRecord": "Troy, New Hampshire, town records and the 1897 town history."
+  },
+  {
+   "person": "zenas-metcalf",
+   "missing": "father and mother",
+   "nextRecord": "Gilsum, New Hampshire, town history (1881) and town records."
+  },
+  {
+   "person": "oliver-peck",
+   "missing": "father and mother",
+   "nextRecord": "Weston, Vermont, vital records, then the Peck genealogy (1868)."
+  },
+  {
+   "person": "fred-c-fuller",
+   "missing": "father and mother",
+   "nextRecord": "His 1879 marriage record in Cheshire County, New Hampshire."
+  },
+  {
+   "person": "emma-parker",
+   "missing": "father and mother",
+   "nextRecord": "The same 1879 marriage record."
+  },
+  {
+   "person": "ellen-hall",
+   "missing": "father and mother",
+   "nextRecord": "Her 1854 marriage at Plymouth, Vermont, and her death record."
+  },
+  {
+   "person": "peter-penor",
+   "missing": "father and mother",
+   "nextRecord": "His Vermont death record; the French spelling may be Pinard or Penard."
+  },
+  {
+   "person": "charles-clark",
+   "missing": "father and mother",
+   "nextRecord": "1880 census, Camden or Reading, with son Harry."
+  },
+  {
+   "person": "george-w-russell",
+   "missing": "father and mother",
+   "nextRecord": "His Pennsylvania death certificate, after 1910."
+  },
+  {
+   "person": "margaret-russell",
+   "missing": "father and mother",
+   "nextRecord": "Her Pennsylvania death certificate, or her marriage about 1871."
+  },
+  {
+   "person": "gabriel-ward",
+   "missing": "father and mother",
+   "nextRecord": "His 1898 Burlington death record; the index hints at a father named Mitchell (Michel)."
+  },
+  {
+   "person": "lulu-hay",
+   "missing": "father and mother",
+   "nextRecord": "Her marriage to J. Arch Hay, before 1905, in Greene County."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Who were Arsène Boucher’s parents?",
+   "checked": "FamilySearch: Burlington certificate p. 501, state card, 1938 death card, Henryville baptisms 1864, all images read",
+   "result": "found",
+   "detail": "Louis Boucher and Mathilde Lanoue. The online-tree lead from round 1 was right."
+  },
+  {
+   "question": "Who were Louis Boucher’s parents?",
+   "checked": "Henryville register, marriages of 1855 and 1857, images read",
+   "result": "found",
+   "detail": "The 1857 entry omits them because he was a widower. The 1855 entry names Alexandre Bouché and Desanges Houle."
+  },
+  {
+   "question": "Where did Joseph Lariviere marry Parmelia Phaneuf?",
+   "checked": "FamilySearch index search, both names, Quebec, 1885–1909, first page of results only; and a search by surnames, first page only",
+   "result": "not found",
+   "detail": "No match on the first page of either search. Parish images for Saint-Jude and Saint-Barnabé were not browsed."
+  },
+  {
+   "question": "Who were Anna Clark’s parents?",
+   "checked": "Philadelphia marriage applications 1918, image 328; Berks County 1895, image 341",
+   "result": "found",
+   "detail": "Harry E. Clark and Belle E. Russell."
+  },
+  {
+   "question": "Who was Katherine Hay’s mother?",
+   "checked": "1910 census, Catskill, image 712; index entries for 1905, 1915, 1920, 1930 and 1940",
+   "result": "found",
+   "detail": "Lulu, with the surname Lamb from a cemetery index only."
+  }
+ ]
+}
