@@ -1,0 +1,297 @@
+{
+ "people": [
+  {
+   "id": "george-hubbard-of-guilford",
+   "name": "George Hubbard of Guilford",
+   "sex": "M",
+   "living": false,
+   "notes": "His parents and birthplace are not known. The birth year 1594, and birthplaces such as Glastonbury in Somerset and Hingham in Norfolk, are repeated online without a record. He is not George Hubbard of Hartford and Middletown: DNA tests on descendants point to two separate male lines."
+  },
+  {
+   "id": "mary-unknown-hubbard-of-guilford",
+   "name": "Mary (surname unknown) Hubbard",
+   "sex": "F",
+   "living": false,
+   "death": {
+    "date": "14 Sep 1676",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r6-jacobus-wife"
+    ]
+   },
+   "story": "Mary, wife of George Hubbard, died at Guilford in 1676.",
+   "notes": "Long said to be a daughter of John and Anne Bishop. Jacobus showed in 1933 that she was not. Day (1895) puts her death in 1675."
+  }
+ ],
+ "parentage": [
+  {
+   "child": "john-hubbard-of-hadley",
+   "father": "george-hubbard-of-guilford",
+   "mother": "mary-unknown-hubbard-of-guilford",
+   "fatherGrade": "Proven",
+   "motherGrade": "Possible",
+   "why": "George’s 1682 will names “my son John Hubbard”. Judd, Jacobus and Day all identify that son as John of Hadley. Mary is the only wife known for George, but no record calls her John’s mother.",
+   "sources": [
+    "src-r4-hubbard-will",
+    "src-hub-judd",
+    "src-hub-jacobus",
+    "src-r6-jacobus-wife"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "george-hubbard-of-guilford",
+   "b": "mary-unknown-hubbard-of-guilford",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Jacobus, citing the Guilford record of her death. The entry itself has not been read.",
+   "sources": [
+    "src-r6-jacobus-wife"
+   ]
+  }
+ ],
+ "events": [],
+ "sources": [
+  {
+   "id": "src-r6-jacobus-wife",
+   "title": "George Hubbard’s Wife (Donald Lines Jacobus)",
+   "type": "article",
+   "date": "Jul 1933",
+   "repository": "Internet Archive",
+   "reference": "The American Genealogist, vol. 10 no. 1, pp. 17–18, citing Guilford vital records vol. A, p. 68",
+   "url": "https://archive.org/details/sim_american-genealogist_1933-07_10_1",
+   "level": "published article",
+   "quote": "Summary: Ann Bishop’s will of 12 June 1673 names only three living children, John, Stephen and the wife of James Steele. Mary Hubbard was then alive; she died on 14 September 1676.",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r6-stiles",
+   "title": "The History of Ancient Wethersfield, vol. II: Hubbard",
+   "type": "book",
+   "date": "1904",
+   "repository": "Internet Archive",
+   "reference": "pp. 440–441",
+   "url": "https://archive.org/details/historyofancient0002henr_r8i9",
+   "level": "published book",
+   "quote": "“It is not at all improbable that he may have been a bro. of the Samuel Hubbard … who came from Mendeleham, Co. Suffolk, Eng., 1633”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r6-samuel-newport",
+   "title": "Samuel Hubbard, of Newport, 1610–1689 (Ray Greene Huling)",
+   "type": "book",
+   "date": "late 19th century",
+   "repository": "Internet Archive",
+   "reference": "Opening pages, on Samuel’s family",
+   "url": "https://archive.org/details/samuelhubbardofn00huli",
+   "level": "published book",
+   "quote": "Summary: Samuel was the youngest of seven children. A brother, Benjamin, and a sister, Rachel, also came to New England. No George is mentioned.",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r6-mendlesham-will",
+   "title": "James Hubbard of Mendlesham, with an account of his will of 1611",
+   "type": "website",
+   "date": "read 2026",
+   "repository": "WikiTree",
+   "reference": "Profile Hubbard-6",
+   "url": "https://www.wikitree.com/wiki/Hubbard-6",
+   "level": "website, summarising the will",
+   "quote": "Summary: the will names Sara, Rebecca, Rachel, Thomas, Benjamin and James, and a child not yet born (Samuel).",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r6-wikitree-george",
+   "title": "George Hubbard of Guilford",
+   "type": "website",
+   "date": "read 2026",
+   "repository": "WikiTree",
+   "reference": "Profile Hubbard-88",
+   "url": "https://www.wikitree.com/wiki/Hubbard-88",
+   "level": "website",
+   "quote": "Summary: parents unknown. Two couples given in online trees have been removed for want of a source.",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r6-hingham",
+   "title": "History of the Town of Hingham, Massachusetts, vol. II: Hobart",
+   "type": "book",
+   "date": "1893",
+   "repository": "Internet Archive",
+   "reference": "p. 334",
+   "url": "https://archive.org/details/historyoftownofh02inhing",
+   "level": "published book",
+   "quote": "Edmund’s children, “all b. in Eng.”: Nazareth, Edmund, Peter, Thomas, Rebecca, Sarah and Joshua",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r6-hubbard-dna",
+   "title": "Hubbard Surname DNA Project, Y-DNA results",
+   "type": "DNA project",
+   "date": "read 2026",
+   "repository": "FamilyTreeDNA",
+   "reference": "Groups “Lineage 1” (Guilford) and “Lineage 2” (Middletown)",
+   "url": "https://www.familytreedna.com/public/hubbard?iframe=yresults",
+   "level": "website, lineages reported by the people tested",
+   "quote": "Summary: descendants of the two Georges form separate groups. Their typical results differ in 12 of the first 30 columns.",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r6-english-baptisms",
+   "title": "Baptisms of George Hubbard, 1592–1606",
+   "type": "index",
+   "date": "1592–1606",
+   "repository": "FamilySearch",
+   "reference": "England, Births and Christenings; Lincolnshire Parish Registers",
+   "url": "https://www.familysearch.org/en/search/record/results?q.givenName=George&q.surname=Hubbard&q.birthLikePlace=England&q.birthLikeDate.from=1592&q.birthLikeDate.to=1606",
+   "level": "index only",
+   "quote": "3 February 1601, Polstead, Suffolk, father Miles Hubbard; 12 March 1596, Kirton, Lincolnshire, father “Peitter” Hubbard",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r6-withersfield-baptism",
+   "title": "Baptism of “Gorge Hubbart”",
+   "type": "index",
+   "date": "8 May 1603",
+   "repository": "FamilySearch",
+   "reference": "England, Births and Christenings; Withersfield, Suffolk",
+   "url": "https://www.familysearch.org/en/search/record/results?q.givenName=George&q.surname=Hubbard&q.anyPlace=Polstead%2C%20Suffolk%2C%20England&q.anyDate.from=1600&q.anyDate.to=1645",
+   "level": "index only",
+   "quote": "“Gorge Hubbart”, christened 8 May 1603, Withersfield, Suffolk, father “Gorge Hubbart”",
+   "accessed": "2026-12-24"
+  }
+ ],
+ "artifacts": [],
+ "leads": [
+  {
+   "id": "lead-r6-polstead",
+   "child": "george-hubbard-of-guilford",
+   "role": "father",
+   "name": "Miles Hubbard",
+   "dates": "",
+   "grade": "Unresolved",
+   "claim": "A George, son of Miles Hubbard, was baptised at Polstead, Suffolk, on 3 February 1601.",
+   "caution": "Only the name, the period and the region fit. Nothing links this child to New England. At least two other George Hubbards of the right age turned up in the same index searches.",
+   "settle": "The Polstead register, to see whether this George died young, married a Mary or had children Mary, Sarah and John in the 1620s; and any will of Miles Hubbard.",
+   "sources": [
+    "src-r6-english-baptisms"
+   ]
+  },
+  {
+   "id": "lead-r6-withersfield",
+   "child": "george-hubbard-of-guilford",
+   "role": "father",
+   "name": "George Hubbard of Withersfield",
+   "dates": "",
+   "grade": "Unresolved",
+   "claim": "A “Gorge Hubbart”, son of Gorge, was baptised at Withersfield, Suffolk, on 8 May 1603.",
+   "caution": "The village name resembles Wethersfield, Connecticut, but that is not evidence of a link. A birth in 1603 is also a little late for a man with daughters born about 1625.",
+   "settle": "The Withersfield register for 1603 to 1636, and wills of the Hubbard family there.",
+   "sources": [
+    "src-r6-withersfield-baptism"
+   ]
+  },
+  {
+   "id": "lead-r6-hobart",
+   "child": "george-hubbard-of-guilford",
+   "role": "father",
+   "name": "Edmund Hobart",
+   "dates": "about 1570–1646",
+   "grade": "Unresolved",
+   "claim": "Many online trees make George a son of Edmund Hobart and Margaret Dewey of Hingham, Norfolk.",
+   "caution": "No record supports it, and the evidence points the other way. The Hingham town history lists seven children and no George. In the DNA project, the one test that claims Edmund as ancestor differs from the Guilford group in 7 of 11 columns. That man’s descent is unverified, so this is not final proof.",
+   "settle": "Baptisms at Hingham, Norfolk, 1595 to 1605, and a tested male descendant of Edmund with a documented line.",
+   "sources": [
+    "src-r6-wikitree-george",
+    "src-r6-hingham",
+    "src-r6-hubbard-dna"
+   ]
+  },
+  {
+   "id": "lead-r6-dulzebella",
+   "child": "george-hubbard-of-guilford",
+   "role": "father",
+   "name": "Richard Hubbard",
+   "dates": "",
+   "grade": "Unresolved",
+   "claim": "Some online trees name Richard Hubbard and Dulzebella as George’s parents.",
+   "caution": "WikiTree removed the couple because no source was given. None was found in this round.",
+   "settle": "A baptism or will that names a son George.",
+   "sources": [
+    "src-r6-wikitree-george"
+   ]
+  },
+  {
+   "id": "lead-r6-mendlesham",
+   "child": "george-hubbard-of-guilford",
+   "role": "father",
+   "name": "James Hubbard of Mendlesham",
+   "dates": "died 1611",
+   "grade": "Disproven",
+   "claim": "Stiles suggested in 1904 that George was a brother of Samuel Hubbard, who came from Mendlesham in Suffolk. That would make him a son of James.",
+   "caution": "James’s will of 1611 names six children and one unborn. There is no George, though he would have been alive. The will has been read only in summary.",
+   "settle": "Nothing more needed unless the full will says otherwise.",
+   "sources": [
+    "src-r6-stiles",
+    "src-r6-samuel-newport",
+    "src-r6-mendlesham-will"
+   ]
+  },
+  {
+   "id": "lead-r6-bishop",
+   "child": "mary-unknown-hubbard-of-guilford",
+   "role": "father",
+   "name": "John Bishop",
+   "dates": "",
+   "grade": "Disproven",
+   "claim": "Day (1895) and many trees call George’s wife Mary a daughter of John and Anne Bishop of Guilford.",
+   "caution": "Anne Bishop’s will of 1673 names her three living children. Mary Hubbard was alive and is not one of them.",
+   "settle": "Nothing more needed.",
+   "sources": [
+    "src-r6-jacobus-wife",
+    "src-hub-day"
+   ]
+  }
+ ],
+ "places": [],
+ "openSlots": [
+  {
+   "person": "george-hubbard-of-guilford",
+   "missing": "father and mother",
+   "nextRecord": "The register images for Polstead and Withersfield, Suffolk; then a search for one English parish with baptisms of Mary, Sarah and John, children of a George Hubbard, between 1622 and 1634."
+  },
+  {
+   "person": "mary-unknown-hubbard-of-guilford",
+   "missing": "surname and parents",
+   "nextRecord": "An English marriage of a George Hubbard and a Mary, about 1618 to 1628."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Is there an English baptism that can be tied to George Hubbard of Guilford?",
+   "checked": "FamilySearch index, George Hubbard and spelling variants, England, births 1592–1606, first page of results (60 a page); then Kirton, Lincolnshire, 1596–1645, and Polstead, Suffolk, 1600–1645.",
+   "result": "Not settled",
+   "detail": "Three baptisms remain open: Kirton 1596 (father Peter), Polstead 1601 (Miles) and Withersfield 1603 (George). George, baptised at Wimpole, Cambridgeshire, in 1598, and George, baptised at Downham in 1593, fit less well: men of that name had children there into the 1630s. No register image was read."
+  },
+  {
+   "question": "Did a George Hubbard in England have children Mary, Sarah and John in the 1620s?",
+   "checked": "FamilySearch index, father George Hubbard, England: John 1618–1636, Mary 1618–1636, Sarah 1618–1637; the England Births and Christenings collection, 1620–1637; and Lincolnshire, 1615–1640. First page of results each time.",
+   "result": "Not found",
+   "detail": "No parish had all three. A Mary was baptised at Epping, Essex, on 19 January 1622, to George and Joane. Other families were at Downham and Wimpole, Cambridgeshire, and at Pinchbeck, Lincolnshire (Hubberthorn)."
+  },
+  {
+   "question": "Were George of Guilford and George of Middletown related?",
+   "checked": "Hubbard Surname DNA Project, public results.",
+   "result": "Not in the male line, as far as the tests show",
+   "detail": "The two groups differ in 12 of the first 30 columns. The lineages are those reported by the people tested."
+  },
+  {
+   "question": "What does Geni say about George’s parents?",
+   "checked": "Geni page for George Hubbard.",
+   "result": "Not read",
+   "detail": "The site asked for a “verify you’re human” check, so the page was left alone."
+  }
+ ]
+}

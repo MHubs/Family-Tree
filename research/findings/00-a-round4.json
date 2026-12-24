@@ -608,10 +608,10 @@
   {
    "child": "john-hubbard-of-hadley",
    "father": "george-hubbard-of-guilford",
-   "mother": "mary-bishop-hubbard",
+   "mother": "mary-unknown-hubbard-of-guilford",
    "fatherGrade": "Proven",
    "motherGrade": "Possible",
-   "why": "George’s 1682 will names “my son John Hubbard”. Judd, Jacobus and Day all identify that son as John of Hadley. Mary Bishop as mother is stated only by Day (1895), a book Jacobus calls “confused and in part inaccurate”. The will names no wife.",
+   "why": "George’s 1682 will names “my son John Hubbard”. Judd, Jacobus and Day all identify that son as John of Hadley. The will names no wife. See round 6 on Mary.",
    "sources": [
     "src-r4-hubbard-will",
     "src-hub-judd",
@@ -2210,11 +2210,6 @@
    "person": "pierre-dumas-saint-denis",
    "missing": "father and mother",
    "nextRecord": "His marriage to Marie Charlotte Boutin, probably at Saint-Denis before about 1773."
-  },
-  {
-   "person": "george-hubbard-of-guilford",
-   "missing": "father and mother",
-   "nextRecord": "English parish registers; no parish is known."
   }
  ],
  "searchLog": [

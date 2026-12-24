@@ -462,37 +462,6 @@
    "occupation": "Surveyor, deputy and magistrate"
   },
   {
-   "id": "mary-bishop-hubbard",
-   "name": "Mary Bishop",
-   "sex": "F",
-   "living": false,
-   "death": {
-    "date": "14 Sep 1675",
-    "place": "Guilford, Connecticut",
-    "sources": [
-     "src-hub-day"
-    ]
-   },
-   "story": "Mary was a daughter of John and Anne Bishop, who settled at Guilford before their daughter and son-in-law arrived.",
-   "notes": ""
-  },
-  {
-   "id": "john-bishop-of-guilford",
-   "name": "John Bishop",
-   "sex": "M",
-   "living": false,
-   "story": "John Bishop and his wife Anne were settled at Guilford before 1648.",
-   "notes": ""
-  },
-  {
-   "id": "anne-unknown-bishop",
-   "name": "Anne (surname unknown) Bishop",
-   "sex": "F",
-   "living": false,
-   "story": "Anne was the wife of John Bishop of Guilford.",
-   "notes": ""
-  },
-  {
    "id": "jonathan-hatch-1718",
    "name": "Jonathan Hatch",
    "sex": "M",
@@ -1370,24 +1339,13 @@
   {
    "child": "john-hubbard-of-hadley",
    "father": "george-hubbard-of-guilford",
-   "mother": "mary-bishop-hubbard",
+   "mother": null,
    "fatherGrade": "Probable",
-   "motherGrade": "Possible",
-   "why": "Judd, Jacobus and Day all make John a son of George of Guilford. George’s 1682 will should confirm this, but it has not been read. Mary Bishop as his mother is stated only by Day (1895), a book Jacobus calls “confused and in part inaccurate”, so she is Possible.",
+   "motherGrade": "Unresolved",
+   "why": "Judd, Jacobus and Day all make John a son of George of Guilford.",
    "sources": [
     "src-hub-judd",
     "src-hub-jacobus",
-    "src-hub-day"
-   ]
-  },
-  {
-   "child": "mary-bishop-hubbard",
-   "father": "john-bishop-of-guilford",
-   "mother": "anne-unknown-bishop",
-   "fatherGrade": "Possible",
-   "motherGrade": "Possible",
-   "why": "Stated only by Day (1895), whose book Jacobus calls “confused and in part inaccurate”. No will or register seen.",
-   "sources": [
     "src-hub-day"
    ]
   },
@@ -1783,28 +1741,6 @@
    "why": "Judd.",
    "sources": [
     "src-hub-judd"
-   ]
-  },
-  {
-   "a": "george-hubbard-of-guilford",
-   "b": "mary-bishop-hubbard",
-   "date": "",
-   "place": "",
-   "grade": "Probable",
-   "why": "Day.",
-   "sources": [
-    "src-hub-day"
-   ]
-  },
-  {
-   "a": "john-bishop-of-guilford",
-   "b": "anne-unknown-bishop",
-   "date": "",
-   "place": "",
-   "grade": "Probable",
-   "why": "Day.",
-   "sources": [
-    "src-hub-day"
    ]
   },
   {

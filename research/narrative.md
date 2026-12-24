@@ -1,6 +1,6 @@
 # The Hubbards and their kin
 
-This is the story as the records tell it after five rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
+This is the story as the records tell it after six rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
 
 ## John and Barbara
 
@@ -99,6 +99,10 @@ John of Glastonbury was the son of an older [John Hubbard](@john-hubbard-of-hadl
 George’s will of 1682 survives in the New Haven probate books. It gives “my son John Hubbard five shillings, as an addition to what I have given him formerly”.[^src-r4-hubbard-will] That makes the older link proven. The step from John of Hadley to John of Glastonbury is still only probable. If it holds, the Hubbards have been in New England for about 390 years.
 
 ![George Hubbard’s will, 1682.](art-r4-gw)
+
+George’s own parents are not known. Many family trees make him a son of Edmund Hobart of Hingham, but the Hingham town history lists Edmund’s children and George is not among them.[^src-r6-hingham] A 1904 history guessed that he came from Mendlesham in Suffolk.[^src-r6-stiles] The will of the father there names his children, and again there is no George.[^src-r6-mendlesham-will]
+
+His wife was [Mary](@mary-unknown-hubbard-of-guilford), who died in 1676. She used to be called Mary Bishop, but Anne Bishop’s will of 1673 shows that she was not a Bishop daughter.[^src-r6-jacobus-wife]
 
 ## The Brights of Philadelphia
 
