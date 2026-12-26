@@ -1,0 +1,408 @@
+{
+ "people": [
+  {
+   "id": "betty-hubbard-household",
+   "name": "Betty",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "relation": "Enslaved by the Hubbards",
+   "story": "Betty was held as a slave in Captain Isaac Hubbard’s house at Tolland. In August 1763 he left her to his wife Hannah, “to her own Dispose forever”. That September the appraisers put her at £10. No later record that is certainly hers has been found.",
+   "notes": "She is not known to be a relative. She is here because the family’s records name her. No surname, age or birthplace is given."
+  },
+  {
+   "id": "betty-harris-tolland",
+   "name": "Betty, wife of Bristo Harris",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "4 Jul 1766",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r15-bristo-betty"
+    ]
+   },
+   "relation": "Tolland neighbor",
+   "story": "The town clerk called Betty a “Molatto Woman” when she married Bristo in 1757. She had four children in six years and died in 1766.",
+   "notes": "Not a relative. Her daughter Amy may be the Amy whose mother was called “an Indian woman” in a court case of 1787."
+  },
+  {
+   "id": "bristo-harris-tolland",
+   "name": "Bristo Harris",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "1 Apr 1802",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r15-bristo-betty"
+    ]
+   },
+   "relation": "Tolland neighbor",
+   "story": "Bristo was held as a slave by Zebulon West, the leading man of Tolland, and was valued at £30 when West died. The papers dividing the estate do not say what became of him. By his death the town clerk gave him a surname.",
+   "notes": "Not a relative."
+  },
+  {
+   "id": "amos-harris-1758",
+   "name": "Amos Harris",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "26 May 1758",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r15-bristo-betty"
+    ]
+   },
+   "relation": "Tolland neighbor",
+   "story": "Amos was counted among Zebulon West’s goods at twelve, and valued at £12. In 1771 he was handed to West’s son Stephen, the minister at Stockbridge, Massachusetts.",
+   "notes": "Not a relative. An Amos Harris was in Captain Ichabod Hinckley’s company in 1777. The roll does not mark him as a Tolland man, so he may be someone else."
+  },
+  {
+   "id": "amy-harris-1760",
+   "name": "Amy Harris",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "16 Mar 1760",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r15-bristo-betty"
+    ]
+   },
+   "relation": "Tolland neighbor",
+   "story": "Amy was six when her mother died.",
+   "notes": "Not a relative. See the lead about Amy Caesar."
+  },
+  {
+   "id": "phebe-harris-1762",
+   "name": "Phebe Harris",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "18 Mar 1762",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r15-bristo-betty"
+    ]
+   },
+   "relation": "Tolland neighbor",
+   "notes": "Not a relative."
+  },
+  {
+   "id": "ruth-harris-1764",
+   "name": "Ruth Harris",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "31 Jan 1764",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r15-bristo-betty"
+    ]
+   },
+   "relation": "Tolland neighbor",
+   "notes": "Not a relative."
+  }
+ ],
+ "parentage": [
+  {
+   "child": "amos-harris-1758",
+   "father": "bristo-harris-tolland",
+   "mother": "betty-harris-tolland",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "All on one page of the Tolland town book, read on the image.",
+   "sources": [
+    "src-r15-bristo-betty"
+   ]
+  },
+  {
+   "child": "amy-harris-1760",
+   "father": "bristo-harris-tolland",
+   "mother": "betty-harris-tolland",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "All on one page of the Tolland town book, read on the image.",
+   "sources": [
+    "src-r15-bristo-betty"
+   ]
+  },
+  {
+   "child": "phebe-harris-1762",
+   "father": "bristo-harris-tolland",
+   "mother": "betty-harris-tolland",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "All on one page of the Tolland town book, read on the image.",
+   "sources": [
+    "src-r15-bristo-betty"
+   ]
+  },
+  {
+   "child": "ruth-harris-1764",
+   "father": "bristo-harris-tolland",
+   "mother": "betty-harris-tolland",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "All on one page of the Tolland town book, read on the image.",
+   "sources": [
+    "src-r15-bristo-betty"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "bristo-harris-tolland",
+   "b": "betty-harris-tolland",
+   "date": "21 Sep 1757",
+   "place": "Tolland, Connecticut",
+   "grade": "Proven",
+   "why": "Tolland town book.",
+   "sources": [
+    "src-r15-bristo-betty"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-r15-cobb",
+   "type": "other",
+   "date": "28 Dec 1770",
+   "year": 1770,
+   "place": "Tolland, Connecticut",
+   "people": [
+    "samuel-cobb-1716",
+    "bristo-harris-tolland",
+    "amos-harris-1758"
+   ],
+   "title": "Samuel Cobb puts a price on Bristo and Amos",
+   "text": "Dr. Cobb helped to value Zebulon West’s estate. It counted Bristo at £30 and his son Amos at £12.",
+   "sources": [
+    "src-r15-west-inventory"
+   ],
+   "artifact": "art-r15-west-inventory",
+   "story": true
+  },
+  {
+   "id": "ev-r15-amos",
+   "type": "other",
+   "date": "23 Sep 1771",
+   "year": 1771,
+   "place": "Tolland, Connecticut",
+   "people": [
+    "samuel-cobb-1716",
+    "amos-harris-1758"
+   ],
+   "title": "Amos is parted from his father",
+   "text": "Dr. Cobb and two others divided the estate. Amos went to the Rev. Stephen West of Stockbridge.",
+   "sources": [
+    "src-r15-west-distribution"
+   ],
+   "artifact": "art-r15-west-division",
+   "story": true
+  },
+  {
+   "id": "ev-r15-marriage",
+   "type": "other",
+   "date": "21 Sep 1757",
+   "year": 1757,
+   "place": "Tolland, Connecticut",
+   "people": [
+    "bristo-harris-tolland",
+    "betty-harris-tolland"
+   ],
+   "title": "Bristo marries Betty",
+   "text": "The town clerk wrote it down as “Zebulon Wests Negro man Bristo”.",
+   "sources": [
+    "src-r15-bristo-betty"
+   ],
+   "artifact": "art-r15-town-book",
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r15-bristo-betty",
+   "title": "The family of Bristo Harris and Betty in the Tolland town book",
+   "type": "vital record",
+   "date": "1757–1802",
+   "repository": "FamilySearch",
+   "reference": "Tolland births, marriages and deaths; film 7619770, image 88",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89K7-1WK9",
+   "level": "original image",
+   "quote": "“Zebulon Wests Negro man Bristo was Married to Betty Molatto Woman on ye 21st day of Septemr AD 1757 … Amos Son of Bristo and of his wife Betty was born May 26 1758 … Betty Dyed ye 4th day of July 1766 … Bristo Harris Departed this Life April the 1st Day 1802”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r15-west-inventory",
+   "title": "Inventory of Zebulon West of Tolland",
+   "type": "inventory",
+   "date": "28 Dec 1770",
+   "repository": "FamilySearch",
+   "reference": "Stafford probate packet 2335; film 7627981, image 721",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-892L-FXNB",
+   "level": "original image",
+   "quote": "“Negro Man Servant named bristo 30–0–0 … a molatto boy Named Amos 12–0–0”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r15-west-distribution",
+   "title": "Division of Zebulon West’s estate",
+   "type": "probate",
+   "date": "23 Sep 1771",
+   "repository": "FamilySearch",
+   "reference": "Stafford probate packet 2335; film 7627981, image 725",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-892L-FXJT",
+   "level": "original image",
+   "quote": "“we have also yielded to him the said Stephen West the Molatto boy Named Amos as Apprized … 12–00–0”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r15-wilson-hinkley",
+   "title": "Wilson and others v. Hinkley and others",
+   "type": "court report",
+   "date": "Jan 1787",
+   "repository": "Caselaw Access Project",
+   "reference": "1 Kirby’s Connecticut Reports 199",
+   "url": "https://static.case.law/kirby/1/cases/0199-01.json",
+   "level": "transcription",
+   "quote": "“That said Amy was born in said Tolland, and that her mother was an Indian woman, a native of this country”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r15-waldo-hinckley-company",
+   "title": "Captain Ichabod Hinckley’s company",
+   "type": "book",
+   "date": "1777",
+   "repository": "Internet Archive",
+   "reference": "Waldo, Early History of Tolland, pp. 51–52",
+   "url": "https://archive.org/details/earlyhistoryofto00wald_0",
+   "level": "published book",
+   "quote": "“George Hubbard. Amos Harris, Roswell Miner”",
+   "accessed": "2026-12-26"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r15-town-book",
+   "file": "tolland-bristo-betty-family.jpg",
+   "title": "Bristo and Betty’s family in the town book",
+   "date": "1757–1802",
+   "reference": "Tolland births, marriages and deaths; film 7619770, image 88",
+   "imageNumber": "3QS7-89K7-1WK9",
+   "summary": "A page of the Tolland town book given to one enslaved family: a marriage, four births and two deaths.",
+   "facts": [
+    "Bristo has no surname until his death",
+    "This Betty is probably not the Betty held by the Hubbards"
+   ],
+   "transcription": "“Zebulon Wests Negro man Bristo was Married to Betty Molatto Woman on ye 21st day of Septemr AD 1757 … Amos Son of Bristo and of his wife Betty was born May 26 1758 … Betty Dyed ye 4th day of July 1766 … Bristo Harris Departed this Life April the 1st Day 1802”",
+   "translation": null,
+   "people": [
+    "bristo-harris-tolland",
+    "betty-harris-tolland",
+    "amos-harris-1758",
+    "amy-harris-1760",
+    "phebe-harris-1762",
+    "ruth-harris-1764"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-r15-bristo-betty",
+   "related": []
+  },
+  {
+   "id": "art-r15-west-inventory",
+   "file": "west-inventory-bristo-amos-1770.jpg",
+   "title": "Bristo and Amos in Zebulon West’s inventory",
+   "date": "28 Dec 1770",
+   "reference": "Stafford probate packet 2335; film 7627981, image 721",
+   "imageNumber": "3QS7-892L-FXNB",
+   "summary": "A father and his twelve-year-old son are listed straight after the horses.",
+   "facts": [
+    "Dr. Samuel Cobb, an ancestor, was one of the three appraisers"
+   ],
+   "transcription": "“Negro Man Servant named bristo 30–0–0 … a molatto boy Named Amos 12–0–0”",
+   "translation": null,
+   "people": [
+    "bristo-harris-tolland",
+    "amos-harris-1758",
+    "samuel-cobb-1716"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-r15-west-inventory",
+   "related": []
+  },
+  {
+   "id": "art-r15-west-division",
+   "file": "west-distribution-amos-1771.jpg",
+   "title": "Amos is given to Stephen West",
+   "date": "23 Sep 1771",
+   "reference": "Stafford probate packet 2335; film 7627981, image 725",
+   "imageNumber": "3QS7-892L-FXJT",
+   "summary": "Amos was thirteen. He went to the eldest son along with some clothes, books, pigs and sheep.",
+   "facts": [
+    "Dr. Samuel Cobb signed the division",
+    "Bristo is not named in it"
+   ],
+   "transcription": "“we have also yielded to him the said Stephen West the Molatto boy Named Amos as Apprized … 12–00–0”",
+   "translation": null,
+   "people": [
+    "amos-harris-1758",
+    "samuel-cobb-1716"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-r15-west-distribution",
+   "related": []
+  }
+ ],
+ "leads": [
+  {
+   "id": "lead-r15-betty",
+   "child": "betty-hubbard-household",
+   "role": "other",
+   "name": "Betty, wife of Bristo Harris",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "She could be the Hubbards’ Betty: same name, same town, same years.",
+   "caution": "The signs are against it. Isaac’s inventory lists no children, though three of Bristo’s Betty’s were living. Zebulon West held her son Amos, and a child’s status followed the mother. The clerk also wrote “Molatto”, where the will says “Negro”.",
+   "settle": "A Tolland church record naming Betty and her owner, or a deed of sale.",
+   "sources": [
+    "src-r15-bristo-betty",
+    "src-r15-west-inventory",
+    "src-r14-isaac-will",
+    "src-r14-isaac-inventory"
+   ]
+  },
+  {
+   "id": "lead-r15-amy-caesar",
+   "child": "amy-harris-1760",
+   "role": "other",
+   "name": "Amy, wife of Timothy Caesar",
+   "dates": "",
+   "grade": "Probable",
+   "claim": "Amy Harris is probably the Amy whose case came to court in 1787. That Amy was born in Tolland and turned 22 by August 1782. Her mother was “an Indian woman, a native of this country”. She had served Jabez Edgerton of Tolland until she was eighteen.",
+   "caution": "The report gives no maiden name. The town book calls Amy Harris’s mother “Molatto”, not Indian.",
+   "settle": "The Tolland marriage of Amy and Timothy Caesar, August 1782.",
+   "sources": [
+    "src-r15-wilson-hinkley",
+    "src-r15-bristo-betty"
+   ]
+  }
+ ],
+ "places": [],
+ "openSlots": [],
+ "searchLog": [
+  {
+   "question": "What became of Betty, who was left to Hannah Hubbard?",
+   "checked": "Tolland town book, image 88. FamilySearch index for Betty, with and without Hubbard, at Tolland. Stafford packet covers either side of Isaac Hubbard’s, images 1121–1131. Zebulon West’s packet, images 718–722, 724–731 and 733–735. Waldo’s history of Tolland. Waite’s history of Claremont, for the censuses of 1773 and 1775.",
+   "result": "Not found",
+   "detail": "Hannah died in 1773. Her name does not come before Isaac’s in the Stafford packets, where it should be. Claremont counted no slaves in 1775, three years before George Hubbard moved there. FamilySearch’s full-text search was still failing."
+  }
+ ]
+}

@@ -25,7 +25,7 @@ function relBlood(id){const p=P[id],F=p.sex==='F',seen={};let q=[[id,0]],best;wh
   if(a===1&&b===1)return F?'Sister':'Brother';if(b===1)return greats(a-2,F?'aunt':'uncle');if(a===1)return greats(b-2,F?'niece':'nephew');
   const n=Math.min(a,b)-1,r=Math.abs(a-b);return`${ord(n)} cousin${r?`, ${r===1?'once':r===2?'twice':r+' times'} removed`:''}`}
 const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
-function rel(id){const b=relBlood(id);if(b)return cap(b);for(const[s]of spousesOf[id]||[]){const r=relBlood(s);if(r==='You')return P[id].sex==='F'?'Wife':'Husband';if(r)return`${P[id].sex==='F'?'Wife':'Husband'} of ${plainName(P[s].name)}, ${r.toLowerCase()}`}return'Connected family'}
+function rel(id){if(P[id].relation)return P[id].relation;const b=relBlood(id);if(b)return cap(b);for(const[s]of spousesOf[id]||[]){const r=relBlood(s);if(r==='You')return P[id].sex==='F'?'Wife':'Husband';if(r)return`${P[id].sex==='F'?'Wife':'Husband'} of ${plainName(P[s].name)}, ${r.toLowerCase()}`}return'Connected family'}
 const av=(id,cls='')=>{const p=P[id];return`<span class="av ${cls}" style="--c:${br(p).c};--d:${br(p).d}">${p.photo?`<img src="artifacts/${esc(p.photo)}" alt="">`:esc(initials(p.name))}</span>`};
 const chip=id=>`<button class="chip" data-p="${esc(id)}">${av(id)}<span>${esc(plainName(P[id].name))}</span></button>`;
 const row=(id,sub)=>`<button class="row" data-p="${esc(id)}">${av(id)}<span><b>${esc(P[id].name)}</b><small>${esc(sub||rel(id))} · ${esc(dates(P[id]))}</small></span></button>`;

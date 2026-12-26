@@ -188,6 +188,7 @@
    "sources": [
     "src-r14-hinckley-will",
     "src-r14-hinckley-will",
+    "src-r14-hinckley-will",
     "src-r5-hinckley-cbr",
     "src-r5-goodspeed",
     "src-r5-otis"
@@ -201,6 +202,7 @@
    "motherGrade": "Probable",
    "why": "Ichabod’s will names his daughter Thankful Nye, and her first husband’s will calls Ichabod his father-in-law. The Hinckley genealogy makes her the child of his second marriage, to Mary Bassett.",
    "sources": [
+    "src-r14-hinckley-will",
     "src-r14-hinckley-will",
     "src-r14-hinckley-will",
     "src-hub-manwaring",
@@ -281,6 +283,7 @@
    "year": 1763,
    "place": "Tolland, Connecticut",
    "people": [
+    "betty-hubbard-household",
     "isaac-hubbard-1701",
     "hannah-goodrich-1707"
    ],
@@ -485,6 +488,7 @@
    "people": [
     "isaac-hubbard-1701",
     "hannah-goodrich-1707",
+    "betty-hubbard-household",
     "isaac-hubbard-junior",
     "sarah-hubbard-harris",
     "hezekiah-hubbard-tolland",
@@ -537,7 +541,8 @@
    "transcription": "“A True Inventoary of & Singular the Real and personal Estate of Capt Isaac Hobbord Deces’d … hat & perrewig … Tea Spoons … a Case of Draws … a Chest 4/ Ditto 4/ Ditto 1/6 … Bibles & books … a Negro wench £10 … a Farm of Land Containing 120 acres … and a Lot of 16 acres lying in Willington, £500”",
    "translation": null,
    "people": [
-    "isaac-hubbard-1701"
+    "isaac-hubbard-1701",
+    "betty-hubbard-household"
    ],
    "place": "Tolland, Connecticut",
    "source": "src-r14-isaac-inventory",

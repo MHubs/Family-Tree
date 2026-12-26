@@ -1,6 +1,6 @@
 # The Hubbards and their kin
 
-This is the story as the records tell it after fourteen rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
+This is the story as the records tell it after fifteen rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
 
 ## John and Barbara
 
@@ -94,7 +94,11 @@ The family also says that an Isaac Hubbard married into the family of Emily Dick
 
 The land records say otherwise. In 1951 the genealogist Donald Lines Jacobus published what he had found in the Glastonbury deeds. [John Hubbard](@john-hubbard-1655) gave land “for love” to his son Isaac in 1725. In 1735 Captain Isaac named his father as John Hubbard, Sr., and his brothers as David and Ephraim.[^src-hub-jacobus] So Captain Isaac was John’s son, and there is no room for a Dickinson marriage between them. The older story also stumbles over its own dates. It has this Isaac receiving land in 1725, but Hannah Dickinson married Benjamin Church in 1714.[^src-hub-judd] She was born in September 1684, so she was only sixteen or so when Captain Isaac was born.
 
-Captain Isaac’s own will survives. He signed it in a failing hand on 23 August 1763, six days before he died, and left the farm to George.[^src-r14-isaac-will][^src-r14-isaac-will-2] It also gave his wife “my Negro Woman betty”. Isaac Hubbard was a slaveholder. The inventory put a price of £10 on Betty, and that is all that is known of her.[^src-r14-isaac-inventory]
+Captain Isaac’s own will survives. He signed it in a failing hand on 23 August 1763, six days before he died, and left the farm to George.[^src-r14-isaac-will][^src-r14-isaac-will-2] It also gave his wife “my Negro Woman betty”. Isaac Hubbard was a slaveholder. The inventory put a price of £10 on [Betty](@betty-hubbard-household).[^src-r14-isaac-inventory] Hannah died in 1773, and nothing certain is known of Betty after the will.
+
+Another Betty lived in Tolland then. The town clerk called her a “Molatto Woman” when she married [Bristo](@bristo-harris-tolland), a man held by Zebulon West, in 1757. She had four children and died on 4 July 1766.[^src-r15-bristo-betty] She was probably a different woman. No children appear in Isaac’s inventory, and it was West who held her son [Amos](@amos-harris-1758).[^src-r15-west-inventory]
+
+The family was close to that story too. When West died, [Dr. Samuel Cobb](@samuel-cobb-1716) was one of three men who valued Bristo at £30 and Amos at £12. The next year the same men gave Amos, who was thirteen, to West’s son in Stockbridge.[^src-r15-west-distribution]
 
 ![Captain Isaac Hubbard’s signature, 1763.](art-r14-sign)
 
