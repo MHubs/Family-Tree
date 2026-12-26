@@ -5872,20 +5872,6 @@
    ]
   },
   {
-   "id": "lead-r13-bishop-guilford",
-   "child": "anna-bishop-steele",
-   "role": "father",
-   "name": "John Bishop of Guilford",
-   "dates": "",
-   "grade": "Possible",
-   "claim": "If this is right, the family does have a founder of Guilford after all.",
-   "caution": "Durrie says only that Anna was “probably” his daughter.",
-   "settle": "The Guilford will of John Bishop, or a deed naming James Steele.",
-   "sources": [
-    "src-r13-steele"
-   ]
-  },
-  {
    "id": "lead-r13-barnard",
    "child": "sarah-barnard-steele",
    "role": "father",

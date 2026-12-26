@@ -1,6 +1,6 @@
 # The Hubbards and their kin
 
-This is the story as the records tell it after thirteen rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
+This is the story as the records tell it after fourteen rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
 
 ## John and Barbara
 
@@ -94,6 +94,12 @@ The family also says that an Isaac Hubbard married into the family of Emily Dick
 
 The land records say otherwise. In 1951 the genealogist Donald Lines Jacobus published what he had found in the Glastonbury deeds. [John Hubbard](@john-hubbard-1655) gave land “for love” to his son Isaac in 1725. In 1735 Captain Isaac named his father as John Hubbard, Sr., and his brothers as David and Ephraim.[^src-hub-jacobus] So Captain Isaac was John’s son, and there is no room for a Dickinson marriage between them. The older story also stumbles over its own dates. It has this Isaac receiving land in 1725, but Hannah Dickinson married Benjamin Church in 1714.[^src-hub-judd] She was born in September 1684, so she was only sixteen or so when Captain Isaac was born.
 
+Captain Isaac’s own will survives. He signed it in a failing hand on 23 August 1763, six days before he died, and left the farm to George.[^src-r14-isaac-will][^src-r14-isaac-will-2] It also gave his wife “my Negro Woman betty”. Isaac Hubbard was a slaveholder. The inventory put a price of £10 on Betty, and that is all that is known of her.[^src-r14-isaac-inventory]
+
+![Captain Isaac Hubbard’s signature, 1763.](art-r14-sign)
+
+The farm came with a burden. In October the family told the court that the estate was insolvent.[^src-r14-isaac-insolvent] By 1770 George had paid debts of £404.[^src-r14-isaac-debts] Eight years later he left for Claremont.
+
 John was not young when Isaac arrived. He was about 46, and his wife Mary about 41. But Isaac was the youngest of six known children, and the two before him were born about 1695 and 1697.[^src-hub-jacobus] Late fathers run in this family: the [Rev. Isaac](@isaac-george-hubbard-1818) was born when his father was 47, and [Dr. William](@william-stimpson-hubbard-1866) when his was 48.
 
 On present evidence, then, Hannah Dickinson was not an ancestor. But the two families did marry, among the cousins.
@@ -122,7 +128,7 @@ His wife was [Mary](@mary-unknown-hubbard-of-guilford), who died in 1676. She us
 
 The family has long said so, and it is largely true.
 
-[George Hubbard](@george-hubbard-of-guilford) was early at Wethersfield, and sat for it in the General Court of 1639.[^src-r13-stiles] That November he was listed among the founders of Milford, where he was given a home lot and an island.[^src-r13-milford] He did not found Guilford. He bought a house there in 1648, nine years after it was settled.
+[George Hubbard](@george-hubbard-of-guilford) was early at Wethersfield, and sat for it in the General Court of 1639.[^src-r13-stiles] That November he was listed among the founders of Milford, where he was given a home lot and an island.[^src-r13-milford] He did not found Guilford. He bought a house there in 1648, nine years after it was settled. But another ancestor did. [John Bishop](@john-bishop-guilford) signed the Guilford covenant at sea in June 1639, and was one of the six men who bought the land.[^src-r14-guilford-covenant] His daughter married James Steele of Hartford, and [Ann Steele](@ann-slate-cobb) came of that family.[^src-r14-anne-bishop]
 
 His son [John](@john-hubbard-of-hadley) was a founder of Hadley. In April 1659 he signed an agreement at Hartford to move up the river to Massachusetts.[^src-r13-hadley] Three other ancestors, who joined the family much later by marriage, are on the same list: [Samuel Porter](@samuel-porter-hadley), [Thomas Stanley](@thomas-stanley-hartford) and [William Westwood](@william-westwood-hadley).
 
@@ -133,6 +139,8 @@ In 1674 John and three neighbours bought the land for Sunderland. War emptied it
 The families the Hubbards married into founded more. [William Freeborn](@william-freeborn-of-portsmouth) signed the compact that began Portsmouth, Rhode Island, in 1638.[^src-r13-compact] The [Rev. John Lothrop](@john-lothrop-minister) led his church to Barnstable in 1639, and [Jonathan Hatch](@jonathan-hatch-1625) built one of the first two houses at Falmouth.[^src-r13-freeman] [George Steele](@george-steele-hartford) was a first settler of Hartford, [William Learned](@william-learned) of Woburn and [Matthew Marvin](@matthew-marvin) of Norwalk.[^src-r13-steele][^src-r13-woburn][^src-r13-norwalk] [Philip Delano](@philip-delano) and [Elizabeth Warren](@elizabeth-warren) held shares in Dartmouth, and [James Allen](@james-allen-1637) was one of three men who bought Tisbury on Martha’s Vineyard.[^src-r13-dartmouth][^src-r13-banks2] In 1713 [Joseph Hatch](@joseph-hatch-1689) became the first settler of Tolland.[^src-hub-hatch]
 
 ![The Portsmouth Compact, 1638.](art-r13-compact)
+
+Hubbardston, Massachusetts, is another matter. It was named in 1767 for Thomas Hubbard, a rich Boston merchant who was Speaker of the House and treasurer of Harvard.[^src-r14-hubbardston] His grandfather was Richard Hubbard, a blacksmith of Salisbury.[^src-r14-hoyt] No link between Richard and George of Guilford has been found.
 
 By the time the Hubbards reached Claremont, in 1778, the town was fourteen years old. They were early there, but they were not founders.
 

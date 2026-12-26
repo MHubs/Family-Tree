@@ -1,0 +1,649 @@
+{
+ "people": [
+  {
+   "id": "isaac-hubbard-1701",
+   "story": "Isaac received land in Glastonbury from his father John in 1725 and later moved to the part of Windsor near Tolland, where he was lieutenant and then captain of militia. He signed his will in a failing hand six days before he died. It gave the farm to his son George, and gave his wife Hannah a woman named Betty, whom he held as a slave. He owed more than £400."
+  },
+  {
+   "id": "george-hubbard-1739",
+   "story": "George inherited his father’s Tolland farm in 1763, and his father’s debts with it. By 1770 he had paid more than £400. In 1776 he was ensign in a Connecticut battalion raised to reinforce Washington at New York. In 1778 he moved to Claremont and held the Governor’s Farm against all attempts to remove him."
+  },
+  {
+   "id": "thankful-hinckley-hatch",
+   "story": "Thankful married Jonathan Hatch at Tolland in September 1740, when she was sixteen, and was widowed within three years. Her elder daughter Rebecca died in 1749. She later married George Nye, and her father’s will left her half of his personal estate under that name."
+  },
+  {
+   "id": "john-bishop-guilford",
+   "name": "John Bishop",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "John signed the Guilford covenant at sea on 1 June 1639. He was one of six men who bought the land from the Sachem Squaw of Menunkatuck, and one of four chosen to govern until a church was formed."
+  },
+  {
+   "id": "anne-bishop-guilford",
+   "name": "Anne, wife of John Bishop",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "about May 1676",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r14-anne-bishop"
+    ]
+   },
+   "story": "Anne outlived her husband and died in 1676. She made her son-in-law James Steele of Hartford her executor.",
+   "notes": "An older theory made her the mother of George Hubbard’s wife Mary. Her will disproves that, but it does make her an ancestor by another road."
+  },
+  {
+   "id": "john-bishop-junior",
+   "name": "John Bishop Jr.",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "He is named in his mother’s will of 1673."
+  },
+  {
+   "id": "stephen-bishop-guilford",
+   "name": "Stephen Bishop",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "He is named in his mother’s will of 1673."
+  },
+  {
+   "id": "anne-bishop-jordan",
+   "name": "Anne Bishop",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "3 Jan 1673",
+    "place": "",
+    "sources": [
+     "src-hub-steiner"
+    ]
+   },
+   "story": "Anne married John Jordan about 1640. After he died she married Thomas Clarke of Milford. Her daughter Elizabeth Jordan probably married Daniel Hubbard, George’s son: Anne Bishop’s will has a “grand child Elezebeth Hubbard”."
+  },
+  {
+   "id": "anna-bishop-steele",
+   "notes": "Her first name comes from the Steele genealogy. Her sister, John Jordan’s wife, was also called Anne, so one of the two names may be wrong."
+  }
+ ],
+ "parentage": [
+  {
+   "child": "isaac-hubbard-junior",
+   "father": "isaac-hubbard-1701",
+   "mother": "sarah-smithsen-1704",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named as his child in Captain Isaac’s will, read on the original. The will does not say which wife was the mother. That follows from the dates of his marriages.",
+   "sources": [
+    "src-hub-jacobus",
+    "src-r14-isaac-will",
+    "src-r14-isaac-will-2"
+   ]
+  },
+  {
+   "child": "sarah-hubbard-harris",
+   "father": "isaac-hubbard-1701",
+   "mother": "hannah-goodrich-1707",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named as his child in Captain Isaac’s will, read on the original. The will does not say which wife was the mother. That follows from the dates of his marriages.",
+   "sources": [
+    "src-hub-jacobus",
+    "src-r13-sarah-harris",
+    "src-r14-isaac-will",
+    "src-r14-isaac-will-2"
+   ]
+  },
+  {
+   "child": "hezekiah-hubbard-tolland",
+   "father": "isaac-hubbard-1701",
+   "mother": "hannah-goodrich-1707",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named as his child in Captain Isaac’s will, read on the original. The will does not say which wife was the mother. That follows from the dates of his marriages.",
+   "sources": [
+    "src-hub-jacobus",
+    "src-r14-isaac-will",
+    "src-r14-isaac-will-2"
+   ]
+  },
+  {
+   "child": "george-hubbard-1739",
+   "father": "isaac-hubbard-1701",
+   "mother": "hannah-goodrich-1707",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named as his child in Captain Isaac’s will, read on the original. The will does not say which wife was the mother. That follows from the dates of his marriages.",
+   "sources": [
+    "src-hub-jacobus",
+    "src-r14-isaac-will",
+    "src-r14-isaac-will-2"
+   ]
+  },
+  {
+   "child": "joseph-hubbard-tolland",
+   "father": "isaac-hubbard-1701",
+   "mother": "hannah-goodrich-1707",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named as his child in Captain Isaac’s will, read on the original. The will does not say which wife was the mother. That follows from the dates of his marriages.",
+   "sources": [
+    "src-hub-jacobus",
+    "src-r14-isaac-will",
+    "src-r14-isaac-will-2"
+   ]
+  },
+  {
+   "child": "lemuel-hubbard-tolland",
+   "father": "isaac-hubbard-1701",
+   "mother": "hannah-goodrich-1707",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named as his child in Captain Isaac’s will, read on the original. The will does not say which wife was the mother. That follows from the dates of his marriages.",
+   "sources": [
+    "src-hub-jacobus",
+    "src-r14-isaac-will",
+    "src-r14-isaac-will-2"
+   ]
+  },
+  {
+   "child": "hannah-hubbard-lathrop",
+   "father": "isaac-hubbard-1701",
+   "mother": "hannah-goodrich-1707",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named as his child in Captain Isaac’s will, read on the original. The will does not say which wife was the mother. That follows from the dates of his marriages.",
+   "sources": [
+    "src-hub-jacobus",
+    "src-r14-isaac-will",
+    "src-r14-isaac-will-2"
+   ]
+  },
+  {
+   "child": "chloe-hubbard-tolland",
+   "father": "isaac-hubbard-1701",
+   "mother": "hannah-goodrich-1707",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named as his child in Captain Isaac’s will, read on the original. The will does not say which wife was the mother. That follows from the dates of his marriages.",
+   "sources": [
+    "src-hub-jacobus",
+    "src-r14-isaac-will",
+    "src-r14-isaac-will-2"
+   ]
+  },
+  {
+   "child": "mary-hinckley-cobb",
+   "father": "ichabod-hinckley-of-tolland",
+   "mother": "mary-goodspeed-hinckley",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Ichabod Hinckley’s will speaks of his daughter Mary Cobb, deceased, and leaves money to his grandchildren Sarah and Samuel Cobb. The genealogies name the mother.",
+   "sources": [
+    "src-r14-hinckley-will",
+    "src-r14-hinckley-will",
+    "src-r5-hinckley-cbr",
+    "src-r5-goodspeed",
+    "src-r5-otis"
+   ]
+  },
+  {
+   "child": "thankful-hinckley-hatch",
+   "father": "ichabod-hinckley-of-tolland",
+   "mother": "mary-bassett-hinckley",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Ichabod’s will names his daughter Thankful Nye, and her first husband’s will calls Ichabod his father-in-law. The Hinckley genealogy makes her the child of his second marriage, to Mary Bassett.",
+   "sources": [
+    "src-r14-hinckley-will",
+    "src-r14-hinckley-will",
+    "src-hub-manwaring",
+    "src-hub-hatch",
+    "src-r5-tolland-hinckley",
+    "src-r5-hinckley-cbr",
+    "src-r5-otis",
+    "src-r5-hinckley-bassett"
+   ]
+  },
+  {
+   "child": "anna-bishop-steele",
+   "father": "john-bishop-guilford",
+   "mother": "anne-bishop-guilford",
+   "fatherGrade": "Probable",
+   "motherGrade": "Proven",
+   "why": "Anne Bishop of Guilford left a third of her estate to “James Steele, my sonne-in-law”. The will was printed from the Hartford probate book. That Anne was John’s widow comes from the histories of Guilford.",
+   "sources": [
+    "src-r14-anne-bishop",
+    "src-r14-guilford-covenant",
+    "src-r13-steele"
+   ]
+  },
+  {
+   "child": "john-bishop-junior",
+   "father": "john-bishop-guilford",
+   "mother": "anne-bishop-guilford",
+   "fatherGrade": "Probable",
+   "motherGrade": "Proven",
+   "why": "Named in Anne Bishop’s will.",
+   "sources": [
+    "src-r14-anne-bishop"
+   ]
+  },
+  {
+   "child": "stephen-bishop-guilford",
+   "father": "john-bishop-guilford",
+   "mother": "anne-bishop-guilford",
+   "fatherGrade": "Probable",
+   "motherGrade": "Proven",
+   "why": "Named in Anne Bishop’s will.",
+   "sources": [
+    "src-r14-anne-bishop"
+   ]
+  },
+  {
+   "child": "anne-bishop-jordan",
+   "father": "john-bishop-guilford",
+   "mother": "anne-bishop-guilford",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Steiner’s history of Guilford. She had died before her mother’s will was made.",
+   "sources": [
+    "src-hub-steiner",
+    "src-r14-anne-bishop"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "john-bishop-guilford",
+   "b": "anne-bishop-guilford",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Histories of Guilford, and her will as his widow.",
+   "sources": [
+    "src-r14-anne-bishop",
+    "src-r14-guilford-covenant"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-r14-betty",
+   "type": "other",
+   "date": "23 Aug 1763",
+   "year": 1763,
+   "place": "Tolland, Connecticut",
+   "people": [
+    "isaac-hubbard-1701",
+    "hannah-goodrich-1707"
+   ],
+   "title": "Betty is left to Hannah Hubbard",
+   "text": "Captain Isaac’s will gives his wife “my Negro Woman betty”, to dispose of for ever, in the same line as his riding mare. A month later the inventory valued her at £10. Nothing more has been found about her yet.",
+   "sources": [
+    "src-r14-isaac-will",
+    "src-r14-isaac-inventory"
+   ],
+   "artifact": "art-r14-will",
+   "story": true
+  },
+  {
+   "id": "ev-r14-insolvent",
+   "type": "other",
+   "date": "10 Oct 1763",
+   "year": 1763,
+   "place": "Tolland, Connecticut",
+   "people": [
+    "hannah-goodrich-1707",
+    "george-hubbard-1739"
+   ],
+   "title": "The estate is called insolvent",
+   "text": "Hannah and George told the probate court that the captain’s debts were more than his estate could pay.",
+   "sources": [
+    "src-r14-isaac-insolvent"
+   ],
+   "artifact": "art-r14-insolvent",
+   "story": true
+  },
+  {
+   "id": "ev-r14-debts",
+   "type": "other",
+   "date": "7 May 1770",
+   "year": 1770,
+   "place": "Tolland, Connecticut",
+   "people": [
+    "george-hubbard-1739"
+   ],
+   "title": "George clears his father’s debts",
+   "text": "He had paid out £404 18s 8d in seven years.",
+   "sources": [
+    "src-r14-isaac-debts"
+   ],
+   "artifact": "art-r14-debts",
+   "story": true
+  },
+  {
+   "id": "ev-r14-guilford",
+   "type": "other",
+   "date": "1 Jun 1639",
+   "year": 1639,
+   "place": "Guilford, Connecticut",
+   "people": [
+    "john-bishop-guilford"
+   ],
+   "title": "John Bishop signs the Guilford covenant",
+   "text": "He signed at sea, on the way from England. In September he was one of the six who bought the land.",
+   "sources": [
+    "src-r14-guilford-covenant"
+   ],
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r14-isaac-will",
+   "title": "Will of Captain Isaac Hubbard",
+   "type": "will",
+   "date": "23 Aug 1763",
+   "repository": "FamilySearch",
+   "reference": "Stafford probate packet 1111, Connecticut State Library; film 7629497, image 1128",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G92Y-9XQZ",
+   "level": "original image",
+   "quote": "“I Isaac Hubbard of Tolland … give and bequeath unto my Well beloved Wife Hannah my Negro Woman betty and my Rideing mare & her Colt … unto my Son George Hobbard all and the whole of my housing and Lands”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r14-isaac-will-2",
+   "title": "Will of Captain Isaac Hubbard, second page",
+   "type": "will",
+   "date": "23 Aug 1763",
+   "repository": "FamilySearch",
+   "reference": "Stafford probate packet 1111, Connecticut State Library; film 7629497, image 1129",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G92Y-9X76",
+   "level": "original image",
+   "quote": "“… to the heirs of my Daughter Sarah Harris Deces’d five Shilling … to my Daughter Hannah Lathrop five Shilings … to my Daughter Chloe Hubbard the sum of Thirty pounds Lawful money to be paid by my Son George within two years after my Deceas”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r14-isaac-inventory",
+   "title": "Inventory of Captain Isaac Hubbard",
+   "type": "inventory",
+   "date": "29 Sep 1763",
+   "repository": "FamilySearch",
+   "reference": "Stafford probate packet 1111, Connecticut State Library; film 7629497, images 1124–1125",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G92Y-9X3L",
+   "level": "original image",
+   "quote": "“A True Inventoary of & Singular the Real and personal Estate of Capt Isaac Hobbord Deces’d … hat & perrewig … Tea Spoons … a Case of Draws … a Chest 4/ Ditto 4/ Ditto 1/6 … Bibles & books … a Negro wench £10 … a Farm of Land Containing 120 acres … and a Lot of 16 acres lying in Willington, £500”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r14-isaac-insolvent",
+   "title": "The Hubbard estate is called insolvent",
+   "type": "probate",
+   "date": "10 Oct 1763",
+   "repository": "FamilySearch",
+   "reference": "Stafford probate packet 1111, Connecticut State Library; film 7629497, image 1127",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G92Y-96CP",
+   "level": "original image",
+   "quote": "“October the 10th AD 1763 Mrs Hannah Hubbard and George Hubbard Executors to the Last Will and Testament of Capt Isaac Hubbard late of Tolland Deceased now moved to this Court to Represent the Estate and Condition of Said Estate Insolvent”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r14-isaac-debts",
+   "title": "George Hubbard’s account of his father’s debts",
+   "type": "probate",
+   "date": "7 May 1770",
+   "repository": "FamilySearch",
+   "reference": "Stafford probate packet 1111, Connecticut State Library; film 7629497, image 1126",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G92Y-9XQ4",
+   "level": "original image",
+   "quote": "“George Hubbard of Tolland Executor to the Last will and Testament of Capt Isaac Hubbard … his Account of the Debts Due from the Estate … to Doctr Saml Cobb 5–9–9 … to Hope Lothrop … against the Estate 226–5–0 … 404:18:8”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r14-hinckley-will",
+   "title": "Will of Ichabod Hinckley of Tolland",
+   "type": "will",
+   "date": "Nov 1750s",
+   "repository": "FamilySearch",
+   "reference": "Stafford probate records, vol. 1; film 7627122, image 40",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L92K-TCR7",
+   "level": "original image",
+   "quote": "“… my Daughter the[n] mary Hinckley Since mary Cobb Deceased … my Grand Children Sarah and Samuel Cobb … to my Daughter Thankfull Nye the one half of my personal Estate”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r14-anne-bishop",
+   "title": "Will of Anne Bishop of Guilford",
+   "type": "will",
+   "date": "12 Jun 1673",
+   "repository": "Internet Archive",
+   "reference": "Manwaring’s Digest of the Early Connecticut Probate Records, vol. 1, p. 183",
+   "url": "https://archive.org/details/digestofearlycon01manw",
+   "level": "transcription",
+   "quote": "“… devided Betwixt my three children, viz., John and Steuen Bishop and James Steele. And I doe make the saide James Steele, my sonne-in-law, my full and whole Executor”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r14-guilford-covenant",
+   "title": "The Guilford covenant",
+   "type": "book",
+   "date": "1 Jun 1639",
+   "repository": "Internet Archive",
+   "reference": "Steiner, History of the Plantation of Menunkatuck",
+   "url": "https://archive.org/details/historyofplantat00steiuoft",
+   "level": "published book",
+   "quote": "“In witness whereof we subscribe our names, this first of June, 1639. Robert Kitchel, John Stone, John Bishop …”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r14-hubbardston",
+   "title": "History of the Town of Hubbardston",
+   "type": "book",
+   "date": "1881",
+   "repository": "Internet Archive",
+   "reference": "Stowe, p. 27",
+   "url": "https://archive.org/details/historyoftownofh00stow",
+   "level": "published book",
+   "quote": "“It was given in honor of Hon. Thomas Hubbard, one of the proprietors. He was for many years a prominent man in Boston.”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r14-hoyt",
+   "title": "The Old Families of Salisbury and Amesbury, volume 1",
+   "type": "book",
+   "date": "1897",
+   "repository": "Internet Archive",
+   "reference": "Hoyt, Hubbard family, pp. 209–210",
+   "url": "https://archive.org/details/oldfamiliesofsal01hoyt",
+   "level": "published book",
+   "quote": "“Richard Hubbard, Cornet, of Salisbury, ‘blacksmith,’ b. ab. 1630–4 … It does not seem probable that he was nearly related to the Ipswich Hubbards.”",
+   "accessed": "2026-12-26"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r14-will",
+   "file": "hubbard-isaac-will-1763-page1.jpg",
+   "title": "Captain Isaac Hubbard’s will",
+   "date": "23 Aug 1763",
+   "reference": "Stafford probate packet 1111, Connecticut State Library; film 7629497, image 1128",
+   "imageNumber": "3QSQ-G92Y-9XQZ",
+   "summary": "The original will. It leaves the farm to George, and a woman named Betty to his wife Hannah.",
+   "facts": [
+    "Isaac Jr. and Hezekiah got five shillings each, having had their shares before",
+    "Joseph was to have £100 when he came of age"
+   ],
+   "transcription": "“I Isaac Hubbard of Tolland … give and bequeath unto my Well beloved Wife Hannah my Negro Woman betty and my Rideing mare & her Colt … unto my Son George Hobbard all and the whole of my housing and Lands”",
+   "translation": null,
+   "people": [
+    "isaac-hubbard-1701",
+    "hannah-goodrich-1707",
+    "isaac-hubbard-junior",
+    "sarah-hubbard-harris",
+    "hezekiah-hubbard-tolland",
+    "george-hubbard-1739",
+    "joseph-hubbard-tolland",
+    "lemuel-hubbard-tolland",
+    "hannah-hubbard-lathrop",
+    "chloe-hubbard-tolland"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-r14-isaac-will",
+   "related": []
+  },
+  {
+   "id": "art-r14-sign",
+   "file": "hubbard-isaac-will-signature-1763.jpg",
+   "title": "Captain Isaac Hubbard’s signature",
+   "date": "23 Aug 1763",
+   "reference": "Stafford probate packet 1111, Connecticut State Library; film 7629497, image 1129",
+   "imageNumber": "3QSQ-G92Y-9X76",
+   "summary": "The foot of the will, signed six days before he died. It is the only thing in the archive written by his own hand.",
+   "facts": [
+    "The witnesses were Abner Hatch, Melatiah Nye and Samuel Nye"
+   ],
+   "transcription": "“… to the heirs of my Daughter Sarah Harris Deces’d five Shilling … to my Daughter Hannah Lathrop five Shilings … to my Daughter Chloe Hubbard the sum of Thirty pounds Lawful money to be paid by my Son George within two years after my Deceas”",
+   "translation": null,
+   "people": [
+    "isaac-hubbard-1701",
+    "sarah-hubbard-harris",
+    "hannah-hubbard-lathrop",
+    "chloe-hubbard-tolland"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-r14-isaac-will-2",
+   "related": []
+  },
+  {
+   "id": "art-r14-inv",
+   "file": "hubbard-isaac-inventory-1763.jpg",
+   "title": "What Captain Isaac Hubbard owned",
+   "date": "29 Sep 1763",
+   "reference": "Stafford probate packet 1111, Connecticut State Library; film 7629497, images 1124–1125",
+   "imageNumber": "3QSQ-G92Y-9X3L",
+   "summary": "The first page of the inventory. He had a wig, a cane, tea spoons, Bibles, a clock, three chests and a case of drawers.",
+   "facts": [
+    "The next page values Betty at £10, less than his five cows at £15",
+    "The farm was 120 acres, worth £500 with another lot at Willington",
+    "None of the chests is described, so none can be matched to the lost Hubbard Chest"
+   ],
+   "transcription": "“A True Inventoary of & Singular the Real and personal Estate of Capt Isaac Hobbord Deces’d … hat & perrewig … Tea Spoons … a Case of Draws … a Chest 4/ Ditto 4/ Ditto 1/6 … Bibles & books … a Negro wench £10 … a Farm of Land Containing 120 acres … and a Lot of 16 acres lying in Willington, £500”",
+   "translation": null,
+   "people": [
+    "isaac-hubbard-1701"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-r14-isaac-inventory",
+   "related": []
+  },
+  {
+   "id": "art-r14-insolvent",
+   "file": "hubbard-isaac-insolvent-1763.jpg",
+   "title": "The Hubbard estate is called insolvent",
+   "date": "10 Oct 1763",
+   "reference": "Stafford probate packet 1111, Connecticut State Library; film 7629497, image 1127",
+   "imageNumber": "3QSQ-G92Y-96CP",
+   "summary": "Hannah and George told the court that the captain’s estate could not meet its debts.",
+   "facts": [],
+   "transcription": "“October the 10th AD 1763 Mrs Hannah Hubbard and George Hubbard Executors to the Last Will and Testament of Capt Isaac Hubbard late of Tolland Deceased now moved to this Court to Represent the Estate and Condition of Said Estate Insolvent”",
+   "translation": null,
+   "people": [
+    "isaac-hubbard-1701",
+    "hannah-goodrich-1707",
+    "george-hubbard-1739"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-r14-isaac-insolvent",
+   "related": []
+  },
+  {
+   "id": "art-r14-debts",
+   "file": "hubbard-isaac-debts-1770.jpg",
+   "title": "George pays his father’s debts",
+   "date": "7 May 1770",
+   "reference": "Stafford probate packet 1111, Connecticut State Library; film 7629497, image 1126",
+   "imageNumber": "3QSQ-G92Y-9XQ4",
+   "summary": "The account lists over forty payments, £404 18s 8d in all.",
+   "facts": [
+    "More than half went to Hope Lothrop, his brother-in-law",
+    "Dr. Samuel Cobb was owed £5 9s 9d. His granddaughter Ruth later married George’s son Isaac"
+   ],
+   "transcription": "“George Hubbard of Tolland Executor to the Last will and Testament of Capt Isaac Hubbard … his Account of the Debts Due from the Estate … to Doctr Saml Cobb 5–9–9 … to Hope Lothrop … against the Estate 226–5–0 … 404:18:8”",
+   "translation": null,
+   "people": [
+    "george-hubbard-1739",
+    "isaac-hubbard-1701",
+    "samuel-cobb-1716"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-r14-isaac-debts",
+   "related": []
+  },
+  {
+   "id": "art-r14-hinckley",
+   "file": "hinckley-ichabod-will.jpg",
+   "title": "Ichabod Hinckley’s will",
+   "date": "Nov 1750s",
+   "reference": "Stafford probate records, vol. 1; film 7627122, image 40",
+   "imageNumber": "3QS7-L92K-TCR7",
+   "summary": "The court’s copy. Ichabod names his daughters Mary Cobb and Thankful Nye, and both are ancestors.",
+   "facts": [
+    "The last digit of the year is lost in the binding"
+   ],
+   "transcription": "“… my Daughter the[n] mary Hinckley Since mary Cobb Deceased … my Grand Children Sarah and Samuel Cobb … to my Daughter Thankfull Nye the one half of my personal Estate”",
+   "translation": null,
+   "people": [
+    "ichabod-hinckley-of-tolland",
+    "mary-hinckley-cobb",
+    "thankful-hinckley-hatch",
+    "samuel-cobb-1746",
+    "sarah-cobb-steel"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-r14-hinckley-will",
+   "related": []
+  }
+ ],
+ "leads": [],
+ "places": [],
+ "openSlots": [
+  {
+   "person": "john-bishop-guilford",
+   "missing": "father and mother",
+   "nextRecord": "English parish registers. The first planters of Guilford came mostly from Kent and Surrey."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Is Hubbardston, Massachusetts, named after a Hubbard ancestor?",
+   "checked": "Stowe’s history of Hubbardston; Hubbardston vital records to 1849; Hoyt’s Salisbury families; Day’s Hubbard history; Hubbard DNA project.",
+   "result": "No link found",
+   "detail": "It was named in 1767 for Thomas Hubbard of Boston, 1702–1773, a grandson of Richard Hubbard of Salisbury. Richard’s parents are unknown. He is not in George of Guilford’s will. The DNA project lists nobody who claims descent from him, so a tie cannot be ruled out by that test."
+  },
+  {
+   "question": "Where is Captain Isaac Hubbard’s will?",
+   "checked": "Stafford probate books 1 and 2 (they begin about 1772, sampled), then the probate packets, film 7629497, images 1123–1130.",
+   "result": "Found",
+   "detail": "The original will, inventory, insolvency note and account of debts."
+  },
+  {
+   "question": "Did Hubbard ancestors help to found Guilford?",
+   "checked": "Steiner’s history and Manwaring’s probate digest.",
+   "result": "Found",
+   "detail": "George Hubbard did not, but John Bishop did. He joins the tree through Ann Steele."
+  },
+  {
+   "question": "FamilySearch full-text search for the Hubbard will",
+   "checked": "Six searches.",
+   "result": "Blocked",
+   "detail": "The search returned errors or nothing, though the film was there. Results from it on this day cannot be trusted."
+  }
+ ]
+}
