@@ -1,0 +1,593 @@
+{
+ "people": [
+  {
+   "id": "stimpson-hubbard-1904",
+   "birth": {
+    "date": "29 Feb 1904",
+    "place": "Brooklyn, New York",
+    "sources": [
+     "src-r8-birth-stimpson",
+     "src-hub-weaver"
+    ]
+   },
+   "death": {
+    "date": "Dec 1968",
+    "place": "",
+    "sources": [
+     "src-r8-death-stimpson",
+     "src-r8-pleasant-hill"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "Pleasant Hill Cemetery, Wellfleet, Massachusetts",
+    "sources": [
+     "src-r8-pleasant-hill"
+    ]
+   },
+   "photo": "photo-stimpson-hubbard.jpg",
+   "notes": "The 1926 engagement calls him “W. Stimpson Hubbard Jr.”; later notices drop the first name. The death index gives only the month, and Barnstable, Massachusetts, as his last home. The place of death is not stated."
+  },
+  {
+   "id": "katherine-hay-hubbard",
+   "birth": {
+    "date": "11 Dec 1905",
+    "place": "New York",
+    "sources": [
+     "src-r8-death-katherine",
+     "src-r2-hay-1910"
+    ]
+   },
+   "death": {
+    "date": "29 Jan 1995",
+    "place": "",
+    "sources": [
+     "src-r8-death-katherine",
+     "src-r8-pleasant-hill"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "Pleasant Hill Cemetery, Wellfleet, Massachusetts",
+    "sources": [
+     "src-r8-pleasant-hill"
+    ]
+   },
+   "notes": "Her birthday comes from a death index. The 1910 census gives her age as 4, which agrees. Her last home was in Barnstable, Massachusetts; the place of death is not stated."
+  },
+  {
+   "id": "mary-howe-rice-weaver-1866",
+   "death": {
+    "date": "4 Jan 1954",
+    "place": "",
+    "sources": [
+     "src-r8-union-cemetery"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "Union Cemetery, Claremont, New Hampshire",
+    "sources": [
+     "src-r8-union-cemetery"
+    ]
+   },
+   "photo": "photo-marie-weaver-hubbard.jpg",
+   "notes": "She signed as Marie H. R. Hubbard in 1923, and her grave has Marie Howe Rice Weaver Hubbard. The Weaver genealogy calls her Mary."
+  },
+  {
+   "id": "william-stimpson-hubbard-1866",
+   "burial": {
+    "date": "",
+    "place": "Union Cemetery, Claremont, New Hampshire",
+    "sources": [
+     "src-r8-union-cemetery"
+    ]
+   },
+   "photo": "photo-william-stimpson-hubbard.jpg"
+  },
+  {
+   "id": "elizabeth-davis-stimpson",
+   "birth": {
+    "date": "5 Apr 1831",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r8-union-cemetery",
+     "src-r3-stimpson-m-1852"
+    ]
+   },
+   "death": {
+    "date": "13 Mar 1919",
+    "place": "",
+    "sources": [
+     "src-r8-union-cemetery"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "Union Cemetery, Claremont, New Hampshire",
+    "sources": [
+     "src-r8-union-cemetery"
+    ]
+   },
+   "notes": "She gave her age as 21 when she married in April 1852, which fits a birthday on 5 April 1831. The grave index spells her middle name Davies."
+  },
+  {
+   "id": "isaac-george-hubbard-1818",
+   "burial": {
+    "date": "",
+    "place": "Union Cemetery, Claremont, New Hampshire",
+    "sources": [
+     "src-r8-union-cemetery"
+    ]
+   },
+   "photo": "photo-isaac-george-hubbard.jpg"
+  },
+  {
+   "id": "ruth-cobb-1781",
+   "burial": {
+    "date": "",
+    "place": "Union Cemetery, Claremont, New Hampshire",
+    "sources": [
+     "src-r8-union-cemetery"
+    ]
+   }
+  },
+  {
+   "id": "thankful-hatch-1742",
+   "burial": {
+    "date": "",
+    "place": "Union Cemetery, Claremont, New Hampshire",
+    "sources": [
+     "src-r8-union-cemetery"
+    ]
+   }
+  },
+  {
+   "id": "george-hubbard-1739",
+   "burial": {
+    "date": "",
+    "place": "Union Cemetery, Claremont, New Hampshire",
+    "sources": [
+     "src-r8-union-cemetery"
+    ]
+   }
+  },
+  {
+   "id": "isaac-hubbard-1770",
+   "burial": {
+    "date": "",
+    "place": "Union Cemetery, Claremont, New Hampshire",
+    "sources": [
+     "src-r8-union-cemetery"
+    ]
+   },
+   "notes": "Waite gives his death as 28 January 1861. The grave index gives 29 January."
+  },
+  {
+   "id": "john-stimpson-hubbard-1930",
+   "burial": {
+    "date": "",
+    "place": "Pleasant Hill Cemetery, Wellfleet, Massachusetts",
+    "sources": [
+     "src-r8-pleasant-hill"
+    ]
+   },
+   "photo": "photo-john-stimpson-hubbard.jpg",
+   "notes": "The burial comes from a grave index. The stone itself has not been seen."
+  },
+  {
+   "id": "barbara-jean-bright-1930",
+   "photo": "photo-barbara-bright-hubbard.jpg"
+  },
+  {
+   "id": "ruth-weaver-hubbard-1897",
+   "burial": {
+    "date": "",
+    "place": "Union Cemetery, Claremont, New Hampshire",
+    "sources": [
+     "src-r8-union-cemetery"
+    ]
+   },
+   "photo": "photo-ruth-weaver-hubbard.jpg"
+  },
+  {
+   "id": "elizabeth-warner-hubbard-1898",
+   "death": {
+    "date": "1 Dec 1985",
+    "place": "",
+    "sources": [
+     "src-r8-union-cemetery"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "Union Cemetery, Claremont, New Hampshire",
+    "sources": [
+     "src-r8-union-cemetery"
+    ]
+   }
+  },
+  {
+   "id": "jonathan-hatch-hubbard-1768",
+   "death": {
+    "date": "20 Sep 1849",
+    "place": "Windsor, Vermont",
+    "sources": [
+     "src-r8-day-jonathan"
+    ]
+   },
+   "photo": "photo-jonathan-hatch-hubbard.jpg",
+   "notes": "Day gives his birthday as 10 May 1768. The Hatch genealogy says 7 May."
+  },
+  {
+   "id": "john-hubbard-of-hadley",
+   "birth": {
+    "date": "about 1630",
+    "place": "England",
+    "sources": [
+     "src-r8-day-john"
+    ]
+   }
+  }
+ ],
+ "parentage": [],
+ "marriages": [],
+ "events": [
+  {
+   "id": "ev-r8-europe",
+   "type": "other",
+   "date": "1 Aug 1923",
+   "year": 1923,
+   "place": "Brooklyn, New York",
+   "people": [
+    "william-stimpson-hubbard-1866",
+    "mary-howe-rice-weaver-1866",
+    "stimpson-hubbard-1904",
+    "ruth-weaver-hubbard-1897"
+   ],
+   "title": "A summer in Europe",
+   "text": "The Hubbards applied for passports together. Ruth’s form gives the ship, the S.S. Garfield, sailing from New York.",
+   "sources": [
+    "src-r8-passport-william",
+    "src-r8-passport-stimpson",
+    "src-r8-passport-ruth"
+   ],
+   "artifact": "art-r8-pw",
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r8-union-cemetery",
+   "title": "Hubbard graves at Union Cemetery, Claremont",
+   "type": "index",
+   "date": "1802–1985",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave Index, Union Cemetery, Claremont",
+   "url": "https://www.familysearch.org/en/search/record/results?q.surname=Hubbard&q.anyPlace=Claremont%2C%20New%20Hampshire&f.collectionId=2221801",
+   "level": "index only",
+   "quote": "Elizabeth Davies Stimpson Hubbard, 5 April 1831 – 13 March 1919; Marie Howe Rice Weaver Hubbard, 6 April 1866 – 4 January 1954; Elizabeth Warner Hubbard Seymour, 1 October 1898 – 1 December 1985",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "src-r8-pleasant-hill",
+   "title": "Hubbard graves at Pleasant Hill Cemetery, Wellfleet",
+   "type": "index",
+   "date": "1968–2021",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave Index, Pleasant Hill Cemetery, Wellfleet",
+   "url": "https://www.familysearch.org/en/search/record/results?q.surname=Hubbard&q.anyPlace=Wellfleet%2C%20Massachusetts&f.collectionId=2221801",
+   "level": "index only",
+   "quote": "Stimpson Hubbard, 1904–1968; Katherine Hubbard, 1905–1995; John Stimpson Hubbard, 15 March 1930 – 25 October 2021",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "src-r8-death-katherine",
+   "title": "Katherine H. Hubbard, death index",
+   "type": "index",
+   "date": "1995",
+   "repository": "FamilySearch",
+   "reference": "United States Social Security Death Index",
+   "url": "https://www.familysearch.org/en/search/record/results?q.givenName=Katherine&q.surname=Hubbard&q.birthLikeDate.from=1904&q.birthLikeDate.to=1908&q.deathLikePlace=Massachusetts",
+   "level": "index only",
+   "quote": "Born 11 December 1905, died 29 January 1995, last residence Barnstable, Massachusetts",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "src-r8-death-stimpson",
+   "title": "Stimpson Hubbard, death index",
+   "type": "index",
+   "date": "1968",
+   "repository": "FamilySearch",
+   "reference": "United States Social Security Death Index",
+   "url": "https://www.familysearch.org/en/search/record/results?q.givenName=Stimpson&q.surname=Hubbard&q.birthLikeDate.from=1903&q.birthLikeDate.to=1905",
+   "level": "index only",
+   "quote": "Born 29 February 1904, died December 1968, last residence Barnstable, Massachusetts",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "src-r8-birth-stimpson",
+   "title": "Birth of William Stimpson Hubbard Jr.",
+   "type": "index",
+   "date": "29 Feb 1904",
+   "repository": "FamilySearch",
+   "reference": "New York City Births, 1846–1909",
+   "url": "https://www.familysearch.org/en/search/record/results?q.givenName=Stimpson&q.surname=Hubbard&q.birthLikeDate.from=1903&q.birthLikeDate.to=1905",
+   "level": "index only",
+   "quote": "29 February 1904, Brooklyn; parents Marie H. R. Weaver and Wm. Stimpson Hubbard",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "src-r8-passport-william",
+   "title": "Passport application of Dr. William Stimpson Hubbard",
+   "type": "passport",
+   "date": "30 Jun 1923",
+   "repository": "FamilySearch",
+   "reference": "Passport applications, roll 2325, images 230–231",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99D4-LS7D-Z",
+   "level": "original image",
+   "quote": "“Wm S. Hubbard, M.D., 1138 Bergen St., Brooklyn, N.Y.C.” Age 56, born at Claremont on 20 September 1866; his wife is named on the form.",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "src-r8-passport-stimpson",
+   "title": "Passport application of William Stimpson Hubbard Jr.",
+   "type": "passport",
+   "date": "30 Jun 1923",
+   "repository": "FamilySearch",
+   "reference": "Passport applications, roll 2325, images 238–239",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9D4-LD6T",
+   "level": "original image",
+   "quote": "“William Stimpson Hubbard Jr., 1138 Bergen Street, Brooklyn New York”. Age 19, identified by his mother, Marie H. R. Hubbard.",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "src-r8-passport-ruth",
+   "title": "Passport application of Ruth Weaver Hubbard",
+   "type": "passport",
+   "date": "30 Jun 1923",
+   "repository": "FamilySearch",
+   "reference": "Passport applications, roll 2325, images 239–240",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9D4-LD73",
+   "level": "original image",
+   "quote": "“Ruth W. Hubbard, 1138 Bergen St., Brooklyn, N.Y.” Age 26, sailing on the S.S. Garfield on 1 August 1923 to tour Great Britain, France and Belgium.",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "src-r8-waite-portrait",
+   "title": "Portrait of the Rev. Isaac Hubbard, D.D.",
+   "type": "book",
+   "date": "published 1895",
+   "repository": "Internet Archive",
+   "reference": "Waite, History of the Town of Claremont, plate facing p. 96",
+   "url": "https://archive.org/details/historyoftownofc00inwait",
+   "level": "published photograph",
+   "quote": "“Rev. Isaac Hubbard, D. D.”",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "src-r8-day-jonathan",
+   "title": "Jonathan Hatch Hubbard, M.C.",
+   "type": "book",
+   "date": "published 1895",
+   "repository": "Internet Archive",
+   "reference": "Day, One Thousand Years of Hubbard History, pp. 315–316",
+   "url": "https://archive.org/details/onethousandyears00daye",
+   "level": "published book",
+   "quote": "“his death, which occurred at Windsor September 20, 1849, in the house which he built and occupied for over half a century”",
+   "accessed": "2026-12-25"
+  },
+  {
+   "id": "src-r8-day-john",
+   "title": "John Hubbard, eldest son of George",
+   "type": "book",
+   "date": "published 1895",
+   "repository": "Internet Archive",
+   "reference": "Day, One Thousand Years of Hubbard History, descendants of George Hubbard",
+   "url": "https://archive.org/details/onethousandyears00daye",
+   "level": "published book, no record cited",
+   "quote": "“was born in England about 1630”",
+   "accessed": "2026-12-25"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r8-pw",
+   "file": "hubbard-passport-william-marie-1923.jpg",
+   "title": "Dr. William Hubbard and his wife Marie",
+   "date": "30 Jun 1923",
+   "reference": "Passport applications, roll 2325, images 230–231",
+   "imageNumber": "3QS7-99D4-LS7D-Z",
+   "summary": "The photograph on William’s passport application. The names are not written on it. The form is his and names his wife, so the couple are taken to be William and Marie.",
+   "facts": [
+    "William was 56 and Marie 57",
+    "They lived at 1138 Bergen Street, Brooklyn"
+   ],
+   "transcription": "“Wm S. Hubbard, M.D., 1138 Bergen St., Brooklyn, N.Y.C.” Age 56, born at Claremont on 20 September 1866; his wife is named on the form.",
+   "translation": null,
+   "people": [
+    "william-stimpson-hubbard-1866",
+    "mary-howe-rice-weaver-1866"
+   ],
+   "place": "Brooklyn, New York",
+   "source": "src-r8-passport-william",
+   "related": []
+  },
+  {
+   "id": "art-r8-ps",
+   "file": "hubbard-passport-stimpson-1923.jpg",
+   "title": "Stimpson Hubbard at nineteen",
+   "date": "30 Jun 1923",
+   "reference": "Passport applications, roll 2325, images 238–239",
+   "imageNumber": "3QS7-L9D4-LD6T",
+   "summary": "Stimpson’s passport photograph, taken for a family summer in Europe.",
+   "facts": [
+    "His mother signed to confirm who he was",
+    "He was then a student"
+   ],
+   "transcription": "“William Stimpson Hubbard Jr., 1138 Bergen Street, Brooklyn New York”. Age 19, identified by his mother, Marie H. R. Hubbard.",
+   "translation": null,
+   "people": [
+    "stimpson-hubbard-1904"
+   ],
+   "place": "Brooklyn, New York",
+   "source": "src-r8-passport-stimpson",
+   "related": []
+  },
+  {
+   "id": "art-r8-pr",
+   "file": "hubbard-passport-ruth-1923.jpg",
+   "title": "Ruth Hubbard at twenty-six",
+   "date": "30 Jun 1923",
+   "reference": "Passport applications, roll 2325, images 239–240",
+   "imageNumber": "3QSQ-G9D4-LD73",
+   "summary": "Ruth was already working as a nurse when she applied for this passport.",
+   "facts": [
+    "Sailing on the S.S. Garfield on 1 August 1923",
+    "Touring Great Britain, France and Belgium"
+   ],
+   "transcription": "“Ruth W. Hubbard, 1138 Bergen St., Brooklyn, N.Y.” Age 26, sailing on the S.S. Garfield on 1 August 1923 to tour Great Britain, France and Belgium.",
+   "translation": null,
+   "people": [
+    "ruth-weaver-hubbard-1897"
+   ],
+   "place": "Brooklyn, New York",
+   "source": "src-r8-passport-ruth",
+   "related": []
+  },
+  {
+   "id": "art-r8-rev",
+   "file": "hubbard-rev-isaac-portrait.jpg",
+   "title": "The Rev. Isaac G. Hubbard",
+   "date": "published 1895",
+   "reference": "Waite, History of the Town of Claremont, plate facing p. 96",
+   "imageNumber": "historyoftownofc00inwait",
+   "summary": "A photograph printed in the Claremont town history, sixteen years after his death.",
+   "facts": [
+    "He was rector of Trinity Church, Claremont"
+   ],
+   "transcription": "“Rev. Isaac Hubbard, D. D.”",
+   "translation": null,
+   "people": [
+    "isaac-george-hubbard-1818"
+   ],
+   "place": "Claremont, New Hampshire",
+   "source": "src-r8-waite-portrait",
+   "related": []
+  },
+  {
+   "id": "art-r8-jon",
+   "file": "hubbard-jonathan-hatch-portrait.jpg",
+   "title": "Jonathan Hatch Hubbard",
+   "date": "published 1895",
+   "reference": "Day, One Thousand Years of Hubbard History, pp. 315–316",
+   "imageNumber": "onethousandyears00daye",
+   "summary": "The elder brother of Isaac Hubbard, a judge and member of Congress.",
+   "facts": [
+    "He lived at Windsor, Vermont, for over fifty years"
+   ],
+   "transcription": "“his death, which occurred at Windsor September 20, 1849, in the house which he built and occupied for over half a century”",
+   "translation": null,
+   "people": [
+    "jonathan-hatch-hubbard-1768"
+   ],
+   "place": "Windsor, Vermont",
+   "source": "src-r8-day-jonathan",
+   "related": []
+  },
+  {
+   "id": "art-r8-john",
+   "file": "hubbard-john-portrait.jpg",
+   "title": "John Stimpson Hubbard",
+   "date": "published 2021",
+   "reference": "Obituary photograph",
+   "imageNumber": "",
+   "summary": "The photograph that ran with John’s obituary.",
+   "facts": [
+    "The bow tie looks like carved wood"
+   ],
+   "transcription": "",
+   "translation": null,
+   "people": [
+    "john-stimpson-hubbard-1930"
+   ],
+   "place": "",
+   "source": "src-obit-john-hubbard-2021",
+   "related": []
+  },
+  {
+   "id": "art-r8-barb",
+   "file": "hubbard-barbara-portrait.jpg",
+   "title": "Barbara Bright Hubbard",
+   "date": "published 2019",
+   "reference": "Obituary photograph",
+   "imageNumber": "",
+   "summary": "The photograph that ran with Barbara’s obituary.",
+   "facts": [],
+   "transcription": "",
+   "translation": null,
+   "people": [
+    "barbara-jean-bright-1930"
+   ],
+   "place": "",
+   "source": "src-obit-barbara-hubbard-2019",
+   "related": []
+  }
+ ],
+ "leads": [],
+ "places": [
+  {
+   "name": "Union Cemetery, Claremont, New Hampshire",
+   "lat": 43.37,
+   "lon": -72.35
+  },
+  {
+   "name": "Pleasant Hill Cemetery, Wellfleet, Massachusetts",
+   "lat": 41.94,
+   "lon": -70.03
+  },
+  {
+   "name": "Windsor, Vermont",
+   "lat": 43.48,
+   "lon": -72.39
+  }
+ ],
+ "openSlots": [
+  {
+   "person": "stimpson-hubbard-1904",
+   "missing": "day of death",
+   "nextRecord": "The Wellfleet gravestone or his Massachusetts death record, December 1968."
+  },
+  {
+   "person": "mary-howe-rice-weaver-1866",
+   "missing": "place of death",
+   "nextRecord": "Philadelphia or Rochester, New York, death records, January 1954."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Is there a portrait of anyone earlier than Isaac Hubbard (1770)?",
+   "checked": "Illustration list in Day’s Hubbard history (1895); portraits in Waite’s Claremont history (1895); web search.",
+   "result": "Not found",
+   "detail": "The two earliest are Jonathan (1768) and Isaac (1770), brothers."
+  },
+  {
+   "question": "Was George Hubbard baptised in Kent, Surrey or Essex?",
+   "checked": "FamilySearch index, George Hubbard, births 1585–1607, each county in turn, first page of results.",
+   "result": "Not found",
+   "detail": "None in those three counties. The only new entry was George, son of George, at St. Bride’s, Fleet Street, London, 17 December 1592."
+  },
+  {
+   "question": "Does George Hubbard’s estate inventory survive?",
+   "checked": "FamilySearch full-text search: “George Hubbard”, Guilford and inventory, Connecticut, 1680–1690.",
+   "result": "Not found",
+   "detail": "His will of 1682 was read in round 4. An inventory might mention the chest."
+  },
+  {
+   "question": "Do English wills mention George Hubbard in New England?",
+   "checked": "FamilySearch full-text search: Hubbard, Cranbrook and George, England, 1580–1660. A second search, for “George Hubbard” with “New England”, failed with an error.",
+   "result": "Not found",
+   "detail": "Few English wills are in that search yet."
+  }
+ ]
+}

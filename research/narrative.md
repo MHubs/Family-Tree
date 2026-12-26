@@ -1,6 +1,6 @@
 # The Hubbards and their kin
 
-This is the story as the records tell it after six rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
+This is the story as the records tell it after eight rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
 
 ## John and Barbara
 
@@ -12,11 +12,19 @@ Both of them sang for most of their lives. John once paddled the length of the C
 
 ## Down the Hubbard line
 
-John’s father, [Stimpson Hubbard](@stimpson-hubbard-1904), was born on a leap day, 29 February 1904.[^src-hub-weaver] He married [Katherine Hay](@katherine-hay-hubbard) at St. Luke’s Church in Catskill, New York, on 28 July 1928.[^src-hub-nyt-1928] She was the daughter of [John Arch Hay](@j-arch-hay) and his wife [Lulu](@lulu-hay), and was four when the 1910 census found the family on Thompson Street.[^src-r2-hay-1910]
+John’s father, [Stimpson Hubbard](@stimpson-hubbard-1904), was born on a leap day, 29 February 1904.[^src-hub-weaver] He married [Katherine Hay](@katherine-hay-hubbard) at St. Luke’s Church in Catskill, New York, on 28 July 1928.[^src-hub-nyt-1928] She was the daughter of [John Arch Hay](@j-arch-hay) and his wife [Lulu](@lulu-hay), and was four when the 1910 census found the family on Thompson Street.[^src-r2-hay-1910] Stimpson died in December 1968 and Katherine on 29 January 1995.[^src-r8-death-stimpson][^src-r8-death-katherine] They are buried at Pleasant Hill Cemetery in Wellfleet, and John is there too.[^src-r8-pleasant-hill]
+
+![Stimpson at nineteen, 1923.](art-r8-ps)
 
 ![The New York Times, 29 July 1928.](art-hub-wedding-1928)
 
 Stimpson’s father was [Dr. William Stimpson Hubbard](@william-stimpson-hubbard-1866), who practised medicine in Brooklyn.[^src-hub-medicine] William’s father was the [Rev. Isaac George Hubbard](@isaac-george-hubbard-1818), an Episcopal priest in New Hampshire. On his 34th birthday, in Boston, the Rev. Isaac married [Elizabeth Davis Stimpson](@elizabeth-davis-stimpson).[^src-hub-ministry] That is where the name Stimpson comes from. It has been carried down through every generation since.
+
+![The Rev. Isaac G. Hubbard.](art-r8-rev)
+
+In June 1923 William, his son Stimpson and his daughter Ruth all applied for passports.[^src-r8-passport-william][^src-r8-passport-stimpson][^src-r8-passport-ruth] Ruth’s form says she would sail on the S.S. Garfield on 1 August to tour Great Britain, France and Belgium.
+
+![Dr. William Hubbard and his wife Marie, 1923.](art-r8-pw)
 
 ![“Rev. Isaac G. Hubbard to Miss Elizabeth D. Stimpson.” A Boston paper, 1 May 1852.](art-hub-marriage-notice-1852)
 
@@ -96,13 +104,27 @@ Emily’s own family comes closer still. Her grandmother was Lucretia Gunn.[^src
 
 John of Glastonbury was the son of an older [John Hubbard](@john-hubbard-of-hadley), who left Wethersfield for the new settlement of Hadley, Massachusetts, about 1660.[^src-hub-judd] He in turn was a son of [George Hubbard](@george-hubbard-of-guilford), who came from England about 1634 and died at Guilford, Connecticut, in January 1683.[^src-hub-steiner]
 
-George’s will of 1682 survives in the New Haven probate books. It gives “my son John Hubbard five shillings, as an addition to what I have given him formerly”.[^src-r4-hubbard-will] That makes the older link proven. The step from John of Hadley to John of Glastonbury is still only probable. If it holds, the Hubbards have been in New England for about 390 years.
+George’s will of 1682 survives in the New Haven probate books. It gives “my son John Hubbard five shillings, as an addition to what I have given him formerly”.[^src-r4-hubbard-will] That makes the older link proven. The next step is proven too. In 1702 John of Hadley left “my Loving Son John Hubbard” the land at Glastonbury “on which he hath Settled and Built”.[^src-r7-john-will] The Hubbards have been in New England for about 390 years.
+
+![John Hubbard’s will, 1702.](art-r7-jw)
 
 ![George Hubbard’s will, 1682.](art-r4-gw)
 
 George’s own parents are not known. Many family trees make him a son of Edmund Hobart of Hingham, but the Hingham town history lists Edmund’s children and George is not among them.[^src-r6-hingham] A 1904 history guessed that he came from Mendlesham in Suffolk.[^src-r6-stiles] The will of the father there names his children, and again there is no George.[^src-r6-mendlesham-will]
 
 His wife was [Mary](@mary-unknown-hubbard-of-guilford), who died in 1676. She used to be called Mary Bishop, but Anne Bishop’s will of 1673 shows that she was not a Bishop daughter.[^src-r6-jacobus-wife]
+
+## The Hubbard Chest
+
+George’s son Daniel stayed in Guilford, and his descendants kept the old home lot. In 1895 one of them, Mary Linsley Hubbard, owned a carved oak chest that the family said George had brought from England in 1633.[^src-r7-day-chest] That is a tradition. No earlier record of the chest has been found.
+
+![The Hubbard Chest, in a photograph published in 1895.](art-r7-chest)
+
+She had two of its panels turned into doors and fitted a shelf inside. She would not lend it to the World’s Fair, for fear of fire or a railway wreck.
+
+In November 1917 she listed who should have her things. The “Carved oak linen chest (The Hubbard Chest)” went to her nephew Harry Ward Foote.[^src-r7-chest-will] He taught chemistry at Yale and died in 1942.[^src-r7-foote] The trail stops with him for now.
+
+![The chest in Mary Hubbard’s list of gifts, 1917.](art-r7-cw)
 
 ## The Brights of Philadelphia
 

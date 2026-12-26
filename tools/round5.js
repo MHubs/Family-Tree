@@ -155,10 +155,8 @@ slot('susanna-blodget','father and mother','The Blodgett genealogy, and Boston o
 slot('samuel-cobb-1716','father and mother','A printed register of Harvard graduates of the 1730s, to test the pencilled note, and his Tolland gravestone.');
 slot('mary-hinckley-cobb','proof of the line','Ichabod Hinckley’s will, about 1768, which should name his Cobb grandchildren.');
 slot('mary-bassett-hinckley','father and mother','Sandwich births about 1690–1700, and Bassett wills.');
-slot('john-hubbard-1655','proof of the line','The estate of John Hubbard of Hadley and Hatfield, Hampshire County probate, about 1705.');
 slot('benjamin-churchill-of-wethersfield','proof of the line','Josiah Churchill’s will, Hartford probate.');
 log('Is Ichabod Hinckley’s will in FamilySearch’s full-text search?','One full-text search: “Ichabod Hinckley”, will and “Mary Cobb”, Connecticut, 1755–1775.','Not found','The search may miss a badly read page. The Tolland probate books have not been read page by page.');
-log('Does a Hampshire County record name John of Glastonbury as son of John Hubbard of Hadley?','One full-text search: “John Hubbard”, Hatfield and Glastonbury, Hampshire County, 1695–1735.','Not found','The probate volume itself has not been read.');
 log('Is Charles Stimpson’s birth in 1766 recorded?','FamilySearch index, Charles Stimpson, Boston, 1766; first page of results.','Not found','His marriage and later records came up, but no birth or baptism.');
 log('Which Charles and Hannah Davis were Elizabeth’s parents?','FamilySearch index, Charles Davis with wife Hannah, Boston, 1790–1803; Boston Marriages 1752–1809.','One fit','Charles Davies and Hannah Call, 1799. A Charles Davis married Hannah Gardner at Nantucket in February 1801; nothing links them to the name Call.');
 log('Who were Ann Slate’s parents?','FamilySearch index, Ann Slate, Connecticut, 1740–1757; first page of results.','Not settled','One Ann was born at Litchfield in 1740 to Samuel and Mary, another at Mansfield in 1756 to Ezekiel. The Mansfield one married William Martin.');

@@ -231,12 +231,13 @@
    "dates": "died 1611",
    "grade": "Disproven",
    "claim": "Stiles suggested in 1904 that George was a brother of Samuel Hubbard, who came from Mendlesham in Suffolk. That would make him a son of James.",
-   "caution": "James’s will of 1611 names six children and one unborn. There is no George, though he would have been alive. The will has been read only in summary.",
-   "settle": "Nothing more needed unless the full will says otherwise.",
+   "caution": "James’s will of 1611 names six children and one unborn. There is no George, though he would have been alive. The full text was read in round 7, in a transcription.",
+   "settle": "Nothing more needed.",
    "sources": [
     "src-r6-stiles",
     "src-r6-samuel-newport",
-    "src-r6-mendlesham-will"
+    "src-r6-mendlesham-will",
+    "src-r7-mendlesham-text"
    ]
   },
   {

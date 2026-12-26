@@ -1,0 +1,335 @@
+{
+ "people": [
+  {
+   "id": "john-hubbard-of-hadley",
+   "name": "John Hubbard of Hadley",
+   "sex": "M",
+   "living": false,
+   "death": {
+    "date": "before 4 Feb 1707",
+    "place": "Hatfield, Massachusetts",
+    "sources": [
+     "src-r7-john-will"
+    ]
+   },
+   "story": "John moved from Wethersfield to the new town of Hadley, Massachusetts, about 1660. He made his will at Hatfield in 1702, “being aged and Weak of Body”, and left land to each of his four sons."
+  },
+  {
+   "id": "mary-unknown-hubbard-of-hadley",
+   "name": "Mary (surname unknown) Hubbard",
+   "sex": "F",
+   "living": false,
+   "story": "Mary, wife of John Hubbard of Hadley, was alive when he made his will in 1702. He asked their son Isaac to keep her in firewood “and to see she does not want”.",
+   "notes": "She may have been kin to Robert Merriam of Concord or to his wife, Mary Sheafe. See leads."
+  }
+ ],
+ "parentage": [
+  {
+   "child": "john-hubbard-1655",
+   "father": "john-hubbard-of-hadley",
+   "mother": "mary-unknown-hubbard-of-hadley",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The will of John Hubbard of Hatfield, 1702, leaves his son John the land at Glastonbury on which “he hath Settled and Built”. Wethersfield’s birth entry of 1655 calls the parents John and Marie. The will names his wife Mary but does not call her John’s mother.",
+   "sources": [
+    "src-r7-john-will",
+    "src-r5-hubert-card",
+    "src-hub-judd",
+    "src-hub-jacobus"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "john-hubbard-of-hadley",
+   "b": "mary-unknown-hubbard-of-hadley",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "His will of 1702 names “my Dear & Loving wife Mary”.",
+   "sources": [
+    "src-r7-john-will"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-r7-jwill",
+   "type": "will",
+   "date": "1 Aug 1702",
+   "year": 1702,
+   "place": "Hatfield, Massachusetts",
+   "people": [
+    "john-hubbard-of-hadley",
+    "john-hubbard-1655",
+    "mary-unknown-hubbard-of-hadley"
+   ],
+   "title": "John Hubbard divides his land",
+   "text": "His son John keeps the Glastonbury farm. Each grandchild is to have a Bible and a silver spoon, if the money allows.",
+   "sources": [
+    "src-r7-john-will"
+   ],
+   "artifact": "art-r7-jw",
+   "story": true
+  },
+  {
+   "id": "ev-r7-chest",
+   "type": "other",
+   "date": "1918",
+   "year": 1918,
+   "place": "Guilford, Connecticut",
+   "people": [
+    "george-hubbard-of-guilford"
+   ],
+   "title": "The Hubbard Chest passes to Harry Ward Foote",
+   "text": "Mary L. Hubbard of Guilford left the old carved chest to her nephew, a Yale chemist.",
+   "sources": [
+    "src-r7-chest-will",
+    "src-r7-foote"
+   ],
+   "artifact": "art-r7-cw",
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r7-john-will",
+   "title": "Will of John Hubbard Sr. of Hatfield",
+   "type": "probate",
+   "date": "1 Aug 1702, approved 4 Feb 1707",
+   "repository": "FamilySearch",
+   "reference": "Hampshire County probate records, film 7705549, images 381–382",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-FSJ9-Y",
+   "level": "original image (record-book copy)",
+   "quote": "“I Give and Bequeath to my Loving Son John Hubbard all that my own alotment at Glassenbury, as also that Alotment adjoyning to it which I Bought of Mr Saml Willis … on which he hath Settled and Built … I Give and Bequeath to my Loving Son Jonathan Hubbard Together with what he hath had of his Uncle Miriam at Concord”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r7-day-chest",
+   "title": "One Thousand Years of Hubbard History: “An Old Hubbard Chest”",
+   "type": "book",
+   "date": "1895",
+   "repository": "Internet Archive",
+   "reference": "p. 395, with a photograph; also p. 245",
+   "url": "https://archive.org/details/onethousandyears00daye",
+   "level": "published book",
+   "quote": "“It is of oak, about four feet high and two feet deep … MARY LINSLEY HUBBARD, now living on the old George Hubbard building-site in Guilford, is the fortunate possessor of this valuable heirloom. She inherited it from her aunts Anne and Betsy Hubbard”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r7-chest-will",
+   "title": "Will of Mary L. Hubbard, and her list of gifts",
+   "type": "probate",
+   "date": "26 Nov 1917, filed 24 Jul 1918",
+   "repository": "FamilySearch",
+   "reference": "Guilford probate records 1915–1920, pp. 362–364; film 7629656, images 237–238",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-892T-C93B-V",
+   "level": "original image (record-book copy)",
+   "quote": "“To my nephew Harry Ward Foote; 1 Round center cherry table. 1 Carved oak linen chest (The Hubbard Chest)”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r7-merriam",
+   "title": "Merriam Genealogy: wills of Robert and Mary Merriam of Concord",
+   "type": "book",
+   "date": "1906",
+   "repository": "Internet Archive",
+   "reference": "pp. 38–41; wills of 1681 and 1687",
+   "url": "https://archive.org/details/merriamgenealogy1906pope",
+   "level": "published transcript",
+   "quote": "Mary Merriam, 1687: “I give to my cousin Jonathan Hubbard who liveth now in my hous with me all my housinge and lands in Concord whech my husband gave to me”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r7-foote",
+   "title": "Harry Ward Foote (1875–1942)",
+   "type": "website",
+   "date": "read 2026",
+   "repository": "WikiTree",
+   "reference": "Profile Foote-2830, citing the Foote–Ward cemetery association",
+   "url": "https://www.wikitree.com/wiki/Foote-2830",
+   "level": "website",
+   "quote": "Summary: son of Christopher Foote and Hannah Hubbard; taught chemistry at Yale for forty-two years; died in January 1942.",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r7-appleton",
+   "title": "The Family of Merriam of Massachusetts (W. S. Appleton)",
+   "type": "book",
+   "date": "1892",
+   "repository": "Internet Archive",
+   "reference": "Opening pages",
+   "url": "https://archive.org/details/familyofmerriamo00appl",
+   "level": "published book",
+   "quote": "A daughter of William Merriam of Hadlow, Kent, “probably married John Hubbard, and was mother of Jonathan Hubbard of Concord”",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r7-sheafe",
+   "title": "The Sheafe Family of Old and New England",
+   "type": "book",
+   "date": "1901",
+   "repository": "Internet Archive",
+   "reference": "Family of Edmund Sheafe of Cranbrook, Kent",
+   "url": "https://archive.org/details/sheafefamilyofol00watk",
+   "level": "published book",
+   "quote": "Mary Sheafe, baptised at Cranbrook in 1620, married Robert Merriam. Her brother was Jacob Sheafe.",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r7-cranbrook",
+   "title": "Hubbard entries at Cranbrook, Kent",
+   "type": "index",
+   "date": "1580–1620",
+   "repository": "FamilySearch",
+   "reference": "England marriages and christenings; Cranbrook, Kent",
+   "url": "https://www.familysearch.org/en/search/record/results?q.surname=Hubbard&q.anyPlace=Cranbrook%2C%20Kent%2C%20England&q.anyDate.from=1580&q.anyDate.to=1640",
+   "level": "index only",
+   "quote": "Christenings: Caleb 1582, Josua 1584, John 1587, Joan 1590, Moyses 1592, Helline 1595. Marriages include Caleb Hubbard and Margeret Chittende[n], 30 June 1607.",
+   "accessed": "2026-12-24"
+  },
+  {
+   "id": "src-r7-mendlesham-text",
+   "title": "Will of James Hubbard of Mendlesham, full transcription",
+   "type": "probate",
+   "date": "written 26 Mar 1610, proved 23 Apr 1611",
+   "repository": "WikiTree",
+   "reference": "Norwich Consistory Court will, folios 92–95",
+   "url": "https://www.wikitree.com/wiki/Space:Will_of_James_Hubbard_of_Mendlesham%2C_Suffolk%2C_1611",
+   "level": "website transcription",
+   "quote": "Children named: Sara, Rebecca, Rachell, Thomas, Beniamen, James and “the Child my wyffe is now withall”",
+   "accessed": "2026-12-24"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r7-jw",
+   "file": "hubbard-john-will-1702.jpg",
+   "title": "John Hubbard’s will",
+   "date": "1 Aug 1702",
+   "reference": "Hampshire County probate records, film 7705549, images 381–382",
+   "imageNumber": "3Q9M-C9YY-FSJ9-Y",
+   "summary": "John leaves his son John the land at Glastonbury where he already lived. This proves the link between the two men.",
+   "facts": [
+    "Son John had “Settled and Built” at Glastonbury",
+    "Son Jonathan had property from “his Uncle Miriam at Concord”",
+    "The court approved the will on 4 February 1707"
+   ],
+   "transcription": "“I Give and Bequeath to my Loving Son John Hubbard all that my own alotment at Glassenbury, as also that Alotment adjoyning to it which I Bought of Mr Saml Willis … on which he hath Settled and Built … I Give and Bequeath to my Loving Son Jonathan Hubbard Together with what he hath had of his Uncle Miriam at Concord”",
+   "translation": null,
+   "people": [
+    "john-hubbard-of-hadley",
+    "john-hubbard-1655",
+    "mary-unknown-hubbard-of-hadley"
+   ],
+   "place": "Hatfield, Massachusetts",
+   "source": "src-r7-john-will",
+   "related": []
+  },
+  {
+   "id": "art-r7-chest",
+   "file": "hubbard-chest-1895.jpg",
+   "title": "The Hubbard Chest",
+   "date": "photograph published 1895",
+   "reference": "p. 395, with a photograph; also p. 245",
+   "imageNumber": "onethousandyears00daye",
+   "summary": "A carved oak chest kept by George Hubbard’s descendants on his old home lot in Guilford. By family tradition he brought it from England in 1633.",
+   "facts": [
+    "Owned in 1895 by Mary Linsley Hubbard",
+    "The two upper panels had been made into doors",
+    "She would not lend it to the World’s Fair, because it could not be replaced"
+   ],
+   "transcription": "“It is of oak, about four feet high and two feet deep … MARY LINSLEY HUBBARD, now living on the old George Hubbard building-site in Guilford, is the fortunate possessor of this valuable heirloom. She inherited it from her aunts Anne and Betsy Hubbard”",
+   "translation": null,
+   "people": [
+    "george-hubbard-of-guilford"
+   ],
+   "place": "Guilford, Connecticut",
+   "source": "src-r7-day-chest",
+   "related": []
+  },
+  {
+   "id": "art-r7-cw",
+   "file": "hubbard-chest-will-1917.jpg",
+   "title": "The Hubbard Chest is left to Harry Ward Foote",
+   "date": "26 Nov 1917",
+   "reference": "Guilford probate records 1915–1920, pp. 362–364; film 7629656, images 237–238",
+   "imageNumber": "3QS7-892T-C93B-V",
+   "summary": "Mary L. Hubbard’s list of gifts names the chest and its next owner. This is the last record of it found so far.",
+   "facts": [
+    "Harry Ward Foote was her nephew",
+    "The list was filed on 24 July 1918"
+   ],
+   "transcription": "“To my nephew Harry Ward Foote; 1 Round center cherry table. 1 Carved oak linen chest (The Hubbard Chest)”",
+   "translation": null,
+   "people": [
+    "george-hubbard-of-guilford"
+   ],
+   "place": "Guilford, Connecticut",
+   "source": "src-r7-chest-will",
+   "related": []
+  }
+ ],
+ "leads": [
+  {
+   "id": "lead-hub-merriam",
+   "child": "john-hubbard-of-hadley",
+   "role": "other",
+   "name": "Mary, kin of the Merriams or Sheafes",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "John’s wife Mary may have been a relative of Robert Merriam of Concord, or of Robert’s wife, Mary Sheafe.",
+   "caution": "John’s will says his son Jonathan had property from “his Uncle Miriam at Concord”. Robert and Mary Merriam, who had no children, each called Jonathan “cousin”, then a word for nephew. Mary Merriam left him her house. The kinship is real, but the wills do not say how it ran. It could also have come through John’s mother, or through Jonathan’s wife.",
+   "settle": "Baptisms of the Merriam and Sheafe families in Kent, and the will of Edmund Sheafe of Cranbrook.",
+   "sources": [
+    "src-r7-john-will",
+    "src-r7-merriam",
+    "src-r7-appleton",
+    "src-r7-sheafe"
+   ]
+  },
+  {
+   "id": "lead-r7-cranbrook",
+   "child": "george-hubbard-of-guilford",
+   "role": "father",
+   "name": "A Hubbard of Cranbrook, Kent",
+   "dates": "",
+   "grade": "Unresolved",
+   "claim": "George may have come from the Hubbards of Cranbrook, Kent.",
+   "caution": "This rests on neighbours, not on a record of George. A Hubbard family baptised children at Cranbrook from 1582 to 1595. Caleb Hubbard married a Chittenden there in 1607. The Sheafes came from the same parish, William Chittenden and Jacob Sheafe both came to Guilford, and George bought his home there from Sheafe. No baptism of a George turned up in the index.",
+   "settle": "The Cranbrook register for 1590 to 1636, read page by page, and Hubbard wills there.",
+   "sources": [
+    "src-r7-cranbrook",
+    "src-r7-sheafe"
+   ]
+  }
+ ],
+ "places": [],
+ "openSlots": [
+  {
+   "person": "mary-unknown-hubbard-of-hadley",
+   "missing": "surname and parents",
+   "nextRecord": "The will of Edmund Sheafe of Cranbrook, and Kent baptisms of about 1625–1635."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Where is the Hubbard Chest?",
+   "checked": "Day’s Hubbard history (1895); Guilford probate, full-text search for Mary L. Hubbard, 1890–1935; full-text search for Harry Ward Foote with “chest”, 1918–1975, and Harry W. Foote with “will”, 1940–1965, Connecticut; web searches of museum and auction records; the 1935 Hartford furniture exhibition catalogue; furniture books by Lockwood (1901 and 1913) and Nutting (1921 and 1924).",
+   "result": "Traced to 1918",
+   "detail": "Harry Ward Foote inherited it. No later mention was found. Patricia Kane’s 1973 book on New Haven Colony furniture can only be borrowed online and was not searched."
+  },
+  {
+   "question": "Does John Hubbard of Hatfield’s estate name John of Glastonbury?",
+   "checked": "Hampshire County probate, full-text search, 1700–1712; both pages read.",
+   "result": "Found",
+   "detail": "The will of 1702 names all seven children: John, Jonathan, Daniel, Isaac, Mercy Boreman, Mary Warner and Sarah Cowles."
+  },
+  {
+   "question": "Did George Hubbard come from Kent?",
+   "checked": "FamilySearch index: George Hubbard, Kent, 1585–1636; children of a George Hubbard, Kent, 1618–1637; Hubbard at Cranbrook, 1580–1640. First page of results each time.",
+   "result": "Not settled",
+   "detail": "Georges married at Canterbury in 1596 and 1608 and at Sittingbourne in 1619, none of them to a Mary. No matching children were found."
+  }
+ ]
+}

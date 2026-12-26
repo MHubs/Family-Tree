@@ -1871,11 +1871,6 @@
    "nextRecord": "Sandwich births about 1690–1700, and Bassett wills."
   },
   {
-   "person": "john-hubbard-1655",
-   "missing": "proof of the line",
-   "nextRecord": "The estate of John Hubbard of Hadley and Hatfield, Hampshire County probate, about 1705."
-  },
-  {
    "person": "benjamin-churchill-of-wethersfield",
    "missing": "proof of the line",
    "nextRecord": "Josiah Churchill’s will, Hartford probate."
@@ -1887,12 +1882,6 @@
    "checked": "One full-text search: “Ichabod Hinckley”, will and “Mary Cobb”, Connecticut, 1755–1775.",
    "result": "Not found",
    "detail": "The search may miss a badly read page. The Tolland probate books have not been read page by page."
-  },
-  {
-   "question": "Does a Hampshire County record name John of Glastonbury as son of John Hubbard of Hadley?",
-   "checked": "One full-text search: “John Hubbard”, Hatfield and Glastonbury, Hampshire County, 1695–1735.",
-   "result": "Not found",
-   "detail": "The probate volume itself has not been read."
   },
   {
    "question": "Is Charles Stimpson’s birth in 1766 recorded?",
