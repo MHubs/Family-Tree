@@ -1,0 +1,2284 @@
+{
+ "people": [
+  {
+   "id": "joseph-lariviere-1879",
+   "birth": {
+    "date": "21 May 1879",
+    "place": "Saint-Jude, Quebec, Canada",
+    "sources": [
+     "src-r10-joseph-b-1879",
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "13 Mar 1934",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "story": "Joseph was born at Saint-Jude, where the family name was Chapdelaine dit Larivière. He married Elise Lamoureux at nineteen, and she died a year later, leaving a baby, Eva. He went to Burlington as a carpenter. In 1902 he went back to Quebec to marry Parmelia Phaneuf. By 1920 they had eight children at 87 Rose Street.",
+   "notes": "The 1898 and 1902 marriages have been read only in a published genealogy."
+  },
+  {
+   "id": "pamelia-lariviere-1881",
+   "birth": {
+    "date": "1 Jan 1882",
+    "place": "Saint-Barnabé, Quebec, Canada",
+    "sources": [
+     "src-r10-parmelie-b-1882"
+    ]
+   },
+   "notes": "Her 1969 death record is said to call her parents Alfred Phaneuf and Philomène Caron. Her own baptism says Jean-Baptiste Phaneuf and Rosalie Caron, and so does her 1902 marriage as quoted by the Wolfe genealogy."
+  },
+  {
+   "id": "ursula-henrietta-boucher-1909",
+   "birth": {
+    "date": "25 May 1909",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-r10-wolfe",
+     "src-r2-rene-m-1933"
+    ]
+   }
+  },
+  {
+   "id": "elise-lamoureux-1880",
+   "name": "Elise Lamoureux",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "Apr 1880",
+    "place": "Saint-Jude, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "30 Oct 1899",
+    "place": "Saint-Jude, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "eva-lariviere-1899",
+   "name": "Eva Lariviere",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "12 Jun 1899",
+    "place": "Saint-Jude, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "joseph-chapdelaine-1853",
+   "name": "Joseph Chapdelaine dit Larivière",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "8 Nov 1853",
+    "place": "Saint-Jude, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "occupation": "Farmer"
+  },
+  {
+   "id": "marie-chapdelaine-1858",
+   "name": "Marie Chapdelaine dit Larivière",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "26 Feb 1858",
+    "place": "Saint-Jude, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "31 Mar 1931",
+    "place": "Montreal, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "francois-chapdelaine-1807",
+   "name": "François Chapdelaine dit Larivière",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "19 Feb 1807",
+    "place": "Saint-Ours, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "12 Oct 1895",
+    "place": "Saint-Jude, Quebec, Canada",
+    "sources": [
+     "src-r10-francois-chapdelaine-1895",
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "sophie-gregoire-1809",
+   "name": "Marie-Sophie Grégoire",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "26 Jan 1809",
+    "place": "Saint-Ours, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "16 Oct 1863",
+    "place": "Saint-Jude, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "notes": "Also recorded as Sophie Valentin."
+  },
+  {
+   "id": "gedeon-chapdelaine-1828",
+   "name": "Gédéon Chapdelaine dit Larivière",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "21 Dec 1828",
+    "place": "Saint-Jude, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "26 Apr 1901",
+    "place": "Saint-Jude, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "marguerite-dufault-1835",
+   "name": "Marguerite Dufault",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "4 Apr 1835",
+    "place": "Saint-Ours, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "14 Jan 1900",
+    "place": "Saint-Jude, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "francois-chapdelaine-1781",
+   "name": "François Chapdelaine dit Larivière",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "10 Feb 1781",
+    "place": "Saint-Ours, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "2 Mar 1865",
+    "place": "Saint-Jude, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "marie-peloquin-1784",
+   "name": "Marie Péloquin",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "7 Mar 1784",
+    "place": "Sorel, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "20 Jul 1848",
+    "place": "Saint-Ours, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "jacques-valentin-gregoire",
+   "name": "Jacques Valentin dit Grégoire",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "angelique-dufault-1783",
+   "name": "Marie-Angélique Dufault",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1783",
+    "place": "Saint-Ours, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "joseph-chapdelaine-of-saint-jude",
+   "name": "Joseph Chapdelaine dit Larivière the elder",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "marguerite-pichet",
+   "name": "Marguerite Pichet dit Dupré",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "antoine-dufault-1809",
+   "name": "Antoine Dufault",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1 Apr 1809",
+    "place": "Saint-Ours, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "23 Apr 1880",
+    "place": "Saint-Jude, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "claire-labossiere",
+   "name": "Claire-Apolline Labossière",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "louis-chapdelaine-1741",
+   "name": "Louis Chapdelaine dit Larivière",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "16 Sep 1741",
+    "place": "Saint-Ours, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "15 Nov 1827",
+    "place": "Saint-Ours, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "josephe-dubord-1753",
+   "name": "Marie-Josèphe Dubord dit Fontaine",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "16 Oct 1753",
+    "place": "Lanoraie, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "louis-chapdelaine-the-elder",
+   "name": "Louis Chapdelaine dit Larivière the elder",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "charlotte-robitaille",
+   "name": "Marie-Charlotte Robitaille",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "pierre-peloquin-1748",
+   "name": "Pierre Péloquin",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "18 May 1748",
+    "place": "Sorel, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "marguerite-ethier-1758",
+   "name": "Marguerite Éthier",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "3 Dec 1758",
+    "place": "Sorel, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "antoine-dufault-1751",
+   "name": "Antoine Dufault the elder",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "12 Sep 1751",
+    "place": "Saint-Ours, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "24 Mar 1835",
+    "place": "Saint-Ours, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "francoise-dumas",
+   "name": "Françoise Dumas",
+   "sex": "F",
+   "living": false,
+   "death": {
+    "date": "18 Dec 1792",
+    "place": "Saint-Ours, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "antoine-dufault-1784",
+   "name": "Antoine Dufault",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "29 Oct 1784",
+    "place": "Saint-Ours, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "isabelle-simpson-1787",
+   "name": "Isabelle Simpson",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "4 Jan 1787",
+    "place": "Saint-Ours, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "james-simpson-saint-ours",
+   "name": "James Simpson",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "marie-anne-kennedy",
+   "name": "Marie-Anne Kennedy",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "jean-baptiste-labossiere-1789",
+   "name": "Jean-Baptiste Labossière",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 14 Jun 1789",
+    "place": "Saint-Ours, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "marguerite-normand",
+   "name": "Marguerite Normand",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "jean-baptiste-phaneuf-1846",
+   "name": "Jean-Baptiste Phaneuf",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "28 Aug 1846",
+    "place": "Saint-Denis, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "18 Jun 1881",
+    "place": "Saint-Barnabé, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "occupation": "Farmer",
+   "notes": "The index has his burial on 20 June 1881, about six months before his daughter Parmélie was born. The priest’s wording at her baptism mentions the father as absent, not as dead."
+  },
+  {
+   "id": "rosalie-caron-1854",
+   "name": "Rosalie Caron",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "22 Jan 1854",
+    "place": "Saint-Barnabé, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "18 Apr 1920",
+    "place": "Saint-Barnabé, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "notes": "She married again in 1886, to Joseph Casavant."
+  },
+  {
+   "id": "noel-phaneuf-1805",
+   "name": "Noël Phaneuf",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "25 Dec 1805",
+    "place": "Saint-Denis, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "9 Jul 1874",
+    "place": "Saint-Barnabé, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "occupation": "Farmer"
+  },
+  {
+   "id": "agathe-chenette-1806",
+   "name": "Marie-Agathe Chenette",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1806",
+    "place": "Saint-Denis, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "23 Nov 1874",
+    "place": "Saint-Barnabé, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "claude-phaneuf-1778",
+   "name": "Claude Phaneuf",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "11 Oct 1778",
+    "place": "Saint-Denis, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "Sep 1855",
+    "place": "Saint-Denis, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "marie-louise-morin",
+   "name": "Marie-Louise Morin",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1785",
+    "place": "Saint-Denis, Quebec, Canada",
+    "sources": [
+     "src-r10-phaneuf-m-1802"
+    ]
+   }
+  },
+  {
+   "id": "joseph-chenette",
+   "name": "Joseph Chenette",
+   "sex": "M",
+   "living": false,
+   "occupation": "Farmer"
+  },
+  {
+   "id": "agathe-girouard",
+   "name": "Marie-Agathe Girouard",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "jean-morin-saint-denis",
+   "name": "Jean Morin",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "marie-amable-martin",
+   "name": "Marie-Amable Martin",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "francois-phaneuf-1747",
+   "name": "François Phaneuf",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "20 Dec 1747",
+    "place": "Saint-Charles-sur-Richelieu, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "11 Nov 1809",
+    "place": "Saint-Denis, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "madeleine-godu-1750",
+   "name": "Marie-Madeleine Godu",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "27 Aug 1750",
+    "place": "Saint-Denis, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "jean-baptiste-phaneuf-1719",
+   "name": "Jean-Baptiste Phaneuf the elder",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "14 Jul 1719",
+    "place": "Rivière-des-Prairies, Quebec, Canada",
+    "sources": [
+     "src-r4-gfan-farnsworth"
+    ]
+   }
+  },
+  {
+   "id": "madeleine-lauzon",
+   "name": "Marie-Madeleine Lauzon",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "joseph-godu",
+   "name": "Joseph Godu dit Sanschagrin",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "madeleine-goulet",
+   "name": "Marie-Madeleine Goulet",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "francois-caron-1815",
+   "name": "François Caron",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1815",
+    "place": "",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "Apr 1885",
+    "place": "Saint-Barnabé, Quebec, Canada",
+    "sources": [
+     "src-r10-caron-burial-1885"
+    ]
+   },
+   "occupation": "Farmer"
+  },
+  {
+   "id": "sophie-audette",
+   "name": "Sophie Audette dit Lapointe",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "pierre-caron-1789",
+   "name": "Pierre Caron",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1789",
+    "place": "",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   },
+   "death": {
+    "date": "2 Apr 1882",
+    "place": "Saint-Barnabé, Quebec, Canada",
+    "sources": [
+     "src-r10-wolfe"
+    ]
+   }
+  },
+  {
+   "id": "madeleine-pepin-lachance",
+   "name": "Madeleine Pépin dit Lachance",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "jacques-caron",
+   "name": "Jacques Caron",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "marguerite-allaire",
+   "name": "Marguerite Allaire",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "augustin-audette",
+   "name": "Augustin Audette dit Lapointe",
+   "sex": "M",
+   "living": false
+  },
+  {
+   "id": "angelique-bourgault",
+   "name": "Angélique Bourgault dit Lacroix",
+   "sex": "F",
+   "living": false
+  },
+  {
+   "id": "charles-bright-1826",
+   "name": "Charles Bright",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1826",
+    "place": "Scotland",
+    "sources": [
+     "src-r10-bright-1870",
+     "src-r10-bright-1880"
+    ]
+   },
+   "occupation": "Woollen mill worker",
+   "story": "Charles and Janet married in Glasgow in 1849 and lived in its weaving districts. By 1870 they were in the mill village of Schaghticoke, New York, and by 1880 at Bennington, Vermont."
+  },
+  {
+   "id": "janet-mcintosh",
+   "name": "Janet McIntosh",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1829",
+    "place": "Scotland",
+    "sources": [
+     "src-r10-bright-1870",
+     "src-r10-bright-1880"
+    ]
+   }
+  },
+  {
+   "id": "gavin-bright-1855",
+   "name": "Gavin Bright",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "27 Nov 1855",
+    "place": "Glasgow, Scotland",
+    "sources": [
+     "src-r10-bright-births"
+    ]
+   }
+  },
+  {
+   "id": "william-bright-1857",
+   "name": "William Bright",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "16 Jun 1857",
+    "place": "Glasgow, Scotland",
+    "sources": [
+     "src-r10-bright-births"
+    ]
+   }
+  },
+  {
+   "id": "charles-bright-1859",
+   "name": "Charles Bright the younger",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "2 Nov 1859",
+    "place": "Glasgow, Scotland",
+    "sources": [
+     "src-r10-bright-births"
+    ]
+   }
+  },
+  {
+   "id": "john-bright-1862",
+   "name": "John Bright",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "8 Feb 1862",
+    "place": "Glasgow, Scotland",
+    "sources": [
+     "src-r10-bright-births"
+    ]
+   }
+  },
+  {
+   "id": "mary-bright-1870",
+   "name": "Mary Bright",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1870",
+    "place": "New York",
+    "sources": [
+     "src-r10-bright-1880"
+    ]
+   }
+  },
+  {
+   "id": "arthur-t-bright-1868",
+   "story": "Arthur T. Bright was born in New York in April 1868 to Scottish parents. He was probably the boy who grew up in mill towns in New York and Vermont. He took out a licence to marry Lily Clegg in Philadelphia on 7 December 1889. In 1900 he was a cloth designer, and by 1910 an insurance agent. He was still living in Philadelphia in 1940.",
+   "notes": "His middle initial is written F in 1900 and T everywhere else."
+  },
+  {
+   "id": "eli-clegg-1838",
+   "birth": {
+    "date": "1 Sep 1838",
+    "place": "Butterworth, Lancashire, England",
+    "sources": [
+     "src-r10-eli-d-1912",
+     "src-r10-clegg-1851"
+    ]
+   },
+   "death": {
+    "date": "11 Apr 1912",
+    "place": "Philadelphia, Pennsylvania",
+    "sources": [
+     "src-r10-eli-d-1912"
+    ]
+   },
+   "story": "Eli grew up at Butterworth, near Rochdale in Lancashire, where his father wove woollen cloth on a hand loom. At thirteen he was already working in a mill. He married Sarah Jane Worrall in September 1869 and they sailed for America the next year. He was a weaver in Philadelphia for most of his life, with a spell in Texas about 1878.",
+   "notes": "The 1880 index card appears to give his age as 46, which does not fit his other records."
+  },
+  {
+   "id": "sarah-g-clegg-1841",
+   "name": "Sarah Jane Worrall",
+   "sex": "F",
+   "living": false,
+   "story": "Sarah was born in England in December 1841. She married Eli Clegg in 1869 and came to the United States in 1870. She had seven children, five of whom were living in 1900. She was still alive in 1920.",
+   "notes": "The 1900 census seems to give her initial as G; every other record has J. Two of her children, Isabella W. and Joseph W., have the initial W."
+  },
+  {
+   "id": "samuel-clegg-1795",
+   "name": "Samuel Clegg",
+   "sex": "M",
+   "living": false,
+   "birth": {
+    "date": "about 1795",
+    "place": "Butterworth, Lancashire, England",
+    "sources": [
+     "src-r10-clegg-1851"
+    ]
+   },
+   "occupation": "Hand-loom weaver"
+  },
+  {
+   "id": "ann-fielding",
+   "name": "Ann Fielding",
+   "sex": "F",
+   "living": false,
+   "notes": "Written “Anna Feilding” on her son’s death certificate."
+  },
+  {
+   "id": "harry-e-clark",
+   "story": "Harry was a hatter, born in Camden, New Jersey. He married Belle Russell in Reading in 1895. They divorced in October 1899, and three years later he married Mary Feather.",
+   "notes": "His daughter’s 1918 application calls him dead. He was alive in December 1902, and a cemetery index lists a Harry E. Clark, 1874–1931, who may be him. A Harry Clark, son of Charles and Emma, was born in Camden on 1 June 1873, a year earlier than his stated ages suggest."
+  },
+  {
+   "id": "belle-russell",
+   "birth": {
+    "date": "Jun 1875",
+    "place": "Lancaster County, Pennsylvania",
+    "sources": [
+     "src-r2-clark-m-1895",
+     "src-r2-russell-census"
+    ]
+   },
+   "notes": "Born at Beartown, Lancaster County, according to her marriage application. After the divorce she and Anna lived with her parents."
+  },
+  {
+   "id": "mary-feather",
+   "name": "Mary R. Feather",
+   "sex": "F",
+   "living": false,
+   "birth": {
+    "date": "about 1877",
+    "place": "Spring Township, Berks County, Pennsylvania",
+    "sources": [
+     "src-r10-clark-m-1902"
+    ]
+   },
+   "occupation": "Dressmaker"
+  },
+  {
+   "id": "charles-clark",
+   "birth": {
+    "date": "about 1835",
+    "place": "Connecticut",
+    "sources": [
+     "src-r10-clark-1880"
+    ]
+   },
+   "notes": "Birth details come from an 1880 census household in Willingboro, New Jersey, that matches his wife’s and son’s names and his son’s age and state of birth."
+  },
+  {
+   "id": "emma-clark",
+   "birth": {
+    "date": "about 1851",
+    "place": "Pennsylvania",
+    "sources": [
+     "src-r10-clark-1880"
+    ]
+   }
+  },
+  {
+   "id": "george-w-russell",
+   "notes": "He was living in Reading with his wife Margaret in 1920. In 1880 their children were Belle, Walter and Flora."
+  }
+ ],
+ "parentage": [
+  {
+   "child": "eva-lariviere-1899",
+   "father": "joseph-lariviere-1879",
+   "mother": "elise-lamoureux-1880",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "joseph-lariviere-1879",
+   "father": "joseph-chapdelaine-1853",
+   "mother": "marie-chapdelaine-1858",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in his baptism, 22 May 1879. The date agrees with his 1918 draft card, and his daughter’s marriage licence says he was born at Saint-Jude. His mother’s parents were his godparents.",
+   "sources": [
+    "src-r10-joseph-b-1879",
+    "src-r10-wolfe",
+    "src-r2-rene-m-1933"
+   ]
+  },
+  {
+   "child": "joseph-chapdelaine-1853",
+   "father": "francois-chapdelaine-1807",
+   "mother": "sophie-gregoire-1809",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in his 1876 marriage.",
+   "sources": [
+    "src-r10-chapdelaine-m-1876"
+   ]
+  },
+  {
+   "child": "marie-chapdelaine-1858",
+   "father": "gedeon-chapdelaine-1828",
+   "mother": "marguerite-dufault-1835",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in her 1876 marriage.",
+   "sources": [
+    "src-r10-chapdelaine-m-1876"
+   ]
+  },
+  {
+   "child": "francois-chapdelaine-1807",
+   "father": "francois-chapdelaine-1781",
+   "mother": "marie-peloquin-1784",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in the index to his 1895 burial, and in the Wolfe genealogy.",
+   "sources": [
+    "src-r10-francois-chapdelaine-1895",
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "sophie-gregoire-1809",
+   "father": "jacques-valentin-gregoire",
+   "mother": "angelique-dufault-1783",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "gedeon-chapdelaine-1828",
+   "father": "joseph-chapdelaine-of-saint-jude",
+   "mother": "marguerite-pichet",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "marguerite-dufault-1835",
+   "father": "antoine-dufault-1809",
+   "mother": "claire-labossiere",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "francois-chapdelaine-1781",
+   "father": "louis-chapdelaine-1741",
+   "mother": "josephe-dubord-1753",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "louis-chapdelaine-1741",
+   "father": "louis-chapdelaine-the-elder",
+   "mother": "charlotte-robitaille",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "marie-peloquin-1784",
+   "father": "pierre-peloquin-1748",
+   "mother": "marguerite-ethier-1758",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "angelique-dufault-1783",
+   "father": "antoine-dufault-1751",
+   "mother": "francoise-dumas",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "antoine-dufault-1784",
+   "father": "antoine-dufault-1751",
+   "mother": "francoise-dumas",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "antoine-dufault-1809",
+   "father": "antoine-dufault-1784",
+   "mother": "isabelle-simpson-1787",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "isabelle-simpson-1787",
+   "father": "james-simpson-saint-ours",
+   "mother": "marie-anne-kennedy",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "claire-labossiere",
+   "father": "jean-baptiste-labossiere-1789",
+   "mother": "marguerite-normand",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "pamelia-lariviere-1881",
+   "father": "jean-baptiste-phaneuf-1846",
+   "mother": "rosalie-caron-1854",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in her baptism of 2 January 1882.",
+   "sources": [
+    "src-r10-parmelie-b-1882",
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "jean-baptiste-phaneuf-1846",
+   "father": "noel-phaneuf-1805",
+   "mother": "agathe-chenette-1806",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in his 1872 marriage.",
+   "sources": [
+    "src-r10-phaneuf-m-1872"
+   ]
+  },
+  {
+   "child": "noel-phaneuf-1805",
+   "father": "claude-phaneuf-1778",
+   "mother": "marie-louise-morin",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in his 1831 marriage.",
+   "sources": [
+    "src-r10-phaneuf-m-1831"
+   ]
+  },
+  {
+   "child": "agathe-chenette-1806",
+   "father": "joseph-chenette",
+   "mother": "agathe-girouard",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in her 1831 marriage.",
+   "sources": [
+    "src-r10-phaneuf-m-1831"
+   ]
+  },
+  {
+   "child": "marie-louise-morin",
+   "father": "jean-morin-saint-denis",
+   "mother": "marie-amable-martin",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in her 1802 marriage.",
+   "sources": [
+    "src-r10-phaneuf-m-1802"
+   ]
+  },
+  {
+   "child": "claude-phaneuf-1778",
+   "father": "francois-phaneuf-1747",
+   "mother": "madeleine-godu-1750",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in his 1802 marriage.",
+   "sources": [
+    "src-r10-phaneuf-m-1802"
+   ]
+  },
+  {
+   "child": "francois-phaneuf-1747",
+   "father": "jean-baptiste-phaneuf-1719",
+   "mother": "madeleine-lauzon",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in his 1769 marriage, which names Jean Phaneuf and Marie-Madeleine Lauzon.",
+   "sources": [
+    "src-r10-phaneuf-m-1769"
+   ]
+  },
+  {
+   "child": "jean-baptiste-phaneuf-1719",
+   "father": "mathias-farnsworth-1690",
+   "mother": "catherine-charpentier",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "A compiled genealogy of the Farnsworth captives lists Jean-Baptiste, born in 1719, as a son of Mathias and gives his marriage to Marie-Madeleine Lauzon in 1744. His own marriage has not been read.",
+   "sources": [
+    "src-r4-gfan-farnsworth"
+   ]
+  },
+  {
+   "child": "madeleine-godu-1750",
+   "father": "joseph-godu",
+   "mother": "madeleine-goulet",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "rosalie-caron-1854",
+   "father": "francois-caron-1815",
+   "mother": "sophie-audette",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in her 1872 marriage.",
+   "sources": [
+    "src-r10-phaneuf-m-1872"
+   ]
+  },
+  {
+   "child": "francois-caron-1815",
+   "father": "pierre-caron-1789",
+   "mother": "madeleine-pepin-lachance",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in the index to his 1885 burial, and in the Wolfe genealogy.",
+   "sources": [
+    "src-r10-caron-burial-1885",
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "pierre-caron-1789",
+   "father": "jacques-caron",
+   "mother": "marguerite-allaire",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "sophie-audette",
+   "father": "augustin-audette",
+   "mother": "angelique-bourgault",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "child": "arthur-t-bright-1868",
+   "father": "charles-bright-1826",
+   "mother": "janet-mcintosh",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The 1880 census index has one Arthur Bright born in New York about 1868 with parents born in Scotland. He was with Charles and Janette, a mill family. In 1870 he was 2, which fits April 1868. Arthur T. worked in cloth design and named his daughter Lydia Jeanette. No record yet names Arthur T.’s parents outright.",
+   "sources": [
+    "src-r10-bright-1880",
+    "src-r10-bright-1870",
+    "src-r10-lydia-bright",
+    "src-bright-1910"
+   ]
+  },
+  {
+   "child": "gavin-bright-1855",
+   "father": "charles-bright-1826",
+   "mother": "janet-mcintosh",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Scottish birth index.",
+   "sources": [
+    "src-r10-bright-births"
+   ]
+  },
+  {
+   "child": "william-bright-1857",
+   "father": "charles-bright-1826",
+   "mother": "janet-mcintosh",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Scottish birth index.",
+   "sources": [
+    "src-r10-bright-births"
+   ]
+  },
+  {
+   "child": "charles-bright-1859",
+   "father": "charles-bright-1826",
+   "mother": "janet-mcintosh",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Scottish birth index.",
+   "sources": [
+    "src-r10-bright-births"
+   ]
+  },
+  {
+   "child": "john-bright-1862",
+   "father": "charles-bright-1826",
+   "mother": "janet-mcintosh",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Scottish birth index.",
+   "sources": [
+    "src-r10-bright-births"
+   ]
+  },
+  {
+   "child": "mary-bright-1870",
+   "father": "charles-bright-1826",
+   "mother": "janet-mcintosh",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "1870 and 1880 census index.",
+   "sources": [
+    "src-r10-bright-1870",
+    "src-r10-bright-1880"
+   ]
+  },
+  {
+   "child": "eli-clegg-1838",
+   "father": "samuel-clegg-1795",
+   "mother": "ann-fielding",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Eli’s death certificate names Samuel Clegg and Anna Feilding, both of England. The 1851 census has an Eli of the right age at Butterworth with parents Samuel and Ann. That this is the same family is very likely but rests on names and ages.",
+   "sources": [
+    "src-r10-eli-d-1912",
+    "src-r10-clegg-1851"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "joseph-lariviere-1879",
+   "b": "elise-lamoureux-1880",
+   "date": "5 Sep 1898",
+   "place": "Saint-Jude, Quebec, Canada",
+   "grade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "a": "joseph-lariviere-1879",
+   "b": "pamelia-lariviere-1881",
+   "date": "10 Oct 1902",
+   "place": "Saint-Barnabé, Quebec, Canada",
+   "grade": "Proven",
+   "why": "The Wolfe genealogy quotes the parish entry. Their children’s Vermont records name both parents.",
+   "sources": [
+    "src-r10-wolfe",
+    "src-r2-rene-m-1933"
+   ]
+  },
+  {
+   "a": "joseph-chapdelaine-1853",
+   "b": "marie-chapdelaine-1858",
+   "date": "3 Oct 1876",
+   "place": "Saint-Jude, Quebec, Canada",
+   "grade": "Proven",
+   "why": "Read. The couple were related and needed a dispensation. Both signed.",
+   "sources": [
+    "src-r10-chapdelaine-m-1876"
+   ]
+  },
+  {
+   "a": "francois-chapdelaine-1807",
+   "b": "sophie-gregoire-1809",
+   "date": "19 Jan 1830",
+   "place": "Saint-Ours, Quebec, Canada",
+   "grade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "a": "gedeon-chapdelaine-1828",
+   "b": "marguerite-dufault-1835",
+   "date": "13 Oct 1851",
+   "place": "Saint-Jude, Quebec, Canada",
+   "grade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "a": "jacques-valentin-gregoire",
+   "b": "angelique-dufault-1783",
+   "date": "26 Jul 1802",
+   "place": "Saint-Ours, Quebec, Canada",
+   "grade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "a": "antoine-dufault-1809",
+   "b": "claire-labossiere",
+   "date": "15 Jan 1828",
+   "place": "Saint-Ours, Quebec, Canada",
+   "grade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "a": "louis-chapdelaine-1741",
+   "b": "josephe-dubord-1753",
+   "date": "2 Apr 1771",
+   "place": "",
+   "grade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "a": "pierre-peloquin-1748",
+   "b": "marguerite-ethier-1758",
+   "date": "27 Sep 1773",
+   "place": "Sorel, Quebec, Canada",
+   "grade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "a": "antoine-dufault-1784",
+   "b": "isabelle-simpson-1787",
+   "date": "1 Oct 1804",
+   "place": "Saint-Ours, Quebec, Canada",
+   "grade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "a": "jean-baptiste-phaneuf-1846",
+   "b": "rosalie-caron-1854",
+   "date": "17 Sep 1872",
+   "place": "Saint-Barnabé, Quebec, Canada",
+   "grade": "Proven",
+   "why": "Read.",
+   "sources": [
+    "src-r10-phaneuf-m-1872"
+   ]
+  },
+  {
+   "a": "noel-phaneuf-1805",
+   "b": "agathe-chenette-1806",
+   "date": "14 Feb 1831",
+   "place": "Saint-Denis, Quebec, Canada",
+   "grade": "Proven",
+   "why": "Read.",
+   "sources": [
+    "src-r10-phaneuf-m-1831"
+   ]
+  },
+  {
+   "a": "claude-phaneuf-1778",
+   "b": "marie-louise-morin",
+   "date": "19 Jul 1802",
+   "place": "Saint-Denis, Quebec, Canada",
+   "grade": "Proven",
+   "why": "Read.",
+   "sources": [
+    "src-r10-phaneuf-m-1802"
+   ]
+  },
+  {
+   "a": "francois-phaneuf-1747",
+   "b": "madeleine-godu-1750",
+   "date": "29 May 1769",
+   "place": "Saint-Antoine-sur-Richelieu, Quebec, Canada",
+   "grade": "Proven",
+   "why": "Read.",
+   "sources": [
+    "src-r10-phaneuf-m-1769"
+   ]
+  },
+  {
+   "a": "jean-baptiste-phaneuf-1719",
+   "b": "madeleine-lauzon",
+   "date": "27 Sep 1744",
+   "place": "Laval, Quebec, Canada",
+   "grade": "Probable",
+   "why": "A compiled genealogy; the entry has not been read.",
+   "sources": [
+    "src-r4-gfan-farnsworth"
+   ]
+  },
+  {
+   "a": "francois-caron-1815",
+   "b": "sophie-audette",
+   "date": "10 Jan 1843",
+   "place": "Saint-Barnabé, Quebec, Canada",
+   "grade": "Probable",
+   "why": "Index to the parish register.",
+   "sources": [
+    "src-r10-caron-m-1843"
+   ]
+  },
+  {
+   "a": "pierre-caron-1789",
+   "b": "madeleine-pepin-lachance",
+   "date": "1 Mar 1813",
+   "place": "Saint-Ferréol-les-Neiges, Quebec, Canada",
+   "grade": "Probable",
+   "why": "From a published genealogy that works from the parish registers. The entry itself has not been read.",
+   "sources": [
+    "src-r10-wolfe"
+   ]
+  },
+  {
+   "a": "charles-bright-1826",
+   "b": "janet-mcintosh",
+   "date": "16 Nov 1849",
+   "place": "Glasgow, Scotland",
+   "grade": "Probable",
+   "why": "Index to the Barony parish register.",
+   "sources": [
+    "src-r10-bright-m-1849"
+   ]
+  },
+  {
+   "a": "arthur-t-bright-1868",
+   "b": "lily-a-clegg-1870",
+   "date": "7 Dec 1889",
+   "place": "Philadelphia, Pennsylvania",
+   "grade": "Proven",
+   "why": "Date of the marriage licence. The census puts the marriage at about 1890.",
+   "sources": [
+    "src-r10-arthur-m-1889"
+   ]
+  },
+  {
+   "a": "eli-clegg-1838",
+   "b": "sarah-g-clegg-1841",
+   "date": "8 Sep 1869",
+   "place": "Lancashire, England",
+   "grade": "Proven",
+   "why": "Index to a Lancashire non-conformist register. The 1900 census also gives 1869.",
+   "sources": [
+    "src-r10-eli-m-1869",
+    "src-bright-clegg-1900"
+   ]
+  },
+  {
+   "a": "harry-e-clark",
+   "b": "mary-feather",
+   "date": "6 Dec 1902",
+   "place": "Reading, Pennsylvania",
+   "grade": "Proven",
+   "why": "Read.",
+   "sources": [
+    "src-r10-clark-m-1902"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-r10-mill",
+   "type": "census",
+   "date": "1880",
+   "year": 1880,
+   "place": "Bennington, Vermont",
+   "people": [
+    "charles-bright-1826",
+    "janet-mcintosh",
+    "arthur-t-bright-1868",
+    "john-bright-1862",
+    "mary-bright-1870"
+   ],
+   "title": "The Brights in a Vermont mill town",
+   "text": "Charles Bright worked in a woollen mill at Bennington. Arthur, 11, was probably Barbara’s grandfather.",
+   "sources": [
+    "src-r10-bright-1880"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r10-loom",
+   "type": "census",
+   "date": "1851",
+   "year": 1851,
+   "place": "Butterworth, Lancashire, England",
+   "people": [
+    "eli-clegg-1838",
+    "samuel-clegg-1795",
+    "ann-fielding"
+   ],
+   "title": "A hand-loom weaver’s family",
+   "text": "Samuel Clegg still wove by hand. His son Eli, 13, worked as a piecer in a woollen mill.",
+   "sources": [
+    "src-r10-clegg-1851"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r10-divorce",
+   "type": "other",
+   "date": "21 Oct 1899",
+   "year": 1899,
+   "place": "Reading, Pennsylvania",
+   "people": [
+    "harry-e-clark",
+    "belle-russell"
+   ],
+   "title": "Harry and Belle divorce",
+   "text": "Their daughter Anna was three. By 1900 she and Belle were living with Belle’s parents.",
+   "sources": [
+    "src-r10-clark-m-1902",
+    "src-r2-russell-census"
+   ],
+   "artifact": "art-r10-hc",
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r10-wolfe",
+   "title": "Janet and Robert Wolfe Genealogy: Lariviere, Chapdelaine, Phaneuf and Caron families",
+   "type": "website",
+   "date": "read 2026",
+   "repository": "University of Michigan personal pages",
+   "reference": "Pages for Joseph Larivière and Parmélie Phaneuf, and their ancestors",
+   "url": "https://websites.umich.edu/~bobwolfe/gen/mn/m5597x5601.htm",
+   "level": "website citing original records",
+   "quote": "Summary: Joseph, a widower of Elise Lamoureux living in Burlington, married Parmélie Phaneuf at Saint-Barnabé on 10 October 1902. The page cites the parish registers and his 1918 draft card, which gives his birth as 21 May 1879.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-joseph-b-1879",
+   "title": "Baptism of Joseph Larivière",
+   "type": "vital record",
+   "date": "22 May 1879",
+   "repository": "FamilySearch",
+   "reference": "Saint-Jude register 1877–1899, image 93, B. 39",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99S-DS37",
+   "level": "original image",
+   "quote": "“Le vingt deux Mai mil huit cent soixante dix neuf … baptisé Joseph né hier du légitime mariage de Joseph Larivière et de Marie Larivière de cette paroisse. Parrain Gédéon Larivière marraine Marguerite Dufault”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-parmelie-b-1882",
+   "title": "Baptism of Marie Parmélie Phaneuf",
+   "type": "vital record",
+   "date": "2 Jan 1882",
+   "repository": "FamilySearch",
+   "reference": "Saint-Barnabé register 1877–1899, image 165, B. 1",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99S-DH4Y",
+   "level": "original image",
+   "quote": "“baptisé Marie Parmélie, née hier, du légitime mariage de Jean Baptiste Phaneuf cultivateur et de Rosalie Caron de cette paroisse. Parrain François Caron et marraine Martine Lachance”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-chapdelaine-m-1876",
+   "title": "Marriage of Joseph and Marie Chapdelaine dit Larivière",
+   "type": "vital record",
+   "date": "3 Oct 1876",
+   "repository": "FamilySearch",
+   "reference": "Saint-Jude register 1871–1876, image 162, M. 22",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-QZFX",
+   "level": "original image",
+   "quote": "“Joseph Chapdelaine dit Larivière cultivateur fils majeur de François Chapdelaine dit Larivière et de défunte Sophie Grégoire … Marie Chapdelaine dit Larivière fille mineure de Gédéon Chapdelaine dit Larivière et de Marguerite Dufault … la dispense du troisième au quatrième degré de consanguinité”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-phaneuf-m-1872",
+   "title": "Marriage of Jean-Baptiste Phaneuf and Rosalie Caron",
+   "type": "vital record",
+   "date": "17 Sep 1872",
+   "repository": "FamilySearch",
+   "reference": "Saint-Barnabé register 1840–1876, image 649, M. 8",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-Z5XQ",
+   "level": "original image",
+   "quote": "“Phaneuf fils majeur de Noël Phaneuf cultivateur et de Marie Agathe Chenette … Rosalie Caron fille mineure de François Caron cultivateur et de Sophie Audette”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-phaneuf-m-1831",
+   "title": "Marriage of Noël Phaneuf and Agathe Chenette",
+   "type": "vital record",
+   "date": "14 Feb 1831",
+   "repository": "FamilySearch",
+   "reference": "Saint-Denis register 1823–1843, image 211, M. 14",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-39FM-1",
+   "level": "original image",
+   "quote": "“Noël Faneuf, cultivateur, fils majeur de Claude Faneuf et de Louise Morin … Agathe Chenet, fille mineure de Joseph Chenet, cultivateur, et de Marie Agathe Girouard”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-phaneuf-m-1802",
+   "title": "Marriage of Claude Phaneuf and Marie-Louise Morin",
+   "type": "vital record",
+   "date": "19 Jul 1802",
+   "repository": "FamilySearch",
+   "reference": "Saint-Denis register 1797–1822, image 177, M. 9",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G99Q-39KL-P",
+   "level": "original image",
+   "quote": "“claude faneuf majeur agé de vingt quatre ans environ fils légitime de françois faneuf, & de marie magdelene goddu … marie Louise morin mineure agée de dix sept ans environ fille légitime de jean morin, & de marie amable martin”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-phaneuf-m-1769",
+   "title": "Marriage of François Phaneuf and Marie-Madeleine Godu",
+   "type": "vital record",
+   "date": "29 May 1769",
+   "repository": "FamilySearch",
+   "reference": "Saint-Antoine-sur-Richelieu register 1741–1779, image 444",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99Q-Q3G8",
+   "level": "original image",
+   "quote": "“francois agé de vingt & un ans fils de jean fanef & de marie madeleine Lozon ses pere & mere de cette paroisse”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-francois-chapdelaine-1895",
+   "title": "Burial of François Larivière or Chapdelaine",
+   "type": "vital record",
+   "date": "14 Oct 1895",
+   "repository": "FamilySearch",
+   "reference": "Saint-Jude register, index entry",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:X4Q9-4BWB",
+   "level": "index only",
+   "quote": "Parents François Larivière/Chapdelaine and Marie Péloquin; spouse Sophie Grégoire/Valentin",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-caron-burial-1885",
+   "title": "Burial of François Caron",
+   "type": "vital record",
+   "date": "12 Apr 1885",
+   "repository": "FamilySearch",
+   "reference": "Saint-Barnabé register, index entry",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:X43Y-G8GC",
+   "level": "index only",
+   "quote": "Parents Pierre Caron and Madeleine Pépin/Lachance; spouse Sophie Audette",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-caron-m-1843",
+   "title": "Marriage of François Caron and Sophie Audette",
+   "type": "vital record",
+   "date": "10 Jan 1843",
+   "repository": "FamilySearch",
+   "reference": "Saint-Barnabé register, index entry",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:X43P-1JTY",
+   "level": "index only",
+   "quote": "François Caron and Sophie Audette, 10 January 1843, Saint-Barnabé",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-eli-d-1912",
+   "title": "Death certificate of Ely Clegg",
+   "type": "vital record",
+   "date": "11 Apr 1912",
+   "repository": "FamilySearch",
+   "reference": "Philadelphia city death certificates, film 4009251, image 311",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6QJW-WTK",
+   "level": "original image",
+   "quote": "“Ely Clegg … 110 E. Durham St … Sept 1 1838 … 73 yrs 7 mos 11 ds … Weaver … England … Samuel Clegg … Anna Feilding”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-eli-m-1869",
+   "title": "Marriage of Eli Clegg and Sarah Jane Worrall",
+   "type": "vital record",
+   "date": "8 Sep 1869",
+   "repository": "FamilySearch",
+   "reference": "Lancashire Non-Conformist Church Records, index entry",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:ZMXY-CNN2",
+   "level": "index only",
+   "quote": "Eli Clegg and Sarah Jane Worrall, 8 September 1869",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-clegg-1851",
+   "title": "1851 census: Samuel Clegg household, Butterworth",
+   "type": "census",
+   "date": "1851",
+   "repository": "FamilySearch",
+   "reference": "Milnrow chapelry, Butterworth Lordship Side, folio 195; index entry",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:SGT9-BNS",
+   "level": "index only",
+   "quote": "Samuel Clegg, 56, hand loom weaver (woollen), born Butterworth; wife Ann; Eli, son, 13, piecer (woollen); also John, Samuel and William",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-bright-1880",
+   "title": "1880 census: Charles Bright household, Bennington",
+   "type": "census",
+   "date": "1880",
+   "repository": "FamilySearch",
+   "reference": "Bennington, Vermont; index entry",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:M8W4-7VX",
+   "level": "index only",
+   "quote": "Charles Bright, 53, Scotland, works in woolen mill; Janette, 50, Scotland; John, 18, Scotland; Arthur, 11, New York; Mary, 10, New York",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-bright-1870",
+   "title": "1870 census: Charles Bright household, Schaghticoke",
+   "type": "census",
+   "date": "Jul 1870",
+   "repository": "FamilySearch",
+   "reference": "Harts Falls, Schaghticoke, Rensselaer County, New York, image 13; index entry",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:M8K9-RPL",
+   "level": "index only",
+   "quote": "Charles Bright, 44, Scotland; Janet, 41; William, 13, and John, 8, born in Scotland; Arthur, 2, and Mary, under 1, born in New York",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-bright-m-1849",
+   "title": "Marriage of Charles Bright and Janet McIntosh",
+   "type": "vital record",
+   "date": "16 Nov 1849",
+   "repository": "FamilySearch",
+   "reference": "Scotland, Marriages, Barony parish; index entry",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XTT2-4JK",
+   "level": "index only",
+   "quote": "Charles Bright and Janet McIntosh, 16 November 1849, Barony, Lanarkshire",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-bright-births",
+   "title": "Births of the children of Charles Bright and Janet McIntosh",
+   "type": "vital record",
+   "date": "1855–1862",
+   "repository": "FamilySearch",
+   "reference": "Scotland, Civil Registration; index entries",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6TFR-RQ9X",
+   "level": "index only",
+   "quote": "Gavin, 27 November 1855, Glasgow; William, 16 June 1857, Bridgeton; Charles, 2 November 1859, Glasgow; John, 8 February 1862, Calton",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-arthur-m-1889",
+   "title": "Marriage licence of Arthur T. Bright and Lillie A. Clegg",
+   "type": "vital record",
+   "date": "7 Dec 1889",
+   "repository": "FamilySearch",
+   "reference": "Philadelphia marriage licences 1889, image 1381",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-6GBH-R5C",
+   "level": "original image",
+   "quote": "“Arthur T. Bright … Lillie A. Clegg” (outer cover of the application)",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-lydia-bright",
+   "title": "Birth of Lydia Jeanette Bright",
+   "type": "vital record",
+   "date": "about 1906",
+   "repository": "FamilySearch",
+   "reference": "Philadelphia births, index entry",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:HHL2-LWMM",
+   "level": "index only",
+   "quote": "Lydia Jeanette Bright; father Arthur T. Bright, born New York State; mother Lily Ann Clegg",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-clark-m-1902",
+   "title": "Marriage application of Harry E. Clark and Mary R. Feather",
+   "type": "vital record",
+   "date": "6 Dec 1902",
+   "repository": "FamilySearch",
+   "reference": "Berks County marriage applications, vol. 26, film 4028808, image 730",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-9PXZ-92G5",
+   "level": "original image",
+   "quote": "“Harry E. Clark … 28 years, Camden, N.J. … 1527 Moss Street, Reading … Charles and Emma … Date of divorce of man at any time October 21st 1899 … Hatter”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-clark-1880",
+   "title": "1880 census: Charles Clark household, Willingboro",
+   "type": "census",
+   "date": "1880",
+   "repository": "FamilySearch",
+   "reference": "Willingboro Township, Burlington County, New Jersey; index entry",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MNZG-PW5",
+   "level": "index only",
+   "quote": "Charles Clark, 45, born Connecticut; Emma, 29, born Pennsylvania; Harry, 6, born New Jersey",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r10-russell-1920",
+   "title": "George W. Russell in the 1880 and 1920 censuses",
+   "type": "census",
+   "date": "1880–1920",
+   "repository": "FamilySearch",
+   "reference": "Reading, Pennsylvania; index entries",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MWX9-XSW",
+   "level": "index only",
+   "quote": "1880: Geo. W. Russell with Maggie L., Belle E., Walter L. and Flora K.; 1920: George W., 72, and Margaret, Reading",
+   "accessed": "2026-12-26"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r10-jb",
+   "file": "boucher-lariviere-joseph-baptism-1879.jpg",
+   "title": "Joseph Larivière’s baptism",
+   "date": "22 May 1879",
+   "reference": "Saint-Jude register 1877–1899, image 93, B. 39",
+   "imageNumber": "3QS7-L99S-DS37",
+   "summary": "He was baptised at Saint-Jude the day after he was born.",
+   "facts": [
+    "Parents: Joseph and Marie Larivière",
+    "Godparents: Gédéon Larivière and Marguerite Dufault, his mother’s parents"
+   ],
+   "transcription": "“Le vingt deux Mai mil huit cent soixante dix neuf … baptisé Joseph né hier du légitime mariage de Joseph Larivière et de Marie Larivière de cette paroisse. Parrain Gédéon Larivière marraine Marguerite Dufault”",
+   "translation": null,
+   "people": [
+    "joseph-lariviere-1879",
+    "joseph-chapdelaine-1853",
+    "marie-chapdelaine-1858"
+   ],
+   "place": "Saint-Jude, Quebec, Canada",
+   "source": "src-r10-joseph-b-1879",
+   "related": []
+  },
+  {
+   "id": "art-r10-cm",
+   "file": "boucher-chapdelaine-marriage-1876.jpg",
+   "title": "Two cousins named Larivière marry",
+   "date": "3 Oct 1876",
+   "reference": "Saint-Jude register 1871–1876, image 162, M. 22",
+   "imageNumber": "3QS7-899Q-QZFX",
+   "summary": "Joseph and Marie were both Chapdelaine dit Larivière. The bishop had to allow the marriage because they were related. This is the second half of the entry.",
+   "facts": [
+    "Both of them signed",
+    "François, the groom’s father, and Gédéon, the bride’s father, were there"
+   ],
+   "transcription": "“Joseph Chapdelaine dit Larivière cultivateur fils majeur de François Chapdelaine dit Larivière et de défunte Sophie Grégoire … Marie Chapdelaine dit Larivière fille mineure de Gédéon Chapdelaine dit Larivière et de Marguerite Dufault … la dispense du troisième au quatrième degré de consanguinité”",
+   "translation": null,
+   "people": [
+    "joseph-chapdelaine-1853",
+    "marie-chapdelaine-1858",
+    "francois-chapdelaine-1807",
+    "gedeon-chapdelaine-1828"
+   ],
+   "place": "Saint-Jude, Quebec, Canada",
+   "source": "src-r10-chapdelaine-m-1876",
+   "related": []
+  },
+  {
+   "id": "art-r10-pb",
+   "file": "boucher-phaneuf-parmelie-baptism-1882.jpg",
+   "title": "Parmélie Phaneuf’s baptism",
+   "date": "2 Jan 1882",
+   "reference": "Saint-Barnabé register 1877–1899, image 165, B. 1",
+   "imageNumber": "3QSQ-G99S-DH4Y",
+   "summary": "The first baptism of the year at Saint-Barnabé. Her father had died the June before.",
+   "facts": [
+    "Born on New Year’s Day",
+    "Godfather: François Caron"
+   ],
+   "transcription": "“baptisé Marie Parmélie, née hier, du légitime mariage de Jean Baptiste Phaneuf cultivateur et de Rosalie Caron de cette paroisse. Parrain François Caron et marraine Martine Lachance”",
+   "translation": null,
+   "people": [
+    "pamelia-lariviere-1881",
+    "jean-baptiste-phaneuf-1846",
+    "rosalie-caron-1854"
+   ],
+   "place": "Saint-Barnabé, Quebec, Canada",
+   "source": "src-r10-parmelie-b-1882",
+   "related": []
+  },
+  {
+   "id": "art-r10-pm",
+   "file": "boucher-phaneuf-caron-marriage-1872.jpg",
+   "title": "Jean-Baptiste Phaneuf marries Rosalie Caron",
+   "date": "17 Sep 1872",
+   "reference": "Saint-Barnabé register 1840–1876, image 649, M. 8",
+   "imageNumber": "3QSQ-G99Q-Z5XQ",
+   "summary": "The second half of the entry, with both sets of parents.",
+   "facts": [
+    "Rosalie was 18"
+   ],
+   "transcription": "“Phaneuf fils majeur de Noël Phaneuf cultivateur et de Marie Agathe Chenette … Rosalie Caron fille mineure de François Caron cultivateur et de Sophie Audette”",
+   "translation": null,
+   "people": [
+    "jean-baptiste-phaneuf-1846",
+    "rosalie-caron-1854",
+    "noel-phaneuf-1805",
+    "francois-caron-1815"
+   ],
+   "place": "Saint-Barnabé, Quebec, Canada",
+   "source": "src-r10-phaneuf-m-1872",
+   "related": []
+  },
+  {
+   "id": "art-r10-nm",
+   "file": "boucher-phaneuf-chenette-marriage-1831.jpg",
+   "title": "Noël Phaneuf marries Agathe Chenette",
+   "date": "14 Feb 1831",
+   "reference": "Saint-Denis register 1823–1843, image 211, M. 14",
+   "imageNumber": "3QS7-L99Q-39FM-1",
+   "summary": "The priest wrote the name “Faneuf”.",
+   "facts": [
+    "Noël’s sister married at the same church on the same day"
+   ],
+   "transcription": "“Noël Faneuf, cultivateur, fils majeur de Claude Faneuf et de Louise Morin … Agathe Chenet, fille mineure de Joseph Chenet, cultivateur, et de Marie Agathe Girouard”",
+   "translation": null,
+   "people": [
+    "noel-phaneuf-1805",
+    "agathe-chenette-1806",
+    "claude-phaneuf-1778"
+   ],
+   "place": "Saint-Denis, Quebec, Canada",
+   "source": "src-r10-phaneuf-m-1831",
+   "related": []
+  },
+  {
+   "id": "art-r10-lm",
+   "file": "boucher-phaneuf-morin-marriage-1802.jpg",
+   "title": "Claude Phaneuf marries Marie-Louise Morin",
+   "date": "19 Jul 1802",
+   "reference": "Saint-Denis register 1797–1822, image 177, M. 9",
+   "imageNumber": "3QSQ-G99Q-39KL-P",
+   "summary": "He was about 24 and she was about 17.",
+   "facts": [
+    "Both fathers were present"
+   ],
+   "transcription": "“claude faneuf majeur agé de vingt quatre ans environ fils légitime de françois faneuf, & de marie magdelene goddu … marie Louise morin mineure agée de dix sept ans environ fille légitime de jean morin, & de marie amable martin”",
+   "translation": null,
+   "people": [
+    "claude-phaneuf-1778",
+    "marie-louise-morin",
+    "francois-phaneuf-1747"
+   ],
+   "place": "Saint-Denis, Quebec, Canada",
+   "source": "src-r10-phaneuf-m-1802",
+   "related": []
+  },
+  {
+   "id": "art-r10-fm",
+   "file": "boucher-phaneuf-godu-marriage-1769.jpg",
+   "title": "François Phaneuf marries Madeleine Godu",
+   "date": "29 May 1769",
+   "reference": "Saint-Antoine-sur-Richelieu register 1741–1779, image 444",
+   "imageNumber": "3QS7-L99Q-Q3G8",
+   "summary": "The start of the entry. It names François’s parents, Jean Phaneuf and Marie-Madeleine Lauzon.",
+   "facts": [
+    "Jean was probably a son of Mathias Farnsworth, the captive from Groton"
+   ],
+   "transcription": "“francois agé de vingt & un ans fils de jean fanef & de marie madeleine Lozon ses pere & mere de cette paroisse”",
+   "translation": null,
+   "people": [
+    "francois-phaneuf-1747",
+    "madeleine-godu-1750",
+    "jean-baptiste-phaneuf-1719"
+   ],
+   "place": "Saint-Antoine-sur-Richelieu, Quebec, Canada",
+   "source": "src-r10-phaneuf-m-1769",
+   "related": []
+  },
+  {
+   "id": "art-r10-ed",
+   "file": "bright-clegg-eli-death-1912.jpg",
+   "title": "Eli Clegg’s death certificate",
+   "date": "11 Apr 1912",
+   "reference": "Philadelphia city death certificates, film 4009251, image 311",
+   "imageNumber": "S3HY-6QJW-WTK",
+   "summary": "The old weaver’s certificate names both his parents.",
+   "facts": [
+    "Occupation: weaver",
+    "Father Samuel Clegg, mother Anna Feilding"
+   ],
+   "transcription": "“Ely Clegg … 110 E. Durham St … Sept 1 1838 … 73 yrs 7 mos 11 ds … Weaver … England … Samuel Clegg … Anna Feilding”",
+   "translation": null,
+   "people": [
+    "eli-clegg-1838",
+    "samuel-clegg-1795",
+    "ann-fielding"
+   ],
+   "place": "Philadelphia, Pennsylvania",
+   "source": "src-r10-eli-d-1912",
+   "related": []
+  },
+  {
+   "id": "art-r10-hc",
+   "file": "bright-clark-feather-marriage-1902.jpg",
+   "title": "Harry Clark marries again",
+   "date": "6 Dec 1902",
+   "reference": "Berks County marriage applications, vol. 26, film 4028808, image 730",
+   "imageNumber": "33S7-9PXZ-92G5",
+   "summary": "This form shows that Harry and Belle had divorced on 21 October 1899.",
+   "facts": [
+    "Harry was still a hatter in Reading",
+    "His parents are again given as Charles and Emma"
+   ],
+   "transcription": "“Harry E. Clark … 28 years, Camden, N.J. … 1527 Moss Street, Reading … Charles and Emma … Date of divorce of man at any time October 21st 1899 … Hatter”",
+   "translation": null,
+   "people": [
+    "harry-e-clark",
+    "mary-feather",
+    "belle-russell"
+   ],
+   "place": "Reading, Pennsylvania",
+   "source": "src-r10-clark-m-1902",
+   "related": []
+  }
+ ],
+ "leads": [
+  {
+   "id": "lead-r10-worrall",
+   "child": "sarah-g-clegg-1841",
+   "role": "father",
+   "name": "Joseph Worrall",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "A Sarah Jane, daughter of Joseph and Mary Worrall, was christened at Warrington, Lancashire, on 14 January 1842. Sarah Jane Clegg was born in December 1841 and named a son Joseph.",
+   "caution": "Warrington is about 25 miles from Rochdale, and no record connects the two. Another Sarah Jane Worrall was christened at Manchester in March 1841.",
+   "settle": "The 1869 marriage register entry, or the civil marriage certificate, which gives the bride’s father.",
+   "sources": [
+    "src-bright-clegg-1900",
+    "src-r10-eli-m-1869"
+   ]
+  },
+  {
+   "id": "lead-bright-dar-patriot",
+   "child": "barbara-jean-bright-1930",
+   "role": "other",
+   "name": "Unnamed Revolutionary War patriot",
+   "dates": "",
+   "grade": "Unresolved",
+   "claim": "Barbara and her sister both belonged to the Chester County, Pennsylvania, chapter of the DAR by 1955, so the DAR had accepted a line to a patriot. It should run through their mother, Anna Clark.",
+   "caution": "Two routes are open. Anna’s grandfather Charles Clark was probably born in Connecticut. Her other grandparents, the Russells, were from Pennsylvania.",
+   "settle": "The DAR application of Barbara Jean or Beatrice Anne Bright, which should name each generation.",
+   "sources": [
+    "src-bright-kelley-1955",
+    "src-r10-clark-1880"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Saint-Ours, Quebec, Canada",
+   "lat": 45.88,
+   "lon": -73.15
+  },
+  {
+   "name": "Sorel, Quebec, Canada",
+   "lat": 46.04,
+   "lon": -73.12
+  },
+  {
+   "name": "Lanoraie, Quebec, Canada",
+   "lat": 45.96,
+   "lon": -73.22
+  },
+  {
+   "name": "Saint-Charles-sur-Richelieu, Quebec, Canada",
+   "lat": 45.68,
+   "lon": -73.19
+  },
+  {
+   "name": "Saint-Ferréol-les-Neiges, Quebec, Canada",
+   "lat": 47.11,
+   "lon": -70.85
+  },
+  {
+   "name": "Montreal, Quebec, Canada",
+   "lat": 45.5,
+   "lon": -73.57
+  },
+  {
+   "name": "Laval, Quebec, Canada",
+   "lat": 45.61,
+   "lon": -73.71
+  },
+  {
+   "name": "Butterworth, Lancashire, England",
+   "lat": 53.61,
+   "lon": -2.11
+  },
+  {
+   "name": "Lancashire, England",
+   "lat": 53.8,
+   "lon": -2.6
+  },
+  {
+   "name": "Glasgow, Scotland",
+   "lat": 55.86,
+   "lon": -4.25
+  },
+  {
+   "name": "Scotland",
+   "lat": 56.49,
+   "lon": -4.2
+  },
+  {
+   "name": "Schaghticoke, New York",
+   "lat": 42.9,
+   "lon": -73.59
+  },
+  {
+   "name": "Bennington, Vermont",
+   "lat": 42.88,
+   "lon": -73.2
+  },
+  {
+   "name": "Connecticut",
+   "lat": 41.6,
+   "lon": -72.7
+  },
+  {
+   "name": "Spring Township, Berks County, Pennsylvania",
+   "lat": 40.31,
+   "lon": -76.02
+  }
+ ],
+ "openSlots": [
+  {
+   "person": "charles-bright-1826",
+   "missing": "father and mother",
+   "nextRecord": "Scottish baptisms of about 1825–1828, and the 1851 and 1861 censuses of Glasgow. His first recorded son was called Gavin, which may be a family name."
+  },
+  {
+   "person": "janet-mcintosh",
+   "missing": "father and mother",
+   "nextRecord": "The same Glasgow records."
+  },
+  {
+   "person": "arthur-t-bright-1868",
+   "missing": "proof of his parents",
+   "nextRecord": "His Pennsylvania death certificate, after 1940, or the inside of the 1889 marriage application."
+  },
+  {
+   "person": "samuel-clegg-1795",
+   "missing": "father and mother",
+   "nextRecord": "Baptisms at Milnrow and Rochdale, about 1794–1796."
+  },
+  {
+   "person": "margaret-russell",
+   "missing": "maiden name",
+   "nextRecord": "Pennsylvania death certificates of Margaret, Belle, Walter or Flora."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Where did Joseph Lariviere marry Parmelia Phaneuf?",
+   "checked": "Wolfe genealogy at the University of Michigan; FamilySearch index and full-text search, Quebec, 1901–1903.",
+   "result": "Found",
+   "detail": "Saint-Barnabé, 10 October 1902. The page that was blocked in round 1 opened normally. The FamilySearch registers read in this round stop at 1899."
+  },
+  {
+   "question": "Who were Arthur T. Bright’s parents?",
+   "checked": "FamilySearch index: 1870 and 1880 censuses for Arthur Bright born 1866–1870; Scottish births and marriages; Vermont vital records.",
+   "result": "Probable",
+   "detail": "Charles Bright and Janet McIntosh. No other Arthur in the first page of 1880 results was born in New York with parents of these names."
+  },
+  {
+   "question": "Who were Charles Bright’s parents?",
+   "checked": "FamilySearch index: Charles Bright, Lanarkshire, 1823–1830, and children of a Gavin Bright, Scotland, 1815–1840; first page each.",
+   "result": "Not found",
+   "detail": ""
+  }
+ ]
+}

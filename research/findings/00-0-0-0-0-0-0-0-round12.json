@@ -1,0 +1,2111 @@
+{
+ "people": [
+  {
+   "id": "hugh-raymond-bemis-1935",
+   "photo": "photo-hugh-raymond-bemis.jpg",
+   "notes": "His obituary says he died at Birchwood Terrace Healthcare. The place of death is left blank until a death record is seen."
+  },
+  {
+   "id": "arthur-h-bemis-jr-1928",
+   "photo": "photo-arthur-h-bemis-jr.jpg"
+  },
+  {
+   "id": "hugh-f-bemis-1914",
+   "burial": {
+    "date": "",
+    "place": "Saint Charles Cemetery, Westminster, Vermont",
+    "sources": [
+     "src-r12-hugh-f-grave"
+    ]
+   }
+  },
+  {
+   "id": "emma-bemis-1915",
+   "birth": {
+    "date": "20 Aug 1914",
+    "place": "Westminster, Vermont",
+    "sources": [
+     "src-r12-emma-death",
+     "src-r2-hughf-m-1934"
+    ]
+   },
+   "death": {
+    "date": "8 Sep 1995",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-r12-emma-death"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "Saint Charles Cemetery, Westminster, Vermont",
+    "sources": [
+     "src-r12-emma-grave"
+    ]
+   }
+  },
+  {
+   "id": "mary-l-fontaine-1896",
+   "birth": {
+    "date": "3 Oct 1896",
+    "place": "Windham, Vermont",
+    "sources": [
+     "src-r12-mary-grave"
+    ]
+   },
+   "death": {
+    "date": "2 Oct 1997",
+    "place": "",
+    "sources": [
+     "src-r12-mary-grave"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "Saint Charles Cemetery, Westminster, Vermont",
+    "sources": [
+     "src-r12-mary-grave"
+    ]
+   },
+   "story": "Mary was the youngest child listed with Dennis and Josephine Fontaine in Windham in 1900. She was nine when her mother died. She married Arthur H. Bemis at 16, and by 1930 had four children at home. She lived to be about 101.",
+   "notes": "Her grave says she died on 2 October 1997, a day before her birthday. The Social Security index says 3 October."
+  },
+  {
+   "id": "raymond-d-metcalf-1886",
+   "birth": {
+    "date": "1 Sep 1886",
+    "place": "Westminster, Vermont",
+    "sources": [
+     "src-r12-raymond-death"
+    ]
+   },
+   "death": {
+    "date": "26 Apr 1952",
+    "place": "Rockingham, Vermont",
+    "sources": [
+     "src-r12-raymond-death"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "Westminster New Cemetery, Westminster, Vermont",
+    "sources": [
+     "src-r12-raymond-grave"
+    ]
+   },
+   "notes": "Died in Bellows Falls, a village in Rockingham. Not seen in the 1930 Westminster census pages viewed."
+  },
+  {
+   "id": "hattie-d-boucher-1875",
+   "birth": {
+    "date": "1 Nov 1874",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-r12-hattie-birth"
+    ]
+   },
+   "notes": "If this birth date is right she was 16, not 17, when she married in July 1891. Her father’s consent was noted in the margin."
+  },
+  {
+   "id": "george-w-metcalf-1836",
+   "birth": {
+    "date": "16 Dec 1835",
+    "place": "Gilsum, New Hampshire",
+    "sources": [
+     "src-r12-hayward",
+     "src-r2-george-d-1907"
+    ]
+   },
+   "notes": "The Gilsum history gives the day, and his age at death agrees on the month. The 1900 census says December 1836."
+  },
+  {
+   "id": "zenas-metcalf",
+   "name": "Zenas De Calvus Metcalf",
+   "birth": {
+    "date": "1808",
+    "place": "Keene, New Hampshire",
+    "sources": [
+     "src-r12-hayward"
+    ]
+   },
+   "occupation": "Blacksmith",
+   "story": "Zenas came to Gilsum about 1830 and moved on to Westminster, Vermont, about 1852. Three of his sons fought for the Union.",
+   "notes": "The Gilsum history calls him “son of Cynthia” and names no father. He was born ten years before she married William Barron."
+  },
+  {
+   "id": "martha-temple",
+   "name": "Martha Hill Temple",
+   "birth": {
+    "date": "5 Jan 1811",
+    "place": "Marlborough, New Hampshire",
+    "sources": [
+     "src-r12-temple-site",
+     "src-r12-martha-grave"
+    ]
+   },
+   "death": {
+    "date": "18 Mar 1871",
+    "place": "Westminster, Vermont",
+    "sources": [
+     "src-r12-hayward",
+     "src-r12-martha-grave"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "Old Westminster Cemetery, Westminster, Vermont",
+    "sources": [
+     "src-r12-martha-grave"
+    ]
+   },
+   "notes": "The Gilsum history says she was born in May 1811."
+  },
+  {
+   "id": "lucy-foster",
+   "name": "Lucy Austin",
+   "birth": {
+    "date": "about 1801",
+    "place": "New Hampshire",
+    "sources": [
+     "src-r12-lucy-grave",
+     "src-r2-lucretia-d-1920"
+    ]
+   },
+   "death": {
+    "date": "1889",
+    "place": "",
+    "sources": [
+     "src-r12-lucy-grave"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "Maple Grove Cemetery, Weston, Vermont",
+    "sources": [
+     "src-r12-lucy-grave"
+    ]
+   },
+   "notes": "Her daughter’s death card says Lucy Foster. The marriage and the grave say Lucy Austin, and the censuses have Lucy F. Foster was probably her middle name."
+  },
+  {
+   "id": "fred-c-fuller",
+   "birth": {
+    "date": "26 Sep 1856",
+    "place": "Putney, Vermont",
+    "sources": [
+     "src-r12-fred-fuller-death"
+    ]
+   },
+   "death": {
+    "date": "3 Mar 1925",
+    "place": "Brattleboro, Vermont",
+    "sources": [
+     "src-r12-fred-fuller-death"
+    ]
+   },
+   "occupation": "Farmer"
+  },
+  {
+   "id": "emma-parker",
+   "birth": {
+    "date": "4 Nov 1856",
+    "place": "Wallingford, Vermont",
+    "sources": [
+     "src-r12-emma-parker-death"
+    ]
+   },
+   "death": {
+    "date": "1 Apr 1923",
+    "place": "Putney, Vermont",
+    "sources": [
+     "src-r12-emma-parker-death"
+    ]
+   },
+   "notes": "Her daughter’s records say she was born at Danby, which is next to Wallingford. The card gives her death as “April 1 1923”, and the town as her usual residence."
+  },
+  {
+   "id": "ellen-hall",
+   "birth": {
+    "date": "16 Jan 1834",
+    "place": "Plymouth, Vermont",
+    "sources": [
+     "src-r12-ellen-hall-death"
+    ]
+   },
+   "death": {
+    "date": "9 Feb 1916",
+    "place": "Chester, Vermont",
+    "sources": [
+     "src-r12-ellen-hall-death"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "North Street Cemetery, Chester, Vermont",
+    "sources": [
+     "src-r12-ellen-hall-death"
+    ]
+   },
+   "notes": "The certificate writes her husband’s name as Woren or Loren."
+  },
+  {
+   "id": "loring-bemis",
+   "burial": {
+    "date": "",
+    "place": "Chester, Vermont",
+    "sources": [
+     "src-r12-loring-grave"
+    ]
+   },
+   "notes": "His age at death puts his birth in April 1828. Draper’s genealogy of 1900 gives 6 April 1827. The two agree on the season but not the year."
+  },
+  {
+   "id": "elijah-bemis",
+   "birth": {
+    "date": "1804",
+    "place": "Westminster, Massachusetts",
+    "sources": [
+     "src-r12-draper"
+    ]
+   },
+   "death": {
+    "date": "5 Nov 1852",
+    "place": "Troy, New Hampshire",
+    "sources": [
+     "src-r12-draper"
+    ]
+   },
+   "notes": "Draper dates his birth and the family’s move to Troy to the same year."
+  },
+  {
+   "id": "lucy-butler",
+   "birth": {
+    "date": "3 Jun 1800",
+    "place": "Troy, New Hampshire",
+    "sources": [
+     "src-r12-draper"
+    ]
+   },
+   "death": {
+    "date": "Jun 1880",
+    "place": "Troy, New Hampshire",
+    "sources": [
+     "src-r12-draper"
+    ]
+   }
+  },
+  {
+   "id": "josephine-fontaine-1862",
+   "name": "Josephine B. Loren",
+   "birth": {
+    "date": "2 Sep 1862",
+    "place": "Stevens Point, Wisconsin",
+    "sources": [
+     "src-r12-josephine-death"
+    ]
+   },
+   "death": {
+    "date": "20 Aug 1906",
+    "place": "Windham, Vermont",
+    "sources": [
+     "src-r12-josephine-death"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "Drewsville, New Hampshire",
+    "sources": [
+     "src-r12-josephine-death"
+    ]
+   },
+   "story": "Josephine was born in Wisconsin to parents from Canada. She died of cancer at 43, when her youngest daughter Mary was nine. Her husband Dennis gave the facts for her death certificate.",
+   "notes": "The year of birth is worked out from her age at death. Her surname also appears as Larron, Lorren, Loring and Lazzor. The French original may be Laurent or Lauren."
+  },
+  {
+   "id": "henry-ward-1856",
+   "birth": {
+    "date": "10 Nov 1856",
+    "place": "Vermont",
+    "sources": [
+     "src-r12-henry-ward-death"
+    ]
+   },
+   "death": {
+    "date": "16 May 1919",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-r12-henry-ward-death"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "Old Mount Calvary Cemetery, Burlington, Vermont",
+    "sources": [
+     "src-r12-henry-grave"
+    ]
+   },
+   "notes": "His death card gives his name as “(Guerin) Ward”. Guerin may be the French name behind Ward. The card’s age, 63 years, 5 months and 6 days, points to December 1855 instead, and his grave index says 10 November 1854. The 1874 marriage card says Ireland, probably by mistake."
+  },
+  {
+   "id": "delia-ward",
+   "name": "Delia (Adelle) Perrot",
+   "birth": {
+    "date": "about 1836",
+    "place": "",
+    "sources": [
+     "src-r12-delia-ward-death"
+    ]
+   },
+   "death": {
+    "date": "13 Sep 1908",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-r12-delia-ward-death"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "Old Mount Calvary Cemetery, Burlington, Vermont",
+    "sources": [
+     "src-r12-delia-grave"
+    ]
+   },
+   "notes": "Her son’s death card has Adelle Perrot, and her own has her father as Paro. The 1874 card looks like “Benott”. Her card says she was born in New York and her son’s says Canada. Her grave index gives April 1823, which does not fit the censuses."
+  },
+  {
+   "id": "peter-penor",
+   "birth": {
+    "date": "31 Jul 1839",
+    "place": "Trois-Rivières, Quebec, Canada",
+    "sources": [
+     "src-r12-penor-grave",
+     "src-r12-penor-natural"
+    ]
+   },
+   "death": {
+    "date": "10 Mar 1922",
+    "place": "",
+    "sources": [
+     "src-r12-penor-grave"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "Windham Center Cemetery, Windham, Vermont",
+    "sources": [
+     "src-r12-penor-grave"
+    ]
+   },
+   "notes": "His naturalization in 1884 gives 1840 and Three Rivers, Quebec."
+  },
+  {
+   "id": "mary-lessard",
+   "birth": {
+    "date": "about 1844",
+    "place": "Canada",
+    "sources": [
+     "src-r12-penor-1880"
+    ]
+   }
+  },
+  {
+   "id": "louis-boucher-henryville",
+   "birth": {
+    "date": "14 Mar 1830",
+    "place": "Noyan, Quebec, Canada",
+    "sources": [
+     "src-r12-louis-boucher-baptism"
+    ]
+   },
+   "notes": "The baptism says his parents were “de Noyan”, so he was probably born there. He was eight weeks old when he was baptised at Saint-Athanase. A shared tree gives his death as 21 November 1871; the archive keeps the month until the burial is read."
+  },
+  {
+   "id": "mathilde-lanoue",
+   "birth": {
+    "date": "26 Sep 1835",
+    "place": "Saint-Luc, Quebec, Canada",
+    "sources": [
+     "src-r12-mathilde-baptism"
+    ]
+   },
+   "story": "Mathilde was baptised the day she was born. Her grandfather Joseph Lanoue and her grandmother Marie Marthe Dumont stood as godparents.",
+   "notes": "A shared tree says she died on 20 June 1914 at Henryville. The burial record is on the Quebec archives site, which asked for a “verify you are human” check, so it has not been read."
+  },
+  {
+   "id": "jonathan-hall-plymouth",
+   "name": "Jonathan Hall",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "",
+    "place": "Plymouth, Vermont",
+    "sources": [
+     "src-r12-ellen-hall-death"
+    ]
+   }
+  },
+  {
+   "id": "eunice-sprague",
+   "name": "Eunice Sprague",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "",
+    "place": "Plymouth, Vermont",
+    "sources": [
+     "src-r12-ellen-hall-death"
+    ]
+   }
+  },
+  {
+   "id": "madison-fuller",
+   "name": "Joseph Madison Fuller",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "13 Feb 1820",
+    "place": "Putney, Vermont",
+    "sources": [
+     "src-r12-madison-fuller"
+    ]
+   },
+   "death": {
+    "date": "24 Jun 1902",
+    "place": "",
+    "sources": [
+     "src-r12-madison-fuller"
+    ]
+   },
+   "burial": {
+    "date": "",
+    "place": "Mount Pleasant Cemetery, Putney, Vermont",
+    "sources": [
+     "src-r12-madison-fuller"
+    ]
+   },
+   "notes": "His son’s card calls him Madison Fuller. The dates come from an index of a Joseph Madison Fuller at Putney, son of a Joseph Fuller. That he is the same man is likely but not proven."
+  },
+  {
+   "id": "alma-daniels",
+   "name": "Alma Daniels",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "",
+    "place": "North Adams, Massachusetts",
+    "sources": [
+     "src-r12-fred-fuller-death"
+    ]
+   }
+  },
+  {
+   "id": "ezra-b-parker",
+   "name": "Ezra B. Parker",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "",
+    "place": "Mount Holly, Vermont",
+    "sources": [
+     "src-r12-emma-parker-death"
+    ]
+   }
+  },
+  {
+   "id": "angelia-croff",
+   "name": "Angelia Croff",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis"
+  },
+  {
+   "id": "peter-loren",
+   "name": "Peter Loren",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "",
+    "place": "Canada",
+    "sources": [
+     "src-r12-josephine-death"
+    ]
+   }
+  },
+  {
+   "id": "margaret-puchor",
+   "name": "Margaret Puchor",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "",
+    "place": "Canada",
+    "sources": [
+     "src-r12-josephine-death"
+    ]
+   },
+   "notes": "The French original of Puchor has not been found."
+  },
+  {
+   "id": "cynthia-metcalf-1786",
+   "name": "Cynthia Metcalf",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "20 Jan 1786",
+    "place": "Keene, New Hampshire",
+    "sources": [
+     "src-r12-hayward"
+    ]
+   },
+   "death": {
+    "date": "3 Oct 1850",
+    "place": "",
+    "sources": [
+     "src-r12-hayward"
+    ]
+   },
+   "notes": "She married William Barron on 3 March 1818, when her son Zenas was about ten."
+  },
+  {
+   "id": "abijah-metcalf",
+   "name": "Abijah Metcalf",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis"
+  },
+  {
+   "id": "mercy-ellis",
+   "name": "Mercy Ellis",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis"
+  },
+  {
+   "id": "thomas-temple-marlborough",
+   "name": "Thomas Temple",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis"
+  },
+  {
+   "id": "jane-banks",
+   "name": "Jane Banks",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis"
+  },
+  {
+   "id": "edmund-bemis-1765",
+   "name": "Edmund Bemis",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "4 Jun 1765",
+    "place": "Westminster, Massachusetts",
+    "sources": [
+     "src-r12-draper"
+    ]
+   },
+   "death": {
+    "date": "11 Feb 1857",
+    "place": "Marlborough, New Hampshire",
+    "sources": [
+     "src-r12-draper"
+    ]
+   },
+   "occupation": "Farmer",
+   "story": "Edmund moved from Westminster, Massachusetts, to Troy, New Hampshire, in 1804 and bought a farm there. He lived to 91."
+  },
+  {
+   "id": "susannah-graves",
+   "name": "Susannah Graves",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis",
+   "death": {
+    "date": "5 Jan 1848",
+    "place": "Marlborough, New Hampshire",
+    "sources": [
+     "src-r12-draper"
+    ]
+   }
+  },
+  {
+   "id": "peter-graves",
+   "name": "Peter Graves",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis"
+  },
+  {
+   "id": "susannah-hagar",
+   "name": "Susannah Hagar",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis"
+  },
+  {
+   "id": "joseph-butler-1767",
+   "name": "Joseph Butler",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "2 Jun 1767",
+    "place": "Bolton, Massachusetts",
+    "sources": [
+     "src-r12-draper"
+    ]
+   },
+   "death": {
+    "date": "28 Mar 1844",
+    "place": "Troy, New Hampshire",
+    "sources": [
+     "src-r12-draper"
+    ]
+   }
+  },
+  {
+   "id": "parna-temple",
+   "name": "Parna Temple",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "22 Nov 1770",
+    "place": "",
+    "sources": [
+     "src-r12-draper"
+    ]
+   },
+   "death": {
+    "date": "22 May 1832",
+    "place": "Troy, New Hampshire",
+    "sources": [
+     "src-r12-draper"
+    ]
+   }
+  },
+  {
+   "id": "edmund-bemis-captain",
+   "name": "Captain Edmund Bemis",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis",
+   "occupation": "Selectman and assessor; militia officer",
+   "story": "Edmund marched as a lieutenant on the alarm of 19 April 1775 and was commissioned captain five weeks later. In 1777 he marched again, as a sergeant, to reinforce the Northern army.",
+   "notes": "Draper says he commanded a company at Bunker Hill. The muster rolls show him as a captain in Asa Whitcomb’s regiment that summer, but do not mention the battle. Online trees give his dates as 22 October 1732 to 1 December 1807; no record of either has been read."
+  },
+  {
+   "id": "elizabeth-bemis-1777",
+   "name": "Elizabeth, wife of Captain Bemis",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis",
+   "death": {
+    "date": "about 1777",
+    "place": "",
+    "sources": [
+     "src-r12-draper"
+    ]
+   },
+   "notes": "Draper says she was “perhaps” a daughter of Thomas and Elizabeth (Parker) Rand."
+  },
+  {
+   "id": "phillip-bemis",
+   "name": "Phillip Bemis",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "about 1700",
+    "place": "",
+    "sources": [
+     "src-r12-draper"
+    ]
+   },
+   "death": {
+    "date": "after 1782",
+    "place": "",
+    "sources": [
+     "src-r12-draper"
+    ]
+   },
+   "story": "Phillip settled at Westminster, Massachusetts, in 1738. Draper calls him the third permanent settler there."
+  },
+  {
+   "id": "elizabeth-lawrence",
+   "name": "Elizabeth Lawrence",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis"
+  },
+  {
+   "id": "joseph-bemis-2nd",
+   "name": "Joseph Bemis Jr.",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "12 Dec 1651",
+    "place": "Watertown, Massachusetts",
+    "sources": [
+     "src-r12-draper"
+    ]
+   },
+   "notes": "Draper gives him the immigrant’s death date, 7 August 1684, which cannot be right if Phillip was his son. An online tree says 1712 and gives no source."
+  },
+  {
+   "id": "anna-bemis",
+   "name": "Anna, wife of Joseph Bemis Jr.",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis"
+  },
+  {
+   "id": "joseph-bemis-immigrant",
+   "name": "Joseph Bemis of Watertown",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "about 1619",
+    "place": "England",
+    "sources": [
+     "src-r12-draper"
+    ]
+   },
+   "death": {
+    "date": "7 Aug 1684",
+    "place": "Watertown, Massachusetts",
+    "sources": [
+     "src-r12-draper"
+    ]
+   },
+   "notes": "He was at Watertown by 1640."
+  },
+  {
+   "id": "sarah-bemis",
+   "name": "Sarah, wife of Joseph Bemis",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis",
+   "death": {
+    "date": "about 1712",
+    "place": "",
+    "sources": [
+     "src-r12-draper"
+    ]
+   }
+  }
+ ],
+ "parentage": [
+  {
+   "child": "ellen-hall",
+   "father": "jonathan-hall-plymouth",
+   "mother": "eunice-sprague",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Her 1916 death certificate names both, on facts given by a Mrs Harlow of Chester.",
+   "sources": [
+    "src-r12-ellen-hall-death"
+   ]
+  },
+  {
+   "child": "fred-c-fuller",
+   "father": "madison-fuller",
+   "mother": "alma-daniels",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Both are named on his 1925 death card.",
+   "sources": [
+    "src-r12-fred-fuller-death"
+   ]
+  },
+  {
+   "child": "emma-parker",
+   "father": "ezra-b-parker",
+   "mother": "angelia-croff",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Both are named on her 1923 death card. Her daughter Marjorie’s middle initial, A, may be for Angelia.",
+   "sources": [
+    "src-r12-emma-parker-death"
+   ]
+  },
+  {
+   "child": "josephine-fontaine-1862",
+   "father": "peter-loren",
+   "mother": "margaret-puchor",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Both are named on her 1906 death certificate, on facts given by her husband.",
+   "sources": [
+    "src-r12-josephine-death"
+   ]
+  },
+  {
+   "child": "henry-ward-1856",
+   "father": "gabriel-ward",
+   "mother": "delia-ward",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "His 1874 marriage card and his 1919 death card name both parents.",
+   "sources": [
+    "src-r12-henry-ward-death",
+    "src-r2-henry-m-1874",
+    "src-r2-gabriel-census"
+   ]
+  },
+  {
+   "child": "lucretia-metcalf-1840",
+   "father": "oliver-peck",
+   "mother": "lucy-foster",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Her 1920 death card names Oliver Peck and Lucy Foster, and an indexed birth entry has Oliver and Lucy Peck. That Lucy was born Austin is probable.",
+   "sources": [
+    "src-r2-lucretia-d-1920",
+    "src-r2-lucretia-b",
+    "src-r12-peck-marriage"
+   ]
+  },
+  {
+   "child": "zenas-metcalf",
+   "father": null,
+   "mother": "cynthia-metcalf-1786",
+   "fatherGrade": "Unresolved",
+   "motherGrade": "Probable",
+   "why": "The Gilsum history calls him “son of Cynthia” and says nothing of a father.",
+   "sources": [
+    "src-r12-hayward"
+   ]
+  },
+  {
+   "child": "cynthia-metcalf-1786",
+   "father": "abijah-metcalf",
+   "mother": "mercy-ellis",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Gilsum history names them twice, under Metcalf and under Barron.",
+   "sources": [
+    "src-r12-hayward"
+   ]
+  },
+  {
+   "child": "martha-temple",
+   "father": "thomas-temple-marlborough",
+   "mother": "jane-banks",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Gilsum history and the Temple genealogy agree. The index of her death names her father as Ebenezer Temple instead, so this is not proven.",
+   "sources": [
+    "src-r12-hayward",
+    "src-r12-temple-site",
+    "src-r12-martha-death"
+   ]
+  },
+  {
+   "child": "loring-bemis",
+   "father": "elijah-bemis",
+   "mother": "lucy-butler",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "His 1901 death card names both and says he was born at Troy. Draper’s genealogy lists him as their son, with the same wife and wedding date.",
+   "sources": [
+    "src-r2-loring-d-1901",
+    "src-r2-elijah-m-1822",
+    "src-r12-draper"
+   ]
+  },
+  {
+   "child": "elijah-bemis",
+   "father": "edmund-bemis-1765",
+   "mother": "susannah-graves",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Draper’s Bemis genealogy (1900). No original record has been read.",
+   "sources": [
+    "src-r12-draper"
+   ]
+  },
+  {
+   "child": "susannah-graves",
+   "father": "peter-graves",
+   "mother": "susannah-hagar",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Draper’s Bemis genealogy (1900). No original record has been read.",
+   "sources": [
+    "src-r12-draper"
+   ]
+  },
+  {
+   "child": "lucy-butler",
+   "father": "joseph-butler-1767",
+   "mother": "parna-temple",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Draper’s Bemis genealogy (1900). No original record has been read.",
+   "sources": [
+    "src-r12-draper"
+   ]
+  },
+  {
+   "child": "edmund-bemis-1765",
+   "father": "edmund-bemis-captain",
+   "mother": "elizabeth-bemis-1777",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Draper’s Bemis genealogy (1900). No original record has been read.",
+   "sources": [
+    "src-r12-draper"
+   ]
+  },
+  {
+   "child": "edmund-bemis-captain",
+   "father": "phillip-bemis",
+   "mother": "elizabeth-lawrence",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Draper’s Bemis genealogy (1900). No original record has been read.",
+   "sources": [
+    "src-r12-draper"
+   ]
+  },
+  {
+   "child": "phillip-bemis",
+   "father": "joseph-bemis-2nd",
+   "mother": "anna-bemis",
+   "fatherGrade": "Possible",
+   "motherGrade": "Probable",
+   "why": "A deed of 1740, quoted by Draper, passes on the land of “my honored father and mother, Joseph and Anna Bemis”. Draper thought the seller was “probably Philip”. He assumed that this Joseph was the one born in 1651, who would have been about 48 when Phillip was born. A generation could be missing.",
+   "sources": [
+    "src-r12-draper"
+   ]
+  },
+  {
+   "child": "joseph-bemis-2nd",
+   "father": "joseph-bemis-immigrant",
+   "mother": "sarah-bemis",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Draper’s Bemis genealogy (1900). No original record has been read.",
+   "sources": [
+    "src-r12-draper"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "edmund-bemis-1765",
+   "b": "susannah-graves",
+   "date": "6 Apr 1797",
+   "place": "",
+   "grade": "Probable",
+   "why": "Draper’s genealogy.",
+   "sources": [
+    "src-r12-draper"
+   ]
+  },
+  {
+   "a": "joseph-butler-1767",
+   "b": "parna-temple",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Draper’s genealogy.",
+   "sources": [
+    "src-r12-draper"
+   ]
+  },
+  {
+   "a": "edmund-bemis-captain",
+   "b": "elizabeth-bemis-1777",
+   "date": "1760",
+   "place": "",
+   "grade": "Probable",
+   "why": "Draper’s genealogy.",
+   "sources": [
+    "src-r12-draper"
+   ]
+  },
+  {
+   "a": "phillip-bemis",
+   "b": "elizabeth-lawrence",
+   "date": "21 Nov 1723",
+   "place": "",
+   "grade": "Probable",
+   "why": "Draper’s genealogy.",
+   "sources": [
+    "src-r12-draper"
+   ]
+  },
+  {
+   "a": "joseph-bemis-2nd",
+   "b": "anna-bemis",
+   "date": "",
+   "place": "",
+   "grade": "Possible",
+   "why": "Draper’s genealogy.",
+   "sources": [
+    "src-r12-draper"
+   ]
+  },
+  {
+   "a": "joseph-bemis-immigrant",
+   "b": "sarah-bemis",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Draper’s genealogy.",
+   "sources": [
+    "src-r12-draper"
+   ]
+  },
+  {
+   "a": "jonathan-hall-plymouth",
+   "b": "eunice-sprague",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple on their daughter’s death certificate.",
+   "sources": [
+    "src-r12-ellen-hall-death"
+   ]
+  },
+  {
+   "a": "madison-fuller",
+   "b": "alma-daniels",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple on their son’s death card.",
+   "sources": [
+    "src-r12-fred-fuller-death"
+   ]
+  },
+  {
+   "a": "ezra-b-parker",
+   "b": "angelia-croff",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple on their daughter’s death card.",
+   "sources": [
+    "src-r12-emma-parker-death"
+   ]
+  },
+  {
+   "a": "peter-loren",
+   "b": "margaret-puchor",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "Named as a couple on their daughter’s death certificate.",
+   "sources": [
+    "src-r12-josephine-death"
+   ]
+  },
+  {
+   "a": "abijah-metcalf",
+   "b": "mercy-ellis",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "The Gilsum history.",
+   "sources": [
+    "src-r12-hayward"
+   ]
+  },
+  {
+   "a": "thomas-temple-marlborough",
+   "b": "jane-banks",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "The Gilsum history and the Temple genealogy.",
+   "sources": [
+    "src-r12-hayward",
+    "src-r12-temple-site"
+   ]
+  },
+  {
+   "a": "zenas-metcalf",
+   "b": "martha-temple",
+   "date": "25 Mar 1832",
+   "place": "Gilsum, New Hampshire",
+   "grade": "Probable",
+   "why": "Date from the Temple genealogy. The state card is too faint to read the year.",
+   "sources": [
+    "src-r12-temple-site",
+    "src-r2-zenas-m-1834"
+   ]
+  },
+  {
+   "a": "oliver-peck",
+   "b": "lucy-foster",
+   "date": "18 Oct 1818",
+   "place": "Weston, Vermont",
+   "grade": "Probable",
+   "why": "Index entry for Oliver Peck and Lucy Austin.",
+   "sources": [
+    "src-r12-peck-marriage"
+   ]
+  },
+  {
+   "a": "george-w-metcalf-1836",
+   "b": "lucretia-metcalf-1840",
+   "date": "1 Jan 1856",
+   "place": "",
+   "grade": "Probable",
+   "why": "The Gilsum history.",
+   "sources": [
+    "src-r12-hayward"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-r12-alarm",
+   "type": "other",
+   "date": "19 Apr 1775",
+   "year": 1775,
+   "place": "Westminster, Massachusetts",
+   "people": [
+    "edmund-bemis-captain"
+   ],
+   "title": "Lieutenant Bemis marches on the alarm",
+   "text": "Edmund Bemis marched from Westminster to Cambridge after the fighting at Lexington and Concord. He was commissioned captain on 26 May.",
+   "sources": [
+    "src-r12-mass-soldiers"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r12-troy",
+   "type": "other",
+   "date": "1804",
+   "year": 1804,
+   "place": "Troy, New Hampshire",
+   "people": [
+    "edmund-bemis-1765",
+    "susannah-graves",
+    "elijah-bemis"
+   ],
+   "title": "The Bemises move to Troy",
+   "text": "Edmund and Susannah Bemis left Westminster, Massachusetts, and bought a farm at Troy, New Hampshire.",
+   "sources": [
+    "src-r12-draper"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r12-north",
+   "type": "other",
+   "date": "18 Aug 1930",
+   "year": 1930,
+   "place": "Burlington, Vermont",
+   "people": [
+    "arsene-boucher-1865"
+   ],
+   "title": "North Street is photographed",
+   "text": "A photographer recording street work caught Arsène Boucher’s funeral home at the edge of the picture.",
+   "sources": [
+    "src-r12-mcallister"
+   ],
+   "artifact": "art-r12-north",
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r12-ellen-hall-death",
+   "title": "Death certificate of Ellen Hall Bemis",
+   "type": "death",
+   "date": "9 Feb 1916",
+   "repository": "FamilySearch",
+   "reference": "Chester, Vermont, marriages and deaths 1903–1950, image 726",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899D-MKWS",
+   "level": "original image",
+   "quote": "“Ellen Hall Bemis … Widowed … January 16 1834 … Name of Father Jonathan Hall … Maiden name of Mother Eunice Sprague”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-josephine-death",
+   "title": "Death certificate of Josephine B. Fontaine",
+   "type": "death",
+   "date": "20 Aug 1906",
+   "repository": "FamilySearch",
+   "reference": "Windham, Vermont, births, marriages, deaths 1905–1912, vol. 7, image 159",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-8996-QSCZ",
+   "level": "original image",
+   "quote": "“Josephine B Fontaine … Birthplace Stevens Point, Wis. … Name of Father Peter Loren … Maiden name of Mother Margaret Puchor”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-fred-fuller-death",
+   "title": "Death card of Fred C. Fuller",
+   "type": "death",
+   "date": "3 Mar 1925",
+   "repository": "FamilySearch",
+   "reference": "Vermont vital records, film 004928054, image 396",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-G51F-5D",
+   "level": "original image",
+   "quote": "“Fred C. Fuller … Date of Birth Sept 26, 1856 … Father’s Name Madison Fuller … Mother’s Maiden Name Alma Daniels”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-emma-parker-death",
+   "title": "Death card of Emma Parker Fuller",
+   "type": "death",
+   "date": "1 Apr 1923",
+   "repository": "FamilySearch",
+   "reference": "Vermont vital records, film 004928054, image 308",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-951F-9QP",
+   "level": "original image",
+   "quote": "“Emma Parker Fuller … Nov 4 1856 … Birthplace Wallingford Vt … Father’s Name Ezra B Parker … Mother’s Maiden Name Angelia Croff”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-henry-ward-death",
+   "title": "Death card of Henry (Guerin) Ward",
+   "type": "death",
+   "date": "16 May 1919",
+   "repository": "FamilySearch",
+   "reference": "Vermont vital records, film 007011690, image 940",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-8979-JTW8",
+   "level": "original image",
+   "quote": "“(Guerin) Ward, Henry … Barber … Father’s Name Gabriel Ward … Mother’s Maiden Name Adelle Perrot”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-delia-ward-death",
+   "title": "Death card of Delia Ward",
+   "type": "death",
+   "date": "13 Sep 1908",
+   "repository": "FamilySearch",
+   "reference": "Vermont vital records, film 004358913, image 775",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6SJS-SKR",
+   "level": "original image",
+   "quote": "“Delia Ward … Age 72 Yrs. 5 [Mos.] … Birthplace New York … Father’s Name Paro … Abair”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-louis-boucher-baptism",
+   "title": "Baptism of Louis Boucher",
+   "type": "baptism",
+   "date": "9 May 1830",
+   "repository": "FamilySearch",
+   "reference": "Saint-Athanase registers, 1823–1831, image 508, entry 100",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-71YL",
+   "level": "original image",
+   "quote": "“Louis né le quatorze Mars de la même année du légitime mariage de Alexandre Boucher cultivateur et de Desanges Houle de Noyan”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-mathilde-baptism",
+   "title": "Baptism of Mathilde Lanoue",
+   "type": "baptism",
+   "date": "26 Sep 1835",
+   "repository": "FamilySearch",
+   "reference": "Saint-Luc registers, 1822–1869, image 334",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899Q-MPQY",
+   "level": "original image",
+   "quote": "“… baptisé Matilde, née ce jour d’hui, du légitime mariage de Médard Lanoue, cultivateur et d’Ursule Phaneuf”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-mathilde-tree",
+   "title": "Mathilde Lanoue in the FamilySearch shared tree",
+   "type": "tree",
+   "date": "read 2026",
+   "repository": "FamilySearch",
+   "reference": "Person KZQ1-5ZG; cites a Henryville burial of 22 June 1914 held by BAnQ",
+   "url": "https://www.familysearch.org/en/tree/person/sources/KZQ1-5ZG",
+   "level": "user tree",
+   "quote": "Summary: died 20 June 1914 and was buried on 22 June at Henryville. The BAnQ image has not been seen.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-draper",
+   "title": "History and Genealogy of the Bemis Family",
+   "type": "book",
+   "date": "1900",
+   "repository": "Internet Archive",
+   "reference": "Draper, pp. 4–6 and 20–21",
+   "url": "https://archive.org/details/bemishistorygene00drap",
+   "level": "published genealogy",
+   "quote": "“Captain Bemis commanded a Company at the Battle of Bunker Hill.”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-hayward",
+   "title": "History of the Town of Gilsum",
+   "type": "book",
+   "date": "1881",
+   "repository": "Internet Archive",
+   "reference": "Hayward, Barron family pp. 260–261 and Metcalf family p. 365",
+   "url": "https://archive.org/details/historyoftownofg00hayw",
+   "level": "published town history",
+   "quote": "“Zenas De Calvus Metcalf son of Cynthia, was b. Keene 1808”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-mass-soldiers",
+   "title": "Massachusetts Soldiers and Sailors of the Revolutionary War",
+   "type": "book",
+   "date": "1896",
+   "repository": "Internet Archive",
+   "reference": "Volume 1, Bemis, Edmund, Westminster",
+   "url": "https://archive.org/details/masssoldiers01bostrich",
+   "level": "published abstract of muster rolls",
+   "quote": "“BEMIS, EDMUND, Westminster. Lieutenant, Capt. Noah Miles’s co. … also, Captain, Col. Asa Whitcomb’s (Worcester Co.) regt. … commissioned May 26, 1775”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-temple-site",
+   "title": "Thomas Temple and Jane Banks",
+   "type": "website",
+   "date": "read 2026",
+   "repository": "Temple Genealogy",
+   "reference": "Family page 2802",
+   "url": "https://www.temple-genealogy.com/b2802.htm",
+   "level": "website",
+   "quote": "Summary: lists Martha Hill Temple, born at Marlborough, New Hampshire, on 5 January 1811, who married Zenas Metcalf at Gilsum on 25 March 1832.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-mcallister",
+   "title": "Looking west on North Street",
+   "type": "photograph",
+   "date": "18 Aug 1930",
+   "repository": "University of Vermont, Historic Burlington Project",
+   "reference": "Photograph by Louis McAllister",
+   "url": "https://www.uvm.edu/~hp206/2005oldnorthend/Evans/fullimage4.html",
+   "level": "photograph on a university site",
+   "quote": "“Looking West on North St between Lafountain St and Rose St 8/18/30”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-arthur-jr-photo",
+   "title": "Arthur H. Bemis Jr., obituary page",
+   "type": "obituary",
+   "date": "Oct 2021",
+   "repository": "Forastiere Family Funeral & Cremation",
+   "reference": "Online obituary with photograph",
+   "url": "https://www.forastiere.com/obituaries/Arthur-H-Bemis-Jr?obId=43143010",
+   "level": "web page",
+   "quote": "",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-hugh-f-grave",
+   "title": "Grave of Hugh Fenwick Bemis",
+   "type": "index",
+   "date": "1979",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6XS2-27DB",
+   "level": "index only",
+   "quote": "Hugh Fenwick Bemis, 14 September 1913 – 31 December 1979, Saint Charles Cemetery, Westminster",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-emma-death",
+   "title": "Death of Emma Metcalf Bemis",
+   "type": "index",
+   "date": "8 Sep 1995",
+   "repository": "FamilySearch",
+   "reference": "Vermont vital records index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:KNMG-BJM",
+   "level": "index only",
+   "quote": "Emma Metcalf Bemis, born 20 August 1914 at Westminster, died 8 September 1995 at Burlington",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-emma-grave",
+   "title": "Grave of Emma Metcalf Bemis",
+   "type": "index",
+   "date": "1995",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6XS2-27DT",
+   "level": "index only",
+   "quote": "Emma Bemis, Saint Charles Cemetery, Westminster",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-mary-grave",
+   "title": "Grave of Mary Fontaine Bemis",
+   "type": "index",
+   "date": "1997",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6XS2-276M",
+   "level": "index only",
+   "quote": "Mary Bemis, 3 October 1896 – 2 October 1997, Saint Charles Cemetery, Westminster",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-loring-grave",
+   "title": "Grave of Loring Bemis",
+   "type": "index",
+   "date": "1901",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:68J4-7829",
+   "level": "index only",
+   "quote": "Loring Bemis, buried at Chester, Vermont",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-hattie-birth",
+   "title": "Birth of Hattie Ward",
+   "type": "index",
+   "date": "1 Nov 1874",
+   "repository": "FamilySearch",
+   "reference": "Vermont vital records index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:KN3S-9NZ",
+   "level": "index only",
+   "quote": "Hattie Ward, born 1 November 1874, Burlington",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-henry-grave",
+   "title": "Grave of Henry Ward",
+   "type": "index",
+   "date": "1919",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:QVVP-NTQD",
+   "level": "index only",
+   "quote": "Henry Ward, born 10 November 1854, Old Mount Calvary Cemetery, Burlington",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-delia-grave",
+   "title": "Grave of Delia Ward",
+   "type": "index",
+   "date": "1908",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:QVVP-NTQ4",
+   "level": "index only",
+   "quote": "Delia Ward, born April 1823, Old Mount Calvary Cemetery, Burlington",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-raymond-death",
+   "title": "Death of Raymond D. Metcalf",
+   "type": "index",
+   "date": "26 Apr 1952",
+   "repository": "FamilySearch",
+   "reference": "Vermont vital records index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:VNRV-JS9",
+   "level": "index only",
+   "quote": "Raymond D. Metcalf, born 1 September 1886, died 26 April 1952 at Bellows Falls",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-raymond-grave",
+   "title": "Grave of Raymond Daniel Metcalf",
+   "type": "index",
+   "date": "1952",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:Q243-N3XM",
+   "level": "index only",
+   "quote": "Raymond Daniel Metcalf, Westminster New Cemetery",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-martha-grave",
+   "title": "Grave of Martha Temple Metcalf",
+   "type": "index",
+   "date": "1871",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:QVGN-S8Z3",
+   "level": "index only",
+   "quote": "Martha Metcalf, born 5 January 1811, died 18 March 1871, Old Westminster Cemetery",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-martha-death",
+   "title": "Death of Martha Metcalf",
+   "type": "index",
+   "date": "18 Mar 1871",
+   "repository": "FamilySearch",
+   "reference": "Vermont town records index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:QPQD-1JGK",
+   "level": "index only",
+   "quote": "Martha Metcalf, father Ebenezer Temple",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-madison-fuller",
+   "title": "Death of Joseph Madison Fuller",
+   "type": "index",
+   "date": "24 Jun 1902",
+   "repository": "FamilySearch",
+   "reference": "Vermont vital records index, son’s entry",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:KFYZ-4PH",
+   "level": "index only",
+   "quote": "Fred C. Fuller’s father, Madison Fuller, with mother Alma Daniels",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-peck-marriage",
+   "title": "Marriage of Oliver Peck and Lucy Austin",
+   "type": "index",
+   "date": "18 Oct 1818",
+   "repository": "FamilySearch",
+   "reference": "Vermont vital records index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:XFFK-2PG",
+   "level": "index only",
+   "quote": "Oliver Peck and Lucy Austin, Weston, Vermont",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-lucy-grave",
+   "title": "Grave of Lucy Austin Peck",
+   "type": "index",
+   "date": "1889",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:73RV-ZQMM",
+   "level": "index only",
+   "quote": "Lucy Austin Peck, 1801–1889, Maple Grove Cemetery, Weston",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-penor-natural",
+   "title": "Naturalization of Peter Penor",
+   "type": "index",
+   "date": "20 Aug 1884",
+   "repository": "FamilySearch",
+   "reference": "Naturalization index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:6PKJ-V3CM",
+   "level": "index only",
+   "quote": "Peter Penor, born 1840 at Three Rivers, Quebec",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-penor-grave",
+   "title": "Grave of Peter Penor",
+   "type": "index",
+   "date": "1922",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:QGKM-P8LP",
+   "level": "index only",
+   "quote": "Peter Penor, 31 July 1839 – 10 March 1922, Windham Center Cemetery",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-penor-1880",
+   "title": "Penor household, Windham",
+   "type": "index",
+   "date": "1880",
+   "repository": "FamilySearch",
+   "reference": "1880 census index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:M8WV-QSN",
+   "level": "index only",
+   "quote": "Peter and Mary Penor, she born about 1844 in Canada; children Rose E., Aleck E., Frederick C., Frank B., Collins L., William O. and others",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r12-ezra-1913",
+   "title": "Death of Ezra B. Parker",
+   "type": "index",
+   "date": "9 May 1913",
+   "repository": "FamilySearch",
+   "reference": "Vermont town records index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:QPQL-CMS4",
+   "level": "index only",
+   "quote": "Ezra B. Parker, died 9 May 1913, Vermont",
+   "accessed": "2026-12-26"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r12-hugh",
+   "file": "bemis-hugh-raymond-portrait.jpg",
+   "title": "Hugh Raymond Bemis",
+   "date": "published 2023",
+   "reference": "Obituary photograph",
+   "imageNumber": "",
+   "summary": "The photograph that ran with Hugh’s obituary.",
+   "facts": [
+    "His Red Sox cap matches the obituary, which calls the team his beloved"
+   ],
+   "transcription": "",
+   "translation": null,
+   "people": [
+    "hugh-raymond-bemis-1935"
+   ],
+   "place": "",
+   "source": "src-obit-hugh-bemis-2023",
+   "related": []
+  },
+  {
+   "id": "art-r12-arthur",
+   "file": "bemis-arthur-jr-portrait.jpg",
+   "title": "Arthur H. Bemis Jr.",
+   "date": "published 2021",
+   "reference": "Online obituary with photograph",
+   "imageNumber": "",
+   "summary": "The photograph that ran with Arthur’s obituary. He was Hugh Raymond’s uncle.",
+   "facts": [
+    "He served in the Army during the Korean War"
+   ],
+   "transcription": "",
+   "translation": null,
+   "people": [
+    "arthur-h-bemis-jr-1928"
+   ],
+   "place": "",
+   "source": "src-r12-arthur-jr-photo",
+   "related": []
+  },
+  {
+   "id": "art-r12-north",
+   "file": "boucher-north-street-1930.jpg",
+   "title": "North Street, with the Boucher funeral home",
+   "date": "18 Aug 1930",
+   "reference": "Photograph by Louis McAllister",
+   "imageNumber": "",
+   "summary": "Street work on North Street in Burlington. The building at the far left is number 169, where Arsène Boucher had his business.",
+   "facts": [
+    "The university’s caption reads the sign as “A. Boucher – Funeral Director”",
+    "Directories have Arsène there from 1902, first as a barber",
+    "Photograph by Louis McAllister, shown on a University of Vermont site. Nobody in it is named"
+   ],
+   "transcription": "“Looking West on North St between Lafountain St and Rose St 8/18/30”",
+   "translation": null,
+   "people": [
+    "arsene-boucher-1865"
+   ],
+   "place": "Burlington, Vermont",
+   "source": "src-r12-mcallister",
+   "related": []
+  },
+  {
+   "id": "art-r12-ellen",
+   "file": "bemis-ellen-hall-death-1916.jpg",
+   "title": "Ellen Hall Bemis dies at Chester",
+   "date": "9 Feb 1916",
+   "reference": "Chester, Vermont, marriages and deaths 1903–1950, image 726",
+   "imageNumber": "3QS7-899D-MKWS",
+   "summary": "The record that names Ellen’s parents.",
+   "facts": [
+    "She was 82",
+    "Her parents were both born at Plymouth, Vermont"
+   ],
+   "transcription": "“Ellen Hall Bemis … Widowed … January 16 1834 … Name of Father Jonathan Hall … Maiden name of Mother Eunice Sprague”",
+   "translation": null,
+   "people": [
+    "ellen-hall",
+    "jonathan-hall-plymouth",
+    "eunice-sprague"
+   ],
+   "place": "Chester, Vermont",
+   "source": "src-r12-ellen-hall-death",
+   "related": []
+  },
+  {
+   "id": "art-r12-jo",
+   "file": "bemis-josephine-loren-death-1906.jpg",
+   "title": "Josephine Fontaine dies at Windham",
+   "date": "20 Aug 1906",
+   "reference": "Windham, Vermont, births, marriages, deaths 1905–1912, vol. 7, image 159",
+   "imageNumber": "3QS7-8996-QSCZ",
+   "summary": "The record that settles Josephine’s surname and birthplace.",
+   "facts": [
+    "Her husband Dennis gave the facts",
+    "She was buried at Drewsville, New Hampshire"
+   ],
+   "transcription": "“Josephine B Fontaine … Birthplace Stevens Point, Wis. … Name of Father Peter Loren … Maiden name of Mother Margaret Puchor”",
+   "translation": null,
+   "people": [
+    "josephine-fontaine-1862",
+    "peter-loren",
+    "margaret-puchor",
+    "dennis-b-fontaine-1861"
+   ],
+   "place": "Windham, Vermont",
+   "source": "src-r12-josephine-death",
+   "related": []
+  },
+  {
+   "id": "art-r12-fred",
+   "file": "bemis-fred-fuller-death-1925.jpg",
+   "title": "Fred C. Fuller’s death card",
+   "date": "3 Mar 1925",
+   "reference": "Vermont vital records, film 004928054, image 396",
+   "imageNumber": "33SQ-G51F-5D",
+   "summary": "It names his parents, Madison Fuller and Alma Daniels.",
+   "facts": [
+    "He was a farmer at Putney",
+    "His mother came from North Adams, Massachusetts"
+   ],
+   "transcription": "“Fred C. Fuller … Date of Birth Sept 26, 1856 … Father’s Name Madison Fuller … Mother’s Maiden Name Alma Daniels”",
+   "translation": null,
+   "people": [
+    "fred-c-fuller",
+    "madison-fuller",
+    "alma-daniels"
+   ],
+   "place": "Brattleboro, Vermont",
+   "source": "src-r12-fred-fuller-death",
+   "related": []
+  },
+  {
+   "id": "art-r12-emma",
+   "file": "bemis-emma-parker-death-1923.jpg",
+   "title": "Emma Parker Fuller’s death card",
+   "date": "1 Apr 1923",
+   "reference": "Vermont vital records, film 004928054, image 308",
+   "imageNumber": "33S7-951F-9QP",
+   "summary": "It names her parents, Ezra B. Parker and Angelia Croff.",
+   "facts": [
+    "She was born at Wallingford, Vermont",
+    "Her father came from Mount Holly"
+   ],
+   "transcription": "“Emma Parker Fuller … Nov 4 1856 … Birthplace Wallingford Vt … Father’s Name Ezra B Parker … Mother’s Maiden Name Angelia Croff”",
+   "translation": null,
+   "people": [
+    "emma-parker",
+    "ezra-b-parker",
+    "angelia-croff"
+   ],
+   "place": "Putney, Vermont",
+   "source": "src-r12-emma-parker-death",
+   "related": []
+  },
+  {
+   "id": "art-r12-henry",
+   "file": "boucher-henry-ward-death-1919.jpg",
+   "title": "Henry (Guerin) Ward’s death card",
+   "date": "16 May 1919",
+   "reference": "Vermont vital records, film 007011690, image 940",
+   "imageNumber": "3QS7-8979-JTW8",
+   "summary": "It gives Henry a second surname, Guerin, and names his mother as Adelle Perrot.",
+   "facts": [
+    "He was still a barber"
+   ],
+   "transcription": "“(Guerin) Ward, Henry … Barber … Father’s Name Gabriel Ward … Mother’s Maiden Name Adelle Perrot”",
+   "translation": null,
+   "people": [
+    "henry-ward-1856",
+    "gabriel-ward",
+    "delia-ward"
+   ],
+   "place": "Burlington, Vermont",
+   "source": "src-r12-henry-ward-death",
+   "related": []
+  },
+  {
+   "id": "art-r12-louis",
+   "file": "boucher-louis-baptism-1830.jpg",
+   "title": "Louis Boucher is baptised",
+   "date": "9 May 1830",
+   "reference": "Saint-Athanase registers, 1823–1831, image 508, entry 100",
+   "imageNumber": "3QS7-899Q-71YL",
+   "summary": "Arsène Boucher’s father, baptised eight weeks after his birth.",
+   "facts": [
+    "His father was away",
+    "His godfather was Louis Houle"
+   ],
+   "transcription": "“Louis né le quatorze Mars de la même année du légitime mariage de Alexandre Boucher cultivateur et de Desanges Houle de Noyan”",
+   "translation": "“… Louis, born on the fourteenth of March of the same year of the lawful marriage of Alexandre Boucher, farmer, and of Desanges Houle, of Noyan”",
+   "people": [
+    "louis-boucher-henryville",
+    "alexandre-boucher",
+    "desanges-houle"
+   ],
+   "place": "Saint-Athanase, Quebec, Canada",
+   "source": "src-r12-louis-boucher-baptism",
+   "related": []
+  },
+  {
+   "id": "art-r12-mathilde",
+   "file": "boucher-mathilde-lanoue-baptism-1835.jpg",
+   "title": "Mathilde Lanoue is baptised",
+   "date": "26 Sep 1835",
+   "reference": "Saint-Luc registers, 1822–1869, image 334",
+   "imageNumber": "3QS7-899Q-MPQY",
+   "summary": "Arsène Boucher’s mother, baptised on the day she was born.",
+   "facts": [
+    "Two of her grandparents were the godparents"
+   ],
+   "transcription": "“… baptisé Matilde, née ce jour d’hui, du légitime mariage de Médard Lanoue, cultivateur et d’Ursule Phaneuf”",
+   "translation": "“… baptised Matilde, born today, of the lawful marriage of Médard Lanoue, farmer, and of Ursule Phaneuf”",
+   "people": [
+    "mathilde-lanoue",
+    "medard-lanoue",
+    "ursule-phaneuf"
+   ],
+   "place": "Saint-Luc, Quebec, Canada",
+   "source": "src-r12-mathilde-baptism",
+   "related": []
+  }
+ ],
+ "leads": [
+  {
+   "id": "lead-r12-mathilde-death",
+   "child": "mathilde-lanoue",
+   "role": "death",
+   "name": "Burial of Mathilde Lanoue, 22 June 1914",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "Mathilde may have died at Henryville on 20 June 1914, aged 78.",
+   "caution": "The date comes from a shared tree. It cites a burial that has not been seen here.",
+   "settle": "The Henryville register for June 1914, on the BAnQ website.",
+   "sources": [
+    "src-r12-mathilde-tree"
+   ]
+  },
+  {
+   "id": "lead-r12-ezra-parker",
+   "child": "ezra-b-parker",
+   "role": "death",
+   "name": "An Ezra B. Parker who died in 1913",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "Emma’s father may be the Ezra B. Parker who died in Vermont on 9 May 1913.",
+   "caution": "Only an index line has been seen. It has not been tied to Emma.",
+   "settle": "His death certificate, for a birthplace of Mount Holly and a wife named Croff.",
+   "sources": [
+    "src-r12-ezra-1913"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Westminster, Massachusetts",
+   "lat": 42.55,
+   "lon": -71.91
+  },
+  {
+   "name": "Watertown, Massachusetts",
+   "lat": 42.37,
+   "lon": -71.18
+  },
+  {
+   "name": "Marlborough, New Hampshire",
+   "lat": 42.9,
+   "lon": -72.21
+  },
+  {
+   "name": "Keene, New Hampshire",
+   "lat": 42.93,
+   "lon": -72.28
+  },
+  {
+   "name": "Bolton, Massachusetts",
+   "lat": 42.43,
+   "lon": -71.61
+  },
+  {
+   "name": "North Adams, Massachusetts",
+   "lat": 42.7,
+   "lon": -73.11
+  },
+  {
+   "name": "Brattleboro, Vermont",
+   "lat": 42.85,
+   "lon": -72.56
+  },
+  {
+   "name": "Wallingford, Vermont",
+   "lat": 43.47,
+   "lon": -72.98
+  },
+  {
+   "name": "Mount Holly, Vermont",
+   "lat": 43.45,
+   "lon": -72.82
+  },
+  {
+   "name": "Stevens Point, Wisconsin",
+   "lat": 44.52,
+   "lon": -89.57
+  },
+  {
+   "name": "Drewsville, New Hampshire",
+   "lat": 43.13,
+   "lon": -72.39
+  },
+  {
+   "name": "Trois-Rivières, Quebec, Canada",
+   "lat": 46.34,
+   "lon": -72.54
+  },
+  {
+   "name": "Noyan, Quebec, Canada",
+   "lat": 45.07,
+   "lon": -73.29
+  },
+  {
+   "name": "Saint-Luc, Quebec, Canada",
+   "lat": 45.37,
+   "lon": -73.3
+  },
+  {
+   "name": "Saint-Athanase, Quebec, Canada",
+   "lat": 45.31,
+   "lon": -73.24
+  },
+  {
+   "name": "Saint Charles Cemetery, Westminster, Vermont",
+   "lat": 43.09,
+   "lon": -72.45
+  },
+  {
+   "name": "Old Mount Calvary Cemetery, Burlington, Vermont",
+   "lat": 44.49,
+   "lon": -73.2
+  },
+  {
+   "name": "Old Westminster Cemetery, Westminster, Vermont",
+   "lat": 43.08,
+   "lon": -72.46
+  },
+  {
+   "name": "Westminster New Cemetery, Westminster, Vermont",
+   "lat": 43.08,
+   "lon": -72.46
+  },
+  {
+   "name": "Maple Grove Cemetery, Weston, Vermont",
+   "lat": 43.29,
+   "lon": -72.79
+  },
+  {
+   "name": "Mount Pleasant Cemetery, Putney, Vermont",
+   "lat": 42.97,
+   "lon": -72.52
+  },
+  {
+   "name": "North Street Cemetery, Chester, Vermont",
+   "lat": 43.27,
+   "lon": -72.6
+  },
+  {
+   "name": "Windham Center Cemetery, Windham, Vermont",
+   "lat": 43.18,
+   "lon": -72.73
+  }
+ ],
+ "openSlots": [
+  {
+   "person": "jonathan-hall-plymouth",
+   "missing": "father and mother",
+   "nextRecord": "Plymouth, Vermont, town records. A shared tree suggests Nathan Hall and Ruth Johnson."
+  },
+  {
+   "person": "eunice-sprague",
+   "missing": "father and mother",
+   "nextRecord": "Plymouth, Vermont, town records. A shared tree suggests Nathan Sprague and Celia Josselyn."
+  },
+  {
+   "person": "madison-fuller",
+   "missing": "father and mother",
+   "nextRecord": "Putney, Vermont, town records, for a Joseph Fuller."
+  },
+  {
+   "person": "ezra-b-parker",
+   "missing": "father and mother",
+   "nextRecord": "Mount Holly, Vermont, town records."
+  },
+  {
+   "person": "peter-loren",
+   "missing": "father and mother",
+   "nextRecord": "The 1860 census of Portage County, Wisconsin, then his marriage to Margaret Puchor."
+  },
+  {
+   "person": "zenas-metcalf",
+   "missing": "father",
+   "nextRecord": "Keene, New Hampshire, court and town records for 1808. The father may never have been recorded."
+  },
+  {
+   "person": "abijah-metcalf",
+   "missing": "father and mother",
+   "nextRecord": "Keene and Topsfield records."
+  },
+  {
+   "person": "thomas-temple-marlborough",
+   "missing": "father and mother",
+   "nextRecord": "Marlborough, New Hampshire, town history. A shared tree suggests Ebenezer Temple and Olive Gibbs."
+  },
+  {
+   "person": "joseph-butler-1767",
+   "missing": "father and mother",
+   "nextRecord": "Bolton, Massachusetts, vital records."
+  },
+  {
+   "person": "peter-graves",
+   "missing": "father and mother",
+   "nextRecord": "Westminster, Massachusetts, vital records."
+  },
+  {
+   "person": "delia-ward",
+   "missing": "father and mother",
+   "nextRecord": "Her death card has only surnames, Paro and Abair. Her marriage about 1853 should give more."
+  },
+  {
+   "person": "joseph-bemis-2nd",
+   "missing": "a check on whether a generation is missing",
+   "nextRecord": "Watertown and Cambridge records, 1675 to 1700, for a Joseph and Anna Bemis with children Joseph, Mary, Phillip and Thomas."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Are there photographs of the Bemis family?",
+   "checked": "Obituaries of Hugh R. and Arthur Jr.; FamilySearch tree portraits for the Bemis, Metcalf, Ward and Fontaine lines; the Gilsum and Bemis books; web searches for the Metcalf and Boucher families, René Boucher and Jean Bemis Preston.",
+   "result": "Partly",
+   "detail": "Found: obituary photographs of Hugh R. Bemis and Arthur H. Bemis Jr., and a 1930 view of North Street with the Boucher funeral home. The shared tree has a picture of Hugh and of nobody else checked. No portrait of Arsène or René Boucher turned up."
+  },
+  {
+   "question": "Who were the parents of Ellen Hall, Josephine Loren, Fred Fuller and Emma Parker?",
+   "checked": "Their Vermont death records, read on the images.",
+   "result": "Found",
+   "detail": "All four records name both parents."
+  },
+  {
+   "question": "Who was the father of Zenas Metcalf?",
+   "checked": "Hayward’s history of Gilsum, Metcalf and Barron families.",
+   "result": "Not found",
+   "detail": "The book says only that he was the son of Cynthia. One shared tree attaches a William Barnes, which looks like a misreading of her later husband, William Barron."
+  },
+  {
+   "question": "When did Mathilde Lanoue die?",
+   "checked": "FamilySearch shared tree, then the BAnQ link it cites.",
+   "result": "Blocked",
+   "detail": "The BAnQ site showed a “verify you are human” check. It was left alone."
+  },
+  {
+   "question": "When did Delima (Fregeau) Ward and Mary (Lessard) Penor die?",
+   "checked": "FamilySearch index: Ward in Burlington, and Penor in Vermont 1881–1925, first page each.",
+   "result": "Not found",
+   "detail": "No matching entry for either."
+  },
+  {
+   "question": "Did Captain Edmund Bemis serve at Bunker Hill?",
+   "checked": "Massachusetts Soldiers and Sailors, volume 1.",
+   "result": "Partly",
+   "detail": "He was a captain in Whitcomb’s regiment from 26 May 1775. The entry does not mention the battle."
+  }
+ ]
+}

@@ -1,0 +1,6113 @@
+{
+ "people": [
+  {
+   "id": "mary-hubbard-fowler",
+   "name": "Mary Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "13 Apr 1713",
+    "place": "",
+    "sources": [
+     "src-r4-hubbard-will",
+     "src-hub-day"
+    ]
+   },
+   "story": "Mary married John Fowler in 1647. The family went with her father from Milford to Guilford. He left her five shillings.",
+   "notes": "Day gives two different birth years, so none is entered here."
+  },
+  {
+   "id": "sarah-hubbard-harrison",
+   "name": "Sarah Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1635",
+    "place": "",
+    "sources": [
+     "src-r4-hubbard-will",
+     "src-hub-day"
+    ]
+   },
+   "story": "Sarah married Daniel Harrison and went with him to the new town of Newark, New Jersey. Her father’s will calls her Sarah Harrison."
+  },
+  {
+   "id": "elizabeth-hubbard-norton",
+   "name": "Elizabeth Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1638",
+    "place": "",
+    "sources": [
+     "src-r4-hubbard-will",
+     "src-hub-day"
+    ]
+   },
+   "story": "Elizabeth was still single at about 44, when her father left her eighty pounds. A codicil gave her a room in his house for life “or untill she shalbe marryed”. She later married Deacon John Norton."
+  },
+  {
+   "id": "william-hubbard-guilford",
+   "name": "William Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "William was left five pounds and all his father’s clothes. Day says he married Abigail Dudley."
+  },
+  {
+   "id": "abigail-hubbard-spinning",
+   "name": "Abigail Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1640",
+    "place": "",
+    "sources": [
+     "src-r4-hubbard-will",
+     "src-hub-day"
+    ]
+   },
+   "story": "Abigail was baptised at Milford on 26 May 1644. She married Humphrey Spinning in 1657 and moved to Elizabeth, New Jersey, about 1666."
+  },
+  {
+   "id": "jonathan-hubbard-1659",
+   "name": "Jonathan Hubbard of Concord",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "3 Jan 1659",
+    "place": "",
+    "sources": [
+     "src-r7-john-will",
+     "src-r13-john-will-2",
+     "src-hub-judd"
+    ]
+   },
+   "death": {
+    "date": "1728",
+    "place": "Concord, Massachusetts",
+    "sources": [
+     "src-r7-john-will",
+     "src-r13-john-will-2",
+     "src-hub-judd"
+    ]
+   },
+   "story": "Jonathan settled at Concord, where he had land from his “Uncle Miriam”."
+  },
+  {
+   "id": "daniel-hubbard-1661",
+   "name": "Daniel Hubbard of Hadley",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "9 Mar 1661",
+    "place": "",
+    "sources": [
+     "src-r7-john-will",
+     "src-r13-john-will-2",
+     "src-hub-judd"
+    ]
+   },
+   "death": {
+    "date": "12 Feb 1744",
+    "place": "",
+    "sources": [
+     "src-r7-john-will",
+     "src-r13-john-will-2",
+     "src-hub-judd"
+    ]
+   },
+   "story": "Daniel kept his father’s land on the Hadley side of the river. He married Esther Rice in 1683."
+  },
+  {
+   "id": "mercy-hubbard-boreman",
+   "name": "Mercy Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "23 Feb 1664",
+    "place": "",
+    "sources": [
+     "src-r7-john-will",
+     "src-r13-john-will-2",
+     "src-hub-judd"
+    ]
+   },
+   "story": "Mercy married Jonathan Boreman of Wethersfield in 1685."
+  },
+  {
+   "id": "sarah-hubbard-cowles",
+   "name": "Sarah Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "12 Nov 1672",
+    "place": "",
+    "sources": [
+     "src-r7-john-will",
+     "src-r13-john-will-2",
+     "src-hub-judd"
+    ]
+   },
+   "story": "Sarah married Samuel Cowles of Hatfield."
+  },
+  {
+   "id": "mary-hubbard-warner",
+   "name": "Mary Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "10 Apr 1669",
+    "place": "",
+    "sources": [
+     "src-r13-john-will-2",
+     "src-hub-judd"
+    ]
+   },
+   "story": "Mary married Daniel Warner in 1688. Her father promised her a feather bed and her mother’s kettle."
+  },
+  {
+   "id": "mary-hubbard-1651",
+   "name": "Mary Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "27 Jan 1651",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-judd"
+    ]
+   },
+   "story": "Mary died young."
+  },
+  {
+   "id": "hannah-hubbard-1656",
+   "name": "Hannah Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "5 Dec 1656",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-judd"
+    ]
+   },
+   "death": {
+    "date": "1662",
+    "place": "",
+    "sources": [
+     "src-hub-judd"
+    ]
+   },
+   "story": "Hannah died aged about five."
+  },
+  {
+   "id": "mary-hubbard-1697",
+   "name": "Mary Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "25 Feb 1697",
+    "place": "Hatfield, Massachusetts",
+    "sources": [
+     "src-hub-judd",
+     "src-r3-sunderland"
+    ]
+   }
+  },
+  {
+   "id": "hannah-hubbard-mattoon",
+   "name": "Hannah Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "7 Sep 1701",
+    "place": "Hatfield, Massachusetts",
+    "sources": [
+     "src-hub-judd",
+     "src-r3-sunderland"
+    ]
+   },
+   "story": "Hannah married Nathaniel Mattoon in 1727."
+  },
+  {
+   "id": "jonathan-hubbard-1703",
+   "name": "Rev. Jonathan Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "29 Dec 1703",
+    "place": "Hatfield, Massachusetts",
+    "sources": [
+     "src-hub-judd",
+     "src-r3-sunderland"
+    ]
+   },
+   "death": {
+    "date": "6 Jul 1765",
+    "place": "",
+    "sources": [
+     "src-hub-judd",
+     "src-r3-sunderland"
+    ]
+   },
+   "story": "Jonathan graduated from Yale in 1724 and was the first minister of Sheffield, Massachusetts."
+  },
+  {
+   "id": "joseph-hubbard-1708",
+   "name": "Joseph Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "8 Apr 1708",
+    "place": "Hatfield, Massachusetts",
+    "sources": [
+     "src-hub-judd",
+     "src-r3-sunderland"
+    ]
+   }
+  },
+  {
+   "id": "david-hubbard-1712",
+   "name": "David Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "9 Mar 1712",
+    "place": "Hatfield, Massachusetts",
+    "sources": [
+     "src-hub-judd",
+     "src-r3-sunderland"
+    ]
+   }
+  },
+  {
+   "id": "isaac-hubbard-junior",
+   "name": "Isaac Hubbard Jr.",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "Isaac was the only child of the captain’s short first marriage. He was given land as a minor in 1736."
+  },
+  {
+   "id": "hezekiah-hubbard-tolland",
+   "name": "Hezekiah Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "sarah-hubbard-harris",
+   "name": "Sarah Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "before 23 Aug 1763",
+    "place": "",
+    "sources": [
+     "src-hub-jacobus",
+     "src-r13-sarah-harris"
+    ]
+   },
+   "story": "Sarah married George Harris at New London on 15 August 1749. She had died by the time her father made his will."
+  },
+  {
+   "id": "hannah-hubbard-lathrop",
+   "name": "Hannah Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1741",
+    "place": "",
+    "sources": [
+     "src-hub-jacobus"
+    ]
+   },
+   "death": {
+    "date": "7 Jul 1767",
+    "place": "",
+    "sources": [
+     "src-hub-jacobus"
+    ]
+   },
+   "story": "Hannah married Captain Hope Lathrop in 1760. She died at about 26."
+  },
+  {
+   "id": "chloe-hubbard-tolland",
+   "name": "Chloe Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "story": "Chloe was unmarried when her father died."
+  },
+  {
+   "id": "joseph-hubbard-tolland",
+   "name": "Joseph Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "after 1742",
+    "place": "",
+    "sources": [
+     "src-hub-jacobus"
+    ]
+   },
+   "story": "Joseph was under 21 when his father died."
+  },
+  {
+   "id": "lemuel-hubbard-tolland",
+   "name": "Lemuel Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "after 1742",
+    "place": "",
+    "sources": [
+     "src-hub-jacobus"
+    ]
+   },
+   "story": "Lemuel was under 21 when his father died."
+  },
+  {
+   "id": "calvin-hubbard-1761",
+   "name": "Calvin Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "13 Apr 1761",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-hubbard",
+     "src-hub-day"
+    ]
+   },
+   "story": "Calvin lived at Springfield, Vermont. He married Ruth Meacham and then Sarah Meacham."
+  },
+  {
+   "id": "chloe-hubbard-steele",
+   "name": "Chloe Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "13 Mar 1763",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-hubbard",
+     "src-r8-union-cemetery"
+    ]
+   },
+   "death": {
+    "date": "16 Feb 1843",
+    "place": "",
+    "sources": [
+     "src-r13-tolland-hubbard",
+     "src-r8-union-cemetery"
+    ]
+   },
+   "story": "Chloe married a man named Steele and is buried with her parents at Claremont.",
+   "notes": "Tolland writes her name “Cloa”."
+  },
+  {
+   "id": "george-hubbard-1765",
+   "name": "George Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "12 Feb 1765",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-hubbard",
+     "src-hub-day"
+    ]
+   },
+   "story": "George married Mehitable Tyler."
+  },
+  {
+   "id": "goodrich-hubbard-1772",
+   "name": "Goodrich Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "7 Dec 1772",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-hubbard"
+    ]
+   },
+   "death": {
+    "date": "19 Feb 1773",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-hubbard"
+    ]
+   },
+   "story": "Goodrich lived ten weeks. His name was his grandmother’s surname.",
+   "notes": "The Hatch genealogy gives a birth in March 1773, after the register has him dead."
+  },
+  {
+   "id": "isaac-hubbard-1770",
+   "birth": {
+    "date": "28 Jul 1770",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-hubbard",
+     "src-hub-waite"
+    ]
+   }
+  },
+  {
+   "id": "jonathan-hatch-hubbard-1768",
+   "birth": {
+    "date": "7 May 1768",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-hubbard"
+    ]
+   }
+  },
+  {
+   "id": "elizur-hubbard-1775",
+   "name": "Elizur Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "14 Jan 1775",
+    "place": "",
+    "sources": [
+     "src-hub-hatch",
+     "src-hub-day"
+    ]
+   },
+   "story": "Elizur married Abigail Sage and lived at Windsor, Vermont.",
+   "notes": "Day says he was a federal judge in Arkansas in 1809. That has not been checked."
+  },
+  {
+   "id": "ahira-hubbard-1779",
+   "name": "Ahira Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "13 Oct 1779",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-hub-hatch",
+     "src-hub-day"
+    ]
+   },
+   "story": "Ahira was the first of the family born at Claremont. He married Serena Tucker and moved to Chicago, where his daughter Ann married the fur trader Gurdon Saltonstall Hubbard."
+  },
+  {
+   "id": "pamela-hubbard-1781",
+   "name": "Pamela Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "13 Apr 1781",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-hub-hatch",
+     "src-r8-union-cemetery"
+    ]
+   },
+   "death": {
+    "date": "31 Jul 1812",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-hub-hatch",
+     "src-r8-union-cemetery"
+    ]
+   },
+   "story": "Pamela was the youngest child."
+  },
+  {
+   "id": "caroline-hubbard-long",
+   "name": "Caroline Jones Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "26 Nov 1803",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-hub-day",
+     "src-r13-union-graves"
+    ]
+   },
+   "death": {
+    "date": "5 May 1880",
+    "place": "",
+    "sources": [
+     "src-hub-day",
+     "src-r13-union-graves"
+    ]
+   },
+   "story": "Caroline’s mother died five days after she was born. She married Charles Long, and their son Isaac Hubbard Long later had the family farm.",
+   "notes": "Day says 1802. The grave says 1803."
+  },
+  {
+   "id": "amos-hubbard-1807",
+   "name": "Amos Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1807",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-r13-springfield",
+     "src-hub-day"
+    ]
+   },
+   "death": {
+    "date": "",
+    "place": "Detroit, Michigan",
+    "sources": [
+     "src-r13-springfield",
+     "src-hub-day"
+    ]
+   },
+   "story": "Amos married Caroline Fiske and ran a plant nursery at Detroit."
+  },
+  {
+   "id": "sarah-hubbard-clapp",
+   "name": "Sarah M. Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "8 Jun 1809",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-r13-springfield",
+     "src-r8-union-cemetery"
+    ]
+   },
+   "death": {
+    "date": "17 Apr 1899",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-r13-springfield",
+     "src-r8-union-cemetery"
+    ]
+   },
+   "story": "Sarah married the Rev. Joel Clapp, rector at Bellows Falls. She lived to 89."
+  },
+  {
+   "id": "charles-hatch-hubbard",
+   "name": "Charles Hatch Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1821",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-r13-springfield",
+     "src-r13-union-graves"
+    ]
+   },
+   "death": {
+    "date": "23 Mar 1833",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-r13-springfield",
+     "src-r13-union-graves"
+    ]
+   },
+   "story": "Charles died at eleven or twelve.",
+   "notes": "The town history says he died in infancy. The grave index gives these dates."
+  },
+  {
+   "id": "george-isaac-hubbard-1864",
+   "name": "George Isaac Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "4 Feb 1864",
+    "place": "Manchester, New Hampshire",
+    "sources": [
+     "src-r13-george-isaac",
+     "src-r13-union-graves"
+    ]
+   },
+   "death": {
+    "date": "30 Apr 1878",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-r13-george-isaac",
+     "src-r13-union-graves"
+    ]
+   },
+   "story": "George died at 14. His father died eleven months later."
+  },
+  {
+   "id": "infant-hubbard-1870",
+   "name": "Infant son Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "16 Jun 1870",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-r13-infant-birth",
+     "src-r13-union-graves"
+    ]
+   },
+   "death": {
+    "date": "16 Jun 1870",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-r13-infant-birth",
+     "src-r13-union-graves"
+    ]
+   },
+   "story": "He was born and died on the same day and was not named."
+  },
+  {
+   "id": "ruth-e-hubbard-1871",
+   "name": "Ruth E. Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1871",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-r13-ruth-e",
+     "src-r13-census-1880"
+    ]
+   },
+   "death": {
+    "date": "4 May 1947",
+    "place": "Brooklyn, New York",
+    "sources": [
+     "src-r13-ruth-e",
+     "src-r13-census-1880"
+    ]
+   },
+   "story": "Ruth taught school in Brooklyn and never married. She was buried at Claremont."
+  },
+  {
+   "id": "charlotte-louise-hubbard-1868",
+   "name": "Charlotte Louise Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "31 Jul 1868",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-r13-census-1880",
+     "src-r13-union-graves"
+    ]
+   },
+   "death": {
+    "date": "9 Sep 1952",
+    "place": "",
+    "sources": [
+     "src-r13-census-1880",
+     "src-r13-union-graves"
+    ]
+   },
+   "story": "Charlotte lived with her sister Ruth in Brooklyn in 1910. She was buried at Claremont."
+  },
+  {
+   "id": "hannah-wright-goodrich",
+   "name": "Hannah Wright",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "josiah-goodrich-1690",
+   "name": "Josiah Goodrich",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "15 Jun 1690",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-goodrich",
+     "src-r13-hadley"
+    ]
+   },
+   "story": "Josiah married Sarah Porter of Hadley. Her sister Ruth is also in this tree, as an ancestor of the Cobbs."
+  },
+  {
+   "id": "elizabeth-goodrich-1691",
+   "name": "Elizabeth Goodrich",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "19 Nov 1691",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   },
+   "death": {
+    "date": "25 Aug 1726",
+    "place": "",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   }
+  },
+  {
+   "id": "elizur-goodrich-1693",
+   "name": "Elizur Goodrich",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "30 Mar 1693",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   }
+  },
+  {
+   "id": "david-goodrich-1694",
+   "name": "David Goodrich",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "8 Dec 1694",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   }
+  },
+  {
+   "id": "abigail-goodrich-1697",
+   "name": "Abigail Goodrich",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "2 Apr 1697",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   },
+   "death": {
+    "date": "23 Sep 1712",
+    "place": "",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   }
+  },
+  {
+   "id": "hezekiah-goodrich-1700",
+   "name": "Hezekiah Goodrich",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "28 Jan 1700",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   }
+  },
+  {
+   "id": "prudence-goodrich-hubbard",
+   "name": "Prudence Goodrich",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "18 Jun 1701",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-goodrich",
+     "src-r13-stiles"
+    ]
+   },
+   "death": {
+    "date": "29 Nov 1783",
+    "place": "",
+    "sources": [
+     "src-hub-goodrich",
+     "src-r13-stiles"
+    ]
+   },
+   "story": "Prudence married Captain David Hubbard, the brother of her sister Hannah’s husband."
+  },
+  {
+   "id": "sarah-goodrich-1703",
+   "name": "Sarah Goodrich",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "12 Mar 1703",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   },
+   "death": {
+    "date": "5 Nov 1784",
+    "place": "",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   }
+  },
+  {
+   "id": "mary-goodrich-1704",
+   "name": "Mary Goodrich",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "15 Dec 1704",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   },
+   "death": {
+    "date": "13 Jun 1740",
+    "place": "",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   },
+   "story": "Mary married Peter Bontecou in 1736."
+  },
+  {
+   "id": "jeremiah-goodrich-1709",
+   "name": "Jeremiah Goodrich",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "9 Sep 1709",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-hub-goodrich"
+    ]
+   }
+  },
+  {
+   "id": "amy-hatch-1713",
+   "name": "Amy Hatch",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "10 Oct 1713",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r4-tolland-hatch",
+     "src-hub-hatch"
+    ]
+   },
+   "story": "Amy was the first child born at Tolland, by the Hatch genealogy’s account. She married Amasa West in 1730."
+  },
+  {
+   "id": "joseph-hatch-1715",
+   "name": "Joseph Hatch",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "12 Sep 1715",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r4-tolland-hatch",
+     "src-hub-hatch"
+    ]
+   }
+  },
+  {
+   "id": "mary-hatch-1717",
+   "name": "Mary (or Mercy) Hatch",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "23 Aug 1717",
+    "place": "Coventry, Connecticut",
+    "sources": [
+     "src-r4-tolland-hatch",
+     "src-hub-hatch"
+    ]
+   },
+   "death": {
+    "date": "about 25 Sep 1771",
+    "place": "",
+    "sources": [
+     "src-r4-tolland-hatch",
+     "src-hub-hatch"
+    ]
+   },
+   "story": "She married Samuel Shiverick.",
+   "notes": "The register calls her Mary. The Hatch genealogy calls her Mercy."
+  },
+  {
+   "id": "lois-hatch-handy",
+   "name": "Lois Hatch",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1727",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "story": "Lois married Joseph Handy of Falmouth in 1753."
+  },
+  {
+   "id": "alice-hatch-case",
+   "name": "Alice Hatch",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1730",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "story": "Alice married Jonathan Case of Tolland."
+  },
+  {
+   "id": "rebecca-parker-hatch",
+   "name": "Rebecca Parker",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "lemuel-hatch-1735",
+   "name": "Lemuel Hatch",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "29 Feb 1735",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "death": {
+    "date": "",
+    "place": "Grand Isle, Vermont",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "story": "Lemuel lived to 92.",
+   "notes": "The register gives 29 February 1734/5, a day that year did not have."
+  },
+  {
+   "id": "rebecca-hatch-1737",
+   "name": "Rebecca Hatch",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "8 Jun 1737",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "death": {
+    "date": "18 Sep 1739",
+    "place": "",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   }
+  },
+  {
+   "id": "ebenezer-hatch-1740",
+   "name": "Ebenezer Hatch",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "21 Apr 1740",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   }
+  },
+  {
+   "id": "timothy-hatch-1741",
+   "name": "Timothy Hatch",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "14 Aug 1741",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   }
+  },
+  {
+   "id": "rebecca-hatch-1741",
+   "name": "Rebecca Hatch",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "14 Feb 1741",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "death": {
+    "date": "28 Dec 1749",
+    "place": "",
+    "sources": [
+     "src-hub-hatch"
+    ]
+   },
+   "story": "Rebecca was named beside Thankful in their father’s will. She died at eight."
+  },
+  {
+   "id": "hannah-bicknell-cobb",
+   "name": "Hannah Bicknell",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "esther-grant-cobb",
+   "name": "Esther Grant",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "Feb 1771",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-cobb"
+    ]
+   }
+  },
+  {
+   "id": "sarah-cobb-steel",
+   "name": "Sarah Cobb",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "7 Jul 1744",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index",
+     "src-hub-waldo"
+    ]
+   },
+   "story": "Sarah married John Steel in 1763. He was an uncle of her brother Samuel’s wife Ann."
+  },
+  {
+   "id": "amos-cobb-1750",
+   "name": "Amos Cobb",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "9 Feb 1750",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index",
+     "src-hub-waldo"
+    ]
+   },
+   "death": {
+    "date": "1776",
+    "place": "",
+    "sources": [
+     "src-r13-cobb-index",
+     "src-hub-waldo"
+    ]
+   },
+   "story": "Amos was killed at White Plains.",
+   "notes": "The death index says 18 November 1776, some weeks after the battle."
+  },
+  {
+   "id": "moses-cobb-1751",
+   "name": "Dr. Moses Cobb",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "21 Dec 1751",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   },
+   "death": {
+    "date": "2 Feb 1781",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   },
+   "story": "Moses was a doctor, like his father and half-brother. He died at 29."
+  },
+  {
+   "id": "mary-cobb-1753",
+   "name": "Mary Cobb",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "29 Dec 1753",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   }
+  },
+  {
+   "id": "jeduthan-cobb-1756",
+   "name": "Colonel Jeduthan Cobb",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "24 Jan 1756",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   },
+   "death": {
+    "date": "15 Feb 1815",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   }
+  },
+  {
+   "id": "hannah-cobb-1758",
+   "name": "Hannah Cobb",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "20 Jan 1758",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   }
+  },
+  {
+   "id": "solomon-cobb-1759",
+   "name": "Solomon Cobb",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "30 Jul 1759",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   },
+   "death": {
+    "date": "25 Oct 1770",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   },
+   "story": "Solomon died at eleven, twelve days before his sister Pamela."
+  },
+  {
+   "id": "david-cobb-1761",
+   "name": "David Cobb",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "6 Jul 1761",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   }
+  },
+  {
+   "id": "pamela-cobb-1764",
+   "name": "Pamela Cobb",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "20 Jan 1764",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   },
+   "death": {
+    "date": "6 Nov 1770",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   }
+  },
+  {
+   "id": "daniel-cobb-1766",
+   "name": "Daniel Cobb",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "20 Jan 1766",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   }
+  },
+  {
+   "id": "william-cobb-1768",
+   "name": "William Cobb",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "20 Jan 1768",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   },
+   "death": {
+    "date": "25 Feb 1812",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   }
+  },
+  {
+   "id": "ruth-cobb-west",
+   "name": "Ruth Cobb",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "29 Sep 1770",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index",
+     "src-r5-tolland-cobb"
+    ]
+   },
+   "story": "Ruth married Ephraim West."
+  },
+  {
+   "id": "rachel-cobb-1773",
+   "name": "Rachel Cobb",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1773",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   },
+   "death": {
+    "date": "19 Jul 1777",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-cobb-index"
+    ]
+   }
+  },
+  {
+   "id": "samuel-cobb-1771",
+   "name": "Samuel Cobb",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "30 Jan 1771",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-cobb"
+    ]
+   },
+   "story": "Samuel’s mother died within a few weeks of his birth."
+  },
+  {
+   "id": "jeduthan-cobb-1776",
+   "name": "Jeduthan Cobb",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "29 Jan 1776",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-cobb"
+    ]
+   }
+  },
+  {
+   "id": "amos-cobb-1778",
+   "name": "Amos Cobb",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "2 Jan 1778",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-cobb",
+     "src-r13-springfield"
+    ]
+   },
+   "death": {
+    "date": "10 Feb 1803",
+    "place": "",
+    "sources": [
+     "src-r13-tolland-cobb",
+     "src-r13-springfield"
+    ]
+   }
+  },
+  {
+   "id": "esther-cobb-1779",
+   "name": "Esther Cobb",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "4 Jul 1779",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-cobb",
+     "src-r13-springfield"
+    ]
+   },
+   "death": {
+    "date": "27 Oct 1838",
+    "place": "",
+    "sources": [
+     "src-r13-tolland-cobb",
+     "src-r13-springfield"
+    ]
+   }
+  },
+  {
+   "id": "moses-cobb-1784",
+   "name": "Dr. Moses Cobb",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "28 Aug 1784",
+    "place": "Springfield, Vermont",
+    "sources": [
+     "src-r13-springfield"
+    ]
+   },
+   "death": {
+    "date": "",
+    "place": "Kalamazoo, Michigan",
+    "sources": [
+     "src-r13-springfield"
+    ]
+   },
+   "story": "Moses was a physician at Springfield and married Martha Prentiss."
+  },
+  {
+   "id": "salmon-cobb-1786",
+   "name": "Salmon Cobb",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "25 Jul 1786",
+    "place": "Springfield, Vermont",
+    "sources": [
+     "src-r13-springfield"
+    ]
+   },
+   "death": {
+    "date": "27 Jul 1789",
+    "place": "",
+    "sources": [
+     "src-r13-springfield"
+    ]
+   }
+  },
+  {
+   "id": "nomlas-cobb-1790",
+   "name": "Nomlas Cobb",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "14 Jan 1790",
+    "place": "Springfield, Vermont",
+    "sources": [
+     "src-r13-springfield"
+    ]
+   },
+   "story": "Nomlas was a lawyer at Springfield. His name is that of his dead brother Salmon, spelled backwards."
+  },
+  {
+   "id": "ann-cobb-jones",
+   "name": "Ann Cobb",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "18 May 1792",
+    "place": "Springfield, Vermont",
+    "sources": [
+     "src-r13-springfield"
+    ]
+   },
+   "death": {
+    "date": "16 Mar 1857",
+    "place": "",
+    "sources": [
+     "src-r13-springfield"
+    ]
+   },
+   "story": "Ann married Charles Jones of Claremont and had nine children."
+  },
+  {
+   "id": "marilla-cobb-1794",
+   "name": "Marilla Cobb",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "22 Feb 1794",
+    "place": "Springfield, Vermont",
+    "sources": [
+     "src-r13-springfield"
+    ]
+   },
+   "death": {
+    "date": "28 Mar 1808",
+    "place": "",
+    "sources": [
+     "src-r13-springfield"
+    ]
+   }
+  },
+  {
+   "id": "ann-slate-cobb",
+   "name": "Ann Steele",
+   "birth": {
+    "date": "10 Apr 1755",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-steel"
+    ]
+   },
+   "death": {
+    "date": "23 Jun 1821",
+    "place": "",
+    "sources": [
+     "src-r13-springfield"
+    ]
+   },
+   "story": "Ann was the granddaughter of Tolland’s first minister. She married the young widower Samuel Cobb Jr. in December 1773 and moved with him to Springfield, Vermont. She outlived him by fifteen years.",
+   "notes": "A printed town history calls her Ann Slate. The Tolland register, and her daughter Ruth’s death record, say Steel. The Springfield history gives her birth as 30 April."
+  },
+  {
+   "id": "ruth-cobb-1781",
+   "death": {
+    "date": "13 Feb 1861",
+    "place": "Claremont, New Hampshire",
+    "sources": [
+     "src-r13-ruth-death"
+    ]
+   },
+   "notes": "Her death record says 13 February. A later account and her grave say the 14th. The record also calls her single, though she was Isaac’s widow. Tolland had other Ruth Cobbs. One was her aunt, who married Ephraim West; another married Gurdon Manning in 1816."
+  },
+  {
+   "id": "eleazer-steele-1726",
+   "name": "Eleazer Steele",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "2 Aug 1726",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   },
+   "death": {
+    "date": "26 Feb 1799",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-waldo"
+    ]
+   },
+   "occupation": "Town clerk",
+   "story": "Eleazer was town clerk of Tolland through most of the Revolution, and twice sat in the General Assembly. He married three times.",
+   "notes": "The Steele genealogy gives 21 August 1726 for his birth. His age at death, in his 73rd year, fits either."
+  },
+  {
+   "id": "ruth-chapman-steele",
+   "name": "Ruth Chapman",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1728",
+    "place": "",
+    "sources": [
+     "src-hub-waldo"
+    ]
+   },
+   "death": {
+    "date": "6 Dec 1776",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-waldo"
+    ]
+   }
+  },
+  {
+   "id": "eleazer-steele-1753",
+   "name": "Eleazer Steele Jr.",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "20 Aug 1753",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-steel",
+     "src-r13-steele"
+    ]
+   },
+   "death": {
+    "date": "26 Jun 1809",
+    "place": "",
+    "sources": [
+     "src-r13-tolland-steel",
+     "src-r13-steele"
+    ]
+   }
+  },
+  {
+   "id": "samuel-steele-1757",
+   "name": "Samuel Steele",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "7 May 1757",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-steel",
+     "src-hub-waldo"
+    ]
+   },
+   "death": {
+    "date": "1780",
+    "place": "",
+    "sources": [
+     "src-r13-tolland-steel",
+     "src-hub-waldo"
+    ]
+   },
+   "story": "Samuel died in Revolutionary service."
+  },
+  {
+   "id": "ruth-steele-1760",
+   "name": "Ruth Steele",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "27 Apr 1760",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-steel",
+     "src-hub-waldo"
+    ]
+   },
+   "death": {
+    "date": "23 Apr 1775",
+    "place": "",
+    "sources": [
+     "src-r13-tolland-steel",
+     "src-hub-waldo"
+    ]
+   }
+  },
+  {
+   "id": "joel-steele-1762",
+   "name": "Joel Steele",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "24 Jul 1762",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-steel",
+     "src-hub-waldo"
+    ]
+   },
+   "death": {
+    "date": "18 Mar 1778",
+    "place": "",
+    "sources": [
+     "src-r13-tolland-steel",
+     "src-hub-waldo"
+    ]
+   }
+  },
+  {
+   "id": "ashbel-steele-1765",
+   "name": "Ashbel Steele",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "15 Mar 1765",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-steel",
+     "src-r13-steele"
+    ]
+   },
+   "death": {
+    "date": "30 May 1831",
+    "place": "",
+    "sources": [
+     "src-r13-tolland-steel",
+     "src-r13-steele"
+    ]
+   }
+  },
+  {
+   "id": "david-steele-1767",
+   "name": "David Steele",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "29 Jun 1767",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-steel",
+     "src-hub-waldo"
+    ]
+   }
+  },
+  {
+   "id": "jeduthan-steele-1772",
+   "name": "Jeduthan Steele",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "Feb 1772",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-steel",
+     "src-hub-waldo"
+    ]
+   },
+   "death": {
+    "date": "25 Sep 1775",
+    "place": "",
+    "sources": [
+     "src-r13-tolland-steel",
+     "src-hub-waldo"
+    ]
+   }
+  },
+  {
+   "id": "abigail-steele-1774",
+   "name": "Abigail Steele",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "5 May 1774",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-r13-tolland-steel",
+     "src-hub-waldo"
+    ]
+   }
+  },
+  {
+   "id": "stephen-steele-1696",
+   "name": "Rev. Stephen Steele",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1696",
+    "place": "Hartford, Connecticut",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   },
+   "death": {
+    "date": "4 Dec 1759",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   },
+   "occupation": "Minister",
+   "story": "Stephen graduated from Yale in 1718 and came to Tolland when the town was looking for its first minister. He served until ill health ended it in 1758."
+  },
+  {
+   "id": "ruth-porter-steele",
+   "name": "Ruth Porter",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "10 Nov 1701",
+    "place": "Hadley, Massachusetts",
+    "sources": [
+     "src-r13-hadley"
+    ]
+   },
+   "death": {
+    "date": "14 May 1792",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-waldo"
+    ]
+   },
+   "story": "Ruth left one of the richest houses in the valley to marry the first minister of Tolland. She lived there for over seventy years."
+  },
+  {
+   "id": "ruth-steele-1722",
+   "name": "Ruth Steele",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "30 Aug 1722",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   },
+   "death": {
+    "date": "6 Feb 1741",
+    "place": "",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   }
+  },
+  {
+   "id": "stephen-steele-1724",
+   "name": "Stephen Steele Jr.",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "29 Sep 1724",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   },
+   "story": "Stephen married Hannah Chapman, his brother’s wife’s sister, in 1747. His sister Sarah married Hannah’s brother on the same day."
+  },
+  {
+   "id": "elisha-steele-1728",
+   "name": "Elisha Steele",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "7 Oct 1728",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   },
+   "death": {
+    "date": "about 1813",
+    "place": "",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   },
+   "story": "Elisha was the first lawyer in Tolland."
+  },
+  {
+   "id": "sarah-steele-chapman",
+   "name": "Sarah Steele",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1730",
+    "place": "Hadley, Massachusetts",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   },
+   "story": "Sarah married Elijah Chapman on 28 May 1747."
+  },
+  {
+   "id": "mehitable-steele-1733",
+   "name": "Mehitable Steele",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "6 Jun 1733",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   }
+  },
+  {
+   "id": "james-steele-1737",
+   "name": "James Steele",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "Feb 1737",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   }
+  },
+  {
+   "id": "john-steele-1738",
+   "name": "John Steele",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "25 Nov 1738",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   },
+   "story": "John married Sarah Cobb."
+  },
+  {
+   "id": "aaron-steele-1744",
+   "name": "Aaron Steele",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1 Nov 1744",
+    "place": "Tolland, Connecticut",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   }
+  },
+  {
+   "id": "samuel-chapman-captain",
+   "name": "Captain Samuel Chapman",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "Samuel followed Joseph Hatch as captain of the Tolland militia in 1735. All eight of his children married and settled in the town."
+  },
+  {
+   "id": "samuel-chapman-colonel",
+   "name": "Colonel Samuel Chapman",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "Samuel commanded the 22nd Connecticut militia through the Revolution."
+  },
+  {
+   "id": "elijah-chapman-tolland",
+   "name": "Elijah Chapman",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "Elijah married Sarah Steele."
+  },
+  {
+   "id": "simon-chapman-tolland",
+   "name": "Simon Chapman",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "Simon died in 1823, at about ninety."
+  },
+  {
+   "id": "hannah-chapman-steele",
+   "name": "Hannah Chapman",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "story": "Hannah married Stephen Steele Jr. in 1747."
+  },
+  {
+   "id": "mary-chapman-loomis",
+   "name": "Mary Chapman",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "story": "Mary married Solomon Loomis."
+  },
+  {
+   "id": "sarah-chapman-kingsbury",
+   "name": "Sarah Chapman",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "story": "Sarah married Nathaniel Kingsbury in 1737."
+  },
+  {
+   "id": "james-steele-1658",
+   "name": "Lieutenant James Steele",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1658",
+    "place": "Hartford, Connecticut",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   },
+   "death": {
+    "date": "1712",
+    "place": "Hartford, Connecticut",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   }
+  },
+  {
+   "id": "sarah-barnard-steele",
+   "name": "Sarah Barnard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "1730",
+    "place": "",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   }
+  },
+  {
+   "id": "james-steele-commissary",
+   "name": "James Steele",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "James was a trooper as a young man, and commissary to the colony’s forces in King Philip’s War."
+  },
+  {
+   "id": "anna-bishop-steele",
+   "name": "Anna Bishop",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "about 1676",
+    "place": "",
+    "sources": [
+     "src-r13-steele"
+    ]
+   }
+  },
+  {
+   "id": "george-steele-hartford",
+   "name": "George Steele",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "",
+    "place": "England",
+    "sources": [
+     "src-hub-waldo"
+    ]
+   },
+   "death": {
+    "date": "1663",
+    "place": "Hartford, Connecticut",
+    "sources": [
+     "src-hub-waldo",
+     "src-r13-steele"
+    ]
+   },
+   "story": "George came from England to Cambridge and was one of the first settlers of Hartford. He served in the Pequot War, and died “very old”."
+  },
+  {
+   "id": "samuel-porter-1660",
+   "name": "Samuel Porter Jr.",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "6 Apr 1660",
+    "place": "Hadley, Massachusetts",
+    "sources": [
+     "src-r13-hadley"
+    ]
+   },
+   "death": {
+    "date": "29 Jul 1722",
+    "place": "Hadley, Massachusetts",
+    "sources": [
+     "src-r13-hadley"
+    ]
+   },
+   "occupation": "Merchant, judge and sheriff",
+   "story": "Samuel traded with London and left an estate of more than £10,000, a great fortune for the valley."
+  },
+  {
+   "id": "joanna-cooke-porter",
+   "name": "Joanna Cooke",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "10 Jul 1665",
+    "place": "Hadley, Massachusetts",
+    "sources": [
+     "src-r13-hadley"
+    ]
+   },
+   "death": {
+    "date": "13 Nov 1713",
+    "place": "Hadley, Massachusetts",
+    "sources": [
+     "src-r13-hadley"
+    ]
+   }
+  },
+  {
+   "id": "samuel-porter-hadley",
+   "name": "Samuel Porter",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "6 Sep 1689",
+    "place": "Hadley, Massachusetts",
+    "sources": [
+     "src-r13-hadley"
+    ]
+   },
+   "story": "Samuel was one of the men who agreed in April 1659 to settle Hadley. John Hubbard was another."
+  },
+  {
+   "id": "hannah-stanley-porter",
+   "name": "Hannah Stanley",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "18 Dec 1708",
+    "place": "Hadley, Massachusetts",
+    "sources": [
+     "src-r13-hadley"
+    ]
+   }
+  },
+  {
+   "id": "john-porter-windsor",
+   "name": "John Porter of Windsor",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "thomas-stanley-hartford",
+   "name": "Thomas Stanley",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "Jan 1663",
+    "place": "Hadley, Massachusetts",
+    "sources": [
+     "src-r13-hadley"
+    ]
+   },
+   "story": "Thomas was at Hartford by 1636 and moved to Hadley with its first settlers. He was buried there on 30 January 1663."
+  },
+  {
+   "id": "bennett-stanley",
+   "name": "Bennett, wife of Thomas Stanley",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "1665",
+    "place": "",
+    "sources": [
+     "src-r13-hadley"
+    ]
+   }
+  },
+  {
+   "id": "aaron-cooke-hadley",
+   "name": "Captain Aaron Cooke",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "16 Sep 1716",
+    "place": "Hadley, Massachusetts",
+    "sources": [
+     "src-r13-hadley"
+    ]
+   },
+   "story": "Aaron was a captain at Hadley and represented the town four times.",
+   "notes": "He was baptised on 21 February 1640."
+  },
+  {
+   "id": "sarah-westwood-cooke",
+   "name": "Sarah Westwood",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1644",
+    "place": "",
+    "sources": [
+     "src-r13-hadley"
+    ]
+   },
+   "death": {
+    "date": "24 Mar 1730",
+    "place": "Hadley, Massachusetts",
+    "sources": [
+     "src-r13-hadley"
+    ]
+   }
+  },
+  {
+   "id": "aaron-cooke-northampton",
+   "name": "Aaron Cooke of Northampton",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "william-westwood-hadley",
+   "name": "William Westwood",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "William was one of the five men sent ahead in 1659 to lay out Hadley’s street and home lots."
+  },
+  {
+   "id": "sarah-hall-stimpson",
+   "name": "Sarah Hall Stimpson",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "24 Jan 1792",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "9 Nov 1858",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   }
+  },
+  {
+   "id": "charles-stimpson-1793",
+   "name": "Charles Stimpson Jr.",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1 Nov 1793",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "Aug 1869",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   }
+  },
+  {
+   "id": "john-stimpson-1795",
+   "name": "John Stimpson",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "22 May 1795",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "Sep 1839",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   }
+  },
+  {
+   "id": "isaac-hall-stimpson-1799",
+   "name": "Isaac Hall Stimpson",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "17 Mar 1799",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "3 Feb 1800",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   }
+  },
+  {
+   "id": "herbert-stimpson-1802",
+   "name": "Herbert Hathorne Stimpson",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "5 Nov 1802",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "after 1876",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   }
+  },
+  {
+   "id": "frederic-stimpson-1805",
+   "name": "Frederic Henry Stimpson",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "26 Jan 1805",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "11 Dec 1873",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   }
+  },
+  {
+   "id": "isaac-hall-stimpson-1806",
+   "name": "Isaac Hall Stimpson",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "6 May 1806",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "26 Aug 1836",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "story": "Isaac was given the name of a brother who had died as a baby."
+  },
+  {
+   "id": "ellen-maria-stimpson",
+   "name": "Ellen Maria Stimpson",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1825",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r13-stimpson-index"
+    ]
+   },
+   "death": {
+    "date": "23 Apr 1852",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r13-stimpson-index"
+    ]
+   },
+   "story": "Ellen died ten days after her sister Elizabeth’s wedding."
+  },
+  {
+   "id": "charlotte-f-stimpson",
+   "name": "Charlotte F. Stimpson",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1826",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r13-stimpson-index"
+    ]
+   },
+   "death": {
+    "date": "22 Apr 1872",
+    "place": "Cambridge, Massachusetts",
+    "sources": [
+     "src-r13-stimpson-index"
+    ]
+   }
+  },
+  {
+   "id": "william-cutter-stimpson-jr",
+   "name": "William Cutter Stimpson Jr.",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1834",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r13-stimpson-index"
+    ]
+   },
+   "story": "William married Harriet Fenno Cutting at Weston in 1860."
+  },
+  {
+   "id": "charles-hall-stimpson-1837",
+   "name": "Charles Hall Stimpson",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1837",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r13-stimpson-index"
+    ]
+   },
+   "death": {
+    "date": "1 Jun 1860",
+    "place": "Weston, Massachusetts",
+    "sources": [
+     "src-r13-stimpson-index"
+    ]
+   }
+  },
+  {
+   "id": "mary-cotton-stimpson",
+   "name": "Mary Cotton Stimpson",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "18 Aug 1839",
+    "place": "Boston, Massachusetts",
+    "sources": [
+     "src-r13-stimpson-index"
+    ]
+   },
+   "death": {
+    "date": "8 Jul 1928",
+    "place": "Queens, New York",
+    "sources": [
+     "src-r13-stimpson-index"
+    ]
+   },
+   "story": "Mary was buried at Claremont, near her sister Elizabeth."
+  },
+  {
+   "id": "mary-weaver-1797",
+   "name": "Mary Weaver",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "21 Dec 1797",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   }
+  },
+  {
+   "id": "dorcas-weaver-tallman",
+   "name": "Dorcas Weaver",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1 Mar 1799",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "death": {
+    "date": "30 May 1870",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Dorcas married James Tallman."
+  },
+  {
+   "id": "aaron-weaver-1801",
+   "name": "Aaron Weaver",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "14 Feb 1801",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   }
+  },
+  {
+   "id": "martha-weaver-crandall",
+   "name": "Martha Weaver",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "4 Oct 1802",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Martha married Leland Crandall."
+  },
+  {
+   "id": "elizabeth-weaver-williams",
+   "name": "Elizabeth Weaver",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "20 Sep 1804",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Elizabeth married William Williams."
+  },
+  {
+   "id": "lydia-weaver-1808",
+   "name": "Lydia Weaver",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "20 Sep 1808",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   }
+  },
+  {
+   "id": "catherine-weaver-williams",
+   "name": "Catherine Dennis Weaver",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "4 Oct 1810",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "story": "Catherine married Alvin Williams."
+  },
+  {
+   "id": "ruth-ann-weaver",
+   "name": "Ruth Ann Weaver",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "mary-weaver-1737",
+   "name": "Mary Weaver",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "11 Feb 1737",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   },
+   "notes": "The genealogy puts the next child, Alice, only three months later. One of the two dates must be wrong."
+  },
+  {
+   "id": "alice-weaver-1737",
+   "name": "Alice Weaver",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1737",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   }
+  },
+  {
+   "id": "prudence-weaver-1740",
+   "name": "Prudence Weaver",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "2 Sep 1740",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   }
+  },
+  {
+   "id": "ruth-weaver-1742",
+   "name": "Ruth Weaver",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "9 Oct 1742",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   }
+  },
+  {
+   "id": "elizabeth-weaver-1744",
+   "name": "Elizabeth Weaver",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "thomas-weaver-1746",
+   "name": "Thomas Weaver",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "3 May 1746",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   }
+  },
+  {
+   "id": "davis-weaver-1748",
+   "name": "Davis Weaver",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "7 Apr 1748",
+    "place": "",
+    "sources": [
+     "src-hub-weaver"
+    ]
+   }
+  },
+  {
+   "id": "zebulon-weaver",
+   "name": "Zebulon Weaver",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "william-r-weaver-1852",
+   "name": "William R. Weaver",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1852",
+    "place": "",
+    "sources": [
+     "src-r13-weaver-1865"
+    ]
+   }
+  },
+  {
+   "id": "alpheus-s-weaver-1854",
+   "name": "Alpheus S. Weaver",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1854",
+    "place": "",
+    "sources": [
+     "src-r13-weaver-1865"
+    ]
+   }
+  },
+  {
+   "id": "john-j-weaver-1856",
+   "name": "John J. Weaver",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1856",
+    "place": "",
+    "sources": [
+     "src-r13-weaver-1865"
+    ]
+   }
+  },
+  {
+   "id": "aaron-c-weaver-1858",
+   "name": "Aaron C. Weaver",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1858",
+    "place": "",
+    "sources": [
+     "src-r13-weaver-1865"
+    ]
+   }
+  },
+  {
+   "id": "samuel-allen-braintree",
+   "name": "Samuel Allen of Braintree",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "ann-allen-braintree",
+   "name": "Ann, wife of Samuel Allen",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "Sep 1641",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   }
+  },
+  {
+   "id": "james-allen-1637",
+   "birth": {
+    "date": "about 1636",
+    "place": "Braintree, Massachusetts",
+    "sources": [
+     "src-r13-banks3",
+     "src-r13-banks2"
+    ]
+   },
+   "story": "James was living at Sandwich in 1668, when he and two partners were given leave to buy the land that became Tisbury from its sachem. One partner, Josiah Standish, was his brother-in-law and a son of Myles Standish.",
+   "notes": "The Hatch genealogy made him a son of George Allen of Sandwich. Banks, who wrote the history of the island, says twice that his father was Samuel Allen of Braintree."
+  },
+  {
+   "id": "elizabeth-unknown-allen",
+   "birth": {
+    "date": "about 1644",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   },
+   "death": {
+    "date": "7 Aug 1722",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   },
+   "notes": "Family tradition says she was Elizabeth Perkins. Banks could not place her in any known Perkins family."
+  },
+  {
+   "id": "samuel-allen-1632",
+   "name": "Samuel Allen Jr.",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1632",
+    "place": "Braintree, Massachusetts",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   }
+  },
+  {
+   "id": "mary-allen-greenwood",
+   "name": "Mary Allen",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1634",
+    "place": "Braintree, Massachusetts",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   },
+   "story": "Mary married Nathaniel Greenwood in 1655."
+  },
+  {
+   "id": "sarah-allen-standish",
+   "name": "Sarah Allen",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1639",
+    "place": "Braintree, Massachusetts",
+    "sources": [
+     "src-r13-banks3",
+     "src-r13-banks2"
+    ]
+   },
+   "story": "Sarah married Josiah Standish, son of Myles Standish of the Mayflower."
+  },
+  {
+   "id": "mary-allen-lassell",
+   "name": "Mary Allen",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "22 Dec 1665",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   }
+  },
+  {
+   "id": "abigail-allen-seabury",
+   "name": "Abigail Allen",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "28 Sep 1667",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   }
+  },
+  {
+   "id": "ruth-allen-bangs",
+   "name": "Ruth Allen",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1670",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   }
+  },
+  {
+   "id": "ebenezer-allen-1672",
+   "name": "Ebenezer Allen",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1672",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   }
+  },
+  {
+   "id": "james-allen-1674",
+   "name": "James Allen Jr.",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1674",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   },
+   "death": {
+    "date": "14 Feb 1724",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   }
+  },
+  {
+   "id": "ichabod-allen-1676",
+   "name": "Ichabod Allen",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1676",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   }
+  },
+  {
+   "id": "samuel-allen-1678",
+   "name": "Samuel Allen",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1678",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   },
+   "death": {
+    "date": "10 Jul 1755",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   }
+  },
+  {
+   "id": "john-allen-1682",
+   "name": "Colonel John Allen",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1682",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   },
+   "death": {
+    "date": "17 Oct 1767",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   },
+   "story": "John was high sheriff of the island for nearly twenty years."
+  },
+  {
+   "id": "joseph-allen-1685",
+   "name": "Joseph Allen",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1685",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   }
+  },
+  {
+   "id": "sarah-allen-luce",
+   "name": "Sarah Allen",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1687",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   }
+  },
+  {
+   "id": "benjamin-allen-1689",
+   "name": "Benjamin Allen",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1689",
+    "place": "",
+    "sources": [
+     "src-r13-banks3"
+    ]
+   }
+  },
+  {
+   "id": "george-hubbard-of-guilford",
+   "story": "George came from England about 1634. He was at Wethersfield early enough to sit for it in the General Court of 1639, and that November he was listed among the founders of Milford. He bought land at Guilford in 1648, nine years after it was settled, and served there as deputy and magistrate."
+  },
+  {
+   "id": "john-hubbard-of-hadley",
+   "story": "John signed the agreement of April 1659 to leave Connecticut and found Hadley, Massachusetts. In 1674 he was one of four Hadley men who bought the land that became Sunderland. He made his will at Hatfield in 1702, “being aged and Weak of Body”, and left something to each of his seven living children."
+  },
+  {
+   "id": "isaac-hubbard-1667",
+   "story": "Isaac was a selectman of Hatfield. In 1714 he moved up the river as one of the settlers who made Sunderland a town, on land his father had helped to buy forty years before."
+  }
+ ],
+ "parentage": [
+  {
+   "child": "mary-hubbard-fowler",
+   "father": "george-hubbard-of-guilford",
+   "mother": "mary-unknown-hubbard-of-guilford",
+   "fatherGrade": "Proven",
+   "motherGrade": "Possible",
+   "why": "Named as his child in George’s will of 1682. No record names the mother.",
+   "sources": [
+    "src-r4-hubbard-will",
+    "src-hub-day"
+   ]
+  },
+  {
+   "child": "sarah-hubbard-harrison",
+   "father": "george-hubbard-of-guilford",
+   "mother": "mary-unknown-hubbard-of-guilford",
+   "fatherGrade": "Proven",
+   "motherGrade": "Possible",
+   "why": "Named as his child in George’s will of 1682. No record names the mother.",
+   "sources": [
+    "src-r4-hubbard-will",
+    "src-hub-day"
+   ]
+  },
+  {
+   "child": "elizabeth-hubbard-norton",
+   "father": "george-hubbard-of-guilford",
+   "mother": "mary-unknown-hubbard-of-guilford",
+   "fatherGrade": "Proven",
+   "motherGrade": "Possible",
+   "why": "Named as his child in George’s will of 1682. No record names the mother.",
+   "sources": [
+    "src-r4-hubbard-will",
+    "src-hub-day"
+   ]
+  },
+  {
+   "child": "william-hubbard-guilford",
+   "father": "george-hubbard-of-guilford",
+   "mother": "mary-unknown-hubbard-of-guilford",
+   "fatherGrade": "Proven",
+   "motherGrade": "Possible",
+   "why": "Named as his child in George’s will of 1682. No record names the mother.",
+   "sources": [
+    "src-r4-hubbard-will",
+    "src-hub-day"
+   ]
+  },
+  {
+   "child": "abigail-hubbard-spinning",
+   "father": "george-hubbard-of-guilford",
+   "mother": "mary-unknown-hubbard-of-guilford",
+   "fatherGrade": "Probable",
+   "motherGrade": "Possible",
+   "why": "Day lists her as George’s daughter. The will of 1682 does not name her, but it leaves land to “my grandson John Spinning”, which fits her marriage.",
+   "sources": [
+    "src-r4-hubbard-will",
+    "src-hub-day"
+   ]
+  },
+  {
+   "child": "jonathan-hubbard-1659",
+   "father": "john-hubbard-of-hadley",
+   "mother": "mary-unknown-hubbard-of-hadley",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named in John’s will of 1702. The will also provides for his wife Mary, but does not call her this child’s mother.",
+   "sources": [
+    "src-r7-john-will",
+    "src-r13-john-will-2",
+    "src-hub-judd"
+   ]
+  },
+  {
+   "child": "daniel-hubbard-1661",
+   "father": "john-hubbard-of-hadley",
+   "mother": "mary-unknown-hubbard-of-hadley",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named in John’s will of 1702. The will also provides for his wife Mary, but does not call her this child’s mother.",
+   "sources": [
+    "src-r7-john-will",
+    "src-r13-john-will-2",
+    "src-hub-judd"
+   ]
+  },
+  {
+   "child": "mercy-hubbard-boreman",
+   "father": "john-hubbard-of-hadley",
+   "mother": "mary-unknown-hubbard-of-hadley",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named in John’s will of 1702. The will also provides for his wife Mary, but does not call her this child’s mother.",
+   "sources": [
+    "src-r7-john-will",
+    "src-r13-john-will-2",
+    "src-hub-judd"
+   ]
+  },
+  {
+   "child": "sarah-hubbard-cowles",
+   "father": "john-hubbard-of-hadley",
+   "mother": "mary-unknown-hubbard-of-hadley",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named in John’s will of 1702. The will also provides for his wife Mary, but does not call her this child’s mother.",
+   "sources": [
+    "src-r7-john-will",
+    "src-r13-john-will-2",
+    "src-hub-judd"
+   ]
+  },
+  {
+   "child": "mary-hubbard-warner",
+   "father": "john-hubbard-of-hadley",
+   "mother": "mary-unknown-hubbard-of-hadley",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named in John’s will of 1702. It speaks of “my wife her Mother”.",
+   "sources": [
+    "src-r13-john-will-2",
+    "src-hub-judd"
+   ]
+  },
+  {
+   "child": "mary-hubbard-1651",
+   "father": "john-hubbard-of-hadley",
+   "mother": "mary-unknown-hubbard-of-hadley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Judd’s genealogy of the Hadley families.",
+   "sources": [
+    "src-hub-judd"
+   ]
+  },
+  {
+   "child": "hannah-hubbard-1656",
+   "father": "john-hubbard-of-hadley",
+   "mother": "mary-unknown-hubbard-of-hadley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Judd’s genealogy of the Hadley families.",
+   "sources": [
+    "src-hub-judd"
+   ]
+  },
+  {
+   "child": "isaac-hubbard-1667",
+   "father": "john-hubbard-of-hadley",
+   "mother": "mary-unknown-hubbard-of-hadley",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "John’s will of 1702 names “my Loving Son Isaac Hubbard” and has him “provide his Mother a Comfortable Supply” of firewood.",
+   "sources": [
+    "src-r13-john-will-2",
+    "src-hub-judd",
+    "src-r3-sunderland"
+   ]
+  },
+  {
+   "child": "mary-hubbard-1697",
+   "father": "isaac-hubbard-1667",
+   "mother": "anna-warner-hubbard",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Judd’s genealogy and the Sunderland town history.",
+   "sources": [
+    "src-hub-judd",
+    "src-r3-sunderland"
+   ]
+  },
+  {
+   "child": "hannah-hubbard-mattoon",
+   "father": "isaac-hubbard-1667",
+   "mother": "anna-warner-hubbard",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Judd’s genealogy and the Sunderland town history.",
+   "sources": [
+    "src-hub-judd",
+    "src-r3-sunderland"
+   ]
+  },
+  {
+   "child": "jonathan-hubbard-1703",
+   "father": "isaac-hubbard-1667",
+   "mother": "anna-warner-hubbard",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Judd’s genealogy and the Sunderland town history.",
+   "sources": [
+    "src-hub-judd",
+    "src-r3-sunderland"
+   ]
+  },
+  {
+   "child": "joseph-hubbard-1708",
+   "father": "isaac-hubbard-1667",
+   "mother": "anna-warner-hubbard",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Judd’s genealogy and the Sunderland town history.",
+   "sources": [
+    "src-hub-judd",
+    "src-r3-sunderland"
+   ]
+  },
+  {
+   "child": "david-hubbard-1712",
+   "father": "isaac-hubbard-1667",
+   "mother": "anna-warner-hubbard",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Judd’s genealogy and the Sunderland town history.",
+   "sources": [
+    "src-hub-judd",
+    "src-r3-sunderland"
+   ]
+  },
+  {
+   "child": "isaac-hubbard-junior",
+   "father": "isaac-hubbard-1701",
+   "mother": "sarah-smithsen-1704",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named in Captain Isaac’s will of 1763, as abstracted by Jacobus. The mother follows from the dates of the two marriages.",
+   "sources": [
+    "src-hub-jacobus"
+   ]
+  },
+  {
+   "child": "hezekiah-hubbard-tolland",
+   "father": "isaac-hubbard-1701",
+   "mother": "hannah-goodrich-1707",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named in Captain Isaac’s will of 1763, as abstracted by Jacobus. The mother follows from the dates of the two marriages.",
+   "sources": [
+    "src-hub-jacobus"
+   ]
+  },
+  {
+   "child": "sarah-hubbard-harris",
+   "father": "isaac-hubbard-1701",
+   "mother": "hannah-goodrich-1707",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named in Captain Isaac’s will of 1763, as abstracted by Jacobus. The mother follows from the dates of the two marriages.",
+   "sources": [
+    "src-hub-jacobus",
+    "src-r13-sarah-harris"
+   ]
+  },
+  {
+   "child": "hannah-hubbard-lathrop",
+   "father": "isaac-hubbard-1701",
+   "mother": "hannah-goodrich-1707",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named in Captain Isaac’s will of 1763, as abstracted by Jacobus. The mother follows from the dates of the two marriages.",
+   "sources": [
+    "src-hub-jacobus"
+   ]
+  },
+  {
+   "child": "chloe-hubbard-tolland",
+   "father": "isaac-hubbard-1701",
+   "mother": "hannah-goodrich-1707",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named in Captain Isaac’s will of 1763, as abstracted by Jacobus. The mother follows from the dates of the two marriages.",
+   "sources": [
+    "src-hub-jacobus"
+   ]
+  },
+  {
+   "child": "joseph-hubbard-tolland",
+   "father": "isaac-hubbard-1701",
+   "mother": "hannah-goodrich-1707",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named in Captain Isaac’s will of 1763, as abstracted by Jacobus. The mother follows from the dates of the two marriages.",
+   "sources": [
+    "src-hub-jacobus"
+   ]
+  },
+  {
+   "child": "lemuel-hubbard-tolland",
+   "father": "isaac-hubbard-1701",
+   "mother": "hannah-goodrich-1707",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named in Captain Isaac’s will of 1763, as abstracted by Jacobus. The mother follows from the dates of the two marriages.",
+   "sources": [
+    "src-hub-jacobus"
+   ]
+  },
+  {
+   "child": "calvin-hubbard-1761",
+   "father": "george-hubbard-1739",
+   "mother": "thankful-hatch-1742",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-hubbard",
+    "src-hub-day"
+   ]
+  },
+  {
+   "child": "chloe-hubbard-steele",
+   "father": "george-hubbard-1739",
+   "mother": "thankful-hatch-1742",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-hubbard",
+    "src-r8-union-cemetery"
+   ]
+  },
+  {
+   "child": "george-hubbard-1765",
+   "father": "george-hubbard-1739",
+   "mother": "thankful-hatch-1742",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-hubbard",
+    "src-hub-day"
+   ]
+  },
+  {
+   "child": "goodrich-hubbard-1772",
+   "father": "george-hubbard-1739",
+   "mother": "thankful-hatch-1742",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-hubbard"
+   ]
+  },
+  {
+   "child": "isaac-hubbard-1770",
+   "father": "george-hubbard-1739",
+   "mother": "thankful-hatch-1742",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents. Waite, who knew the family, names Isaac as George’s son and successor on the farm.",
+   "sources": [
+    "src-r13-tolland-hubbard",
+    "src-hub-waite",
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "jonathan-hatch-hubbard-1768",
+   "father": "george-hubbard-1739",
+   "mother": "thankful-hatch-1742",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents. Waite, who knew the family, names Isaac as George’s son and successor on the farm.",
+   "sources": [
+    "src-r13-tolland-hubbard",
+    "src-hub-waite",
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "elizur-hubbard-1775",
+   "father": "george-hubbard-1739",
+   "mother": "thankful-hatch-1742",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogy and Waite’s history of Claremont.",
+   "sources": [
+    "src-hub-hatch",
+    "src-hub-day"
+   ]
+  },
+  {
+   "child": "ahira-hubbard-1779",
+   "father": "george-hubbard-1739",
+   "mother": "thankful-hatch-1742",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogy and Waite’s history of Claremont.",
+   "sources": [
+    "src-hub-hatch",
+    "src-hub-day"
+   ]
+  },
+  {
+   "child": "pamela-hubbard-1781",
+   "father": "george-hubbard-1739",
+   "mother": "thankful-hatch-1742",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogy and Waite’s history of Claremont.",
+   "sources": [
+    "src-hub-hatch",
+    "src-hub-day",
+    "src-r8-union-cemetery"
+   ]
+  },
+  {
+   "child": "caroline-hubbard-long",
+   "father": "isaac-hubbard-1770",
+   "mother": "caroline-jones-hubbard",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Day names her as the child of this marriage. Her middle name and the dates agree.",
+   "sources": [
+    "src-hub-day",
+    "src-r13-union-graves"
+   ]
+  },
+  {
+   "child": "amos-hubbard-1807",
+   "father": "isaac-hubbard-1770",
+   "mother": "ruth-cobb-1781",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Springfield town history lists the four children of Isaac and Ruth.",
+   "sources": [
+    "src-r13-springfield",
+    "src-hub-day"
+   ]
+  },
+  {
+   "child": "sarah-hubbard-clapp",
+   "father": "isaac-hubbard-1770",
+   "mother": "ruth-cobb-1781",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Springfield town history lists the four children of Isaac and Ruth.",
+   "sources": [
+    "src-r13-springfield",
+    "src-hub-day",
+    "src-r8-union-cemetery"
+   ]
+  },
+  {
+   "child": "charles-hatch-hubbard",
+   "father": "isaac-hubbard-1770",
+   "mother": "ruth-cobb-1781",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Springfield town history lists the four children of Isaac and Ruth.",
+   "sources": [
+    "src-r13-springfield",
+    "src-hub-day",
+    "src-r13-union-graves"
+   ]
+  },
+  {
+   "child": "george-isaac-hubbard-1864",
+   "father": "isaac-george-hubbard-1818",
+   "mother": "elizabeth-davis-stimpson",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "An index of the record names both parents.",
+   "sources": [
+    "src-r13-union-graves",
+    "src-r13-george-isaac"
+   ]
+  },
+  {
+   "child": "infant-hubbard-1870",
+   "father": "isaac-george-hubbard-1818",
+   "mother": "elizabeth-davis-stimpson",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "An index of the record names both parents.",
+   "sources": [
+    "src-r13-union-graves",
+    "src-r13-infant-birth"
+   ]
+  },
+  {
+   "child": "ruth-e-hubbard-1871",
+   "father": "isaac-george-hubbard-1818",
+   "mother": "elizabeth-davis-stimpson",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "An index of the record names both parents.",
+   "sources": [
+    "src-r13-union-graves",
+    "src-r13-ruth-e",
+    "src-r13-census-1880"
+   ]
+  },
+  {
+   "child": "charlotte-louise-hubbard-1868",
+   "father": "isaac-george-hubbard-1818",
+   "mother": "elizabeth-davis-stimpson",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "She is with her mother, William and Ruth in the 1880 census.",
+   "sources": [
+    "src-r13-census-1880",
+    "src-r13-union-graves"
+   ]
+  },
+  {
+   "child": "josiah-goodrich-1690",
+   "father": "david-goodrich-1667",
+   "mother": "hannah-wright-goodrich",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Goodrich genealogy.",
+   "sources": [
+    "src-hub-goodrich",
+    "src-r13-hadley"
+   ]
+  },
+  {
+   "child": "elizabeth-goodrich-1691",
+   "father": "david-goodrich-1667",
+   "mother": "hannah-wright-goodrich",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Goodrich genealogy.",
+   "sources": [
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "child": "elizur-goodrich-1693",
+   "father": "david-goodrich-1667",
+   "mother": "hannah-wright-goodrich",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Goodrich genealogy.",
+   "sources": [
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "child": "david-goodrich-1694",
+   "father": "david-goodrich-1667",
+   "mother": "hannah-wright-goodrich",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Goodrich genealogy.",
+   "sources": [
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "child": "abigail-goodrich-1697",
+   "father": "david-goodrich-1667",
+   "mother": "hannah-wright-goodrich",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Goodrich genealogy.",
+   "sources": [
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "child": "hezekiah-goodrich-1700",
+   "father": "david-goodrich-1667",
+   "mother": "prudence-churchill-1678",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Goodrich genealogy.",
+   "sources": [
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "child": "prudence-goodrich-hubbard",
+   "father": "david-goodrich-1667",
+   "mother": "prudence-churchill-1678",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Goodrich genealogy.",
+   "sources": [
+    "src-hub-goodrich",
+    "src-r13-stiles"
+   ]
+  },
+  {
+   "child": "sarah-goodrich-1703",
+   "father": "david-goodrich-1667",
+   "mother": "prudence-churchill-1678",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Goodrich genealogy.",
+   "sources": [
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "child": "mary-goodrich-1704",
+   "father": "david-goodrich-1667",
+   "mother": "prudence-churchill-1678",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Goodrich genealogy.",
+   "sources": [
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "child": "jeremiah-goodrich-1709",
+   "father": "david-goodrich-1667",
+   "mother": "prudence-churchill-1678",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Goodrich genealogy.",
+   "sources": [
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "child": "amy-hatch-1713",
+   "father": "joseph-hatch-1689",
+   "mother": "mercy-delano-1686",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Read in the Tolland register, which names the father. The mother follows from the marriage.",
+   "sources": [
+    "src-r4-tolland-hatch",
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "joseph-hatch-1715",
+   "father": "joseph-hatch-1689",
+   "mother": "mercy-delano-1686",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Read in the Tolland register, which names the father. The mother follows from the marriage.",
+   "sources": [
+    "src-r4-tolland-hatch",
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "mary-hatch-1717",
+   "father": "joseph-hatch-1689",
+   "mother": "mercy-delano-1686",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Read in the Tolland register, which names the father. The mother follows from the marriage.",
+   "sources": [
+    "src-r4-tolland-hatch",
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "lois-hatch-handy",
+   "father": "joseph-hatch-1689",
+   "mother": "mercy-delano-1686",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogy; Joseph’s will of 1750 mentions her.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "alice-hatch-case",
+   "father": "joseph-hatch-1689",
+   "mother": "mercy-delano-1686",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogy; Joseph’s will of 1750 mentions her.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "lemuel-hatch-1735",
+   "father": "joseph-hatch-1689",
+   "mother": "rebecca-parker-hatch",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "rebecca-hatch-1737",
+   "father": "joseph-hatch-1689",
+   "mother": "rebecca-parker-hatch",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "ebenezer-hatch-1740",
+   "father": "joseph-hatch-1689",
+   "mother": "rebecca-parker-hatch",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "timothy-hatch-1741",
+   "father": "joseph-hatch-1689",
+   "mother": "rebecca-parker-hatch",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "rebecca-hatch-1741",
+   "father": "jonathan-hatch-1718",
+   "mother": "thankful-hinckley-hatch",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "child": "sarah-cobb-steel",
+   "father": "samuel-cobb-1716",
+   "mother": "mary-hinckley-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The index of the Tolland register names both parents.",
+   "sources": [
+    "src-r13-cobb-index",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "amos-cobb-1750",
+   "father": "samuel-cobb-1716",
+   "mother": "hannah-bicknell-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The index of the Tolland register names both parents.",
+   "sources": [
+    "src-r13-cobb-index",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "moses-cobb-1751",
+   "father": "samuel-cobb-1716",
+   "mother": "hannah-bicknell-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The index of the Tolland register names both parents.",
+   "sources": [
+    "src-r13-cobb-index"
+   ]
+  },
+  {
+   "child": "mary-cobb-1753",
+   "father": "samuel-cobb-1716",
+   "mother": "hannah-bicknell-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The index of the Tolland register names both parents.",
+   "sources": [
+    "src-r13-cobb-index"
+   ]
+  },
+  {
+   "child": "jeduthan-cobb-1756",
+   "father": "samuel-cobb-1716",
+   "mother": "hannah-bicknell-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The index of the Tolland register names both parents.",
+   "sources": [
+    "src-r13-cobb-index"
+   ]
+  },
+  {
+   "child": "hannah-cobb-1758",
+   "father": "samuel-cobb-1716",
+   "mother": "hannah-bicknell-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The index of the Tolland register names both parents.",
+   "sources": [
+    "src-r13-cobb-index"
+   ]
+  },
+  {
+   "child": "solomon-cobb-1759",
+   "father": "samuel-cobb-1716",
+   "mother": "hannah-bicknell-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The index of the Tolland register names both parents.",
+   "sources": [
+    "src-r13-cobb-index"
+   ]
+  },
+  {
+   "child": "david-cobb-1761",
+   "father": "samuel-cobb-1716",
+   "mother": "hannah-bicknell-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The index of the Tolland register names both parents.",
+   "sources": [
+    "src-r13-cobb-index"
+   ]
+  },
+  {
+   "child": "pamela-cobb-1764",
+   "father": "samuel-cobb-1716",
+   "mother": "hannah-bicknell-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The index of the Tolland register names both parents.",
+   "sources": [
+    "src-r13-cobb-index"
+   ]
+  },
+  {
+   "child": "daniel-cobb-1766",
+   "father": "samuel-cobb-1716",
+   "mother": "hannah-bicknell-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The index of the Tolland register names both parents.",
+   "sources": [
+    "src-r13-cobb-index"
+   ]
+  },
+  {
+   "child": "william-cobb-1768",
+   "father": "samuel-cobb-1716",
+   "mother": "hannah-bicknell-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The index of the Tolland register names both parents.",
+   "sources": [
+    "src-r13-cobb-index"
+   ]
+  },
+  {
+   "child": "ruth-cobb-west",
+   "father": "samuel-cobb-1716",
+   "mother": "hannah-bicknell-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The index of the Tolland register names both parents.",
+   "sources": [
+    "src-r13-cobb-index",
+    "src-r5-tolland-cobb"
+   ]
+  },
+  {
+   "child": "rachel-cobb-1773",
+   "father": "samuel-cobb-1716",
+   "mother": "hannah-bicknell-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The index of the Tolland register names both parents.",
+   "sources": [
+    "src-r13-cobb-index"
+   ]
+  },
+  {
+   "child": "samuel-cobb-1771",
+   "father": "samuel-cobb-1746",
+   "mother": "esther-grant-cobb",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-cobb"
+   ]
+  },
+  {
+   "child": "jeduthan-cobb-1776",
+   "father": "samuel-cobb-1746",
+   "mother": "ann-slate-cobb",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-cobb"
+   ]
+  },
+  {
+   "child": "amos-cobb-1778",
+   "father": "samuel-cobb-1746",
+   "mother": "ann-slate-cobb",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-cobb",
+    "src-r13-springfield"
+   ]
+  },
+  {
+   "child": "esther-cobb-1779",
+   "father": "samuel-cobb-1746",
+   "mother": "ann-slate-cobb",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-cobb",
+    "src-r13-springfield"
+   ]
+  },
+  {
+   "child": "moses-cobb-1784",
+   "father": "samuel-cobb-1746",
+   "mother": "ann-slate-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Springfield town history.",
+   "sources": [
+    "src-r13-springfield"
+   ]
+  },
+  {
+   "child": "salmon-cobb-1786",
+   "father": "samuel-cobb-1746",
+   "mother": "ann-slate-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Springfield town history.",
+   "sources": [
+    "src-r13-springfield"
+   ]
+  },
+  {
+   "child": "nomlas-cobb-1790",
+   "father": "samuel-cobb-1746",
+   "mother": "ann-slate-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Springfield town history.",
+   "sources": [
+    "src-r13-springfield"
+   ]
+  },
+  {
+   "child": "ann-cobb-jones",
+   "father": "samuel-cobb-1746",
+   "mother": "ann-slate-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Springfield town history.",
+   "sources": [
+    "src-r13-springfield"
+   ]
+  },
+  {
+   "child": "marilla-cobb-1794",
+   "father": "samuel-cobb-1746",
+   "mother": "ann-slate-cobb",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Springfield town history.",
+   "sources": [
+    "src-r13-springfield"
+   ]
+  },
+  {
+   "child": "ruth-cobb-1781",
+   "father": "samuel-cobb-1746",
+   "mother": "ann-slate-cobb",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Ruth Hubbard’s death record of 1861 gives her birthplace as Tolland, her father as Samuel Cobb and her mother as Ann Steel. The Tolland register has her birth in their family. The Springfield history says that she married Isaac Hubbard.",
+   "sources": [
+    "src-r13-ruth-death",
+    "src-r13-tolland-cobb",
+    "src-r13-springfield",
+    "src-r5-cobb-bride-card",
+    "src-r5-cobb-death-card"
+   ]
+  },
+  {
+   "child": "ann-slate-cobb",
+   "father": "eleazer-steele-1726",
+   "mother": "ruth-chapman-steele",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "The Tolland register names both parents. She is the only Ann Steel of the right age found there, and the Springfield history gives Samuel Cobb’s wife the same parents.",
+   "sources": [
+    "src-r13-tolland-steel",
+    "src-r13-tolland-cobb",
+    "src-r13-springfield"
+   ]
+  },
+  {
+   "child": "eleazer-steele-1753",
+   "father": "eleazer-steele-1726",
+   "mother": "ruth-chapman-steele",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-steel",
+    "src-hub-waldo",
+    "src-r13-steele"
+   ]
+  },
+  {
+   "child": "samuel-steele-1757",
+   "father": "eleazer-steele-1726",
+   "mother": "ruth-chapman-steele",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-steel",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "ruth-steele-1760",
+   "father": "eleazer-steele-1726",
+   "mother": "ruth-chapman-steele",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-steel",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "joel-steele-1762",
+   "father": "eleazer-steele-1726",
+   "mother": "ruth-chapman-steele",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-steel",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "ashbel-steele-1765",
+   "father": "eleazer-steele-1726",
+   "mother": "ruth-chapman-steele",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-steel",
+    "src-hub-waldo",
+    "src-r13-steele"
+   ]
+  },
+  {
+   "child": "david-steele-1767",
+   "father": "eleazer-steele-1726",
+   "mother": "ruth-chapman-steele",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-steel",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "jeduthan-steele-1772",
+   "father": "eleazer-steele-1726",
+   "mother": "ruth-chapman-steele",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-steel",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "abigail-steele-1774",
+   "father": "eleazer-steele-1726",
+   "mother": "ruth-chapman-steele",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Read in the Tolland register, which names both parents.",
+   "sources": [
+    "src-r13-tolland-steel",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "eleazer-steele-1726",
+   "father": "stephen-steele-1696",
+   "mother": "ruth-porter-steele",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Waldo’s history of Tolland, from the town records, and the Steele genealogy.",
+   "sources": [
+    "src-hub-waldo",
+    "src-r13-steele"
+   ]
+  },
+  {
+   "child": "ruth-steele-1722",
+   "father": "stephen-steele-1696",
+   "mother": "ruth-porter-steele",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Waldo’s history of Tolland and the Steele genealogy.",
+   "sources": [
+    "src-hub-waldo",
+    "src-r13-steele"
+   ]
+  },
+  {
+   "child": "stephen-steele-1724",
+   "father": "stephen-steele-1696",
+   "mother": "ruth-porter-steele",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Waldo’s history of Tolland and the Steele genealogy.",
+   "sources": [
+    "src-hub-waldo",
+    "src-r13-steele"
+   ]
+  },
+  {
+   "child": "elisha-steele-1728",
+   "father": "stephen-steele-1696",
+   "mother": "ruth-porter-steele",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Waldo’s history of Tolland and the Steele genealogy.",
+   "sources": [
+    "src-hub-waldo",
+    "src-r13-steele"
+   ]
+  },
+  {
+   "child": "sarah-steele-chapman",
+   "father": "stephen-steele-1696",
+   "mother": "ruth-porter-steele",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Waldo’s history of Tolland and the Steele genealogy.",
+   "sources": [
+    "src-hub-waldo",
+    "src-r13-steele"
+   ]
+  },
+  {
+   "child": "mehitable-steele-1733",
+   "father": "stephen-steele-1696",
+   "mother": "ruth-porter-steele",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Waldo’s history of Tolland and the Steele genealogy.",
+   "sources": [
+    "src-hub-waldo",
+    "src-r13-steele"
+   ]
+  },
+  {
+   "child": "james-steele-1737",
+   "father": "stephen-steele-1696",
+   "mother": "ruth-porter-steele",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Waldo’s history of Tolland and the Steele genealogy.",
+   "sources": [
+    "src-hub-waldo",
+    "src-r13-steele"
+   ]
+  },
+  {
+   "child": "john-steele-1738",
+   "father": "stephen-steele-1696",
+   "mother": "ruth-porter-steele",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Waldo’s history of Tolland and the Steele genealogy.",
+   "sources": [
+    "src-hub-waldo",
+    "src-r13-steele"
+   ]
+  },
+  {
+   "child": "aaron-steele-1744",
+   "father": "stephen-steele-1696",
+   "mother": "ruth-porter-steele",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Waldo’s history of Tolland and the Steele genealogy.",
+   "sources": [
+    "src-hub-waldo",
+    "src-r13-steele"
+   ]
+  },
+  {
+   "child": "ruth-chapman-steele",
+   "father": "samuel-chapman-captain",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Waldo’s history of Tolland calls her a daughter of Captain Samuel Chapman.",
+   "sources": [
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "samuel-chapman-colonel",
+   "father": "samuel-chapman-captain",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Waldo’s history of Tolland.",
+   "sources": [
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "elijah-chapman-tolland",
+   "father": "samuel-chapman-captain",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Waldo’s history of Tolland.",
+   "sources": [
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "simon-chapman-tolland",
+   "father": "samuel-chapman-captain",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Waldo’s history of Tolland.",
+   "sources": [
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "hannah-chapman-steele",
+   "father": "samuel-chapman-captain",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Waldo’s history of Tolland.",
+   "sources": [
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "mary-chapman-loomis",
+   "father": "samuel-chapman-captain",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Waldo’s history of Tolland.",
+   "sources": [
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "sarah-chapman-kingsbury",
+   "father": "samuel-chapman-captain",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Waldo’s history of Tolland.",
+   "sources": [
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "stephen-steele-1696",
+   "father": "james-steele-1658",
+   "mother": "sarah-barnard-steele",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Steele genealogy and Waldo’s history of Tolland. No original record has been read.",
+   "sources": [
+    "src-r13-steele",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "james-steele-1658",
+   "father": "james-steele-commissary",
+   "mother": "anna-bishop-steele",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Steele genealogy and Waldo’s history of Tolland. No original record has been read.",
+   "sources": [
+    "src-r13-steele",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "james-steele-commissary",
+   "father": "george-steele-hartford",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "The Steele genealogy and Waldo’s history of Tolland. No original record has been read.",
+   "sources": [
+    "src-r13-steele",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "child": "ruth-porter-steele",
+   "father": "samuel-porter-1660",
+   "mother": "joanna-cooke-porter",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Judd’s genealogy of the Hadley families. No original record has been read.",
+   "sources": [
+    "src-r13-hadley"
+   ]
+  },
+  {
+   "child": "samuel-porter-1660",
+   "father": "samuel-porter-hadley",
+   "mother": "hannah-stanley-porter",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Judd’s genealogy of the Hadley families. No original record has been read.",
+   "sources": [
+    "src-r13-hadley"
+   ]
+  },
+  {
+   "child": "joanna-cooke-porter",
+   "father": "aaron-cooke-hadley",
+   "mother": "sarah-westwood-cooke",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Judd’s genealogy of the Hadley families. No original record has been read.",
+   "sources": [
+    "src-r13-hadley"
+   ]
+  },
+  {
+   "child": "samuel-porter-hadley",
+   "father": "john-porter-windsor",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Judd’s genealogy of the Hadley families. No original record has been read.",
+   "sources": [
+    "src-r13-hadley"
+   ]
+  },
+  {
+   "child": "hannah-stanley-porter",
+   "father": "thomas-stanley-hartford",
+   "mother": "bennett-stanley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Judd’s genealogy of the Hadley families. No original record has been read.",
+   "sources": [
+    "src-r13-hadley"
+   ]
+  },
+  {
+   "child": "aaron-cooke-hadley",
+   "father": "aaron-cooke-northampton",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Judd’s genealogy of the Hadley families. No original record has been read.",
+   "sources": [
+    "src-r13-hadley"
+   ]
+  },
+  {
+   "child": "sarah-westwood-cooke",
+   "father": "william-westwood-hadley",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Judd’s genealogy of the Hadley families. No original record has been read.",
+   "sources": [
+    "src-r13-hadley"
+   ]
+  },
+  {
+   "child": "sarah-hall-stimpson",
+   "father": "charles-stimpson-1766",
+   "mother": "eleanor-hall-1764",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Halls of New England.",
+   "sources": [
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "charles-stimpson-1793",
+   "father": "charles-stimpson-1766",
+   "mother": "eleanor-hall-1764",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Halls of New England.",
+   "sources": [
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "john-stimpson-1795",
+   "father": "charles-stimpson-1766",
+   "mother": "eleanor-hall-1764",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Halls of New England.",
+   "sources": [
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "isaac-hall-stimpson-1799",
+   "father": "charles-stimpson-1766",
+   "mother": "eleanor-hall-1764",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Halls of New England.",
+   "sources": [
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "herbert-stimpson-1802",
+   "father": "charles-stimpson-1766",
+   "mother": "eleanor-hall-1764",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Halls of New England.",
+   "sources": [
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "frederic-stimpson-1805",
+   "father": "charles-stimpson-1766",
+   "mother": "eleanor-hall-1764",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Halls of New England.",
+   "sources": [
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "isaac-hall-stimpson-1806",
+   "father": "charles-stimpson-1766",
+   "mother": "eleanor-hall-1764",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Halls of New England.",
+   "sources": [
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "ellen-maria-stimpson",
+   "father": "william-cutler-stimpson",
+   "mother": "elizabeth-call-stimpson",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "An index of the record names both parents.",
+   "sources": [
+    "src-r13-stimpson-index"
+   ]
+  },
+  {
+   "child": "charlotte-f-stimpson",
+   "father": "william-cutler-stimpson",
+   "mother": "elizabeth-call-stimpson",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "An index of the record names both parents.",
+   "sources": [
+    "src-r13-stimpson-index"
+   ]
+  },
+  {
+   "child": "william-cutter-stimpson-jr",
+   "father": "william-cutler-stimpson",
+   "mother": "elizabeth-call-stimpson",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "An index of the record names both parents.",
+   "sources": [
+    "src-r13-stimpson-index"
+   ]
+  },
+  {
+   "child": "charles-hall-stimpson-1837",
+   "father": "william-cutler-stimpson",
+   "mother": "elizabeth-call-stimpson",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "An index of the record names both parents.",
+   "sources": [
+    "src-r13-stimpson-index"
+   ]
+  },
+  {
+   "child": "mary-cotton-stimpson",
+   "father": "william-cutler-stimpson",
+   "mother": "elizabeth-call-stimpson",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "An index of the record names both parents.",
+   "sources": [
+    "src-r13-stimpson-index"
+   ]
+  },
+  {
+   "child": "mary-weaver-1797",
+   "father": "john-weaver-1768",
+   "mother": "ruth-chase-1774",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "dorcas-weaver-tallman",
+   "father": "john-weaver-1768",
+   "mother": "ruth-chase-1774",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "aaron-weaver-1801",
+   "father": "john-weaver-1768",
+   "mother": "ruth-chase-1774",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "martha-weaver-crandall",
+   "father": "john-weaver-1768",
+   "mother": "ruth-chase-1774",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "elizabeth-weaver-williams",
+   "father": "john-weaver-1768",
+   "mother": "ruth-chase-1774",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "lydia-weaver-1808",
+   "father": "john-weaver-1768",
+   "mother": "ruth-chase-1774",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "catherine-weaver-williams",
+   "father": "john-weaver-1768",
+   "mother": "ruth-chase-1774",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "ruth-ann-weaver",
+   "father": "john-weaver-1768",
+   "mother": "ruth-chase-1774",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "mary-weaver-1737",
+   "father": "thomas-weaver-1713",
+   "mother": "sarah-davis-1713",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "alice-weaver-1737",
+   "father": "thomas-weaver-1713",
+   "mother": "sarah-davis-1713",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "prudence-weaver-1740",
+   "father": "thomas-weaver-1713",
+   "mother": "sarah-davis-1713",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "ruth-weaver-1742",
+   "father": "thomas-weaver-1713",
+   "mother": "sarah-davis-1713",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "elizabeth-weaver-1744",
+   "father": "thomas-weaver-1713",
+   "mother": "sarah-davis-1713",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "thomas-weaver-1746",
+   "father": "thomas-weaver-1713",
+   "mother": "sarah-davis-1713",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "davis-weaver-1748",
+   "father": "thomas-weaver-1713",
+   "mother": "sarah-davis-1713",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "zebulon-weaver",
+   "father": "thomas-weaver-1713",
+   "mother": "sarah-davis-1713",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Weaver genealogy.",
+   "sources": [
+    "src-hub-weaver"
+   ]
+  },
+  {
+   "child": "william-r-weaver-1852",
+   "father": "john-robinson-weaver-1806",
+   "mother": "anna-pardee-rice-1830",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed as sons in the 1865 state census.",
+   "sources": [
+    "src-r13-weaver-1865"
+   ]
+  },
+  {
+   "child": "alpheus-s-weaver-1854",
+   "father": "john-robinson-weaver-1806",
+   "mother": "anna-pardee-rice-1830",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed as sons in the 1865 state census.",
+   "sources": [
+    "src-r13-weaver-1865"
+   ]
+  },
+  {
+   "child": "john-j-weaver-1856",
+   "father": "john-robinson-weaver-1806",
+   "mother": "anna-pardee-rice-1830",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed as sons in the 1865 state census.",
+   "sources": [
+    "src-r13-weaver-1865"
+   ]
+  },
+  {
+   "child": "aaron-c-weaver-1858",
+   "father": "john-robinson-weaver-1806",
+   "mother": "anna-pardee-rice-1830",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed as sons in the 1865 state census.",
+   "sources": [
+    "src-r13-weaver-1865"
+   ]
+  },
+  {
+   "child": "james-allen-1637",
+   "father": "samuel-allen-braintree",
+   "mother": "ann-allen-braintree",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard. This replaces George Allen of Sandwich, whom an earlier round took from the Hatch genealogy.",
+   "sources": [
+    "src-r13-banks3",
+    "src-r13-banks2"
+   ]
+  },
+  {
+   "child": "samuel-allen-1632",
+   "father": "samuel-allen-braintree",
+   "mother": "ann-allen-braintree",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard.",
+   "sources": [
+    "src-r13-banks3"
+   ]
+  },
+  {
+   "child": "mary-allen-greenwood",
+   "father": "samuel-allen-braintree",
+   "mother": "ann-allen-braintree",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard.",
+   "sources": [
+    "src-r13-banks3"
+   ]
+  },
+  {
+   "child": "sarah-allen-standish",
+   "father": "samuel-allen-braintree",
+   "mother": "ann-allen-braintree",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard.",
+   "sources": [
+    "src-r13-banks3",
+    "src-r13-banks2"
+   ]
+  },
+  {
+   "child": "mary-allen-lassell",
+   "father": "james-allen-1637",
+   "mother": "elizabeth-unknown-allen",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard.",
+   "sources": [
+    "src-r13-banks3"
+   ]
+  },
+  {
+   "child": "abigail-allen-seabury",
+   "father": "james-allen-1637",
+   "mother": "elizabeth-unknown-allen",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard.",
+   "sources": [
+    "src-r13-banks3"
+   ]
+  },
+  {
+   "child": "ruth-allen-bangs",
+   "father": "james-allen-1637",
+   "mother": "elizabeth-unknown-allen",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard.",
+   "sources": [
+    "src-r13-banks3"
+   ]
+  },
+  {
+   "child": "ebenezer-allen-1672",
+   "father": "james-allen-1637",
+   "mother": "elizabeth-unknown-allen",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard.",
+   "sources": [
+    "src-r13-banks3"
+   ]
+  },
+  {
+   "child": "james-allen-1674",
+   "father": "james-allen-1637",
+   "mother": "elizabeth-unknown-allen",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard.",
+   "sources": [
+    "src-r13-banks3"
+   ]
+  },
+  {
+   "child": "ichabod-allen-1676",
+   "father": "james-allen-1637",
+   "mother": "elizabeth-unknown-allen",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard.",
+   "sources": [
+    "src-r13-banks3"
+   ]
+  },
+  {
+   "child": "samuel-allen-1678",
+   "father": "james-allen-1637",
+   "mother": "elizabeth-unknown-allen",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard.",
+   "sources": [
+    "src-r13-banks3"
+   ]
+  },
+  {
+   "child": "john-allen-1682",
+   "father": "james-allen-1637",
+   "mother": "elizabeth-unknown-allen",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard.",
+   "sources": [
+    "src-r13-banks3"
+   ]
+  },
+  {
+   "child": "joseph-allen-1685",
+   "father": "james-allen-1637",
+   "mother": "elizabeth-unknown-allen",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard.",
+   "sources": [
+    "src-r13-banks3"
+   ]
+  },
+  {
+   "child": "sarah-allen-luce",
+   "father": "james-allen-1637",
+   "mother": "elizabeth-unknown-allen",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard.",
+   "sources": [
+    "src-r13-banks3"
+   ]
+  },
+  {
+   "child": "benjamin-allen-1689",
+   "father": "james-allen-1637",
+   "mother": "elizabeth-unknown-allen",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard.",
+   "sources": [
+    "src-r13-banks3"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "david-goodrich-1667",
+   "b": "hannah-wright-goodrich",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "The Goodrich genealogy.",
+   "sources": [
+    "src-hub-goodrich"
+   ]
+  },
+  {
+   "a": "david-hubbard-1697",
+   "b": "prudence-goodrich-hubbard",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "The Goodrich and Wethersfield histories.",
+   "sources": [
+    "src-hub-goodrich",
+    "src-r13-stiles"
+   ]
+  },
+  {
+   "a": "joseph-hatch-1689",
+   "b": "rebecca-parker-hatch",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Hatch genealogy.",
+   "sources": [
+    "src-hub-hatch"
+   ]
+  },
+  {
+   "a": "samuel-cobb-1716",
+   "b": "hannah-bicknell-cobb",
+   "date": "11 Apr 1749",
+   "place": "",
+   "grade": "Probable",
+   "why": "Published histories of Tolland and Springfield.",
+   "sources": [
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "a": "samuel-cobb-1746",
+   "b": "esther-grant-cobb",
+   "date": "14 Dec 1769",
+   "place": "Tolland, Connecticut",
+   "grade": "Proven",
+   "why": "Read in the Tolland register.",
+   "sources": [
+    "src-r13-tolland-cobb"
+   ]
+  },
+  {
+   "a": "samuel-cobb-1746",
+   "b": "ann-slate-cobb",
+   "date": "16 Dec 1773",
+   "place": "Tolland, Connecticut",
+   "grade": "Proven",
+   "why": "Read in the Tolland register.",
+   "sources": [
+    "src-r13-tolland-cobb"
+   ]
+  },
+  {
+   "a": "eleazer-steele-1726",
+   "b": "ruth-chapman-steele",
+   "date": "7 Nov 1751",
+   "place": "Tolland, Connecticut",
+   "grade": "Proven",
+   "why": "Read in the Tolland register.",
+   "sources": [
+    "src-r13-tolland-steel"
+   ]
+  },
+  {
+   "a": "stephen-steele-1696",
+   "b": "ruth-porter-steele",
+   "date": "2 May 1720",
+   "place": "",
+   "grade": "Probable",
+   "why": "The Steele genealogy.",
+   "sources": [
+    "src-r13-steele",
+    "src-r13-hadley"
+   ]
+  },
+  {
+   "a": "james-steele-1658",
+   "b": "sarah-barnard-steele",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "The Steele genealogy and Waldo’s history of Tolland. No original record has been read.",
+   "sources": [
+    "src-r13-steele",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "a": "james-steele-commissary",
+   "b": "anna-bishop-steele",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "The Steele genealogy and Waldo’s history of Tolland. No original record has been read.",
+   "sources": [
+    "src-r13-steele",
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "a": "samuel-porter-1660",
+   "b": "joanna-cooke-porter",
+   "date": "22 Feb 1683",
+   "place": "",
+   "grade": "Probable",
+   "why": "Judd’s genealogy of the Hadley families. No original record has been read.",
+   "sources": [
+    "src-r13-hadley"
+   ]
+  },
+  {
+   "a": "samuel-porter-hadley",
+   "b": "hannah-stanley-porter",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Judd’s genealogy of the Hadley families. No original record has been read.",
+   "sources": [
+    "src-r13-hadley"
+   ]
+  },
+  {
+   "a": "aaron-cooke-hadley",
+   "b": "sarah-westwood-cooke",
+   "date": "30 May 1661",
+   "place": "",
+   "grade": "Probable",
+   "why": "Judd’s genealogy of the Hadley families. No original record has been read.",
+   "sources": [
+    "src-r13-hadley"
+   ]
+  },
+  {
+   "a": "thomas-stanley-hartford",
+   "b": "bennett-stanley",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Judd’s genealogy of the Hadley families. No original record has been read.",
+   "sources": [
+    "src-r13-hadley"
+   ]
+  },
+  {
+   "a": "samuel-allen-braintree",
+   "b": "ann-allen-braintree",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Banks’s history of Martha’s Vineyard.",
+   "sources": [
+    "src-r13-banks3"
+   ]
+  },
+  {
+   "a": "george-hubbard-1739",
+   "b": "thankful-hatch-1742",
+   "date": "2 Jun 1760",
+   "place": "Tolland, Connecticut",
+   "grade": "Proven",
+   "why": "Read in the Tolland register. The Hatch genealogy says 10 June, which is the date of the marriage on the facing page.",
+   "sources": [
+    "src-r13-tolland-hubbard"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-r13-compact",
+   "type": "other",
+   "date": "7 Mar 1638",
+   "year": 1638,
+   "place": "Portsmouth, Rhode Island",
+   "people": [
+    "william-freeborn-of-portsmouth"
+   ],
+   "title": "William Freeborn signs the Portsmouth Compact",
+   "text": "He was one of nineteen men who formed a new government on Aquidneck Island.",
+   "sources": [
+    "src-r13-compact"
+   ],
+   "artifact": "art-r13-compact",
+   "story": true
+  },
+  {
+   "id": "ev-r13-weth",
+   "type": "other",
+   "date": "Aug–Sep 1639",
+   "year": 1639,
+   "place": "Wethersfield, Connecticut",
+   "people": [
+    "george-hubbard-of-guilford"
+   ],
+   "title": "George Hubbard sits for Wethersfield",
+   "text": "He was a deputy in the General Court in the colony’s first year of written government.",
+   "sources": [
+    "src-r13-stiles"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r13-barn",
+   "type": "other",
+   "date": "Oct 1639",
+   "year": 1639,
+   "place": "Barnstable, Massachusetts",
+   "people": [
+    "john-lothrop-minister"
+   ],
+   "title": "John Lothrop leads his church to Barnstable",
+   "text": "He moved with most of his congregation from Scituate. Samuel Hinckley, Dolar Davis and Thomas Hatch, all ancestors, were living there the next year.",
+   "sources": [
+    "src-r13-freeman"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r13-milf",
+   "type": "other",
+   "date": "20 Nov 1639",
+   "year": 1639,
+   "place": "Milford, Connecticut",
+   "people": [
+    "george-hubbard-of-guilford"
+   ],
+   "title": "George Hubbard is listed among the founders of Milford",
+   "text": "He had home lot 66, and an island off the shore that is now called Charles Island.",
+   "sources": [
+    "src-r13-milford"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r13-wobu",
+   "type": "other",
+   "date": "1644",
+   "year": 1644,
+   "place": "Woburn, Massachusetts",
+   "people": [
+    "william-learned"
+   ],
+   "title": "William Learned is Woburn’s first constable",
+   "text": "He was one of seven men who formed the church there in 1642, and sat on the first board of selectmen.",
+   "sources": [
+    "src-r13-woburn"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r13-dart",
+   "type": "other",
+   "date": "1652",
+   "year": 1652,
+   "place": "Dartmouth, Massachusetts",
+   "people": [
+    "philip-delano",
+    "elizabeth-warren"
+   ],
+   "title": "Two ancestors buy into Dartmouth",
+   "text": "Philip Delano and Elizabeth Warren each held one of the 34 shares in the land that became Dartmouth and New Bedford.",
+   "sources": [
+    "src-r13-dartmouth"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r13-norw",
+   "type": "other",
+   "date": "1655",
+   "year": 1655,
+   "place": "Norwalk, Connecticut",
+   "people": [
+    "matthew-marvin"
+   ],
+   "title": "Matthew Marvin is a first settler of Norwalk",
+   "text": "",
+   "sources": [
+    "src-r13-norwalk"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r13-hadl",
+   "type": "other",
+   "date": "18 Apr 1659",
+   "year": 1659,
+   "place": "Hartford, Connecticut",
+   "people": [
+    "john-hubbard-of-hadley",
+    "samuel-porter-hadley",
+    "thomas-stanley-hartford",
+    "william-westwood-hadley"
+   ],
+   "title": "Four ancestors agree to found Hadley",
+   "text": "They met at a house in Hartford and signed on to leave Connecticut.",
+   "sources": [
+    "src-r13-hadley"
+   ],
+   "artifact": "art-r13-hadley",
+   "story": true
+  },
+  {
+   "id": "ev-r13-falm",
+   "type": "other",
+   "date": "3 Dec 1661",
+   "year": 1661,
+   "place": "Falmouth, Massachusetts",
+   "people": [
+    "jonathan-hatch-1625",
+    "samuel-hinckley",
+    "thomas-lothrop-barnstable"
+   ],
+   "title": "The land at Falmouth is divided",
+   "text": "Jonathan Hatch had already built his house there. Thomas Lothrop and Samuel Hinckley also signed.",
+   "sources": [
+    "src-r13-freeman"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r13-tisb",
+   "type": "other",
+   "date": "1 Jul 1668",
+   "year": 1668,
+   "place": "Tisbury, Massachusetts",
+   "people": [
+    "james-allen-1637"
+   ],
+   "title": "James Allen and two partners buy Tisbury",
+   "text": "The governor of Martha’s Vineyard gave them leave to buy the land from the sachem of Takemmy.",
+   "sources": [
+    "src-r13-banks2"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r13-sund",
+   "type": "other",
+   "date": "10 Apr 1674",
+   "year": 1674,
+   "place": "Sunderland, Massachusetts",
+   "people": [
+    "john-hubbard-of-hadley"
+   ],
+   "title": "John Hubbard helps to buy Swampfield",
+   "text": "Four Hadley men and their associates bought it for 80 fathoms of wampum. War soon emptied the settlement, and in 1714 John’s son Isaac helped to begin it again as Sunderland.",
+   "sources": [
+    "src-r13-hadley",
+    "src-r3-sunderland"
+   ],
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r13-tolland-hubbard",
+   "title": "George and Thankful Hubbard’s family in the Tolland register",
+   "type": "birth",
+   "date": "1760–1773",
+   "repository": "FamilySearch",
+   "reference": "Tolland births 1754–1815, p. 29; film 7619770, image 116",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89K7-1WF2",
+   "level": "original image",
+   "quote": "“George Hubbard & Thankfull Hatch both of Tolland Were Married yᵉ 2 day of June AD 1760 … Isaac the son of George Hubbard and of his Wife Thankful was born July the 28th day AD 1770”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-tolland-steel",
+   "title": "Eleazer and Ruth Steel’s family in the Tolland register",
+   "type": "birth",
+   "date": "1749–1774",
+   "repository": "FamilySearch",
+   "reference": "Tolland births 1665–1853, p. 43; film 7619770, image 26",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89K7-1WG1",
+   "level": "original image",
+   "quote": "“Mr Eleazer Steel and Mrs Ruth Chapman both of Tolland were Married Novemr yᵉ 7th 1751 … Ann the Daughter of Mr Eleazer Steel & of his wife Ruth was born April yᵉ 10th AD 1755”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-tolland-cobb",
+   "title": "Samuel Cobb Jr.’s family in the Tolland register",
+   "type": "birth",
+   "date": "1769–1781",
+   "repository": "FamilySearch",
+   "reference": "Tolland births 1754–1815, p. 94; film 7619770, image 150",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89K7-1WDB",
+   "level": "original image",
+   "quote": "“Samuel Cobb Junr and Ann Steel Both of Tolland Were Married December 16th 1773 … Ruth the Daughter of Samuel Cobb Junr & of his Wife Ann Was Born the 5th Day of February AD 1781”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-ruth-death",
+   "title": "Death record of Ruth Hubbard",
+   "type": "death",
+   "date": "13 Feb 1861",
+   "repository": "FamilySearch",
+   "reference": "New Hampshire death records, film 4243607, image 1465",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HY-XWBS-HTM",
+   "level": "original image",
+   "quote": "“Ruth Hubbard … Claremont … Feb. 13, 1861 … Age: Years, 80 … Tolland, Conn … Name of Father Samuel Cobb … Name of Mother Ann Steel”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-john-will-2",
+   "title": "Will of John Hubbard Sr. of Hatfield, second page",
+   "type": "will",
+   "date": "1 Aug 1702",
+   "repository": "FamilySearch",
+   "reference": "Hampshire County probate, film 7705549, image 382",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-FSJS-X",
+   "level": "original image",
+   "quote": "“… my Three Daughters Mercy Boreman Mary Warner & Sarah Cowles … my four sons, John Jonathan Daniel & Isaac Hubbard”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-springfield",
+   "title": "History of the Town of Springfield, Vermont",
+   "type": "book",
+   "date": "1895",
+   "repository": "Internet Archive",
+   "reference": "Cobb family, pp. 256–257; Hubbard, Eureka settlement",
+   "url": "https://archive.org/details/historyoftownofs00hubb",
+   "level": "published book",
+   "quote": "“Ruth, b. Feb. 5, 1781; m. Dec. 17, 1805, Isaac Hubbard of Claremont, N. H. … Amos, who was for many years in nursery business in Detroit”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-steele",
+   "title": "Steele Family",
+   "type": "book",
+   "date": "1859",
+   "repository": "Internet Archive",
+   "reference": "Durrie, families 2, 12, 40, 79 and 154",
+   "url": "https://archive.org/details/steelefamilygene1859durr",
+   "level": "published book",
+   "quote": "“Eleazer, b. Aug. 21, 1726; … m. 2d, Nov. 7, 1751, Ruth Chapman”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-stiles",
+   "title": "The History of Ancient Wethersfield, volume 2",
+   "type": "book",
+   "date": "1904",
+   "repository": "Internet Archive",
+   "reference": "Hubbard family, pp. 440–441",
+   "url": "https://archive.org/details/historyofancient0002henr_r8i9",
+   "level": "published book",
+   "quote": "“He was an important man in the Col., on a Comm. app. by the Gen. Ct. 1637, ’39 … dep. to Gen. Ct. Aug. and Sept. sess. of 1639”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-milford",
+   "title": "History of Milford, Connecticut",
+   "type": "book",
+   "date": "1939",
+   "repository": "Internet Archive",
+   "reference": "Planters and home lots, pp. 7–20",
+   "url": "https://archive.org/details/historyofmilford00fede",
+   "level": "published book",
+   "quote": "Summary: lists George Hubbard among the original settlers who came from Wethersfield, with home lot 66, and says Milford Island was first allotted to him.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-hadley",
+   "title": "History of Hadley (Judd), the first agreement",
+   "type": "book",
+   "date": "1905",
+   "repository": "Internet Archive",
+   "reference": "Pages 11–13; also the 1674 purchase and the Porter, Cook and Stanley families",
+   "url": "https://archive.org/details/historyofhadleyi00judd_0/page/n62",
+   "level": "published book",
+   "quote": "“The names of the engagers are these: … William Westwood … Thomas Standley Samuel Porter … John Hubbard”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-compact",
+   "title": "Records of the Colony of Rhode Island, volume 1",
+   "type": "book",
+   "date": "1856",
+   "repository": "Internet Archive",
+   "reference": "Page 52",
+   "url": "https://archive.org/details/recordsofcolonyo01rhod/page/52",
+   "level": "published book",
+   "quote": "“We whose names are underwritten do here solemnly in the presence of Jehovah incorporate ourselves into a Bodie Politick … William Freeborne”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-freeman",
+   "title": "The History of Cape Cod, volume 2",
+   "type": "book",
+   "date": "1862",
+   "repository": "Internet Archive",
+   "reference": "Barnstable, pp. 253–255; Falmouth, pp. 423–424",
+   "url": "https://archive.org/details/historyofcapecod02free",
+   "level": "published book",
+   "quote": "“Jonathan Hatch and Isaac Robinson, because they have built their houses, shall have the lots by their houses”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-dartmouth",
+   "title": "The History of New Bedford",
+   "type": "book",
+   "date": "1858",
+   "repository": "Internet Archive",
+   "reference": "Ricketson, the Dartmouth purchase of 1652",
+   "url": "https://archive.org/details/historyofnewbedf00rick",
+   "level": "published book",
+   "quote": "“PHILIP DELANOYE, one whole share. Miss WARREN, one whole share. … In all thirty-four parts or shares.”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-norwalk",
+   "title": "The Ancient Historical Records of Norwalk",
+   "type": "book",
+   "date": "1865",
+   "repository": "Internet Archive",
+   "reference": "Table of first settlers, p. 17",
+   "url": "https://archive.org/details/ancienthistorica00hall_0",
+   "level": "published book",
+   "quote": "Summary: Matthew Marvin Sr. is in the table of Norwalk’s first settlers, 1655.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-woburn",
+   "title": "The History of Woburn",
+   "type": "book",
+   "date": "1868",
+   "repository": "Internet Archive",
+   "reference": "Sewall, the church gathering and the first town officers",
+   "url": "https://archive.org/details/historyofwoburnm00sewa",
+   "level": "published book",
+   "quote": "“… for their first Board of Selectmen; William Learned, Constable”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-banks2",
+   "title": "The History of Martha’s Vineyard, volume 2",
+   "type": "book",
+   "date": "1911",
+   "repository": "Internet Archive",
+   "reference": "Annals of West Tisbury",
+   "url": "https://archive.org/details/historyofmarthas00bank",
+   "level": "published book",
+   "quote": "“James Allen was the son of Samuel of Braintree, but he was a resident of Sandwich at the time of the purchase.”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-banks3",
+   "title": "The History of Martha’s Vineyard, volume 3",
+   "type": "book",
+   "date": "1925",
+   "repository": "Internet Archive",
+   "reference": "Family genealogies, Allen, pp. 3–5",
+   "url": "https://archive.org/details/historyofmarthas0003unse",
+   "level": "published book",
+   "quote": "“AMY, b. 14 Aug. 1663; m. JOSEPH HATCH, 7 Dec. 1683.”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-concord",
+   "title": "A History of the Town of Concord",
+   "type": "book",
+   "date": "1835",
+   "repository": "Internet Archive",
+   "reference": "Shattuck, Davis family",
+   "url": "https://archive.org/details/historyoftownofc00shat_0",
+   "level": "published book",
+   "quote": "“Dolor Davis was of Cambridge in 1634, a petitioner for Groton in 1656, having before resided in Barnstable”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-cobb-index",
+   "title": "Children of Dr. Samuel Cobb at Tolland",
+   "type": "index",
+   "date": "1744–1815",
+   "repository": "FamilySearch",
+   "reference": "Index entries",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:F73J-X8B",
+   "level": "index only",
+   "quote": "Births, 1744 to 1770, and deaths, with the parents named; index of the Tolland register",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-george-isaac",
+   "title": "Death of George Isaac Hubbard",
+   "type": "index",
+   "date": "30 Apr 1878",
+   "repository": "FamilySearch",
+   "reference": "Index entry",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:FS24-SHQ",
+   "level": "index only",
+   "quote": "George Isaac Hubbard, born 1864 at Manchester, parents Isaac George and Elizabeth D. Hubbard",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-union-graves",
+   "title": "More Hubbard graves at Claremont",
+   "type": "index",
+   "date": "read 2026",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave index, Union Cemetery",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:QVKW-3979",
+   "level": "index only",
+   "quote": "George Isaac, 4 February 1864 – 30 April 1878; Infant Son, 16 June 1870; Charlotte Louise, 31 July 1868 – 9 September 1952; Charles Hatch, 1821 – 23 March 1833; Caroline Jones Hubbard Long, 26 November 1803 – 5 May 1880",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-infant-birth",
+   "title": "Birth of a child to Isaac and Lizzie Hubbard",
+   "type": "index",
+   "date": "16 Jun 1870",
+   "repository": "FamilySearch",
+   "reference": "Index entry",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:FL5Q-65N",
+   "level": "index only",
+   "quote": "Hubbard, born 16 June 1870 at Claremont, parents Isaac and Lizzie",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-ruth-e",
+   "title": "Death of Ruth E. Hubbard",
+   "type": "index",
+   "date": "4 May 1947",
+   "repository": "FamilySearch",
+   "reference": "New York City deaths index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:2W2X-JHJ",
+   "level": "index only",
+   "quote": "Ruth E. Hubbard, 76, retired school teacher, born at Claremont; parents Isaac George and Elizabeth Davies",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-census-1880",
+   "title": "Hubbard household, Claremont",
+   "type": "index",
+   "date": "1880",
+   "repository": "FamilySearch",
+   "reference": "1880 census index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:MHR5-F46",
+   "level": "index only",
+   "quote": "Elizabeth Hubbard with William S., Charlotte and Ruth E.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-stimpson-index",
+   "title": "Children of William C. and Elizabeth Stimpson",
+   "type": "index",
+   "date": "1852–1928",
+   "repository": "FamilySearch",
+   "reference": "Death and marriage indexes",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:2W2T-81H",
+   "level": "index only",
+   "quote": "Mary Cotton Stimpson, born 18 August 1839, died 8 July 1928; Ellen Maria (1852), Charles Hall (1860), Charlotte F. (1872) and William Cutter Jr. (married 1860), all with the same parents",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-weaver-1865",
+   "title": "Weaver household, New Windsor",
+   "type": "index",
+   "date": "1865",
+   "repository": "FamilySearch",
+   "reference": "New York state census index",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:QVNJ-M1B2",
+   "level": "index only",
+   "quote": "John R. and Anna T. Weaver with William R., Alpheus S., John J. and Aaron C.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r13-sarah-harris",
+   "title": "Marriage of Sarah Hubbard and George Harris",
+   "type": "index",
+   "date": "15 Aug 1749",
+   "repository": "FamilySearch",
+   "reference": "Index entry",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:QLM7-VFSD",
+   "level": "index only",
+   "quote": "Sarah, daughter of Isaac Hubbard, New London",
+   "accessed": "2026-12-26"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r13-hadley",
+   "file": "hubbard-hadley-engagers-1659.jpg",
+   "title": "The men who agreed to found Hadley",
+   "date": "18 Apr 1659",
+   "reference": "Pages 11–13; also the 1674 purchase and the Porter, Cook and Stanley families",
+   "imageNumber": "",
+   "summary": "Four ancestors signed up together: John Hubbard, Samuel Porter, Thomas Stanley and William Westwood.",
+   "facts": [
+    "A star marks the men who did not go, or did not stay. George Steele is one of them, and he is an ancestor too",
+    "Printed in 1905 from the first book of the town’s records"
+   ],
+   "transcription": "“The names of the engagers are these: … William Westwood … Thomas Standley Samuel Porter … John Hubbard”",
+   "translation": null,
+   "people": [
+    "john-hubbard-of-hadley",
+    "samuel-porter-hadley",
+    "thomas-stanley-hartford",
+    "william-westwood-hadley",
+    "george-steele-hartford"
+   ],
+   "place": "Hartford, Connecticut",
+   "source": "src-r13-hadley",
+   "related": []
+  },
+  {
+   "id": "art-r13-compact",
+   "file": "hubbard-portsmouth-compact-1638.jpg",
+   "title": "The Portsmouth Compact",
+   "date": "7 Mar 1638",
+   "reference": "Page 52",
+   "imageNumber": "",
+   "summary": "The agreement that founded Portsmouth, Rhode Island. William Freeborn’s name is twelfth on the list.",
+   "facts": [
+    "The signers had left Massachusetts after the quarrel over Anne Hutchinson’s teaching",
+    "Printed in 1856 from the colony’s records"
+   ],
+   "transcription": "“We whose names are underwritten do here solemnly in the presence of Jehovah incorporate ourselves into a Bodie Politick … William Freeborne”",
+   "translation": null,
+   "people": [
+    "william-freeborn-of-portsmouth"
+   ],
+   "place": "Portsmouth, Rhode Island",
+   "source": "src-r13-compact",
+   "related": []
+  },
+  {
+   "id": "art-r13-george",
+   "file": "hubbard-george-family-tolland.jpg",
+   "title": "George and Thankful’s children",
+   "date": "1760–1773",
+   "reference": "Tolland births 1754–1815, p. 29; film 7619770, image 116",
+   "imageNumber": "3QS7-89K7-1WF2",
+   "summary": "The marriage and six births in the Tolland town book. Isaac is the fifth child.",
+   "facts": [
+    "They married on 2 June 1760, not 10 June",
+    "Goodrich, the last on the page, lived ten weeks"
+   ],
+   "transcription": "“George Hubbard & Thankfull Hatch both of Tolland Were Married yᵉ 2 day of June AD 1760 … Isaac the son of George Hubbard and of his Wife Thankful was born July the 28th day AD 1770”",
+   "translation": null,
+   "people": [
+    "george-hubbard-1739",
+    "thankful-hatch-1742",
+    "calvin-hubbard-1761",
+    "chloe-hubbard-steele",
+    "george-hubbard-1765",
+    "jonathan-hatch-hubbard-1768",
+    "isaac-hubbard-1770",
+    "goodrich-hubbard-1772"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-r13-tolland-hubbard",
+   "related": []
+  },
+  {
+   "id": "art-r13-steel",
+   "file": "hubbard-steel-family-tolland.jpg",
+   "title": "Ann Steele’s birth",
+   "date": "10 Apr 1755",
+   "reference": "Tolland births 1665–1853, p. 43; film 7619770, image 26",
+   "imageNumber": "3QS7-89K7-1WG1",
+   "summary": "Her parents’ marriage and the first births in their family. This settles who Samuel Cobb’s second wife was.",
+   "facts": [
+    "An 1861 history had printed her name as Slate"
+   ],
+   "transcription": "“Mr Eleazer Steel and Mrs Ruth Chapman both of Tolland were Married Novemr yᵉ 7th 1751 … Ann the Daughter of Mr Eleazer Steel & of his wife Ruth was born April yᵉ 10th AD 1755”",
+   "translation": null,
+   "people": [
+    "eleazer-steele-1726",
+    "ruth-chapman-steele",
+    "ann-slate-cobb"
+   ],
+   "place": "Tolland, Connecticut",
+   "source": "src-r13-tolland-steel",
+   "related": []
+  },
+  {
+   "id": "art-r13-ruth",
+   "file": "hubbard-ruth-cobb-death-1861.jpg",
+   "title": "Ruth Hubbard’s death record",
+   "date": "13 Feb 1861",
+   "reference": "New Hampshire death records, film 4243607, image 1465",
+   "imageNumber": "S3HY-XWBS-HTM",
+   "summary": "It names her parents, Samuel Cobb and Ann Steel, and says that both were born at Tolland.",
+   "facts": [
+    "It calls her single, though she was a widow of two weeks",
+    "This is a state copy, made about 1900"
+   ],
+   "transcription": "“Ruth Hubbard … Claremont … Feb. 13, 1861 … Age: Years, 80 … Tolland, Conn … Name of Father Samuel Cobb … Name of Mother Ann Steel”",
+   "translation": null,
+   "people": [
+    "ruth-cobb-1781",
+    "samuel-cobb-1746",
+    "ann-slate-cobb"
+   ],
+   "place": "Claremont, New Hampshire",
+   "source": "src-r13-ruth-death",
+   "related": []
+  },
+  {
+   "id": "art-r13-jw2",
+   "file": "hubbard-john-will-daughters-1702.jpg",
+   "title": "John Hubbard provides for his daughters",
+   "date": "1 Aug 1702",
+   "reference": "Hampshire County probate, film 7705549, image 382",
+   "imageNumber": "3Q9M-C9YY-FSJS-X",
+   "summary": "The second page of the will. Mary Warner is to have a feather bed and her mother’s kettle, and Isaac is to keep his mother in firewood.",
+   "facts": [
+    "It proves that Isaac and Mary were children of John’s wife Mary"
+   ],
+   "transcription": "“… my Three Daughters Mercy Boreman Mary Warner & Sarah Cowles … my four sons, John Jonathan Daniel & Isaac Hubbard”",
+   "translation": null,
+   "people": [
+    "john-hubbard-of-hadley",
+    "mary-unknown-hubbard-of-hadley",
+    "mary-hubbard-warner",
+    "sarah-hubbard-cowles",
+    "isaac-hubbard-1667"
+   ],
+   "place": "Hatfield, Massachusetts",
+   "source": "src-r13-john-will-2",
+   "related": []
+  }
+ ],
+ "leads": [
+  {
+   "id": "lead-r13-claremont-brothers",
+   "child": "george-hubbard-1739",
+   "role": "brothers",
+   "name": "Joseph and Lemuel Hubbard at Claremont",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "George’s younger brothers may have gone to Claremont with him.",
+   "caution": "A Joseph and a Lemuel Hubbard were early at Claremont, but nothing seen says whose sons they were.",
+   "settle": "Claremont deeds, or a Tolland deed signed by Joseph or Lemuel “of Claremont”.",
+   "sources": [
+    "src-hub-jacobus",
+    "src-hub-waite"
+   ]
+  },
+  {
+   "id": "lead-r13-bishop-guilford",
+   "child": "anna-bishop-steele",
+   "role": "father",
+   "name": "John Bishop of Guilford",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "If this is right, the family does have a founder of Guilford after all.",
+   "caution": "Durrie says only that Anna was “probably” his daughter.",
+   "settle": "The Guilford will of John Bishop, or a deed naming James Steele.",
+   "sources": [
+    "src-r13-steele"
+   ]
+  },
+  {
+   "id": "lead-r13-barnard",
+   "child": "sarah-barnard-steele",
+   "role": "father",
+   "name": "Bartholomew Barnard of Hartford",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "Sarah may have been his daughter.",
+   "caution": "Durrie says “probably”.",
+   "settle": "Bartholomew Barnard’s estate in the Hartford probate records.",
+   "sources": [
+    "src-r13-steele"
+   ]
+  },
+  {
+   "id": "lead-r13-twins",
+   "child": "isaac-george-hubbard-1818",
+   "role": "children",
+   "name": "Charles and Henry Hubbard, 6 August 1860",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "Two babies with these names were born and died on one day and are buried at Union Cemetery. They may be twins of the Rev. Isaac.",
+   "caution": "Several Hubbard families used the cemetery. Only the grave index has been seen.",
+   "settle": "The headstone, or the New Hampshire birth and death records for August 1860.",
+   "sources": [
+    "src-r13-union-graves"
+   ]
+  },
+  {
+   "id": "lead-r13-allen-sandwich",
+   "child": "james-allen-1637",
+   "role": "father",
+   "name": "George Allen of Sandwich",
+   "dates": "",
+   "grade": "Disproven",
+   "claim": "The Hatch genealogy makes James his son.",
+   "caution": "Banks says that James was a son of Samuel of Braintree, and that he only lived at Sandwich. James’s sister Sarah married Josiah Standish, and she was a Braintree Allen.",
+   "settle": "Samuel Allen’s will, if it names James.",
+   "sources": [
+    "src-hub-hatch",
+    "src-r13-banks3"
+   ]
+  },
+  {
+   "id": "lead-r13-george-1633",
+   "child": "george-hubbard-of-guilford",
+   "role": "son",
+   "name": "A George Hubbard born in 1633, of Greenwich",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "One genealogy gives George another son with his own name.",
+   "caution": "The will of 1682 has three sons, John, William and Daniel, and no George.",
+   "settle": "Greenwich land records of the 1650s and 1660s.",
+   "sources": [
+    "src-r4-hubbard-will",
+    "src-hub-day"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Sunderland, Massachusetts",
+   "lat": 42.47,
+   "lon": -72.58
+  },
+  {
+   "name": "Milford, Connecticut",
+   "lat": 41.22,
+   "lon": -73.06
+  },
+  {
+   "name": "Woburn, Massachusetts",
+   "lat": 42.48,
+   "lon": -71.15
+  },
+  {
+   "name": "Dartmouth, Massachusetts",
+   "lat": 41.61,
+   "lon": -70.97
+  },
+  {
+   "name": "Norwalk, Connecticut",
+   "lat": 41.12,
+   "lon": -73.41
+  },
+  {
+   "name": "Concord, Massachusetts",
+   "lat": 42.46,
+   "lon": -71.35
+  },
+  {
+   "name": "Weston, Massachusetts",
+   "lat": 42.37,
+   "lon": -71.3
+  },
+  {
+   "name": "Braintree, Massachusetts",
+   "lat": 42.21,
+   "lon": -71
+  },
+  {
+   "name": "Coventry, Connecticut",
+   "lat": 41.77,
+   "lon": -72.31
+  },
+  {
+   "name": "Cambridge, Massachusetts",
+   "lat": 42.37,
+   "lon": -71.11
+  },
+  {
+   "name": "Manchester, New Hampshire",
+   "lat": 42.99,
+   "lon": -71.46
+  },
+  {
+   "name": "Detroit, Michigan",
+   "lat": 42.33,
+   "lon": -83.05
+  },
+  {
+   "name": "Kalamazoo, Michigan",
+   "lat": 42.29,
+   "lon": -85.59
+  },
+  {
+   "name": "Queens, New York",
+   "lat": 40.73,
+   "lon": -73.79
+  },
+  {
+   "name": "Brooklyn, New York",
+   "lat": 40.68,
+   "lon": -73.94
+  },
+  {
+   "name": "Grand Isle, Vermont",
+   "lat": 44.72,
+   "lon": -73.29
+  }
+ ],
+ "openSlots": [
+  {
+   "person": "samuel-chapman-captain",
+   "missing": "father and mother",
+   "nextRecord": "Windsor and Tolland records."
+  },
+  {
+   "person": "sarah-barnard-steele",
+   "missing": "father and mother",
+   "nextRecord": "Bartholomew Barnard’s estate, Hartford probate."
+  },
+  {
+   "person": "anna-bishop-steele",
+   "missing": "father and mother",
+   "nextRecord": "John Bishop’s will, Guilford."
+  },
+  {
+   "person": "william-westwood-hadley",
+   "missing": "father and mother",
+   "nextRecord": "Hartford and Hadley records; Savage."
+  },
+  {
+   "person": "john-porter-windsor",
+   "missing": "father and mother",
+   "nextRecord": "Published Porter genealogies, then the English registers they cite."
+  },
+  {
+   "person": "george-steele-hartford",
+   "missing": "father and mother",
+   "nextRecord": "Essex parish registers, by way of his brother John Steele."
+  },
+  {
+   "person": "samuel-allen-braintree",
+   "missing": "father and mother",
+   "nextRecord": "Braintree records."
+  },
+  {
+   "person": "elizabeth-unknown-allen",
+   "missing": "father and mother",
+   "nextRecord": "Martha’s Vineyard deeds and wills."
+  },
+  {
+   "person": "charlotte-louise-hubbard-1868",
+   "missing": "proof of the father",
+   "nextRecord": "Her birth record at Claremont, July 1868."
+  },
+  {
+   "person": "hannah-bicknell-cobb",
+   "missing": "father and mother",
+   "nextRecord": "Published Bicknell genealogy."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Did Hubbard ancestors help to found New England towns?",
+   "checked": "Town histories and colony records for Wethersfield, Milford, Guilford, Glastonbury, Hadley, Hatfield, Sunderland, Bolton, Tolland, Hartford, Claremont, Springfield and Windsor (Vermont), Barnstable, Falmouth, Sandwich, Dartmouth, Tisbury, Norwalk, Woburn, Groton, Concord and Portsmouth.",
+   "result": "Found",
+   "detail": "True. In the male line: Milford (1639), Hadley (1659) and Sunderland (1674 and 1714). Through wives: Hartford, Portsmouth, Barnstable, Woburn, Dartmouth, Norwalk, Falmouth, Tisbury and Tolland. At Wethersfield, Glastonbury, Claremont and Springfield they were early settlers but not founders. At Guilford they arrived nine years late."
+  },
+  {
+   "question": "Were the Hubbards among the founders of Windsor, Vermont?",
+   "checked": "The printed list of the town’s grantees.",
+   "result": "Not proven",
+   "detail": "A David and a Joseph Hubbard are on it. Neither has been identified, so no claim is made."
+  },
+  {
+   "question": "Did Captain Isaac Hubbard’s other children leave birth records?",
+   "checked": "FamilySearch index, Hubbard births in Connecticut 1725–1756 with father Isaac and mother Hannah, first page.",
+   "result": "Not found",
+   "detail": "Only Sarah’s marriage of 1749 names him. The other children come from his will."
+  },
+  {
+   "question": "Who was Ann “Slate”, wife of Samuel Cobb Jr.?",
+   "checked": "Tolland register, both books, on the images; Ruth Hubbard’s death record; Springfield and Tolland histories; Steele genealogy.",
+   "result": "Found",
+   "detail": "She was Ann Steele, daughter of Eleazer Steele and Ruth Chapman. “Slate” is a misreading in Waldo’s history."
+  },
+  {
+   "question": "Who were the brothers and sisters of Isaac Hubbard and Dr. William Hubbard?",
+   "checked": "Tolland register; New Hampshire birth and death indexes; 1880, 1900 and 1910 censuses; Union Cemetery grave index, page 1 of 3.",
+   "result": "Found",
+   "detail": "Nine children of George and Thankful, five of Isaac by two wives, and five of the Rev. Isaac."
+  }
+ ]
+}

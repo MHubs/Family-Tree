@@ -46,7 +46,6 @@ slot('stimpson-hubbard-1904','day of death','The Wellfleet gravestone or his Mas
 slot(MA,'place of death','Philadelphia or Rochester, New York, death records, January 1954.');
 log('Is there a portrait of anyone earlier than Isaac Hubbard (1770)?','Illustration list in Day’s Hubbard history (1895); portraits in Waite’s Claremont history (1895); web search.','Not found','The two earliest are Jonathan (1768) and Isaac (1770), brothers.');
 log('Was George Hubbard baptised in Kent, Surrey or Essex?','FamilySearch index, George Hubbard, births 1585–1607, each county in turn, first page of results.','Not found','None in those three counties. The only new entry was George, son of George, at St. Bride’s, Fleet Street, London, 17 December 1592.');
-log('Does George Hubbard’s estate inventory survive?','FamilySearch full-text search: “George Hubbard”, Guilford and inventory, Connecticut, 1680–1690.','Not found','His will of 1682 was read in round 4. An inventory might mention the chest.');
 log('Do English wills mention George Hubbard in New England?','FamilySearch full-text search: Hubbard, Cranbrook and George, England, 1580–1660. A second search, for “George Hubbard” with “New England”, failed with an error.','Not found','Few English wills are in that search yet.');
 fs.writeFileSync('research/findings/00-0-0-0-round8.json',JSON.stringify(o,null,1));
 let n=fs.readFileSync('research/narrative.md','utf8').replace(/\r/g,'');

@@ -1,0 +1,556 @@
+{
+ "people": [
+  {
+   "id": "daniel-hubbard-guilford-1644",
+   "name": "Daniel Hubbard of Guilford",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1644",
+    "place": "",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   },
+   "death": {
+    "date": "1720",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   },
+   "story": "Daniel was the son who stayed in Guilford. George’s will left him the movable goods, so the chests in the 1683 inventory should have gone to him."
+  },
+  {
+   "id": "daniel-hubbard-guilford-1666",
+   "name": "Daniel Hubbard Jr. of Guilford",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1 Aug 1666",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   },
+   "death": {
+    "date": "Mar 1702",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   },
+   "occupation": "Farmer",
+   "notes": "He died before his father, so a chest in his estate need not be the one his grandfather owned."
+  },
+  {
+   "id": "daniel-hubbard-guilford-1697",
+   "name": "Lieutenant Daniel Hubbard",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "7 Feb 1697",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   },
+   "death": {
+    "date": "28 Sep 1751",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   },
+   "story": "His estate was valued at £19,772 in the inflated paper money of 1752. It listed two chests."
+  },
+  {
+   "id": "daniel-hubbard-guilford-1731",
+   "name": "Daniel Hubbard of Guilford (1731–1765)",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "25 Jul 1731",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   },
+   "death": {
+    "date": "5 Apr 1765",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   }
+  },
+  {
+   "id": "daniel-hubbard-guilford-1762",
+   "name": "Daniel Hubbard of Guilford (1762–1839)",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "4 Dec 1762",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   },
+   "death": {
+    "date": "7 Jan 1839",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   },
+   "notes": "Father of Anne (1791–1883) and Betsey (1794–1882), who kept the Hubbard Chest before their niece Mary."
+  },
+  {
+   "id": "john-hubbard-guilford-1804",
+   "name": "John Hubbard of Guilford",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "11 Sep 1804",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   },
+   "death": {
+    "date": "9 May 1891",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   },
+   "occupation": "Farmer"
+  },
+  {
+   "id": "mary-linsley-hubbard-1837",
+   "name": "Mary Linsley Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "2 Nov 1837",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   },
+   "death": {
+    "date": "before 24 Jul 1918",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r7-chest-will"
+    ]
+   },
+   "story": "Mary lived on the home lot that George Hubbard bought in 1648. She inherited the Hubbard Chest from her aunts Anne and Betsey, and left it to her nephew Harry Ward Foote."
+  },
+  {
+   "id": "hannah-jane-hubbard-1840",
+   "name": "Hannah Jane Hubbard",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "8 Jan 1840",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   },
+   "death": {
+    "date": "1885",
+    "place": "",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   },
+   "notes": "Day (1895) says she died on 7 August 1885. The Ward cemetery page says 7 May."
+  },
+  {
+   "id": "harry-ward-foote-1875",
+   "name": "Harry Ward Foote",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "Mar 1875",
+    "place": "",
+    "sources": [
+     "src-r7-day-chest"
+    ]
+   },
+   "death": {
+    "date": "Jan 1942",
+    "place": "",
+    "sources": [
+     "src-r7-foote"
+    ]
+   },
+   "occupation": "Chemistry professor at Yale",
+   "story": "Harry taught chemistry at Yale for forty-two years and went to Machu Picchu with Hiram Bingham in 1911. In 1918 his aunt Mary left him the Hubbard Chest.",
+   "notes": "He married Martha Babcock Jenkins on 22 June 1904. His birthday is 25 March on the Ward cemetery page and 31 March in Day (1895)."
+  }
+ ],
+ "parentage": [
+  {
+   "child": "daniel-hubbard-guilford-1644",
+   "father": "george-hubbard-of-guilford",
+   "mother": null,
+   "fatherGrade": "Proven",
+   "motherGrade": "Unresolved",
+   "why": "George’s will names his son Daniel and leaves him the movable estate.",
+   "sources": [
+    "src-r4-hubbard-will",
+    "src-r7-day-chest"
+   ]
+  },
+  {
+   "child": "daniel-hubbard-guilford-1666",
+   "father": "daniel-hubbard-guilford-1644",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Day’s Hubbard genealogy (1895). The 1702 inventory calls him “Junr”.",
+   "sources": [
+    "src-r7-day-chest",
+    "src-r11-daniel-inventory-1702"
+   ]
+  },
+  {
+   "child": "daniel-hubbard-guilford-1697",
+   "father": "daniel-hubbard-guilford-1666",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Day’s Hubbard genealogy (1895).",
+   "sources": [
+    "src-r7-day-chest"
+   ]
+  },
+  {
+   "child": "daniel-hubbard-guilford-1731",
+   "father": "daniel-hubbard-guilford-1697",
+   "mother": null,
+   "fatherGrade": "Proven",
+   "motherGrade": "Unresolved",
+   "why": "The division of the lieutenant’s estate gives “Daniel Hubbards part of his fathers Estate”.",
+   "sources": [
+    "src-r11-daniel-division-1752",
+    "src-r7-day-chest"
+   ]
+  },
+  {
+   "child": "daniel-hubbard-guilford-1762",
+   "father": "daniel-hubbard-guilford-1731",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Day’s Hubbard genealogy (1895).",
+   "sources": [
+    "src-r7-day-chest"
+   ]
+  },
+  {
+   "child": "john-hubbard-guilford-1804",
+   "father": "daniel-hubbard-guilford-1762",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Day’s Hubbard genealogy (1895).",
+   "sources": [
+    "src-r7-day-chest"
+   ]
+  },
+  {
+   "child": "mary-linsley-hubbard-1837",
+   "father": "john-hubbard-guilford-1804",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Day’s Hubbard genealogy (1895), printed while Mary was living.",
+   "sources": [
+    "src-r7-day-chest"
+   ]
+  },
+  {
+   "child": "hannah-jane-hubbard-1840",
+   "father": "john-hubbard-guilford-1804",
+   "mother": null,
+   "fatherGrade": "Probable",
+   "motherGrade": "Unresolved",
+   "why": "Day’s Hubbard genealogy (1895). She was Mary’s half-sister.",
+   "sources": [
+    "src-r7-day-chest"
+   ]
+  },
+  {
+   "child": "harry-ward-foote-1875",
+   "father": null,
+   "mother": "hannah-jane-hubbard-1840",
+   "fatherGrade": "Unresolved",
+   "motherGrade": "Proven",
+   "why": "Day’s genealogy, the cemetery page and his aunt Mary’s list of gifts agree.",
+   "sources": [
+    "src-r7-day-chest",
+    "src-r7-chest-will",
+    "src-r11-ward-cemetery"
+   ]
+  }
+ ],
+ "marriages": [],
+ "events": [
+  {
+   "id": "ev-r11-inventory",
+   "type": "other",
+   "date": "30 May 1683",
+   "year": 1683,
+   "place": "Guilford, Connecticut",
+   "people": [
+    "george-hubbard-of-guilford",
+    "daniel-hubbard-guilford-1644"
+   ],
+   "title": "George’s goods are listed",
+   "text": "Among the pewter, bedding and “severall old books” they valued a joined chest at 14 shillings.",
+   "sources": [
+    "src-r11-george-inventory",
+    "src-r11-george-inventory-end"
+   ],
+   "artifact": "art-r11-gi",
+   "story": true
+  },
+  {
+   "id": "ev-r11-chest1702",
+   "type": "other",
+   "date": "June 1702",
+   "year": 1702,
+   "place": "Guilford, Connecticut",
+   "people": [
+    "daniel-hubbard-guilford-1666"
+   ],
+   "title": "A joiner’s chest in the next estate",
+   "text": "The goods of George’s grandson Daniel included a joiner’s chest and a smaller one.",
+   "sources": [
+    "src-r11-daniel-inventory-1702"
+   ],
+   "artifact": "art-r11-d2",
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r11-george-inventory",
+   "title": "Inventory of George Hubbard of Guilford",
+   "type": "probate",
+   "date": "30 May 1683",
+   "repository": "FamilySearch",
+   "reference": "New Haven probate records, vol. 1 part 2, p. 97; film 7626739, image 195",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L92K-G9NF-Y",
+   "level": "original image (record-book copy)",
+   "quote": "“An Inventory of ye Estate both personall & reall belonging to George Hubbard of guilford lately deceased, taken by us whose names are underwritten ye 30th day of may 1683 … one joynd Chest 14s … one seachest 6s / one trunke 14s”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r11-george-inventory-end",
+   "title": "Inventory of George Hubbard of Guilford, last page",
+   "type": "probate",
+   "date": "30 May 1683",
+   "repository": "FamilySearch",
+   "reference": "New Haven probate records, vol. 1 part 2, p. 98; film 7626739, image 196",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L92K-G9NN-B",
+   "level": "original image (record-book copy)",
+   "quote": "“Apprizors William Johnson John Grave John Collens … Horses in the woods not knowne … Totall 564 : 08 : 06”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r11-daniel-inventory-1702",
+   "title": "Inventory of Daniel Hubbard Jr. of Guilford",
+   "type": "probate",
+   "date": "June 1702",
+   "repository": "FamilySearch",
+   "reference": "New Haven probate records, vol. 1 part 2, pp. 280–281; film 7626739, image 421",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L92K-G9NB-Z",
+   "level": "original image (record-book copy)",
+   "quote": "“An inventory of the Estate of Daniell Hubard Junr deceased … To one Joyners Chest & one smaller Chest all 1-16-00”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r11-daniel-inventory-1752",
+   "title": "Inventory of Lieutenant Daniel Hubbard of Guilford",
+   "type": "probate",
+   "date": "29 Jan 1752",
+   "repository": "FamilySearch",
+   "reference": "Guilford probate records 1739–1756, pp. 67–69; film 7627267, images 442–443",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G92K-1CZP",
+   "level": "original image (record-book copy)",
+   "quote": "“The Estate Real and Personal of Lieut Daniel Hubbard Late of Guilford … 2 Chests 40/”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r11-daniel-division-1752",
+   "title": "Division of Lieutenant Daniel Hubbard’s estate",
+   "type": "probate",
+   "date": "5 Aug 1752",
+   "repository": "FamilySearch",
+   "reference": "Guilford probate records 1739–1756, pp. 176–177; film 7627267, image 498",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G92K-1CHD",
+   "level": "original image (record-book copy)",
+   "quote": "“Daniel Hubbards part of his fathers Estate real & personal as followeth”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r11-daniel-inventory-1765",
+   "title": "Inventory of Daniel Hubbard of Guilford",
+   "type": "probate",
+   "date": "9 May 1765",
+   "repository": "FamilySearch",
+   "reference": "Guilford probate records 1756–1766, pp. 267–268; film 7627266, image 584",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L922-X68",
+   "level": "original image (record-book copy)",
+   "quote": "“An Inventory of ye Estate of Mr Daniel Hubbard Late of Guilford Deceased … To Chest Draws … To Tea Chest … To Trunk”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r11-ward-cemetery",
+   "title": "One Foote in the Grave: Christopher Spencer Foote",
+   "type": "website",
+   "date": "read 2026",
+   "repository": "General Andrew Ward Cemetery Association",
+   "reference": "Family page, citing the Foote genealogy and a New York Times obituary",
+   "url": "https://generalandrewwardcemeteryassoc.wordpress.com/christopher-spencer-foote/",
+   "level": "website",
+   "quote": "Summary: Harry Ward Foote married Martha Babcock Jenkins on 22 June 1904. The page lists their four children and mentions no chest.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r11-george-children-index",
+   "title": "Children of a George Hubbard christened in England, 1615–1645",
+   "type": "index",
+   "date": "1615–1645",
+   "repository": "FamilySearch",
+   "reference": "Index search, first five pages of 49 (500 entries)",
+   "url": "https://www.familysearch.org/en/search/record/results?q.surname=Hubbard&q.fatherGivenName=George&q.fatherSurname=Hubbard&q.birthLikePlace=England&q.birthLikeDate.from=1615&q.birthLikeDate.to=1645&count=100",
+   "level": "index only",
+   "quote": "Summary: families at Downham and Wimpole (Cambridgeshire), Hoby (Leicestershire) and Pinchbeck (Lincolnshire, as Hubberthorne), and single entries at Epping, Norwich and London.",
+   "accessed": "2026-12-26"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r11-gi",
+   "file": "hubbard-george-inventory-1683.jpg",
+   "title": "George Hubbard’s household goods",
+   "date": "30 May 1683",
+   "reference": "New Haven probate records, vol. 1 part 2, p. 97; film 7626739, image 195",
+   "imageNumber": "3QS7-L92K-G9NF-Y",
+   "summary": "A list of what George owned when he died. The tenth entry ends with “one joynd Chest 14s”.",
+   "facts": [
+    "A joined chest is one built from panels and pegged joints, like the Hubbard Chest",
+    "He also had a sea chest and a trunk",
+    "His estate came to £564 8s. 6d."
+   ],
+   "transcription": "“An Inventory of ye Estate both personall & reall belonging to George Hubbard of guilford lately deceased, taken by us whose names are underwritten ye 30th day of may 1683 … one joynd Chest 14s … one seachest 6s / one trunke 14s”",
+   "translation": null,
+   "people": [
+    "george-hubbard-of-guilford",
+    "daniel-hubbard-guilford-1644"
+   ],
+   "place": "Guilford, Connecticut",
+   "source": "src-r11-george-inventory",
+   "related": [
+    "art-r7-chest",
+    "art-r4-gw"
+   ]
+  },
+  {
+   "id": "art-r11-d2",
+   "file": "hubbard-daniel-inventory-1702.jpg",
+   "title": "A joiner’s chest in Daniel Hubbard Jr.’s estate",
+   "date": "Jun 1702",
+   "reference": "New Haven probate records, vol. 1 part 2, pp. 280–281; film 7626739, image 421",
+   "imageNumber": "3QS7-L92K-G9NB-Z",
+   "summary": "George’s grandson Daniel had “one Joyners Chest & one smaller Chest”, worth £1 16s. together.",
+   "facts": [
+    "Daniel died before his father",
+    "His widow Elizabeth swore to the list on 3 June 1702"
+   ],
+   "transcription": "“An inventory of the Estate of Daniell Hubard Junr deceased … To one Joyners Chest & one smaller Chest all 1-16-00”",
+   "translation": null,
+   "people": [
+    "daniel-hubbard-guilford-1666"
+   ],
+   "place": "Guilford, Connecticut",
+   "source": "src-r11-daniel-inventory-1702",
+   "related": [
+    "art-r7-chest",
+    "art-r11-gi"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "id": "lead-r7-cranbrook",
+   "child": "george-hubbard-of-guilford",
+   "role": "father",
+   "name": "A Hubbard of Cranbrook, Kent",
+   "dates": "",
+   "grade": "Unresolved",
+   "claim": "George may have come from the Hubbards of Cranbrook, Kent.",
+   "caution": "This rests on neighbours, not on a record of George. The index has twelve Hubbard entries at Cranbrook between 1577 and 1645, and none is a George. Caleb Hubbard married a Chittenden there in 1607. The Sheafes came from the same parish, William Chittenden and Jacob Sheafe both came to Guilford, and George bought his home there from Sheafe.",
+   "settle": "The Cranbrook register for 1559 to 1662, on film 7561145. The images are locked at home, so it needs a visit to a FamilySearch Center or affiliate library.",
+   "sources": [
+    "src-r7-cranbrook",
+    "src-r7-sheafe"
+   ]
+  }
+ ],
+ "places": [],
+ "openSlots": [
+  {
+   "person": "george-hubbard-of-guilford",
+   "missing": "father and mother",
+   "nextRecord": "At a FamilySearch Center: the Cranbrook, Kent register, 1559–1662, film 7561145. Then the registers of Polstead and Withersfield, Suffolk."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Does George Hubbard’s estate inventory survive?",
+   "checked": "New Haven probate records, vol. 1 part 2, pp. 97–98, read on the image.",
+   "result": "Found",
+   "detail": "Taken on 30 May 1683 and copied straight after his will. It lists a joined chest, a sea chest and a trunk."
+  },
+  {
+   "question": "Do later Hubbard estates in Guilford mention the chest?",
+   "checked": "FamilySearch full-text search: “Daniel Hubbard”, Guilford and chest, Connecticut, 1700–1770. It gave nine results, and five were opened. A second search on the widow Diana Hubbard led to the 1752 inventory.",
+   "result": "Partly",
+   "detail": "1702: a joiner’s chest and a smaller one. 1752: two chests. 1765: a chest of drawers, a tea chest and a trunk. No estate papers turned up for George’s son Daniel, who died in 1720."
+  },
+  {
+   "question": "What happened to the Hubbard Chest after 1918?",
+   "checked": "FamilySearch full-text search for “Harry W Foote” (Connecticut, 1918–1960), “Harry Ward Foote” (first results of 42), and Foote with Martha, Jenkins and Harry (Connecticut, 1935–1975); web searches for museum and auction records.",
+   "result": "Not found",
+   "detail": "His estate of 1942 is not in the online search. A carved Foote family chest sold at Bonhams in 2012 is a different one, from Massachusetts, with a drawer and the initials AG. A Christie’s listing for a carved oak chest made at Guilford about 1675–1700 could not be opened."
+  },
+  {
+   "question": "Is there a child of a George Hubbard in England who fits?",
+   "checked": "FamilySearch index, 1615–1645, all England: first five pages (500 entries); also Hobart and Hubberd, 1615–1636, first page each.",
+   "result": "Not found",
+   "detail": "A George and Mary at Wimpole were still baptising children in 1645, and a George at Downham in 1639. Our George was in Connecticut by then. No parish had a Mary, Sarah and John that fit."
+  },
+  {
+   "question": "Can the Cranbrook register be read online?",
+   "checked": "FamilySearch catalogue: original registers, bishop’s and archdeacon’s transcripts, and a typed transcript of 1962–1965. Film 7561145 was opened.",
+   "result": "Blocked",
+   "detail": "Every image shown was locked. FamilySearch asks for a visit to a FamilySearch Center or affiliate library."
+  }
+ ]
+}

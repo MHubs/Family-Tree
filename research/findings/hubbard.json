@@ -623,50 +623,6 @@
    "notes": ""
   },
   {
-   "id": "george-allen-of-sandwich",
-   "name": "George Allen",
-   "sex": "M",
-   "living": false,
-   "birth": {
-    "date": "",
-    "place": "England",
-    "sources": [
-     "src-hub-hatch"
-    ]
-   },
-   "death": {
-    "date": "1648",
-    "place": "Sandwich, Massachusetts",
-    "sources": [
-     "src-hub-hatch"
-    ]
-   },
-   "story": "George was born in England and served as a deputy. He was buried at Sandwich on 2 May 1648.",
-   "notes": ""
-  },
-  {
-   "id": "catherine-unknown-allen",
-   "name": "Catherine (surname unknown) Allen",
-   "sex": "F",
-   "living": false,
-   "birth": {
-    "date": "1605",
-    "place": "",
-    "sources": [
-     "src-hub-hatch"
-    ]
-   },
-   "death": {
-    "date": "1656",
-    "place": "",
-    "sources": [
-     "src-hub-hatch"
-    ]
-   },
-   "story": "Catherine was the wife of George Allen.",
-   "notes": ""
-  },
-  {
    "id": "samuel-cobb-1746",
    "name": "Samuel Cobb Jr.",
    "sex": "M",
@@ -1418,17 +1374,6 @@
    ]
   },
   {
-   "child": "james-allen-1637",
-   "father": "george-allen-of-sandwich",
-   "mother": "catherine-unknown-allen",
-   "fatherGrade": "Probable",
-   "motherGrade": "Probable",
-   "why": "Hatch genealogy.",
-   "sources": [
-    "src-hub-hatch"
-   ]
-  },
-  {
    "child": "samuel-cobb-1746",
    "father": "samuel-cobb-1716",
    "mother": "mary-hinckley-cobb",
@@ -1780,17 +1725,6 @@
   {
    "a": "james-allen-1637",
    "b": "elizabeth-unknown-allen",
-   "date": "",
-   "place": "",
-   "grade": "Probable",
-   "why": "Hatch genealogy.",
-   "sources": [
-    "src-hub-hatch"
-   ]
-  },
-  {
-   "a": "george-allen-of-sandwich",
-   "b": "catherine-unknown-allen",
    "date": "",
    "place": "",
    "grade": "Probable",

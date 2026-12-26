@@ -1,6 +1,6 @@
 # The Hubbards and their kin
 
-This is the story as the records tell it after eight rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
+This is the story as the records tell it after thirteen rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
 
 ## John and Barbara
 
@@ -52,11 +52,13 @@ Three months later, on 15 March 1806, a Dr. Samuel Cobb died at Springfield. The
 
 ![Dr. Samuel Cobb’s death, 1806.](art-r5-dc)
 
-The record gives his age to the day: 59 years, 7 months and 13 days. Counting back gives 2 August 1746. The old book at Tolland has the birth of [Samuel](@samuel-cobb-1746), son of Dr. Samuel Cobb, on exactly that day.[^src-r5-tolland-cobb-1743] So he was Ruth’s father. Four months after his birth, the same page records the death of his mother, [Mary Hinckley](@mary-hinckley-cobb).
+The record gives his age to the day: 59 years, 7 months and 13 days. Counting back gives 2 August 1746. The old book at Tolland has the birth of [Samuel](@samuel-cobb-1746), son of Dr. Samuel Cobb, on exactly that day.[^src-r5-tolland-cobb-1743] So he was Ruth’s father. Her own death record agrees, and names her mother as Ann Steel.[^src-r13-ruth-death] Four months after his birth, the same page records the death of his mother, [Mary Hinckley](@mary-hinckley-cobb).
 
 ![Mary Hinckley’s marriage, children and death on one page.](art-r5-t4)
 
 Mary was probably a daughter of [Ichabod Hinckley](@ichabod-hinckley-of-tolland), who moved from Barnstable to Tolland about 1732.[^src-r5-hinckley-cbr] Ichabod was also the grandfather of Thankful Hatch, Isaac’s mother. If so, Isaac and Ruth were distant cousins and Ichabod is in this tree twice.
+
+Samuel’s wife was [Ann Steele](@ann-slate-cobb), whose name an old town history misprinted as Slate. Her grandfather, the [Rev. Stephen Steele](@stephen-steele-1696), was Tolland’s first minister.[^src-r13-tolland-steel][^src-hub-waldo]
 
 Behind Ichabod stand some of the first families of Barnstable. His grandfather [Samuel Hinckley](@samuel-hinckley) came from Kent on the ship Hercules in 1635. His mother was a granddaughter of the [Rev. John Lothrop](@john-lothrop-minister), who had spent two years in a London prison for his preaching.[^src-r5-otis] These steps come from published genealogies and are probable, not proven.
 
@@ -90,7 +92,9 @@ The family also says that an Isaac Hubbard married into the family of Emily Dick
 
 ![The claim as printed in 1895.](art-hub-day-dickinson-claim)
 
-The land records say otherwise. In 1951 the genealogist Donald Lines Jacobus published what he had found in the Glastonbury deeds. [John Hubbard](@john-hubbard-1655) gave land “for love” to his son Isaac in 1725. In 1735 Captain Isaac named his father as John Hubbard, Sr., and his brothers as David and Ephraim.[^src-hub-jacobus] So Captain Isaac was John’s son, and there is no room for a Dickinson marriage between them. The older story also stumbles over its own dates. It has this Isaac receiving land in 1725, but Hannah Dickinson married Benjamin Church in 1714.[^src-hub-judd]
+The land records say otherwise. In 1951 the genealogist Donald Lines Jacobus published what he had found in the Glastonbury deeds. [John Hubbard](@john-hubbard-1655) gave land “for love” to his son Isaac in 1725. In 1735 Captain Isaac named his father as John Hubbard, Sr., and his brothers as David and Ephraim.[^src-hub-jacobus] So Captain Isaac was John’s son, and there is no room for a Dickinson marriage between them. The older story also stumbles over its own dates. It has this Isaac receiving land in 1725, but Hannah Dickinson married Benjamin Church in 1714.[^src-hub-judd] She was born in September 1684, so she was only sixteen or so when Captain Isaac was born.
+
+John was not young when Isaac arrived. He was about 46, and his wife Mary about 41. But Isaac was the youngest of six known children, and the two before him were born about 1695 and 1697.[^src-hub-jacobus] Late fathers run in this family: the [Rev. Isaac](@isaac-george-hubbard-1818) was born when his father was 47, and [Dr. William](@william-stimpson-hubbard-1866) when his was 48.
 
 On present evidence, then, Hannah Dickinson was not an ancestor. But the two families did marry, among the cousins.
 
@@ -102,7 +106,7 @@ Emily’s own family comes closer still. Her grandmother was Lucretia Gunn.[^src
 
 ## Back to the 1630s
 
-John of Glastonbury was the son of an older [John Hubbard](@john-hubbard-of-hadley), who left Wethersfield for the new settlement of Hadley, Massachusetts, about 1660.[^src-hub-judd] He in turn was a son of [George Hubbard](@george-hubbard-of-guilford), who came from England about 1634 and died at Guilford, Connecticut, in January 1683.[^src-hub-steiner]
+John of Glastonbury was the son of an older [John Hubbard](@john-hubbard-of-hadley), who left Wethersfield to help found Hadley, Massachusetts, in 1659.[^src-r13-hadley] He in turn was a son of [George Hubbard](@george-hubbard-of-guilford), who came from England about 1634 and died at Guilford, Connecticut, in January 1683.[^src-hub-steiner]
 
 George’s will of 1682 survives in the New Haven probate books. It gives “my son John Hubbard five shillings, as an addition to what I have given him formerly”.[^src-r4-hubbard-will] That makes the older link proven. The next step is proven too. In 1702 John of Hadley left “my Loving Son John Hubbard” the land at Glastonbury “on which he hath Settled and Built”.[^src-r7-john-will] The Hubbards have been in New England for about 390 years.
 
@@ -114,15 +118,39 @@ George’s own parents are not known. Many family trees make him a son of Edmund
 
 His wife was [Mary](@mary-unknown-hubbard-of-guilford), who died in 1676. She used to be called Mary Bishop, but Anne Bishop’s will of 1673 shows that she was not a Bishop daughter.[^src-r6-jacobus-wife]
 
+## Did the Hubbards found towns?
+
+The family has long said so, and it is largely true.
+
+[George Hubbard](@george-hubbard-of-guilford) was early at Wethersfield, and sat for it in the General Court of 1639.[^src-r13-stiles] That November he was listed among the founders of Milford, where he was given a home lot and an island.[^src-r13-milford] He did not found Guilford. He bought a house there in 1648, nine years after it was settled.
+
+His son [John](@john-hubbard-of-hadley) was a founder of Hadley. In April 1659 he signed an agreement at Hartford to move up the river to Massachusetts.[^src-r13-hadley] Three other ancestors, who joined the family much later by marriage, are on the same list: [Samuel Porter](@samuel-porter-hadley), [Thomas Stanley](@thomas-stanley-hartford) and [William Westwood](@william-westwood-hadley).
+
+![The men who agreed to found Hadley, 1659.](art-r13-hadley)
+
+In 1674 John and three neighbours bought the land for Sunderland. War emptied it within two years. In 1714 his son [Isaac](@isaac-hubbard-1667) went back with the settlers who made it a town.[^src-r3-sunderland]
+
+The families the Hubbards married into founded more. [William Freeborn](@william-freeborn-of-portsmouth) signed the compact that began Portsmouth, Rhode Island, in 1638.[^src-r13-compact] The [Rev. John Lothrop](@john-lothrop-minister) led his church to Barnstable in 1639, and [Jonathan Hatch](@jonathan-hatch-1625) built one of the first two houses at Falmouth.[^src-r13-freeman] [George Steele](@george-steele-hartford) was a first settler of Hartford, [William Learned](@william-learned) of Woburn and [Matthew Marvin](@matthew-marvin) of Norwalk.[^src-r13-steele][^src-r13-woburn][^src-r13-norwalk] [Philip Delano](@philip-delano) and [Elizabeth Warren](@elizabeth-warren) held shares in Dartmouth, and [James Allen](@james-allen-1637) was one of three men who bought Tisbury on Martha’s Vineyard.[^src-r13-dartmouth][^src-r13-banks2] In 1713 [Joseph Hatch](@joseph-hatch-1689) became the first settler of Tolland.[^src-hub-hatch]
+
+![The Portsmouth Compact, 1638.](art-r13-compact)
+
+By the time the Hubbards reached Claremont, in 1778, the town was fourteen years old. They were early there, but they were not founders.
+
 ## The Hubbard Chest
 
-George’s son Daniel stayed in Guilford, and his descendants kept the old home lot. In 1895 one of them, Mary Linsley Hubbard, owned a carved oak chest that the family said George had brought from England in 1633.[^src-r7-day-chest] That is a tradition. No earlier record of the chest has been found.
+George’s son [Daniel](@daniel-hubbard-guilford-1644) stayed in Guilford, and his descendants kept the old home lot. In 1895 one of them, [Mary Linsley Hubbard](@mary-linsley-hubbard-1837), owned a carved oak chest that the family said George had brought from England in 1633.[^src-r7-day-chest] That is a tradition, but George did own a joined chest.
 
 ![The Hubbard Chest, in a photograph published in 1895.](art-r7-chest)
 
-She had two of its panels turned into doors and fitted a shelf inside. She would not lend it to the World’s Fair, for fear of fire or a railway wreck.
+When George died in 1683, three men of Guilford listed his goods. One line includes “one joynd Chest”, worth 14 shillings.[^src-r11-george-inventory] Joined furniture was made of panels held by pegged joints, and the book of 1895 says the Hubbard Chest was pegged.[^src-r7-day-chest] George’s will left his movable goods to Daniel, whose family later owned the chest.[^src-r4-hubbard-will]
 
-In November 1917 she listed who should have her things. The “Carved oak linen chest (The Hubbard Chest)” went to her nephew Harry Ward Foote.[^src-r7-chest-will] He taught chemistry at Yale and died in 1942.[^src-r7-foote] The trail stops with him for now.
+![George Hubbard’s household goods, 1683.](art-r11-gi)
+
+This does not prove that it was the same chest, or that it came from England. Many households had one. George’s grandson, another Daniel, also had a “Joyners Chest” in 1702.[^src-r11-daniel-inventory-1702]
+
+Mary had two of its panels turned into doors and fitted a shelf inside. She would not lend it to the World’s Fair, for fear of fire or a railway wreck.
+
+In November 1917 she listed who should have her things. The “Carved oak linen chest (The Hubbard Chest)” went to her nephew [Harry Ward Foote](@harry-ward-foote-1875).[^src-r7-chest-will] He taught chemistry at Yale and died in 1942.[^src-r7-foote] The trail stops with him for now.
 
 ![The chest in Mary Hubbard’s list of gifts, 1917.](art-r7-cw)
 
@@ -134,11 +162,17 @@ Barbara’s father was [Arthur Clegg Bright](@arthur-clegg-bright), known at Pen
 
 His middle name was his mother’s surname. In 1900 he was three years old and living in the Philadelphia house of his grandfather [Eli Clegg](@eli-clegg-1838), a cloth weaver who had come from England with his wife Sarah in 1870. Arthur’s other grandparents were born in Scotland.[^src-bright-clegg-1900]
 
+Both sides were cloth-making families. Eli came from Butterworth, near Rochdale in Lancashire. In 1851 his father [Samuel](@samuel-clegg-1795) was a hand-loom weaver, and Eli, at thirteen, worked in a woollen mill.[^src-r10-clegg-1851] In 1869 he married [Sarah Jane Worrall](@sarah-g-clegg-1841), and the next year they left for America.[^src-r10-eli-m-1869]
+
+![Eli Clegg’s death certificate, 1912.](art-r10-ed)
+
+The Scottish grandparents were probably [Charles Bright](@charles-bright-1826) and [Janet McIntosh](@janet-mcintosh). They married in Glasgow in 1849.[^src-r10-bright-m-1849] By 1880 Charles was working in a woollen mill at Bennington, Vermont, and an eleven-year-old Arthur, born in New York, was at home with them.[^src-r10-bright-1880] Arthur later named his daughter Lydia Jeanette.
+
 Barbara’s mother, [Anna Clark](@anna-clark-bright), was a secretary in Reading, Pennsylvania. She married Arthur in Philadelphia on 5 October 1918, when he was a soldier. The application names her parents as Harry Clark and Bell Russell.[^src-r2-bright-m-1918]
 
 ![The marriage application of Arthur Bright and Anna Clark, 1918.](art-r2-bright)
 
-[Harry Clark](@harry-e-clark) was a hatter, born in Camden, New Jersey. He had married [Belle Russell](@belle-russell), from Lancaster County, in Reading in 1895. That record names their parents in turn: Charles and Emma Clark, and George W. and Margaret Russell.[^src-r2-clark-m-1895]
+[Harry Clark](@harry-e-clark) was a hatter, born in Camden, New Jersey. He had married [Belle Russell](@belle-russell), from Lancaster County, in Reading in 1895. That record names their parents in turn: Charles and Emma Clark, and George W. and Margaret Russell.[^src-r2-clark-m-1895] The marriage did not last. Harry’s next marriage application, in 1902, says that they had divorced in October 1899.[^src-r10-clark-m-1902] Anna was three.
 
 Barbara and her sister Beatrice belonged to the Daughters of the American Revolution,[^src-bright-kelley-1955] which requires a documented line to a patriot. Their father’s grandparents were all born in Britain, so the line almost certainly runs through the Clarks or the Russells. The patriot has not been identified yet.
 
@@ -146,15 +180,21 @@ Barbara and her sister Beatrice belonged to the Daughters of the American Revolu
 
 [Hugh Raymond Bemis](@hugh-raymond-bemis-1935) was born at Westminster, Vermont, on the Fourth of July, 1935.[^src-obit-hugh-bemis-2023] In 1930 his father, [Hugh F. Bemis](@hugh-f-bemis-1914), had been a sixteen-year-old in the same town, living with his parents Arthur and Mary, three younger children and his widowed grandfather, [Dennis Fontaine](@dennis-b-fontaine-1861).[^src-1930-westminster-bemis]
 
+![Hugh Raymond Bemis, from his obituary.](art-r12-hugh)
+
 ![Three generations in one rented house, 1930.](art-bemis-1930)
 
-The Fontaines had been further afield. Dennis was born in Massachusetts and his wife Josephine in Wisconsin. Four of their children were born in Kansas before the family came to Vermont.[^src-1900-soundex-fontaine]
+The Fontaines had been further afield. Dennis was born in Massachusetts and his wife Josephine in Wisconsin. Four of their children were born in Kansas before the family came to Vermont.[^src-1900-soundex-fontaine] [Josephine](@josephine-fontaine-1862) died at Windham in 1906, aged 43. Her death certificate gives her parents as Peter Loren and Margaret Puchor, both from Canada.[^src-r12-josephine-death] Her youngest daughter, [Mary](@mary-l-fontaine-1896), was nine, and lived until 1997.[^src-r12-mary-grave]
 
-Arthur Bemis and May Fontaine took out their licence at Chester on Christmas Eve 1912. He was a stage driver.[^src-r2-arthur-m-1912] He had lost his father young. [Hugh A. Bemis](@hugh-a-bemis), a cheesemaker, died at Chester on 8 March 1901, and Hugh’s own father [Loring](@loring-bemis) died five days later.[^src-r2-hugha-d-1901][^src-r2-loring-d-1901] Loring was born at Troy, New Hampshire, in 1828, probably the son of [Elijah Bemis](@elijah-bemis) and [Lucy Butler](@lucy-butler).
+Arthur Bemis and May Fontaine took out their licence at Chester on Christmas Eve 1912. He was a stage driver.[^src-r2-arthur-m-1912] He had lost his father young. [Hugh A. Bemis](@hugh-a-bemis), a cheesemaker, died at Chester on 8 March 1901, and Hugh’s own father [Loring](@loring-bemis) died five days later.[^src-r2-hugha-d-1901][^src-r2-loring-d-1901] Loring was born at Troy, New Hampshire, about 1828, the son of [Elijah Bemis](@elijah-bemis) and [Lucy Butler](@lucy-butler).[^src-r12-draper]
+
+A Bemis genealogy printed in 1900 carries the line back to [Joseph Bemis](@joseph-bemis-immigrant), who was at Watertown, Massachusetts, by 1640.[^src-r12-draper] Most of that rests on the book alone, and one early generation may be missing. The best recorded of these men is [Captain Edmund Bemis](@edmund-bemis-captain) of Westminster, Massachusetts. He marched on the alarm of 19 April 1775 as a lieutenant and was a captain by the end of May.[^src-r12-mass-soldiers]
 
 ![Arthur Bemis and May Fontaine, Christmas Eve 1912.](art-r2-arthur-m)
 
 Hugh Raymond’s mother was [Emma Lucretia Metcalf](@emma-bemis-1915), and her two names were those of her grandmothers. [Lucretia Peck](@lucretia-metcalf-1840) was born at Weston, Vermont, in 1840 and married the blacksmith [George Metcalf](@george-w-metcalf-1836).[^src-r2-lucretia-d-1920][^src-r2-george-d-1907] [Emma Parker](@emma-parker) was the mother of [Marjorie Fuller](@marjory-metcalf-1892), who died in 1927, aged 34, when her daughter was about twelve.[^src-r2-marjorie-d-1927]
+
+George’s father, [Zenas Metcalf](@zenas-metcalf), was also a blacksmith. The town history of Gilsum, New Hampshire, calls him the son of [Cynthia Metcalf](@cynthia-metcalf-1786) and names no father.[^src-r12-hayward]
 
 ![Hugh and Emma’s licence, 1934, which names both sets of parents.](art-r2-hughf)
 
@@ -162,11 +202,25 @@ Hugh Raymond’s mother was [Emma Lucretia Metcalf](@emma-bemis-1915), and her t
 
 Hugh’s wife was [Claire Lorrine Boucher](@claire-lorrine-boucher), and her family buried Burlington’s dead. Her grandfather [Arsène Boucher](@arsene-boucher-1865) was born in French Canada and told the census he had come to the United States in 1883.[^src-1920-burlington-boucher] He founded a funeral home on North Street, and his son [René](@rene-g-boucher-1906) followed him in it.[^src-imortuary-boucher] So, for a time, did Hugh.[^src-obit-hugh-bemis-2023]
 
+![North Street in 1930. The Boucher funeral home is the building at the far left.](art-r12-north)
+
 ![The Bouchers of 169 North Street, 1920.](art-boucher-1920)
 
 He did not begin as an undertaker. When he married [Hattie Ward](@hattie-d-boucher-1875) on 14 July 1891 he was a barber, and so, in 1880, was her father [Henry](@henry-ward-1856).[^src-r2-arsene-m-1891][^src-1880-burlington-ward] Hattie was 17 and needed her father’s consent.
 
 René married [Henrietta Ursula Lariviere](@ursula-henrietta-boucher-1909) in 1933. Her parents, [Joseph Lariviere](@joseph-lariviere-1879) and [Parmelia Phaneuf](@pamelia-lariviere-1881), came from two Quebec villages, Saint-Jude and Saint-Barnabé.[^src-r2-rene-m-1933]
+
+## Larivière and Phaneuf
+
+At Saint-Jude the family’s full name was Chapdelaine dit Larivière. Joseph’s parents, [Joseph](@joseph-chapdelaine-1853) and [Marie](@marie-chapdelaine-1858), both had it. They were cousins, and needed the bishop’s leave to marry in 1876.[^src-r10-chapdelaine-m-1876] Joseph the younger was born on 21 May 1879.[^src-r10-joseph-b-1879]
+
+![Joseph Larivière’s baptism, 1879.](art-r10-jb)
+
+He was a widower at twenty, with a baby daughter. He went to Burlington as a carpenter, and in October 1902 he went home to marry Parmelia Phaneuf.[^src-r10-wolfe] She had been born on New Year’s Day 1882, six months after her father’s death.[^src-r10-parmelie-b-1882]
+
+![Parmélie Phaneuf’s baptism, 1882.](art-r10-pb)
+
+Four marriage entries carry her line back, father by father: [Jean-Baptiste](@jean-baptiste-phaneuf-1846) in 1872, [Noël](@noel-phaneuf-1805) in 1831, [Claude](@claude-phaneuf-1778) in 1802 and [François](@francois-phaneuf-1747) in 1769.[^src-r10-phaneuf-m-1872][^src-r10-phaneuf-m-1831][^src-r10-phaneuf-m-1802][^src-r10-phaneuf-m-1769] François’s father was probably a son of [Mathias Farnsworth](@mathias-farnsworth-1690), the boy from Groton whose story is told below. René Boucher also descended from Mathias. If both links hold, René and Ursula were distant cousins.
 
 ## Henryville and L’Acadie
 
