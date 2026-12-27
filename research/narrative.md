@@ -1,6 +1,6 @@
 # The Hubbards and their kin
 
-This is the story as the records tell it after fifteen rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
+This is the story as the records tell it after seventeen rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
 
 ## John and Barbara
 
@@ -66,7 +66,7 @@ Behind Ichabod stand some of the first families of Barnstable. His grandfather [
 
 Elizabeth’s father was [William Cutter Stimpson](@william-cutler-stimpson), a clerk in a missionary house. His death card names his parents as Charles and Elenor.[^src-r3-stimpson-d-1875] A family record printed in 1883 identifies them: [Charles Stimpson](@charles-stimpson-1766) of Boston and [Eleanor Hall](@eleanor-hall-1764) of Medford.[^src-r3-hall-gen]
 
-Eleanor’s father was [Captain Isaac Hall](@isaac-hall-1740). In April 1775 Paul Revere rode through Medford. “I awaked the Captain of the Minute men,” he wrote later.[^src-r3-revere] He did not give the captain’s name, but the Paul Revere House links the line to Isaac Hall’s home. Eleanor was ten.
+Eleanor’s father was [Captain Isaac Hall](@isaac-hall-1740). He was ten when his own father died, and a bond of 1753 names him among the children of Andrew Hall.[^src-r17-hall-guardian] In April 1775 Paul Revere rode through Medford. “I awaked the Captain of the Minute men,” he wrote later.[^src-r3-revere] He did not give the captain’s name, but the Paul Revere House links the line to Isaac Hall’s home. Eleanor was ten.
 
 Eleanor’s mother was [Abigail Cutter](@abigail-cutter-1742). A deed recorded in 1789 names Isaac and Abigail Hall among the heirs of [Ebenezer Cutter](@ebenezer-cutter) of Medford and his widow Sarah.[^src-r5-cutter-deed] That proves her parents, who were cousins as well as husband and wife. The family history takes both of them back to [Elizabeth Cutter](@elizabeth-cutter-immigrant), a widow of about 65 when she crossed the Atlantic around 1640.[^src-r5-cutter-gen]
 
@@ -86,6 +86,34 @@ The Delanos bring two presidents into the wider family. Mercy’s brother [Jonat
 
 ![Jonathan Delano and Mercy Warren, 1678.](art-r3-dm)
 
+## Others who held people in slavery
+
+Captain Isaac Hubbard was not the only one. At least five other men in this tree bought, sold or held people. The line back to two of them, in Medford, is proven at every step.
+
+[Andrew Hall](@andrew-hall-1698) was the father of Captain Isaac Hall. He had a shop, a still house, wharves and shares in ships, and his sloop traded with the Caribbean island of St. Eustatius. When he died in 1750, the last line of his inventory was “To A Negro Man Named [Jack](@jack-hall-household)”, at £300.[^src-r17-hall-inventory]
+
+![The end of Andrew Hall’s inventory.](art-r17-jack)
+
+[Ebenezer Cutter](@ebenezer-cutter) was the father of Isaac’s wife Abigail. He died a week after Andrew Hall. His inventory has “a Neagro man Called [Tom](@tom-cutter-household)”, at £275, between a pair of boots and a yoke of oxen.[^src-r17-cutter-inventory] No record found so far says what became of Jack or Tom.
+
+![Tom in Ebenezer Cutter’s inventory.](art-r17-tom)
+
+The Halls were also tied to the slave trade itself. In 1746 Isaac’s sister [Abigail](@abigail-hall-fitch) married the merchant [Timothy Fitch](@timothy-fitch).[^src-r17-medford-marriages] His letters to his captains, with orders to buy people in West Africa, came down through the Hall family to the museum in Medford.[^src-r17-fitch-letters] The museum says that his ship Phillis carried the child who became the poet Phillis Wheatley.[^src-r17-fitch-page]
+
+The records are just as clear for the other three men. The family links back to them are only probable, and rest mostly on published genealogies.
+
+[Samuel Porter](@samuel-porter-1660) of Hadley was the father of Ruth, who married the Rev. Stephen Steele. When he died in 1722, his goods were valued room by room. Among the pots in the kitchen the list has “A Negroe Man Servant Called [Ralph](@ralph-porter-household) for 3 Years”, at £27. A page later comes a girl “about 14 years of Age Named [Sue](@sue-porter-household)”, at £35.[^src-r16-porter-inventory]
+
+![Ralph and Sue in the 1722 inventory.](art-r16-porter)
+
+[Jonathan Hatch](@jonathan-hatch-1625) of Falmouth bought three Native people from Captain Church. In June 1679 the brothers of [the woman](@unnamed-woman-hatch-1679) came to court to free her. They paid £3 and promised £3 more for her and her husband. The third was a child or youth, and the court ordered that “it shall abide with the said Jonathan Hatch” until the age of 24.[^src-r16-hatch-order]
+
+![The Plymouth court order of 1679.](art-r16-hatch)
+
+[John Weaver](@john-weaver-1690) of Rhode Island sold a “Spanish Indian woman named [Jenny](@jenny-weaver-household)” and her child. She was lame from frozen feet, and the child died. The buyer sued him in 1725 and lost.[^src-r16-weaver-jenny] This account comes from the family’s own printed history.
+
+Not every household did so. The estate papers of the [Rev. Stephen Steele](@stephen-steele-1696) and of [John Hubbard of Hadley](@john-hubbard-of-hadley) list no enslaved people.[^src-r16-steele-inventory]
+
 ## The Dickinson question
 
 The family also says that an Isaac Hubbard married into the family of Emily Dickinson. The story has been in print since 1895. *One Thousand Years of Hubbard History* says that an Isaac Hubbard of Glastonbury married Hannah Dickinson about 1700, and that they were the parents of [Captain Isaac Hubbard](@isaac-hubbard-1701), George’s father.[^src-hub-day]
@@ -95,6 +123,8 @@ The family also says that an Isaac Hubbard married into the family of Emily Dick
 The land records say otherwise. In 1951 the genealogist Donald Lines Jacobus published what he had found in the Glastonbury deeds. [John Hubbard](@john-hubbard-1655) gave land “for love” to his son Isaac in 1725. In 1735 Captain Isaac named his father as John Hubbard, Sr., and his brothers as David and Ephraim.[^src-hub-jacobus] So Captain Isaac was John’s son, and there is no room for a Dickinson marriage between them. The older story also stumbles over its own dates. It has this Isaac receiving land in 1725, but Hannah Dickinson married Benjamin Church in 1714.[^src-hub-judd] She was born in September 1684, so she was only sixteen or so when Captain Isaac was born.
 
 Captain Isaac’s own will survives. He signed it in a failing hand on 23 August 1763, six days before he died, and left the farm to George.[^src-r14-isaac-will][^src-r14-isaac-will-2] It also gave his wife “my Negro Woman betty”. Isaac Hubbard was a slaveholder. The inventory put a price of £10 on [Betty](@betty-hubbard-household).[^src-r14-isaac-inventory] Hannah died in 1773, and nothing certain is known of Betty after the will.
+
+One possible trace of her is in Wethersfield. In 1739 [Elisha Mix](@elisha-mix-wethersfield) left his sister Sarah £20 to look after “My Neagro Maid [Betty](@betty-mix-household)”.[^src-r16-mix-will] Sarah was the widow of Hannah Hubbard’s half-brother [Josiah Goodrich](@josiah-goodrich-1690). By December 1747 this Betty was gone from Sarah’s house.[^src-r16-goodrich-inventory] She may have come to the Hubbards, but no record says so, and there are signs that she was already old or ill in 1739. Nobody put a value on her in Mix’s inventory.[^src-r17-mix-inventory]
 
 Another Betty lived in Tolland then. The town clerk called her a “Molatto Woman” when she married [Bristo](@bristo-harris-tolland), a man held by Zebulon West, in 1757. She had four children and died on 4 July 1766.[^src-r15-bristo-betty] She was probably a different woman. No children appear in Isaac’s inventory, and it was West who held her son [Amos](@amos-harris-1758).[^src-r15-west-inventory]
 

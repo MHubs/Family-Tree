@@ -75,3 +75,5 @@ details summary{cursor:pointer;color:#3c5f5a;font-size:12.5px;margin-top:3px}det
 @media print{html,body{overflow:visible;height:auto;background:#fff}.view:not(#v-summary),.pill,#tools,.rail,.panel,.pop{display:none!important}#v-summary{position:static;overflow:visible;padding:0}.book{max-width:none;font-size:11pt}.book figure,.src{break-inside:avoid}.book h2{break-after:avoid}.thumb{box-shadow:none}}
 .evh{align-items:flex-start}.card .thumb img{min-height:96px;object-position:14% 0}.strip .thumb img{object-position:14% 0}.thumb.sm img{object-position:18% 0}
 @media(max-width:800px){#leadb{font-size:0;gap:0;padding:0 12px}#v-timeline{padding-bottom:150px}}
+
+.noq{quotes:none}.noq::before,.noq::after{content:none}

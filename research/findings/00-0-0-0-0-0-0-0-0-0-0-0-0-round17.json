@@ -1,0 +1,1081 @@
+{
+ "people": [
+  {
+   "id": "jack-hall-household",
+   "name": "Jack",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "relation": "Enslaved by the Halls",
+   "story": "Jack is the last line of Andrew Hall’s inventory at Medford in 1750: “To A Negro Man Named Jack”, £300 in the money of the day. He comes after a cargo from St. Eustatius and a piece of land at Beacon Hill. What became of him is not known. Not a relative."
+  },
+  {
+   "id": "tom-cutter-household",
+   "name": "Tom",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "relation": "Enslaved by the Cutters",
+   "story": "Tom is listed in Ebenezer Cutter’s inventory at Medford on 26 November 1750, “a Neagro man Called Tom”, at £275 in the money of the day. The appraisers wrote him between a pair of boots and a yoke of oxen. What became of him is not known. Not a relative."
+  },
+  {
+   "id": "phillehas-hall-household",
+   "name": "Phillehas",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "30 Nov 1751",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r17-medford-deaths"
+    ]
+   },
+   "relation": "Enslaved by Andrew Hall, probably the son",
+   "story": "The Medford register calls Phillehas “a Negro Girl of Andw Hall’s”. She is not on the pages read of the elder Andrew’s 1750 inventory, so she may have belonged to his son. Not a relative."
+  },
+  {
+   "id": "andrew-hall-1698",
+   "name": "Andrew Hall",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "22 Jun 1750",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "occupation": "Merchant and distiller",
+   "story": "Andrew sat for Medford in the legislature and ran a shop, a still house, wharves and warehouses. He had shares in several vessels, and his sloop Medford traded with the island of St. Eustatius. His estate was valued at £40,942 in inflated old-tenor money. The last line of the list is a man, Jack, whom he held in slavery."
+  },
+  {
+   "id": "ebenezer-cutter",
+   "name": "Ebenezer Cutter",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "Ebenezer married his first cousin Sarah Cutter in 1722 and later moved to Medford. He died without a will in 1750, and his estate came to £12,759 in old-tenor money. The inventory lists a man called Tom, whom he held in slavery."
+  },
+  {
+   "id": "abigail-walker-hall",
+   "name": "Abigail Walker",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1702",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "story": "Abigail was a widow for 35 years. She settled her husband’s estate and was guardian to her youngest sons, and signed with a mark. Her son Isaac charged her estate for 21 years of board and nursing. Her own goods included an eight-day clock, a silver tankard and a gold necklace."
+  },
+  {
+   "id": "isaac-hall-1740",
+   "name": "Captain Isaac Hall",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "Isaac was ten when his father died, and his mother became his guardian. She later boarded with him for 21 years. Isaac commanded Medford’s company in 1775. Paul Revere wrote that on his ride to Lexington he “awaked the Captain of the Minute men” in Medford, and the Paul Revere House links that line to Isaac Hall’s home. The Hall genealogy says he led his company at Bunker Hill."
+  },
+  {
+   "id": "timothy-fitch",
+   "name": "Timothy Fitch",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1725",
+    "place": "",
+    "sources": [
+     "src-r17-fitch-page"
+    ]
+   },
+   "death": {
+    "date": "Sep 1790",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r17-fitch-letters",
+     "src-r3-hall-gen"
+    ]
+   },
+   "occupation": "Merchant and slave trader",
+   "notes": "The museum gives 28 September 1790 for his death and the Hall genealogy 8 September.",
+   "story": "Timothy was the husband of Abigail Hall, Isaac Hall’s sister. He sent ships to West Africa to buy people and sell them in the colonies. The Medford museum holds his letters of orders, and says that the poet Phillis Wheatley was carried on his ship Phillis. A relative by marriage only."
+  },
+  {
+   "id": "david-donahew",
+   "name": "David Donahew",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "A captain. He married Abigail Hall in January 1745 and was dead by August 1746."
+  },
+  {
+   "id": "andrew-hall-1723",
+   "name": "Andrew Hall",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "6 Oct 1723",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "before 17 Oct 1769",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "story": "A ship master in Boston. Probably the “Andw Hall” who held a girl named Phillehas."
+  },
+  {
+   "id": "abigail-hall-fitch",
+   "name": "Abigail Hall",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "15 Apr 1725",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "story": "Abigail married Captain David Donahew and then Timothy Fitch, a Boston merchant who traded in enslaved people. The museum in Medford believes she died before 1760. Her father had already given her more than her share, so the settlement left her out of the payments."
+  },
+  {
+   "id": "sarah-hall-blanchard",
+   "name": "Sarah Hall",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1 Dec 1729",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "28 Nov 1792",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "story": "Second wife of Hezekiah Blanchard."
+  },
+  {
+   "id": "benjamin-hall-1731",
+   "name": "Benjamin Hall",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "27 Jan 1731",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "1 Feb 1817",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "story": "A distiller. He took over his father’s estate and paid the shares of his brothers and sisters."
+  },
+  {
+   "id": "james-hall-1733",
+   "name": "James Hall",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "8 Apr 1733",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "8 Nov 1763",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   }
+  },
+  {
+   "id": "anna-hall-brooks",
+   "name": "Anna Hall",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "17 Mar 1735",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "28 Aug 1757",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "story": "First wife of Thomas Brooks."
+  },
+  {
+   "id": "richard-hall-1737",
+   "name": "Richard Hall",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "12 Nov 1737",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   },
+   "death": {
+    "date": "27 Jun 1827",
+    "place": "",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   }
+  },
+  {
+   "id": "josiah-hall-1744",
+   "name": "Josiah Hall",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "17 Oct 1744",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   }
+  },
+  {
+   "id": "ebenezer-hall-1748",
+   "name": "Ebenezer Hall",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "31 May 1748",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r3-hall-gen"
+    ]
+   }
+  },
+  {
+   "id": "sarah-cutter-blanchard",
+   "name": "Sarah Cutter",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "11 Jul 1723",
+    "place": "Charlestown, Massachusetts",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "death": {
+    "date": "Mar 1782",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "story": "Wife of Samuel Blanchard, Jr., of Malden."
+  },
+  {
+   "id": "ebenezer-cutter-1725",
+   "name": "Ebenezer Cutter",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "20 Oct 1725",
+    "place": "",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "story": "A tailor at Medford."
+  },
+  {
+   "id": "mary-cutter-hall",
+   "name": "Mary Cutter",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "11 Mar 1729",
+    "place": "",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "death": {
+    "date": "30 Aug 1776",
+    "place": "",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "story": "Wife of Timothy Hall of Medford."
+  },
+  {
+   "id": "daniel-cutter-1733",
+   "name": "Daniel Cutter",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "24 Apr 1733",
+    "place": "Charlestown, Massachusetts",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "death": {
+    "date": "Mar 1804",
+    "place": "Medford, Massachusetts",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   }
+  },
+  {
+   "id": "susanna-cutter-wyman",
+   "name": "Susanna Cutter",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1735–1736",
+    "place": "",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "death": {
+    "date": "3 May 1772",
+    "place": "",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "story": "Wife of James Wyman of Medford."
+  },
+  {
+   "id": "rebecca-cutter-hall",
+   "name": "Rebecca Cutter",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about Feb 1739",
+    "place": "",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "death": {
+    "date": "12 Dec 1817",
+    "place": "",
+    "sources": [
+     "src-r5-cutter-gen"
+    ]
+   },
+   "story": "She married Thomas Hall, Jr., of Cambridge, and then William Cutler of Menotomy."
+  }
+ ],
+ "parentage": [
+  {
+   "child": "andrew-hall-1723",
+   "father": "andrew-hall-1698",
+   "mother": "abigail-walker-hall",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The settlement of Andrew Hall’s estate names this child. The Hall genealogy gives the mother, who married Andrew in 1722.",
+   "sources": [
+    "src-r17-hall-settlement",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "abigail-hall-fitch",
+   "father": "andrew-hall-1698",
+   "mother": "abigail-walker-hall",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The settlement of Andrew Hall’s estate names this child. The Hall genealogy gives the mother, who married Andrew in 1722.",
+   "sources": [
+    "src-r17-hall-settlement",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "sarah-hall-blanchard",
+   "father": "andrew-hall-1698",
+   "mother": "abigail-walker-hall",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The settlement of Andrew Hall’s estate names this child. The Hall genealogy gives the mother, who married Andrew in 1722.",
+   "sources": [
+    "src-r17-hall-settlement",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "benjamin-hall-1731",
+   "father": "andrew-hall-1698",
+   "mother": "abigail-walker-hall",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The settlement of Andrew Hall’s estate names this child. The Hall genealogy gives the mother, who married Andrew in 1722.",
+   "sources": [
+    "src-r17-hall-settlement",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "james-hall-1733",
+   "father": "andrew-hall-1698",
+   "mother": "abigail-walker-hall",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The settlement of Andrew Hall’s estate names this child. The Hall genealogy gives the mother, who married Andrew in 1722.",
+   "sources": [
+    "src-r17-hall-settlement",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "anna-hall-brooks",
+   "father": "andrew-hall-1698",
+   "mother": "abigail-walker-hall",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The settlement of Andrew Hall’s estate names this child. The Hall genealogy gives the mother, who married Andrew in 1722.",
+   "sources": [
+    "src-r17-hall-settlement",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "richard-hall-1737",
+   "father": "andrew-hall-1698",
+   "mother": "abigail-walker-hall",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The settlement of Andrew Hall’s estate names this child. The Hall genealogy gives the mother, who married Andrew in 1722.",
+   "sources": [
+    "src-r17-hall-settlement",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "josiah-hall-1744",
+   "father": "andrew-hall-1698",
+   "mother": "abigail-walker-hall",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The settlement of Andrew Hall’s estate names this child. The Hall genealogy gives the mother, who married Andrew in 1722.",
+   "sources": [
+    "src-r17-hall-settlement",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "ebenezer-hall-1748",
+   "father": "andrew-hall-1698",
+   "mother": "abigail-walker-hall",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The settlement of Andrew Hall’s estate names this child. The Hall genealogy gives the mother, who married Andrew in 1722.",
+   "sources": [
+    "src-r17-hall-settlement",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "sarah-cutter-blanchard",
+   "father": "ebenezer-cutter",
+   "mother": "sarah-cutter-cutter",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The 1751 settlement of Ebenezer Cutter’s estate names this child. The Cutter genealogy gives the mother, who married Ebenezer in 1722.",
+   "sources": [
+    "src-r17-cutter-settlement",
+    "src-r5-cutter-gen"
+   ]
+  },
+  {
+   "child": "ebenezer-cutter-1725",
+   "father": "ebenezer-cutter",
+   "mother": "sarah-cutter-cutter",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The 1751 settlement of Ebenezer Cutter’s estate names this child. The Cutter genealogy gives the mother, who married Ebenezer in 1722.",
+   "sources": [
+    "src-r17-cutter-settlement",
+    "src-r5-cutter-gen"
+   ]
+  },
+  {
+   "child": "mary-cutter-hall",
+   "father": "ebenezer-cutter",
+   "mother": "sarah-cutter-cutter",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The 1751 settlement of Ebenezer Cutter’s estate names this child. The Cutter genealogy gives the mother, who married Ebenezer in 1722.",
+   "sources": [
+    "src-r17-cutter-settlement",
+    "src-r5-cutter-gen"
+   ]
+  },
+  {
+   "child": "daniel-cutter-1733",
+   "father": "ebenezer-cutter",
+   "mother": "sarah-cutter-cutter",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The 1751 settlement of Ebenezer Cutter’s estate names this child. The Cutter genealogy gives the mother, who married Ebenezer in 1722.",
+   "sources": [
+    "src-r17-cutter-settlement",
+    "src-r5-cutter-gen"
+   ]
+  },
+  {
+   "child": "susanna-cutter-wyman",
+   "father": "ebenezer-cutter",
+   "mother": "sarah-cutter-cutter",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The 1751 settlement of Ebenezer Cutter’s estate names this child. The Cutter genealogy gives the mother, who married Ebenezer in 1722.",
+   "sources": [
+    "src-r17-cutter-settlement",
+    "src-r5-cutter-gen"
+   ]
+  },
+  {
+   "child": "rebecca-cutter-hall",
+   "father": "ebenezer-cutter",
+   "mother": "sarah-cutter-cutter",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "The 1751 settlement of Ebenezer Cutter’s estate names this child. The Cutter genealogy gives the mother, who married Ebenezer in 1722.",
+   "sources": [
+    "src-r17-cutter-settlement",
+    "src-r5-cutter-gen"
+   ]
+  },
+  {
+   "child": "isaac-hall-1740",
+   "father": "andrew-hall-1698",
+   "mother": "abigail-walker-hall",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "The original 1753 guardianship bond names Isaac as a child of Andrew Hall, with Andrew’s widow Abigail as guardian. The settlement of 1786 gives him a share as Benjamin’s brother. Medford’s vital records name both parents.",
+   "sources": [
+    "src-r17-hall-guardian",
+    "src-r17-hall-settlement",
+    "src-r3-medford-vr",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "child": "abigail-cutter-1742",
+   "father": "ebenezer-cutter",
+   "mother": "sarah-cutter-cutter",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "The original papers of 1751 name Abigail as a child of Ebenezer Cutter, with his widow Sarah as her guardian. A deed recorded in 1789 names Isaac Hall and “Abigail his Wife” among the heirs of both.",
+   "sources": [
+    "src-r17-cutter-guardian",
+    "src-r17-cutter-settlement",
+    "src-r5-cutter-deed",
+    "src-r5-cutter-gen",
+    "src-r3-cutter-gen",
+    "src-r3-hall-gen"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "andrew-hall-1698",
+   "b": "abigail-walker-hall",
+   "date": "27 Nov 1722",
+   "place": "",
+   "grade": "Proven",
+   "why": "The Hall genealogy gives the marriage. The 1750 administration bond and the 1753 guardianship call Abigail his widow.",
+   "sources": [
+    "src-r3-hall-gen",
+    "src-r17-hall-guardian"
+   ]
+  },
+  {
+   "a": "david-donahew",
+   "b": "abigail-hall-fitch",
+   "date": "1 Jan 1745",
+   "place": "Medford, Massachusetts",
+   "grade": "Proven",
+   "why": "Medford vital records. The Hall genealogy says that Andrew’s daughter Abigail was the widow Donahue.",
+   "sources": [
+    "src-r17-medford-marriages",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "a": "timothy-fitch",
+   "b": "abigail-hall-fitch",
+   "date": "19 Aug 1746",
+   "place": "Medford, Massachusetts",
+   "grade": "Proven",
+   "why": "Medford vital records, the Hall genealogy and the Medford museum agree on the couple. The museum’s page gives 1 January 1745, but in the vital records that is the date of her first marriage.",
+   "sources": [
+    "src-r17-medford-marriages",
+    "src-r3-hall-gen",
+    "src-r17-fitch-letters"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-r17-jack",
+   "type": "other",
+   "date": "July 1750",
+   "year": 1750,
+   "place": "Medford, Massachusetts",
+   "people": [
+    "andrew-hall-1698",
+    "jack-hall-household"
+   ],
+   "title": "Jack is valued with Andrew Hall’s estate",
+   "text": "He is the last line of the inventory, at £300 in old-tenor money.",
+   "sources": [
+    "src-r17-hall-inventory"
+   ],
+   "artifact": "art-r17-jack",
+   "story": true
+  },
+  {
+   "id": "ev-r17-tom",
+   "type": "other",
+   "date": "26 Nov 1750",
+   "year": 1750,
+   "place": "Medford, Massachusetts",
+   "people": [
+    "ebenezer-cutter",
+    "tom-cutter-household"
+   ],
+   "title": "Tom is valued with Ebenezer Cutter’s estate",
+   "text": "He is put at £275 in old-tenor money, between a pair of boots and a yoke of oxen.",
+   "sources": [
+    "src-r17-cutter-inventory"
+   ],
+   "artifact": "art-r17-tom",
+   "story": true
+  },
+  {
+   "id": "ev-r17-cguard",
+   "type": "other",
+   "date": "18 Mar 1751",
+   "year": 1751,
+   "place": "",
+   "people": [
+    "sarah-cutter-cutter",
+    "abigail-cutter-1742",
+    "rebecca-cutter-hall"
+   ],
+   "title": "Sarah Cutter becomes guardian to her two youngest daughters",
+   "text": "Rebecca and Abigail were both under fourteen.",
+   "sources": [
+    "src-r17-cutter-guardian"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r17-hguard",
+   "type": "other",
+   "date": "2 Apr 1753",
+   "year": 1753,
+   "place": "Cambridge, Massachusetts",
+   "people": [
+    "isaac-hall-1740",
+    "abigail-walker-hall",
+    "josiah-hall-1744",
+    "ebenezer-hall-1748"
+   ],
+   "title": "Abigail Hall becomes guardian to Isaac and two brothers",
+   "text": "She signed the bond with a mark.",
+   "sources": [
+    "src-r17-hall-guardian"
+   ],
+   "artifact": "art-r17-isaac",
+   "story": true
+  },
+  {
+   "id": "ev-r17-widow",
+   "type": "other",
+   "date": "4 May 1786",
+   "year": 1786,
+   "place": "",
+   "people": [
+    "abigail-walker-hall",
+    "isaac-hall-1740",
+    "benjamin-hall-1731"
+   ],
+   "title": "Isaac Hall is paid for keeping his mother",
+   "text": "The account of Abigail’s estate allows him for 21 years of board and nursing.",
+   "sources": [
+    "src-r17-abigail-account"
+   ],
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r17-hall-inventory",
+   "title": "Inventory of Andrew Hall, Esq., of Medford",
+   "type": "inventory",
+   "date": "July 1750; presented 18 Feb 1750/1",
+   "repository": "FamilySearch",
+   "reference": "Middlesex County, Massachusetts, original probate papers, file no. 10098; film 7553451, images 575–586 (the entry is on image 586)",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89DP-P79H",
+   "level": "original image",
+   "quote": "“To the neat proceeds Sloop meadford Cargo from St Eustatia … 2214-16-1½. To a peice of Land at Beacon Hill … 200. To A Negro Man Named Jack … 300.”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r17-hall-settlement",
+   "title": "Settlement of the widow’s dower in Andrew Hall’s estate",
+   "type": "estate settlement",
+   "date": "4 May 1786",
+   "repository": "FamilySearch",
+   "reference": "Middlesex County, Massachusetts, original probate papers, file no. 10098; film 7553451, images 557–558",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9DP-PQR8",
+   "level": "original image",
+   "quote": "Benjamin Hall is to pay “his brother Andrew” and “each of his brothers Isaac, Richard, Ebenezer, Josiah, & James”, and his sisters Sarah and Anna.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r17-hall-guardian",
+   "title": "Guardianship of Isaac, Josiah and Ebenezer Hall",
+   "type": "guardianship",
+   "date": "2 Apr 1753",
+   "repository": "FamilySearch",
+   "reference": "Middlesex County, Massachusetts, original probate papers, file no. 10100; film 7553451, image 592",
+   "url": "https://www.familysearch.org/en/search/film/007553451?cat=koha%3A263304&i=591",
+   "level": "original image",
+   "quote": "Abigail Hall is to be guardian “unto Isaac, Josiah & Ebenezer all minors under the age of fourteen years Children of Andrew Hall Esqr late of Medford”.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r17-abigail-account",
+   "title": "Account and inventory of the estate of Abigail Hall, widow, of Medford",
+   "type": "account",
+   "date": "Sept 1785 – 4 May 1786",
+   "repository": "FamilySearch",
+   "reference": "Middlesex County, Massachusetts, original probate papers, file no. 10092; film 7553451, images 465–470 (inventory on 467, account on 470)",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89DP-GPDH",
+   "level": "original image",
+   "quote": "“pd Isaac Hall for boarding the Widow 21 years & nursing …”. Her personal goods came to £49-16-11. No enslaved person is listed.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r17-cutter-inventory",
+   "title": "Inventory of Ebenezer Cutter of Medford",
+   "type": "inventory",
+   "date": "26 Nov 1750",
+   "repository": "FamilySearch",
+   "reference": "Middlesex County, Massachusetts, original probate papers, file no. 5597; film 7553420, images 433–436 (the entry is on image 434)",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89DP-T9T4",
+   "level": "original image",
+   "quote": "“To a Neagro man Called Tom, vallued att … 275” [pounds].",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r17-cutter-settlement",
+   "title": "Settlement of Ebenezer Cutter’s estate",
+   "type": "estate settlement",
+   "date": "22 Apr 1751",
+   "repository": "FamilySearch",
+   "reference": "Middlesex County, Massachusetts, original probate papers, file no. 5597; film 7553420, images 445–446",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89DP-T92W",
+   "level": "original image",
+   "quote": "The sons Ebenezer and Daniel take the land and pay their sisters Sarah Blanchard, Mary Hall, Rebecca, Susanna and Abigail.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r17-cutter-guardian",
+   "title": "Guardianship of Rebecca and Abigail Cutter",
+   "type": "guardianship",
+   "date": "18 Mar 1750/1",
+   "repository": "FamilySearch",
+   "reference": "Middlesex County, Massachusetts, original probate papers, file no. 5598; film 7553420, image 455",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89DP-T92X",
+   "level": "original image",
+   "quote": "Sarah Cutter, widow, is to be guardian to “Rebecca & Abigail … Minors under the age of fourteen years Children of Ebenezer Cutter”.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r17-middlesex-index",
+   "title": "Index to the Probate Records of the County of Middlesex, 1648–1870",
+   "type": "book",
+   "date": "",
+   "repository": "Internet Archive",
+   "reference": "Pages 212–214 (Hall)",
+   "url": "https://archive.org/details/indextoprobatere1870fols",
+   "level": "published book",
+   "quote": "Lists the 1753 guardianship of Isaac Hall of Medford, but no estate for him. Lists Abigail Hall, Medford, 1785, administration, no. 10092.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r17-medford-marriages",
+   "title": "Vital Records of Medford, Massachusetts, marriages",
+   "type": "book",
+   "date": "1745 and 1746",
+   "repository": "Internet Archive",
+   "reference": "Marriages: Donahew, Donnahew, Fitch and Hall",
+   "url": "https://archive.org/details/vitalrecordsofme00medf_1",
+   "level": "published book",
+   "quote": "“Donahew … David, Capt., and Abigail Hall, Jan. 1, 1745.” “Donnahew … Abigail and Timothy Fitch of Boston, Aug. 19, 1746.”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r17-medford-deaths",
+   "title": "Vital Records of Medford, Massachusetts, deaths",
+   "type": "book",
+   "date": "1751–1788",
+   "repository": "Internet Archive",
+   "reference": "Deaths, “Negroes, etc.”, about pp. 466–467",
+   "url": "https://archive.org/details/vitalrecordsofme00medf_1",
+   "level": "published book",
+   "quote": "Phillehas, “a Negro Girl of Andw Hall’s”, 30 Nov 1751; Prince, “Negro Man of Mr Benja. Hall”, 13 May 1766; Nice, “a servant to Benjn Hall Esqr”, 19 May 1783; Vester, “a Servant of Benjn Hall Esq”, 1 June 1788.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r17-fitch-letters",
+   "title": "Slave Trade Letters: introduction",
+   "type": "website",
+   "date": "letters of 1759–1769",
+   "repository": "Medford Historical Society & Museum",
+   "reference": "Introduction, section on Timothy Fitch",
+   "url": "https://medfordhistorical.org/collections/slave-trade-letters/",
+   "level": "secondary account",
+   "quote": "Says that Fitch’s first wife was Abigail Hall Donaghue, widow of Captain David Donaghue, that he married again in 1760, and that the letters came through the Hall family.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r17-fitch-page",
+   "title": "Timothy Fitch",
+   "type": "website",
+   "date": "1725–1790",
+   "repository": "Medford Historical Society & Museum",
+   "reference": "From Africa to Medford: Timothy Fitch",
+   "url": "https://medfordhistorical.org/medford-history/africa-to-medford/timothy-fitch/",
+   "level": "secondary account",
+   "quote": "Says that Fitch owned ships used in the slave trade, and that Phillis Wheatley was carried from Africa on his ship Phillis.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r17-mix-inventory",
+   "title": "Inventory of Elisha Mix of Wethersfield",
+   "type": "inventory",
+   "date": "31 Aug 1739",
+   "repository": "FamilySearch",
+   "reference": "Hartford Probate District packet, Elisha Mix, 1739; film 7627847, images 1094–1105",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-892L-HQKR",
+   "level": "original image",
+   "quote": "Total £4,704-1-7. Furniture, land and a large library. Betty is not listed or valued. (The link opens the will in the same packet.)",
+   "accessed": "2026-12-26"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r17-jack",
+   "file": "hall-inventory-jack-1750.jpg",
+   "title": "Jack in Andrew Hall’s inventory",
+   "date": "July 1750",
+   "reference": "Middlesex County, Massachusetts, original probate papers, file no. 10098; film 7553451, images 575–586 (the entry is on image 586)",
+   "imageNumber": "3QS7-89DP-P79H",
+   "summary": "The last entries of the inventory: a cargo from St. Eustatius, a piece of land at Beacon Hill, and Jack.",
+   "facts": [
+    "“To A Negro Man Named Jack”: £300",
+    "The money is old tenor, which had lost much of its value",
+    "Whole estate: £40,942-5-6½"
+   ],
+   "transcription": "“To the neat proceeds Sloop meadford Cargo from St Eustatia … 2214-16-1½. To a peice of Land at Beacon Hill … 200. To A Negro Man Named Jack … 300.”",
+   "translation": null,
+   "people": [
+    "andrew-hall-1698",
+    "jack-hall-household"
+   ],
+   "place": "Medford, Massachusetts",
+   "source": "src-r17-hall-inventory",
+   "related": []
+  },
+  {
+   "id": "art-r17-tom",
+   "file": "cutter-inventory-tom-1750.jpg",
+   "title": "Tom in Ebenezer Cutter’s inventory",
+   "date": "26 Nov 1750",
+   "reference": "Middlesex County, Massachusetts, original probate papers, file no. 5597; film 7553420, images 433–436 (the entry is on image 434)",
+   "imageNumber": "3QS7-89DP-T9T4",
+   "summary": "Tom is written between a pair of boots and a yoke of oxen.",
+   "facts": [
+    "“To a Neagro man Called Tom”: £275",
+    "Whole estate: £12,759-16-0, old tenor"
+   ],
+   "transcription": "“To a Neagro man Called Tom, vallued att … 275” [pounds].",
+   "translation": null,
+   "people": [
+    "ebenezer-cutter",
+    "tom-cutter-household"
+   ],
+   "place": "Medford, Massachusetts",
+   "source": "src-r17-cutter-inventory",
+   "related": []
+  },
+  {
+   "id": "art-r17-isaac",
+   "file": "hall-guardianship-isaac-1753.jpg",
+   "title": "The guardianship bond for young Isaac Hall",
+   "date": "2 Apr 1753",
+   "reference": "Middlesex County, Massachusetts, original probate papers, file no. 10100; film 7553451, image 592",
+   "imageNumber": "",
+   "summary": "Abigail Hall signs with her mark as guardian of three of her sons. Isaac, the eldest, was thirteen.",
+   "facts": [
+    "“Isaac, Josiah & Ebenezer … Children of Andrew Hall Esqr”",
+    "Signed “Abigail Hall, her mark” and “Benjn Hall”"
+   ],
+   "transcription": "Abigail Hall is to be guardian “unto Isaac, Josiah & Ebenezer all minors under the age of fourteen years Children of Andrew Hall Esqr late of Medford”.",
+   "translation": null,
+   "people": [
+    "isaac-hall-1740",
+    "abigail-walker-hall",
+    "andrew-hall-1698",
+    "josiah-hall-1744",
+    "ebenezer-hall-1748",
+    "benjamin-hall-1731"
+   ],
+   "place": "Cambridge, Massachusetts",
+   "source": "src-r17-hall-guardian",
+   "related": []
+  }
+ ],
+ "leads": [
+  {
+   "id": "lead-r16-andrew-hall",
+   "child": "andrew-hall-1723",
+   "role": "other",
+   "name": "Whose girl was Phillehas?",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "Phillehas, “a Negro Girl of Andw Hall’s”, died at Medford on 30 November 1751. She was probably held by the son Andrew, a ship master.",
+   "caution": "The elder Andrew had died in June 1750, and his inventory lists Jack but not Phillehas. One page of it, image 576, was not read. The son lived in Boston, not Medford.",
+   "settle": "Image 576 of the inventory, and an estate file for the younger Andrew.",
+   "sources": [
+    "src-r17-medford-deaths",
+    "src-r17-hall-inventory",
+    "src-r3-hall-gen"
+   ]
+  },
+  {
+   "id": "lead-r16-betty-mix",
+   "child": "betty-hubbard-household",
+   "role": "other",
+   "name": "Betty of Elisha Mix, Wethersfield",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "The Hubbards’ Betty could be the woman in Elisha Mix’s will of 1739. He put her in the care of his sister Sarah, the widow of Hannah Hubbard’s half-brother Josiah Goodrich. Sarah’s own will and inventory of 1747 do not mention Betty.",
+   "caution": "This now looks less likely. Mix’s inventory puts no value on Betty, he left money for her care, and his estate paid £50 for a “Negro Woman”, probably for her keep. She may have been old or ill by 1739. The Hubbards’ Betty was valued at £10 in 1763.",
+   "settle": "A deed, receipt or church record that shows Betty moving to the Hubbards between 1739 and 1763. The Tolland deeds are on FamilySearch, but open only at a FamilySearch Center or affiliate library.",
+   "sources": [
+    "src-r16-mix-will",
+    "src-r16-mix-account",
+    "src-r17-mix-inventory",
+    "src-r16-goodrich-inventory",
+    "src-r14-isaac-will"
+   ]
+  },
+  {
+   "id": "lead-r17-benjamin-hall",
+   "child": "benjamin-hall-1731",
+   "role": "other",
+   "name": "People held by Benjamin Hall",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "Medford’s deaths name Prince (1766), Nice (1783) and Vester (1788) as belonging to, or servants of, Benjamin Hall. He could be Isaac Hall’s brother, the distiller.",
+   "caution": "Benjamin Hall was a common name in Medford, and the register does not say which one it means.",
+   "settle": "The 1771 Massachusetts tax valuation, which counts “servants for life”, or papers that name these people.",
+   "sources": [
+    "src-r17-medford-deaths"
+   ]
+  }
+ ],
+ "places": [],
+ "openSlots": [],
+ "searchLog": [
+  {
+   "question": "Did Andrew Hall of Medford hold anyone in slavery?",
+   "checked": "Middlesex file no. 10098, film 7553451, images 544–586, including the inventory on images 575 and 577–586",
+   "result": "Yes: Jack",
+   "detail": "Image 576, one page of the inventory, was not read."
+  },
+  {
+   "question": "Did Ebenezer Cutter of Medford hold anyone in slavery?",
+   "checked": "Middlesex file no. 5597, film 7553420: the inventory on images 433–436",
+   "result": "Yes: Tom",
+   "detail": "Most of the later papers in the file, images 437–444 and 447–452, were not read, so Tom’s fate is not known."
+  },
+  {
+   "question": "Did Andrew Hall’s widow still hold anyone in 1785?",
+   "checked": "Middlesex file no. 10092, film 7553451, images 467, 468 and 470: inventory, warrant and account",
+   "result": "No one listed",
+   "detail": "Her goods came to £49-16-11. Images 466 and 469 were not read."
+  },
+  {
+   "question": "Is there an estate file for Captain Isaac Hall?",
+   "checked": "Printed index to Middlesex probate, 1648–1870, pp. 212–214",
+   "result": "None listed",
+   "detail": "It lists only his guardianship of 1753. His year of death stays in conflict."
+  },
+  {
+   "question": "Is Betty valued in Elisha Mix’s inventory?",
+   "checked": "Film 7627847, images 1094–1100, 1102, 1104, 1105 and 1107",
+   "result": "No",
+   "detail": "Total £4,704-1-7, taken 31 August 1739. Images 1101, 1103, 1106, 1108 and 1109 were not read."
+  },
+  {
+   "question": "Do Tolland’s church records or deeds mention Betty?",
+   "checked": "FamilySearch catalog for Tolland: three sets of church records, the earliest starting in 1806; deeds 1719–1902",
+   "result": "Not read",
+   "detail": "The church records begin too late. The grantee index and two deed films covering 1736–1777 (7833786, 8573447, 8581663) are locked except at a FamilySearch Center or affiliate library."
+  }
+ ]
+}

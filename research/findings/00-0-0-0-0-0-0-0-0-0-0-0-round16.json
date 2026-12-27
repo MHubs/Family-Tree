@@ -1,0 +1,576 @@
+{
+ "people": [
+  {
+   "id": "ralph-porter-household",
+   "name": "Ralph",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "relation": "Enslaved by the Porters",
+   "story": "Ralph is listed in the kitchen of Samuel Porter’s house at Hadley in August 1722, “A Negroe Man Servant Called Ralph for 3 Years”, valued at £27. The wording suggests that he had three years left to serve. Not a relative."
+  },
+  {
+   "id": "sue-porter-household",
+   "name": "Sue",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1708",
+    "place": "",
+    "sources": [
+     "src-r16-porter-inventory"
+    ]
+   },
+   "relation": "Enslaved by the Porters",
+   "story": "Sue was about 14 when she was valued at £35 in Samuel Porter’s inventory at Hadley in August 1722. Nothing later is known of her. Not a relative."
+  },
+  {
+   "id": "unnamed-woman-hatch-1679",
+   "name": "Unnamed Native woman (Falmouth, 1679)",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "relation": "Enslaved by Jonathan Hatch",
+   "story": "Jonathan Hatch bought this woman, her husband and a young person from Captain Church. In June 1679 her brothers came to court at Plymouth to free her. They paid £3 and promised £3 more for her and her husband. The young one had to stay with Hatch until the age of 24. The record gives none of their names. Not a relative."
+  },
+  {
+   "id": "jenny-weaver-household",
+   "name": "Jenny",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "relation": "Enslaved by John Weaver",
+   "story": "John Weaver sold Jenny, “a Spanish Indian woman”, and her child to Robert Currie of Providence. She was lame from frozen feet, and the child died of convulsions. Currie sued in September 1725 and lost. This comes from the published Weaver genealogy; the court file has not been read. Not a relative."
+  },
+  {
+   "id": "betty-mix-household",
+   "name": "Betty (of Elisha Mix)",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "relation": "Enslaved by Elisha Mix",
+   "story": "Elisha Mix of Wethersfield left his sister Sarah Goodrich £20 on condition that she look after “My Neagro Maid Betty”. She may be the Betty later held by Captain Isaac Hubbard, but that is not proven. Not a relative."
+  },
+  {
+   "id": "elisha-mix-wethersfield",
+   "name": "Elisha Mix",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "1739",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-r16-mix-will"
+    ]
+   },
+   "story": "Brother of Sarah Goodrich. His will names an enslaved woman, Betty."
+  },
+  {
+   "id": "sarah-mix-goodrich",
+   "name": "Sarah Mix",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "between 9 Nov and 16 Dec 1747",
+    "place": "Wethersfield, Connecticut",
+    "sources": [
+     "src-r16-goodrich-will",
+     "src-r16-goodrich-inventory"
+    ]
+   },
+   "story": "Second wife and widow of Josiah Goodrich of Tolland, and so sister-in-law to Hannah (Goodrich) Hubbard. The Goodrich genealogy puts her death in December 1748, but her estate was inventoried on 16 December 1747."
+  },
+  {
+   "id": "samuel-porter-1660",
+   "name": "Samuel Porter Jr.",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "Samuel traded with London and left an estate of more than £10,000, a great fortune for the valley. He held people in slavery: his 1722 inventory lists a man called Ralph and a girl of about 14 named Sue."
+  },
+  {
+   "id": "jonathan-hatch-1625",
+   "name": "Jonathan Hatch",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "Jonathan came from England and was the father of Joseph Hatch of Falmouth. He bought three Native people from Captain Church. In 1679 the Plymouth court agreed that a woman and her husband would be freed for £6, and kept a young person with him until the age of 24."
+  },
+  {
+   "id": "john-weaver-1690",
+   "name": "John Weaver",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "John left Newport and died at Cranston. He sold an enslaved woman named Jenny and her child, and was sued over the sale in 1725."
+  }
+ ],
+ "parentage": [],
+ "marriages": [
+  {
+   "a": "josiah-goodrich-1690",
+   "b": "sarah-mix-goodrich",
+   "date": "10 Nov 1726",
+   "place": "",
+   "grade": "Probable",
+   "why": "The Goodrich genealogy. Her 1747 will calls Elisha Mix her brother, and his will calls her “My Sister Goodrich”.",
+   "sources": [
+    "src-hub-goodrich",
+    "src-r16-goodrich-will",
+    "src-r16-mix-will"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-r16-porter",
+   "type": "other",
+   "date": "3 Aug 1722",
+   "year": 1722,
+   "place": "Hadley, Massachusetts",
+   "people": [
+    "samuel-porter-1660",
+    "ralph-porter-household",
+    "sue-porter-household"
+   ],
+   "title": "Ralph and Sue are valued with Samuel Porter’s goods",
+   "text": "The inventory lists Ralph at £27 and Sue, about 14, at £35.",
+   "sources": [
+    "src-r16-porter-inventory"
+   ],
+   "artifact": "art-r16-porter",
+   "story": true
+  },
+  {
+   "id": "ev-r16-hatch",
+   "type": "other",
+   "date": "3 Jun 1679",
+   "year": 1679,
+   "place": "Plymouth, Massachusetts",
+   "people": [
+    "jonathan-hatch-1625",
+    "unnamed-woman-hatch-1679"
+   ],
+   "title": "Two brothers buy their sister’s freedom from Jonathan Hatch",
+   "text": "The brothers paid £3 and promised £3 more to free her and her husband. The court kept a third, young person with Hatch until the age of 24.",
+   "sources": [
+    "src-r16-hatch-order"
+   ],
+   "artifact": "art-r16-hatch",
+   "story": true
+  },
+  {
+   "id": "ev-r16-jenny",
+   "type": "other",
+   "date": "Sep 1725",
+   "year": 1725,
+   "place": "",
+   "people": [
+    "john-weaver-1690",
+    "jenny-weaver-household"
+   ],
+   "title": "A lawsuit over the sale of Jenny and her child",
+   "text": "Robert Currie of Providence said that John Weaver had hidden Jenny’s lameness when he sold her. The court found for Weaver.",
+   "sources": [
+    "src-r16-weaver-jenny"
+   ],
+   "story": true
+  },
+  {
+   "id": "ev-r16-mix",
+   "type": "other",
+   "date": "18 May 1739",
+   "year": 1739,
+   "place": "Wethersfield, Connecticut",
+   "people": [
+    "elisha-mix-wethersfield",
+    "sarah-mix-goodrich",
+    "betty-mix-household"
+   ],
+   "title": "Elisha Mix provides for Betty",
+   "text": "He leaves his sister Sarah Goodrich £20 to maintain and care for her.",
+   "sources": [
+    "src-r16-mix-will"
+   ],
+   "artifact": "art-r16-mixwill",
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r16-porter-inventory",
+   "title": "Inventory of Samuel Porter, Esq., of Hadley",
+   "type": "inventory",
+   "date": "3 Aug 1722",
+   "repository": "FamilySearch",
+   "reference": "Hampshire County probate, vol. 4, about pp. 106–110; film 7705549, images 563–565 (the entries are on image 564)",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-C9YY-FSNS-7",
+   "level": "original image",
+   "quote": "“Itm A Negroe Man Servant Called Ralph for 3 Years … 27” [pounds]. “To A Negroe Girle about 14 years of Age Named Sue at … 35” [pounds].",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r16-porter-bill",
+   "title": "“Samuel Porter slave bill of sale” (title in a finding aid)",
+   "type": "finding aid",
+   "date": "1698",
+   "repository": "Porter-Phelps-Huntington Family Papers, University of Massachusetts Amherst",
+   "reference": "Box 1, folder 8",
+   "url": "https://asteria.fivecolleges.edu/findaids/amherst/ma30_list.html",
+   "level": "index only",
+   "quote": "“Samuel Porter slave bill of sale”, 1698. Only the folder title was seen, not the document.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r16-judd-ralph",
+   "title": "History of Hadley (Judd), on Ralph Way",
+   "type": "book",
+   "date": "1905",
+   "repository": "Internet Archive",
+   "reference": "Chapters on divorce and on seats in the meeting-house",
+   "url": "https://archive.org/details/historyofhadleyi00judd_0",
+   "level": "published book",
+   "quote": "“In January, 1752, the Council of Massachusetts granted to Ralph Way of Hadley, a divorce from his wife, Lois Way.”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r16-hatch-order",
+   "title": "Records of the Colony of New Plymouth, vol. 6, Court Orders",
+   "type": "book",
+   "date": "3 June 1679",
+   "repository": "Internet Archive",
+   "reference": "Pages 14–15",
+   "url": "https://archive.org/details/cu31924070695105",
+   "level": "published book",
+   "quote": "“In reference vnto seuerall Indians bought by Jonathan Hatch of Capt Church, the brothers of the woman, desireing shee might be released, appeered in Court … and for the third of the said Indians, it being younge, the Court haue ordered, that it shall abide with the said Jonathan Hatch vntill it attaines the age of 24 yeers, and then to be released for euer.”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r16-weaver-jenny",
+   "title": "History and Genealogy of a Branch of the Weaver Family, on the Currie lawsuit",
+   "type": "book",
+   "date": "Sept 1725",
+   "repository": "Internet Archive",
+   "reference": "Page 85",
+   "url": "https://archive.org/details/historygenealogy00weav",
+   "level": "published book",
+   "quote": "“… selling him for £67-14-6, a Spanish Indian woman named Jenny and her child …”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r16-mix-will",
+   "title": "Will of Elisha Mix (Micks) of Wethersfield",
+   "type": "will",
+   "date": "18 May 1739",
+   "repository": "FamilySearch",
+   "reference": "Hartford Probate District packet, Elisha Mix, 1739; film 7627847, image 1092",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-892L-HQKR",
+   "level": "original image",
+   "quote": "“Item I give and bequeath to My Sister Goodrich all My fathers Wearing Cloaths and My own togeather with all My Deers Leather and twenty pounds Money this Last upon Condition that she Maintains and takes the Care of My Neagro Maid Betty …”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r16-mix-account",
+   "title": "Account of the estate of Elisha Mix",
+   "type": "account",
+   "date": "after 1739; no date on the page read",
+   "repository": "FamilySearch",
+   "reference": "The same packet; film 7627847, image 1110",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-892L-H3JZ",
+   "level": "original image",
+   "quote": "“To [Keeping] a Negro Woman … 50 : 0 : 0. To the Executor Allowance and Charge Executing the Will … 20 : 0 : 0. As Agreed to by the Heirs”. The word in brackets is hard to read; the Wethersfield Historical Society reads it as “hooping”.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r16-goodrich-will",
+   "title": "Will of Sarah Goodrich, widow, of Wethersfield",
+   "type": "will",
+   "date": "9 Nov 1747",
+   "repository": "FamilySearch",
+   "reference": "Hartford Probate District packet no. 2295; film 7627770, image 1250",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9922-LJV8",
+   "level": "original image",
+   "quote": "Lands “which Desended to Mee by My Brother Elisha Mix Decd”.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r16-goodrich-inventory",
+   "title": "Inventory of Sarah Goodrich, widow, of Wethersfield",
+   "type": "inventory",
+   "date": "16 Dec 1747",
+   "repository": "FamilySearch",
+   "reference": "The same packet; film 7627770, images 1252–1254",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-9922-LNYP",
+   "level": "original image",
+   "quote": "Clothes, silver, books, furniture, livestock and land. No enslaved person is listed.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r16-wethersfield",
+   "title": "Free and Enslaved People of Color in Wethersfield, 1634–1848",
+   "type": "database",
+   "date": "",
+   "repository": "Wethersfield Historical Society",
+   "reference": "Entries for Betty (Mix), and for the Goodrich households",
+   "url": "https://www.wethersfieldhistory.org/free-and-enslaved-people-of-color-in-wethersfield-1634-1848/",
+   "level": "transcription",
+   "quote": "Lists Elisha Mix’s Betty, and people held by several Goodriches.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r16-medford",
+   "title": "Vital Records of Medford, Massachusetts, deaths",
+   "type": "book",
+   "date": "30 Nov 1751",
+   "repository": "Internet Archive",
+   "reference": "Deaths, “Negroes”",
+   "url": "https://archive.org/details/vitalrecordsofme00medf_1",
+   "level": "published book",
+   "quote": "“a Negro Girl of Andw Hall’s”",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r16-steele-will",
+   "title": "Will of the Rev. Stephen Steele of Tolland",
+   "type": "will",
+   "date": "23 May 1757; proved Jan 1760",
+   "repository": "FamilySearch",
+   "reference": "Stafford Probate District packet no. 2055; film 7627976, images 462–463",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-892L-F8WY",
+   "level": "original image",
+   "quote": "Names his wife Ruth, five sons and two married daughters. No enslaved person is named.",
+   "accessed": "2026-12-26"
+  },
+  {
+   "id": "src-r16-steele-inventory",
+   "title": "Inventory of the Rev. Stephen Steele",
+   "type": "inventory",
+   "date": "Jan 1760",
+   "repository": "FamilySearch",
+   "reference": "The same packet; film 7627976, images 455–460",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-892L-F8H9",
+   "level": "original image",
+   "quote": "Goods, a library and land, £1,241-9-0. No enslaved person is listed.",
+   "accessed": "2026-12-26"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r16-porter",
+   "file": "porter-inventory-ralph-sue-1722.jpg",
+   "title": "Ralph and Sue in Samuel Porter’s inventory",
+   "date": "3 Aug 1722",
+   "reference": "Hampshire County probate, vol. 4, about pp. 106–110; film 7705549, images 563–565 (the entries are on image 564)",
+   "imageNumber": "3Q9M-C9YY-FSNS-7",
+   "summary": "Two entries from the 1722 inventory of Samuel Porter’s house: Ralph on page 7 and Sue on page 8.",
+   "facts": [
+    "Ralph, a man, “for 3 Years”: £27",
+    "Sue, about 14 years old: £35"
+   ],
+   "transcription": "“Itm A Negroe Man Servant Called Ralph for 3 Years … 27” [pounds]. “To A Negroe Girle about 14 years of Age Named Sue at … 35” [pounds].",
+   "translation": null,
+   "people": [
+    "samuel-porter-1660",
+    "ralph-porter-household",
+    "sue-porter-household"
+   ],
+   "place": "Hadley, Massachusetts",
+   "source": "src-r16-porter-inventory",
+   "related": []
+  },
+  {
+   "id": "art-r16-hatch",
+   "file": "hatch-court-order-1679.jpg",
+   "title": "The court order on three Native people bought by Jonathan Hatch",
+   "date": "3 Jun 1679",
+   "reference": "Pages 14–15",
+   "imageNumber": "",
+   "summary": "The Plymouth court agrees that a woman and her husband will be freed for £6. A young person must stay until the age of 24.",
+   "facts": [
+    "Bought from Captain Church",
+    "£3 paid by the woman’s brothers and £3 promised"
+   ],
+   "transcription": "“In reference vnto seuerall Indians bought by Jonathan Hatch of Capt Church, the brothers of the woman, desireing shee might be released, appeered in Court … and for the third of the said Indians, it being younge, the Court haue ordered, that it shall abide with the said Jonathan Hatch vntill it attaines the age of 24 yeers, and then to be released for euer.”",
+   "translation": null,
+   "people": [
+    "jonathan-hatch-1625",
+    "unnamed-woman-hatch-1679"
+   ],
+   "place": "Plymouth, Massachusetts",
+   "source": "src-r16-hatch-order",
+   "related": []
+  },
+  {
+   "id": "art-r16-mixwill",
+   "file": "mix-will-betty-1739.jpg",
+   "title": "Betty in Elisha Mix’s will",
+   "date": "18 May 1739",
+   "reference": "Hartford Probate District packet, Elisha Mix, 1739; film 7627847, image 1092",
+   "imageNumber": "3QS7-892L-HQKR",
+   "summary": "Elisha Mix leaves his sister Goodrich £20 on condition that she maintains and cares for Betty.",
+   "facts": [
+    "“My Neagro Maid Betty”",
+    "The printed abstract dates the will 1737; the original reads 1739"
+   ],
+   "transcription": "“Item I give and bequeath to My Sister Goodrich all My fathers Wearing Cloaths and My own togeather with all My Deers Leather and twenty pounds Money this Last upon Condition that she Maintains and takes the Care of My Neagro Maid Betty …”",
+   "translation": null,
+   "people": [
+    "elisha-mix-wethersfield",
+    "sarah-mix-goodrich",
+    "betty-mix-household"
+   ],
+   "place": "Wethersfield, Connecticut",
+   "source": "src-r16-mix-will",
+   "related": []
+  },
+  {
+   "id": "art-r16-mixacct",
+   "file": "mix-account-negro-woman.jpg",
+   "title": "A charge for a “Negro Woman” in Elisha Mix’s estate",
+   "date": "after 1739",
+   "reference": "The same packet; film 7627847, image 1110",
+   "imageNumber": "3QS7-892L-H3JZ",
+   "summary": "The last lines of the estate account charge £50 for the keep, as I read it, of a “Negro Woman”. She is not named, but was probably Betty.",
+   "facts": [
+    "£50, agreed to by the heirs",
+    "The first word of the entry is hard to read"
+   ],
+   "transcription": "“To [Keeping] a Negro Woman … 50 : 0 : 0. To the Executor Allowance and Charge Executing the Will … 20 : 0 : 0. As Agreed to by the Heirs”. The word in brackets is hard to read; the Wethersfield Historical Society reads it as “hooping”.",
+   "translation": null,
+   "people": [
+    "elisha-mix-wethersfield",
+    "betty-mix-household"
+   ],
+   "place": "Wethersfield, Connecticut",
+   "source": "src-r16-mix-account",
+   "related": []
+  }
+ ],
+ "leads": [
+  {
+   "id": "lead-r16-betty-mix",
+   "child": "betty-hubbard-household",
+   "role": "other",
+   "name": "Betty of Elisha Mix, Wethersfield",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "The Hubbards’ Betty could be the woman in Elisha Mix’s will of 1739. He put her in the care of his sister Sarah, the widow of Hannah Hubbard’s half-brother Josiah Goodrich. Sarah’s own will and inventory of 1747 do not mention Betty, so by then she had died or left that house.",
+   "caution": "The only links are the name and the family connection. Betty was a common name, and other enslaved Bettys lived in Wethersfield. Nothing seen shows her going to Tolland.",
+   "settle": "A deed, receipt or church record that shows Betty moving from the Goodriches to the Hubbards between 1739 and 1763.",
+   "sources": [
+    "src-r16-mix-will",
+    "src-r16-mix-account",
+    "src-r16-goodrich-will",
+    "src-r16-goodrich-inventory",
+    "src-r16-wethersfield",
+    "src-r14-isaac-will"
+   ]
+  },
+  {
+   "id": "lead-r16-porter-bill",
+   "child": "samuel-porter-1660",
+   "role": "other",
+   "name": "A bill of sale of 1698",
+   "dates": "",
+   "grade": "Probable",
+   "claim": "A 1698 “Samuel Porter slave bill of sale” is in the family papers at UMass Amherst. Samuel’s father had died in 1689, so this is probably our Samuel.",
+   "caution": "Only the folder title was seen. It does not say who was sold, or whether Samuel bought or sold.",
+   "settle": "The document itself, Box 1, folder 8.",
+   "sources": [
+    "src-r16-porter-bill"
+   ]
+  },
+  {
+   "id": "lead-r16-ralph-way",
+   "child": "ralph-porter-household",
+   "role": "other",
+   "name": "Ralph Way of Hadley",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "Ralph could be the Ralph Way who lived in Hadley by 1750 and was divorced from his wife Lois in 1752.",
+   "caution": "Only the first name and the town match, and there is a gap of almost thirty years.",
+   "settle": "A Hadley record that ties Ralph Way to the Porters, or gives his age.",
+   "sources": [
+    "src-r16-porter-inventory",
+    "src-r16-judd-ralph"
+   ]
+  },
+  {
+   "id": "lead-r16-andrew-hall",
+   "child": "andrew-hall-1698",
+   "role": "other",
+   "name": "People held in Andrew Hall’s house",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "A girl called Phillehas, “a Negro Girl of Andw Hall’s”, died at Medford on 30 November 1751. Our Andrew Hall may have held her before her death.",
+   "caution": "Our Andrew died on 22 June 1750. The entry may mean his son Andrew.",
+   "settle": "Andrew Hall’s 1750 estate inventory in the Middlesex County probate files.",
+   "sources": [
+    "src-r16-medford"
+   ]
+  },
+  {
+   "id": "lead-r16-david-goodrich",
+   "child": "david-goodrich-1667",
+   "role": "other",
+   "name": "A “servant” of Colonel David Goodrich",
+   "dates": "",
+   "grade": "Unresolved",
+   "claim": "The Wethersfield list notes a servant in Colonel David Goodrich’s account book in January 1741.",
+   "caution": "The word “servant” alone does not show that the person was enslaved. The account book has not been seen.",
+   "settle": "The account book, or an estate file from about 1755.",
+   "sources": [
+    "src-r16-wethersfield"
+   ]
+  }
+ ],
+ "places": [],
+ "openSlots": [],
+ "searchLog": [
+  {
+   "question": "Did the Rev. Stephen Steele hold anyone in slavery?",
+   "checked": "Stafford Probate District packet no. 2055, film 7627976, images 452–463: will and inventory",
+   "result": "No one named",
+   "detail": "His will of 1757 and inventory of 1760 list no enslaved person. The first page of the will was read for names, not word for word."
+  },
+  {
+   "question": "Did John Hubbard of Hadley hold anyone in slavery?",
+   "checked": "His inventory of 30 Jan 1706/7: Hampshire probate, film 7705549, images 382–383",
+   "result": "No one listed",
+   "detail": "The estate came to £1,063-7-6."
+  },
+  {
+   "question": "Did Captain Aaron Cooke or Samuel Porter, Sr., hold anyone in slavery?",
+   "checked": "Hampshire probate vol. 3 index, images 470–472: no Cooke, Aaron, and no Porter. The vol. 4 index was too small to read, and vol. 2 was not searched",
+   "result": "Not settled",
+   "detail": "Neither man’s estate papers have been read."
+  },
+  {
+   "question": "Did Sarah Goodrich still have Betty in 1747?",
+   "checked": "Hartford District packet no. 2295, film 7627770, images 1249–1255: will and the whole inventory",
+   "result": "Betty is not mentioned",
+   "detail": "She had died or left the house by December 1747."
+  },
+  {
+   "question": "Elisha Mix’s estate: is Betty valued or passed on?",
+   "checked": "Film 7627847: will (image 1092), the first page of the inventory (1094), part of the next (1095) and the left page of the account (1110)",
+   "result": "Betty is in the will; an unnamed “Negro Woman” is in the account",
+   "detail": "Images 1096–1109 were not read; image 1096 would not load."
+  },
+  {
+   "question": "An estate file for Colonel David Goodrich, d. 1755",
+   "checked": "Hartford District packets on film 7627771, covers for Crafts to Ebenezer Goodrich, images 795–904",
+   "result": "None found",
+   "detail": "The David Goodrich packets there are dated 1711, 1773, 1779, 1785 and later."
+  },
+  {
+   "question": "Did Captain Joseph Hatch or Josiah Goodrich name an enslaved person in his will?",
+   "checked": "The published abstracts in Manwaring’s Digest, vol. 3",
+   "result": "No one named",
+   "detail": "The original wills were not read for this."
+  }
+ ]
+}

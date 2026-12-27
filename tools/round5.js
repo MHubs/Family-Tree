@@ -148,7 +148,7 @@ E('lothrop','migration','1634',1634,'London, England',['john-lothrop-minister'],
 E('cutter-deed','court','recorded 1789',1789,ME,['isaac-hall-1740','abigail-cutter-1742'],'The Cutter heirs join together','Isaac and Abigail Hall and the other heirs named an attorney to settle her parents’ estates.',[s.de],'de');
 [[SP,43.30,-72.48],[CH,42.38,-71.06],['Duxbury, Massachusetts',42.04,-70.67],['Tenterden, England',51.07,0.69],['London, England',51.51,-0.13]].forEach(([name,lat,lon])=>o.places.push({name,lat,lon}));
 const slot=(person,missing,nextRecord)=>o.openSlots.push({person,missing,nextRecord}),log=(question,checked,result,detail)=>o.searchLog.push({question,checked,result,detail});
-slot('isaac-hall-1740','death','Medford deaths for November 1789, and the Middlesex probate file.');
+slot('isaac-hall-1740','death','Medford deaths for November 1789 and 1805. The Middlesex probate index lists no estate for him.');
 slot('hannah-davis-boston','father and mother','Boston or Charlestown baptisms of a Hannah Call, about 1775–1780.');
 slot('charles-davis-boston','father and mother','Boston directories and probate for Charles Davis or Davies after 1799.');
 slot('susanna-blodget','father and mother','The Blodgett genealogy, and Boston or Woburn births about 1735.');
