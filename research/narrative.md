@@ -1,12 +1,14 @@
 # The Hubbards and their kin
 
-This is the story as the records tell it after seventeen rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
+This is the story as the records tell it after twenty rounds of research. It begins with [Maxwell](@maxwell-stimpson-hubbard)’s four grandparents and works outward to a New England land deed, a Philadelphia weaver’s house, a Vermont village and an undertaker’s shop in Burlington. Where the evidence is thin, the text says so.
 
 ## John and Barbara
 
 [John Stimpson Hubbard](@john-stimpson-hubbard-1930) was born in Brooklyn on 15 March 1930. He studied geology at Trinity College in Hartford, served in the Army during the Korean War, and worked in telecommunications until he retired from AT&T.[^src-obit-john-hubbard-2021] He was the fourth generation of his family at Trinity. When he died, the college magazine listed the others: his father in the class of 1926, his grandfather in 1888 and his great-grandfather in 1839.[^src-hub-trinity]
 
 [Barbara Jean Bright](@barbara-jean-bright-1930) was born in Newark on 14 December 1930, finished high school in Cumberland, Maryland, and graduated from Penn State.[^src-obit-barbara-hubbard-2019] They married on 30 June 1956 at Noroton Presbyterian Church in Darien, Connecticut. Her father gave the reception at the Silvermine Tavern.[^src-bright-wedding-1956]
+
+They had four children: [Tim](@stimpson-bright-hubbard), [Kathryn](@kathryn-hubbard-daley), [Deborah](@deborah-hubbard) and [Elizabeth](@elizabeth-hubbard-bennett).[^src-obit-john-hubbard-2021]
 
 Both of them sang for most of their lives. John once paddled the length of the Connecticut River, from its headwaters to Long Island Sound. Much of his family’s history lies along it: Wethersfield, Glastonbury, Hadley and Claremont are all river towns.
 
@@ -158,6 +160,20 @@ George’s own parents are not known. Many family trees make him a son of Edmund
 
 His wife was [Mary](@mary-unknown-hubbard-of-guilford), who died in 1676. She used to be called Mary Bishop, but Anne Bishop’s will of 1673 shows that she was not a Bishop daughter.[^src-r6-jacobus-wife]
 
+## Two families in Tudor England
+
+Two of the Hubbard lines can be followed back across the Atlantic with wills. The links in England are probable, because the wills and registers were read as printed in old family books and not in the originals.
+
+[Matthew Marvin](@matthew-marvin) sailed on the Increase in 1635 and was one of the first settlers of Hartford.[^src-r19-marvin-children] He was the youngest son of [Edward Marvin](@edward-marvin-great-bentley) of Great Bentley in Essex, who left him “my howsse that I nowe dwelle in”.[^src-r19-marvin-will-1615] Edward had land at Wrabness, a few miles away. In 1554 a yeoman named [Reinold Marvin](@reinold-marvin-ramsey) had given his son Edward a house and land in that same village.[^src-r19-marvin-will-1554]
+
+![Reinold Marvin’s will, printed in 1900.](art-r19-marvin-1554)
+
+The other family goes back further. The [Rev. John Lothrop](@john-lothrop-minister), who led his church to Barnstable, was baptised at Etton in Yorkshire on 20 December 1584.[^src-r19-lothrop-etton] His father [Thomas](@thomas-lowthropp-etton) was a son of [Robert](@robert-lowthroppe-cherry-burton) and [Ellen](@ellen-lowthroppe-cherry-burton) Lowthroppe of Cherry Burton. Robert’s will of 1558 left Thomas a dapple grey gelding, a coat of mail and a battle axe.[^src-r19-lothrop-robert-will] Robert and Ellen are the 14th generation back from Maxwell.
+
+![Robert Lowthroppe’s will, printed in 1884.](art-r19-lothrop-1558)
+
+The 1884 book adds one more name: [John Lowthroppe](@john-lowthroppe-cherry-burton), the chief taxpayer of Cherry Burton in 1545.[^src-r19-lothrop-john-elder] He may be Robert’s father, but no record seen so far says so.
+
 ## Did the Hubbards found towns?
 
 The family has long said so, and it is largely true.
@@ -192,9 +208,29 @@ This does not prove that it was the same chest, or that it came from England. Ma
 
 Mary had two of its panels turned into doors and fitted a shelf inside. She would not lend it to the World’s Fair, for fear of fire or a railway wreck.
 
-In November 1917 she listed who should have her things. The “Carved oak linen chest (The Hubbard Chest)” went to her nephew [Harry Ward Foote](@harry-ward-foote-1875).[^src-r7-chest-will] He taught chemistry at Yale and died in 1942.[^src-r7-foote] The trail stops with him for now.
+In November 1917 she listed who should have her things. The “Carved oak linen chest (The Hubbard Chest)” went to her nephew [Harry Ward Foote](@harry-ward-foote-1875).[^src-r7-chest-will] He taught chemistry at Yale and died in 1942.[^src-r7-foote] His widow [Martha](@martha-jenkins-foote) lived until 1973.[^src-r18-foote-report] No will of either is online. The chest may have stayed in the family, or it may have gone to Yale, but the Guilford chests shown on the gallery’s website do not mention it.[^src-r18-yale-gallery]
 
 ![The chest in Mary Hubbard’s list of gifts, 1917.](art-r7-cw)
+
+## The Hays of the Catskills
+
+[Katherine Hay](@katherine-hay-hubbard)’s father, [Arch](@j-arch-hay), was born at Durham, New York, in 1876. His parents were probably [Loren Hay](@louis-hay) and [Lucinda](@lucinda-hay), who were at Durham with three older children in 1875.[^src-r18-hay-1875] For a long time Lucinda’s surname was missing. It turned up in Illinois, where her son [Harry Phelps Hay](@harry-phelps-hay) married in 1893 and gave his mother’s maiden name as Lucinda Phelps.[^src-r18-hay-schultz]
+
+![The marriage return that named Lucinda Phelps.](art-r18-hay-marriage)
+
+Loren was probably the Lorin, aged 18, on [James Hay](@james-hay-1799)’s farm at Conesville in 1850.[^src-r18-hay-1850] Five years later James had his mother [Anna](@catharine-rider-hay) in the house. She was 87, a widow, born in Dutchess County before the Revolution.[^src-r18-hay-1855]
+
+![Three generations of Hays in 1855.](art-r18-hay-1855)
+
+Eliza, James’s wife, had no maiden name in the records until the estate of [Samuel Brand](@samuel-brand-durham) of Durham was settled in 1842. Among his heirs was “Eliza Hay, wife of James Hay”.[^src-r20-brand-estate] James’s own father, [Daniel](@daniel-hay-durham), made a will at Broome in 1845. It gave James eight hundred dollars, and his brother John the farm at Conesville.[^src-r20-hay-will]
+
+![Daniel Hay’s will, 1845.](art-r20-hay-will)
+
+Arch’s wife [Lulu](@lulu-hay) was a Lamb from Cornwall, on the Hudson. When her father [George H. Lamb](@george-h-lamb-1846) died in 1926, the court’s list of his children included Lulu Hay of Catskill.[^src-r20-lamb-petition] George’s own father was probably [Jacob](@jacob-w-lamb), who kept a livery stable at Cornwall in 1865.[^src-r20-lamb-1865]
+
+![The heirs of George H. Lamb, 1926.](art-r20-lamb)
+
+Lucinda’s mother was probably [Mary Chapman](@mary-chapman-phelps). A Chapman genealogy printed in 1854 lists Mary, her husband [George Phelps](@george-w-phelps-1799) and their eight children at Conesville, with Lucinda’s birthday.[^src-r18-chapman-phelps] It then follows the Chapmans back five more generations to [Robert Chapman](@robert-chapman-saybrook), who came to Saybrook, at the mouth of the Connecticut River, in 1635.[^src-r18-chapman-robert] That older part rests on the book alone.
 
 ## The Brights of Philadelphia
 
@@ -215,6 +251,10 @@ Barbara’s mother, [Anna Clark](@anna-clark-bright), was a secretary in Reading
 ![The marriage application of Arthur Bright and Anna Clark, 1918.](art-r2-bright)
 
 [Harry Clark](@harry-e-clark) was a hatter, born in Camden, New Jersey. He had married [Belle Russell](@belle-russell), from Lancaster County, in Reading in 1895. That record names their parents in turn: Charles and Emma Clark, and George W. and Margaret Russell.[^src-r2-clark-m-1895] The marriage did not last. Harry’s next marriage application, in 1902, says that they had divorced in October 1899.[^src-r10-clark-m-1902] Anna was three.
+
+[Margaret Russell](@margaret-russell) was born Margaret Lucy Karns. The census of 1850 has her as a baby in Reading, in the house of a carpenter, [William Karns](@william-karns).[^src-r20-karns-1850] Her husband [George](@george-w-russell) was two that summer. He was in Caernarvon Township, in Lancaster County, with his parents [George](@george-russell-1813) and [Susanna](@susanna-ayres).[^src-r20-russell-1850] Two houses on lived [Thomas Russell](@thomas-russell-1784), 66, who may be the grandfather.
+
+![The Karns household in Reading, 1850.](art-r20-karns)
 
 Barbara and her sister Beatrice belonged to the Daughters of the American Revolution,[^src-bright-kelley-1955] which requires a documented line to a patriot. Their father’s grandparents were all born in Britain, so the line almost certainly runs through the Clarks or the Russells. The patriot has not been identified yet.
 
@@ -240,9 +280,25 @@ George’s father, [Zenas Metcalf](@zenas-metcalf), was also a blacksmith. The t
 
 ![Hugh and Emma’s licence, 1934, which names both sets of parents.](art-r2-hughf)
 
+## From Vermont back to the Mayflower
+
+Hugh’s mother’s family looked at first like the hardest part of the tree. They were Vermont painters, labourers and farmers. The state’s old death cards have now opened it up.
+
+[Emma Parker](@emma-parker)’s parents were [Ezra Burke Parker](@ezra-b-parker) and [Angelia Croff](@angelia-croff). Ezra was a house painter, like Angelia’s father and grandfather.[^src-r20-ezra-parker][^src-r20-danby-croff] Her grandmother was [Roxy Eddy](@roxy-eddy). A family history printed in 1930 takes the Eddys back through Swansea, Massachusetts, to [Samuel Eddy](@samuel-eddy-plymouth), who landed at Plymouth from the Handmaid in October 1630.[^src-r20-eddy-samuel] His father, the [Rev. William Eddye](@william-eddye-cranbrook), was vicar of Cranbrook in Kent.[^src-r20-eddy-william]
+
+![Ezra Parker’s death card, 1893.](art-r20-ezra)
+
+The other line begins with a middle name. [Eunice Buck Sprague](@eunice-sprague) was born at Cavendish, Vermont, in 1803 to Nathan and Celia.[^src-r20-eunice-birth] In 1785 a [Nathan Sprague](@nathan-sprague-1765) had married [Celia Josselyn](@celia-josselyn) at Pembroke, Massachusetts,[^src-r20-pembroke-marriage] and that Nathan’s mother was [Susanna Buck](@susanna-buck).[^src-r20-sprague-asher] They are almost certainly the same couple.
+
+![Eunice Buck Sprague’s birth card, 1803.](art-r20-eunice)
+
+Celia’s mother was [Mary Soule](@mary-soule-1726).[^src-r20-pembroke-celia] The Soule and Southworth family histories carry her back to four passengers on the Mayflower: [George Soule](@george-soule-mayflower), [John Alden](@john-alden-mayflower), [Priscilla Mullins](@priscilla-mullins) and Priscilla’s father [William](@william-mullins-mayflower).[^src-r20-soule-moses][^src-r20-southworth-edward] Governor Bradford wrote that the Mullins family “dyed the first winter” and only Priscilla survived.[^src-r20-bradford-mullins] The Spragues add a second line from [Richard Warren](@richard-warren-mayflower), who is already an ancestor on the Hubbard side.[^src-r20-sprague-anthony] If every step holds, John Hubbard and Hugh Bemis were very distant cousins.
+
+These older links are graded probable. They come from printed family histories, and most of the records behind them have not been read.
+
 ## The undertakers of North Street
 
-Hugh’s wife was [Claire Lorrine Boucher](@claire-lorrine-boucher), and her family buried Burlington’s dead. Her grandfather [Arsène Boucher](@arsene-boucher-1865) was born in French Canada and told the census he had come to the United States in 1883.[^src-1920-burlington-boucher] He founded a funeral home on North Street, and his son [René](@rene-g-boucher-1906) followed him in it.[^src-imortuary-boucher] So, for a time, did Hugh.[^src-obit-hugh-bemis-2023]
+Hugh’s wife was [Claire Lorrine Boucher](@claire-lorrine-boucher), and her family buried Burlington’s dead. Her grandfather [Arsène Boucher](@arsene-boucher-1865) was born in French Canada and told the census he had come to the United States in 1883.[^src-1920-burlington-boucher] He founded a funeral home on North Street, and his son [René](@rene-g-boucher-1906) followed him in it.[^src-imortuary-boucher] So, for a time, did Hugh. Hugh and Claire had three children: [Mike](@mike-bemis), [Jane](@jane-louise-bemis) and [Greg](@greg-bemis).[^src-obit-hugh-bemis-2023]
 
 ![North Street in 1930. The Boucher funeral home is the building at the far left.](art-r12-north)
 
@@ -264,13 +320,15 @@ He was a widower at twenty, with a baby daughter. He went to Burlington as a car
 
 Four marriage entries carry her line back, father by father: [Jean-Baptiste](@jean-baptiste-phaneuf-1846) in 1872, [Noël](@noel-phaneuf-1805) in 1831, [Claude](@claude-phaneuf-1778) in 1802 and [François](@francois-phaneuf-1747) in 1769.[^src-r10-phaneuf-m-1872][^src-r10-phaneuf-m-1831][^src-r10-phaneuf-m-1802][^src-r10-phaneuf-m-1769] François’s father was probably a son of [Mathias Farnsworth](@mathias-farnsworth-1690), the boy from Groton whose story is told below. René Boucher also descended from Mathias. If both links hold, René and Ursula were distant cousins.
 
+Joseph’s ancestors at Sorel and Saint-Ours go back to the first families of New France. One line reaches [Zacharie Cloutier](@zacharie-cloutier), who settled at Château-Richer and died in 1677.[^src-r20-q-dictionnairegn01tang-183] These links come from Tanguay’s printed dictionary, not from the registers.
+
 ## Henryville and L’Acadie
 
 Arsène’s marriage certificate gives his birthplace as Henryville, Quebec. The parish register there has his baptism, on 14 April 1864, “né hier” to [Louis Boucher](@louis-boucher-henryville) and [Mathilde Lanoue](@mathilde-lanoue).[^src-r2-arsene-b-1864]
 
 ![Arsène’s baptism at Henryville, 1864.](art-r2-arsene-b)
 
-Louis and Mathilde had married in 1857. The priest named her parents but not his, because Louis was a widower.[^src-r2-louis-m-1857] His first marriage, two years earlier, fills the gap: he was the son of the late [Alexandre Boucher](@alexandre-boucher) and [Desanges Houle](@desanges-houle).[^src-r2-louis-m-1855] They had married in 1826, and that entry names their parents too.[^src-r2-alex-m-1826]
+Louis and Mathilde had married in 1857. The priest named her parents but not his, because Louis was a widower.[^src-r2-louis-m-1857] His first marriage, two years earlier, fills the gap: he was the son of the late [Alexandre Boucher](@alexandre-boucher) and [Desanges Houle](@desanges-houle).[^src-r2-louis-m-1855] They had married in 1826, and that entry names their parents too.[^src-r2-alex-m-1826] Mathilde outlived Louis by more than forty years. She was buried on 22 June 1914, with two of her sons signing the register.[^src-r18-mathilde-burial]
 
 Mathilde’s line goes back further still. Her parents, [Médard Lanoue](@medard-lanoue) and [Ursule Phaneuf](@ursule-phaneuf), married at L’Acadie in 1834.[^src-r2-medard-m-1834] His parents, [Joseph Lanoue](@joseph-lanoue) and [Anastasie Dupuis](@anastasie-dupuis), married in the same parish on 6 October 1794.[^src-r2-joseph-m-1794]
 

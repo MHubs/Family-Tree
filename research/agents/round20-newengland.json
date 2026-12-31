@@ -1,0 +1,4778 @@
+{
+ "people": [
+  {
+   "id": "ebenezer-temple-1754",
+   "name": "Ebenezer Temple",
+   "sex": "M",
+   "birth": {
+    "date": "15 Mar 1754",
+    "place": "Framingham, Massachusetts"
+   },
+   "death": {
+    "date": "7 Oct 1805",
+    "place": "Marlborough, New Hampshire"
+   },
+   "marriedDate": "29 Aug 1776",
+   "marriedPlace": "Hopkinton, Massachusetts",
+   "spouseId": "olive-gibbs-1758",
+   "note": "Eight months’ man in Capt. Gleason’s company 1775; selectman of Marlborough."
+  },
+  {
+   "id": "olive-gibbs-1758",
+   "name": "Olive Gibbs",
+   "sex": "F",
+   "birth": {
+    "date": "18 May 1758",
+    "place": "Sudbury, Massachusetts"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "29 Aug 1776",
+   "marriedPlace": "Hopkinton, Massachusetts",
+   "spouseId": "ebenezer-temple-1754",
+   "note": ""
+  },
+  {
+   "id": "thomas-temple-1714",
+   "name": "Thomas Temple",
+   "sex": "M",
+   "birth": {
+    "date": "7 May 1714",
+    "place": "Reading, Massachusetts"
+   },
+   "death": {
+    "date": "28 Feb 1773",
+    "place": "Framingham, Massachusetts"
+   },
+   "marriedDate": "9 Apr 1736",
+   "marriedPlace": "",
+   "spouseId": "sarah-parker-1711",
+   "note": "Joiner; at Woburn, then Framingham from 1742; selectman and town treasurer."
+  },
+  {
+   "id": "sarah-parker-1711",
+   "name": "Sarah Parker",
+   "sex": "F",
+   "birth": {
+    "date": "2 Aug 1711",
+    "place": "Reading, Massachusetts"
+   },
+   "death": {
+    "date": "20 Jun 1768",
+    "place": "Framingham, Massachusetts"
+   },
+   "marriedDate": "9 Apr 1736",
+   "marriedPlace": "",
+   "spouseId": "thomas-temple-1714",
+   "note": ""
+  },
+  {
+   "id": "richard-temple-1668",
+   "name": "Richard Temple",
+   "sex": "M",
+   "birth": {
+    "date": "about 1668",
+    "place": "Saco, Maine"
+   },
+   "death": {
+    "date": "Nov 1737",
+    "place": "Reading, Massachusetts"
+   },
+   "marriedDate": "1696",
+   "marriedPlace": "Reading, Massachusetts",
+   "spouseId": "deborah-parker-1674",
+   "note": "Bought a farm at Reading 7 Apr 1697. A first wife had one son, Josiah, 1694."
+  },
+  {
+   "id": "deborah-parker-1674",
+   "name": "Deborah Parker",
+   "sex": "F",
+   "birth": {
+    "date": "1674",
+    "place": "Reading, Massachusetts"
+   },
+   "death": {
+    "date": "1751 or 1752",
+    "place": ""
+   },
+   "marriedDate": "1696",
+   "marriedPlace": "Reading, Massachusetts",
+   "spouseId": "richard-temple-1668",
+   "note": ""
+  },
+  {
+   "id": "robert-temple-saco",
+   "name": "Robert Temple",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "1675 or 1676",
+    "place": "Saco, Maine"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": "At Saco by 1670; selectman 1672; killed by Native people in King Philip’s War. Wife not named."
+  },
+  {
+   "id": "thomas-parker-jr-reading",
+   "name": "Thomas Parker Jr.",
+   "sex": "M",
+   "birth": {
+    "date": "about 1640",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "13 Nov 1667",
+   "marriedPlace": "Reading, Massachusetts",
+   "spouseId": "deborah-unknown-parker",
+   "note": ""
+  },
+  {
+   "id": "deborah-unknown-parker",
+   "name": "Deborah (surname unknown) Parker",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "13 Nov 1667",
+   "marriedPlace": "Reading, Massachusetts",
+   "spouseId": "thomas-parker-jr-reading",
+   "note": ""
+  },
+  {
+   "id": "thomas-parker-deacon-reading",
+   "name": "Deacon Thomas Parker",
+   "sex": "M",
+   "birth": {
+    "date": "about 1605",
+    "place": "England"
+   },
+   "death": {
+    "date": "1683",
+    "place": "Reading, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "amy-unknown-parker",
+   "note": "Came in the Susan and Ellen, 1635; Lynn, then Reading. Immigrant."
+  },
+  {
+   "id": "amy-unknown-parker",
+   "name": "Amy (surname unknown) Parker",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "1690",
+    "place": "Reading, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "thomas-parker-deacon-reading",
+   "note": ""
+  },
+  {
+   "id": "ebenezer-parker-1676",
+   "name": "Ebenezer Parker",
+   "sex": "M",
+   "birth": {
+    "date": "1676",
+    "place": "Reading, Massachusetts"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "22 May 1697",
+   "marriedPlace": "",
+   "spouseId": "rebecca-newhall-1675",
+   "note": ""
+  },
+  {
+   "id": "rebecca-newhall-1675",
+   "name": "Rebecca Newhall",
+   "sex": "F",
+   "birth": {
+    "date": "17 Jul 1675",
+    "place": "Lynn, Massachusetts"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "22 May 1697",
+   "marriedPlace": "",
+   "spouseId": "ebenezer-parker-1676",
+   "note": ""
+  },
+  {
+   "id": "hananiah-parker-1638",
+   "name": "Lieutenant Hananiah Parker",
+   "sex": "M",
+   "birth": {
+    "date": "1638",
+    "place": ""
+   },
+   "death": {
+    "date": "1724",
+    "place": "Reading, Massachusetts"
+   },
+   "marriedDate": "1663",
+   "marriedPlace": "Reading, Massachusetts",
+   "spouseId": "elizabeth-brown-parker",
+   "note": "Selectman, town clerk and representative."
+  },
+  {
+   "id": "elizabeth-brown-parker",
+   "name": "Elizabeth Brown",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "1698",
+    "place": "Reading, Massachusetts"
+   },
+   "marriedDate": "1663",
+   "marriedPlace": "Reading, Massachusetts",
+   "spouseId": "hananiah-parker-1638",
+   "note": "Parents disputed; see leads."
+  },
+  {
+   "id": "thomas-newhall-1631",
+   "name": "Ensign Thomas Newhall",
+   "sex": "M",
+   "birth": {
+    "date": "about 1631",
+    "place": "Lynn, Massachusetts"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "29 Dec 1652",
+   "marriedPlace": "Lynn, Massachusetts",
+   "spouseId": "elizabeth-potter-newhall",
+   "note": ""
+  },
+  {
+   "id": "elizabeth-potter-newhall",
+   "name": "Elizabeth Potter",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 22 Feb 1686/87",
+    "place": "Lynn, Massachusetts"
+   },
+   "marriedDate": "29 Dec 1652",
+   "marriedPlace": "Lynn, Massachusetts",
+   "spouseId": "thomas-newhall-1631",
+   "note": ""
+  },
+  {
+   "id": "thomas-newhall-immigrant",
+   "name": "Thomas Newhall",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "25 May 1674",
+    "place": "Lynn, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "mary-unknown-newhall",
+   "note": "Immigrant."
+  },
+  {
+   "id": "mary-unknown-newhall",
+   "name": "Mary (surname unknown) Newhall",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "25 Sep 1665",
+    "place": "Lynn, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "thomas-newhall-immigrant",
+   "note": ""
+  },
+  {
+   "id": "nicholas-potter-salem",
+   "name": "Nicholas Potter",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "18 Oct 1677",
+    "place": "Salem, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": "Bricklayer, of Lynn and Salem. Elizabeth’s mother is not named."
+  },
+  {
+   "id": "isaac-gibbs-1729",
+   "name": "Isaac Gibbs",
+   "sex": "M",
+   "birth": {
+    "date": "28 Jan 1728/29",
+    "place": "Sudbury, Massachusetts"
+   },
+   "death": {
+    "date": "Nov 1799",
+    "place": "Marlborough, New Hampshire"
+   },
+   "marriedDate": "2 Jan 1755",
+   "marriedPlace": "Hopkinton, Massachusetts",
+   "spouseId": "lois-townsend-1738",
+   "note": ""
+  },
+  {
+   "id": "lois-townsend-1738",
+   "name": "Lois Townsend",
+   "sex": "F",
+   "birth": {
+    "date": "11 Jun 1738",
+    "place": "Framingham, Massachusetts"
+   },
+   "death": {
+    "date": "23 Jun 1825",
+    "place": "Gilsum, New Hampshire"
+   },
+   "marriedDate": "2 Jan 1755",
+   "marriedPlace": "Hopkinton, Massachusetts",
+   "spouseId": "isaac-gibbs-1729",
+   "note": ""
+  },
+  {
+   "id": "timothy-townsend-framingham",
+   "name": "Timothy Townsend",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "hannah-foster-townsend",
+   "note": "Town office at Framingham 1763; children recorded at Hopkinton 1740-54."
+  },
+  {
+   "id": "hannah-foster-townsend",
+   "name": "Hannah Foster",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "timothy-townsend-framingham",
+   "note": ""
+  },
+  {
+   "id": "isaac-gibbs-sudbury",
+   "name": "Isaac Gibbs",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "1 Oct 1725",
+   "marriedPlace": "",
+   "spouseId": "thankful-wheeler-1707",
+   "note": "Died aged 94 (Temple)."
+  },
+  {
+   "id": "thankful-wheeler-1707",
+   "name": "Thankful Wheeler",
+   "sex": "F",
+   "birth": {
+    "date": "7 Aug 1707",
+    "place": "Sudbury, Massachusetts"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "1 Oct 1725",
+   "marriedPlace": "",
+   "spouseId": "isaac-gibbs-sudbury",
+   "note": ""
+  },
+  {
+   "id": "john-gibbs-sudbury",
+   "name": "John Gibbs",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "2 Apr 1718",
+    "place": "Sudbury, Massachusetts"
+   },
+   "marriedDate": "31 May 1694",
+   "marriedPlace": "",
+   "spouseId": "sarah-cutler-gibbs",
+   "note": ""
+  },
+  {
+   "id": "sarah-cutler-gibbs",
+   "name": "Sarah Cutler",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "Reading, Massachusetts"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "31 May 1694",
+   "marriedPlace": "",
+   "spouseId": "john-gibbs-sudbury",
+   "note": ""
+  },
+  {
+   "id": "matthew-gibbs-sudbury",
+   "name": "Matthew Gibbs",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "before 1697",
+    "place": "Sudbury, Massachusetts"
+   },
+   "marriedDate": "about 1651",
+   "marriedPlace": "",
+   "spouseId": "mary-bradish-gibbs",
+   "note": ""
+  },
+  {
+   "id": "mary-bradish-gibbs",
+   "name": "Mary Bradish",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "about 1651",
+   "marriedPlace": "",
+   "spouseId": "matthew-gibbs-sudbury",
+   "note": ""
+  },
+  {
+   "id": "robert-bradish-cambridge",
+   "name": "Robert Bradish",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "1657-1659",
+    "place": "Cambridge, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "mary-unknown-bradish",
+   "note": "At Cambridge by 1635. Will 1657, proved 29 Oct 1659."
+  },
+  {
+   "id": "mary-unknown-bradish",
+   "name": "Mary (surname unknown) Bradish",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "Sep 1638",
+    "place": "Cambridge, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "robert-bradish-cambridge",
+   "note": ""
+  },
+  {
+   "id": "uriah-wheeler-sudbury",
+   "name": "Uriah Wheeler",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "28 Dec 1704",
+   "marriedPlace": "",
+   "spouseId": "abigail-rice-1687",
+   "note": ""
+  },
+  {
+   "id": "abigail-rice-1687",
+   "name": "Abigail Rice",
+   "sex": "F",
+   "birth": {
+    "date": "27 Nov 1687",
+    "place": "Sudbury, Massachusetts"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "28 Dec 1704",
+   "marriedPlace": "",
+   "spouseId": "uriah-wheeler-sudbury",
+   "note": ""
+  },
+  {
+   "id": "john-rice-1647",
+   "name": "John Rice",
+   "sex": "M",
+   "birth": {
+    "date": "about 1647",
+    "place": "Sudbury, Massachusetts"
+   },
+   "death": {
+    "date": "6 Sep 1719",
+    "place": "Sudbury, Massachusetts"
+   },
+   "marriedDate": "27 Nov 1674",
+   "marriedPlace": "Sudbury, Massachusetts",
+   "spouseId": "tabitha-stone-1655",
+   "note": ""
+  },
+  {
+   "id": "tabitha-stone-1655",
+   "name": "Tabitha Stone",
+   "sex": "F",
+   "birth": {
+    "date": "1655",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "27 Nov 1674",
+   "marriedPlace": "Sudbury, Massachusetts",
+   "spouseId": "john-rice-1647",
+   "note": ""
+  },
+  {
+   "id": "edward-rice-1619",
+   "name": "Deacon Edward Rice",
+   "sex": "M",
+   "birth": {
+    "date": "about 1619",
+    "place": "England"
+   },
+   "death": {
+    "date": "15 Aug 1712",
+    "place": "Marlborough, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "anna-unknown-rice",
+   "note": ""
+  },
+  {
+   "id": "anna-unknown-rice",
+   "name": "Anna (surname unknown) Rice",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "4 Jun 1713",
+    "place": "Marlborough, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "edward-rice-1619",
+   "note": ""
+  },
+  {
+   "id": "edmund-rice-sudbury",
+   "name": "Deacon Edmund Rice",
+   "sex": "M",
+   "birth": {
+    "date": "about 1594",
+    "place": "England"
+   },
+   "death": {
+    "date": "3 May 1663",
+    "place": "Sudbury, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": "From Berkhamsted, Hertfordshire; at Sudbury 1638-39. Immigrant. Ward says no English pedigree is known."
+  },
+  {
+   "id": "john-stone-1619",
+   "name": "John Stone",
+   "sex": "M",
+   "birth": {
+    "date": "about 1619",
+    "place": "England"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "anna-unknown-stone",
+   "note": ""
+  },
+  {
+   "id": "anna-unknown-stone",
+   "name": "Anna (surname unknown) Stone",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "john-stone-1619",
+   "note": ""
+  },
+  {
+   "id": "gregory-stone-cambridge",
+   "name": "Deacon Gregory Stone",
+   "sex": "M",
+   "birth": {
+    "date": "about 1590",
+    "place": "England"
+   },
+   "death": {
+    "date": "30 Nov 1672",
+    "place": "Cambridge, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": "Freeman 1636. Immigrant."
+  },
+  {
+   "id": "isaac-butler-bolton",
+   "name": "Isaac Butler",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "margaret-unknown-butler",
+   "note": ""
+  },
+  {
+   "id": "margaret-unknown-butler",
+   "name": "Margaret (surname unknown) Butler",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "isaac-butler-bolton",
+   "note": ""
+  },
+  {
+   "id": "timothy-temple-1742",
+   "name": "Timothy Temple",
+   "sex": "M",
+   "birth": {
+    "date": "31 Mar 1742",
+    "place": "Shrewsbury, Massachusetts"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "31 Aug 1768",
+   "marriedPlace": "Lancaster, Massachusetts",
+   "spouseId": "deborah-ball-temple",
+   "note": ""
+  },
+  {
+   "id": "deborah-ball-temple",
+   "name": "Deborah Ball",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "31 Aug 1768",
+   "marriedPlace": "Lancaster, Massachusetts",
+   "spouseId": "timothy-temple-1742",
+   "note": ""
+  },
+  {
+   "id": "benjamin-temple-1708",
+   "name": "Benjamin Temple",
+   "sex": "M",
+   "birth": {
+    "date": "about 1708",
+    "place": "Stow, Massachusetts"
+   },
+   "death": {
+    "date": "1767-1769",
+    "place": "Heath, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "hannah-unknown-temple",
+   "note": "First wife Abigail Waite."
+  },
+  {
+   "id": "hannah-unknown-temple",
+   "name": "Hannah (surname unknown) Temple",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "benjamin-temple-1708",
+   "note": ""
+  },
+  {
+   "id": "richard-temple-1674",
+   "name": "Dr. Richard Temple",
+   "sex": "M",
+   "birth": {
+    "date": "6 Oct 1674",
+    "place": "Concord, Massachusetts"
+   },
+   "death": {
+    "date": "21 Nov 1756",
+    "place": "Concord, Massachusetts"
+   },
+   "marriedDate": "7 Jun 1699",
+   "marriedPlace": "",
+   "spouseId": "mary-barker-temple",
+   "note": "Physician."
+  },
+  {
+   "id": "mary-barker-temple",
+   "name": "Mary Barker",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "7 Jun 1699",
+   "marriedPlace": "",
+   "spouseId": "richard-temple-1674",
+   "note": ""
+  },
+  {
+   "id": "abraham-temple-1652",
+   "name": "Abraham Temple",
+   "sex": "M",
+   "birth": {
+    "date": "4 Jun 1652",
+    "place": "Charlestown, Massachusetts"
+   },
+   "death": {
+    "date": "4 Jan 1738",
+    "place": "Concord, Massachusetts"
+   },
+   "marriedDate": "4 Dec 1673",
+   "marriedPlace": "",
+   "spouseId": "deborah-hadlock-temple",
+   "note": "Wounded in the Narragansett fort fight, 1675."
+  },
+  {
+   "id": "deborah-hadlock-temple",
+   "name": "Deborah Hadlock",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "Jan 1743",
+    "place": ""
+   },
+   "marriedDate": "4 Dec 1673",
+   "marriedPlace": "",
+   "spouseId": "abraham-temple-1652",
+   "note": ""
+  },
+  {
+   "id": "john-hadlock-concord",
+   "name": "John Hadlock",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "1675",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": ""
+  },
+  {
+   "id": "richard-temple-1623",
+   "name": "Richard Temple",
+   "sex": "M",
+   "birth": {
+    "date": "by 1623",
+    "place": "England"
+   },
+   "death": {
+    "date": "15 Mar 1689",
+    "place": "Concord, Massachusetts"
+   },
+   "marriedDate": "about 1645",
+   "marriedPlace": "",
+   "spouseId": "joanna-unknown-temple",
+   "note": ""
+  },
+  {
+   "id": "joanna-unknown-temple",
+   "name": "Joanna (surname unknown) Temple",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "24 Feb 1688",
+    "place": "Concord, Massachusetts"
+   },
+   "marriedDate": "about 1645",
+   "marriedPlace": "",
+   "spouseId": "richard-temple-1623",
+   "note": ""
+  },
+  {
+   "id": "abraham-temple-salem",
+   "name": "Abraham Temple",
+   "sex": "M",
+   "birth": {
+    "date": "1600 or earlier",
+    "place": "England"
+   },
+   "death": {
+    "date": "after 1639",
+    "place": "Salem, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": "At Salem 1636. Immigrant."
+  },
+  {
+   "id": "michael-metcalf-medway-jr",
+   "name": "Michael Metcalf Jr.",
+   "sex": "M",
+   "birth": {
+    "date": "about 1706",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "2 Jul 1728",
+   "marriedPlace": "Medway, Massachusetts",
+   "spouseId": "melatiah-hamant-1704",
+   "note": ""
+  },
+  {
+   "id": "melatiah-hamant-1704",
+   "name": "Melatiah Hamant",
+   "sex": "F",
+   "birth": {
+    "date": "1704",
+    "place": "Medfield, Massachusetts"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "2 Jul 1728",
+   "marriedPlace": "Medway, Massachusetts",
+   "spouseId": "michael-metcalf-medway-jr",
+   "note": ""
+  },
+  {
+   "id": "michael-metcalf-1680",
+   "name": "Michael Metcalf",
+   "sex": "M",
+   "birth": {
+    "date": "10 Oct 1680",
+    "place": "Medfield, Massachusetts"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "lydia-unknown-metcalf",
+   "note": "Settled in Medway."
+  },
+  {
+   "id": "lydia-unknown-metcalf",
+   "name": "Lydia (surname unknown) Metcalf",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "michael-metcalf-1680",
+   "note": ""
+  },
+  {
+   "id": "michael-metcalf-1650",
+   "name": "Michael Metcalf",
+   "sex": "M",
+   "birth": {
+    "date": "20 Aug 1650",
+    "place": "Dedham, Massachusetts"
+   },
+   "death": {
+    "date": "1691",
+    "place": "Medfield, Massachusetts"
+   },
+   "marriedDate": "21 Dec 1676",
+   "marriedPlace": "Medfield, Massachusetts",
+   "spouseId": "elizabeth-bowers-1654",
+   "note": ""
+  },
+  {
+   "id": "elizabeth-bowers-1654",
+   "name": "Elizabeth Bowers",
+   "sex": "F",
+   "birth": {
+    "date": "1654",
+    "place": "Medfield, Massachusetts"
+   },
+   "death": {
+    "date": "2 Sep 1724",
+    "place": "Medfield, Massachusetts"
+   },
+   "marriedDate": "21 Dec 1676",
+   "marriedPlace": "Medfield, Massachusetts",
+   "spouseId": "michael-metcalf-1650",
+   "note": ""
+  },
+  {
+   "id": "john-bowers-medfield",
+   "name": "John Bowers",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "1676",
+    "place": "Medfield, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": "Came with the Braintree and Weymouth settlers about 1652; killed with an only son when Medfield was burned."
+  },
+  {
+   "id": "john-metcalf-1622",
+   "name": "John Metcalf",
+   "sex": "M",
+   "birth": {
+    "date": "5 Sep 1622",
+    "place": "Norwich, England"
+   },
+   "death": {
+    "date": "27 Nov 1675",
+    "place": "Dedham, Massachusetts"
+   },
+   "marriedDate": "22 Mar 1647",
+   "marriedPlace": "",
+   "spouseId": "mary-chickering-metcalf",
+   "note": "Another account puts the death in 1690."
+  },
+  {
+   "id": "mary-chickering-metcalf",
+   "name": "Mary Chickering",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "22 Mar 1647",
+   "marriedPlace": "",
+   "spouseId": "john-metcalf-1622",
+   "note": ""
+  },
+  {
+   "id": "francis-chickering-dedham",
+   "name": "Francis Chickering",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "Oct 1658",
+    "place": "Dedham, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": "Immigrant. A wife Ann Fiske is reported; not quoted here."
+  },
+  {
+   "id": "michael-metcalf-1587",
+   "name": "Michael Metcalf",
+   "sex": "M",
+   "birth": {
+    "date": "17 Jun 1587",
+    "place": "Tatterford, Norfolk, England"
+   },
+   "death": {
+    "date": "27 Dec 1664",
+    "place": "Dedham, Massachusetts"
+   },
+   "marriedDate": "13 Oct 1616",
+   "marriedPlace": "Hingham, Norfolk, England",
+   "spouseId": "sarah-elwyn-1593",
+   "note": "Dornick weaver of Norwich; sailed 15 Apr 1637. Immigrant."
+  },
+  {
+   "id": "sarah-elwyn-1593",
+   "name": "Sarah Elwyn",
+   "sex": "F",
+   "birth": {
+    "date": "17 Jun 1593",
+    "place": "Hingham, Norfolk, England"
+   },
+   "death": {
+    "date": "21 Feb 1645",
+    "place": "Dedham, Massachusetts"
+   },
+   "marriedDate": "13 Oct 1616",
+   "marriedPlace": "Hingham, Norfolk, England",
+   "spouseId": "michael-metcalf-1587",
+   "note": ""
+  },
+  {
+   "id": "leonard-metcalf-tatterford",
+   "name": "Rev. Leonard Metcalf",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": "Rector of Tatterford, Norfolk. The older Nappa Hall pedigree is not accepted."
+  },
+  {
+   "id": "thomas-elwyn-hingham",
+   "name": "Thomas Elwyn",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "elisabeth-unknown-elwyn",
+   "note": ""
+  },
+  {
+   "id": "elisabeth-unknown-elwyn",
+   "name": "Elisabeth (surname unknown) Elwyn",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "thomas-elwyn-hingham",
+   "note": ""
+  },
+  {
+   "id": "timothy-hamant-1667",
+   "name": "Timothy Hamant",
+   "sex": "M",
+   "birth": {
+    "date": "1667",
+    "place": "Medfield, Massachusetts"
+   },
+   "death": {
+    "date": "1718",
+    "place": "Arrowsic, Maine"
+   },
+   "marriedDate": "1696",
+   "marriedPlace": "Medfield, Massachusetts",
+   "spouseId": "milletiah-clark-1674",
+   "note": "Town treasurer 1703."
+  },
+  {
+   "id": "milletiah-clark-1674",
+   "name": "Milletiah Clark",
+   "sex": "F",
+   "birth": {
+    "date": "1674",
+    "place": "Medfield, Massachusetts"
+   },
+   "death": {
+    "date": "1747",
+    "place": ""
+   },
+   "marriedDate": "1696",
+   "marriedPlace": "Medfield, Massachusetts",
+   "spouseId": "timothy-hamant-1667",
+   "note": ""
+  },
+  {
+   "id": "francis-hamant-medfield",
+   "name": "Francis Hamant",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "1692",
+    "place": "Medfield, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "sarah-unknown-hamant",
+   "note": "One of the first thirteen settlers of Medfield."
+  },
+  {
+   "id": "sarah-unknown-hamant",
+   "name": "Sarah (surname unknown) Hamant",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "1708",
+    "place": "Medfield, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "francis-hamant-medfield",
+   "note": ""
+  },
+  {
+   "id": "ephraim-clark-1646",
+   "name": "Ephraim Clark",
+   "sex": "M",
+   "birth": {
+    "date": "1646",
+    "place": ""
+   },
+   "death": {
+    "date": "1699",
+    "place": "Medfield, Massachusetts"
+   },
+   "marriedDate": "1669",
+   "marriedPlace": "Medfield, Massachusetts",
+   "spouseId": "mary-bullen-1642",
+   "note": "Tailor."
+  },
+  {
+   "id": "mary-bullen-1642",
+   "name": "Mary Bullen",
+   "sex": "F",
+   "birth": {
+    "date": "1642",
+    "place": ""
+   },
+   "death": {
+    "date": "1726",
+    "place": "Medfield, Massachusetts"
+   },
+   "marriedDate": "1669",
+   "marriedPlace": "Medfield, Massachusetts",
+   "spouseId": "ephraim-clark-1646",
+   "note": ""
+  },
+  {
+   "id": "joseph-clark-medfield",
+   "name": "Joseph Clark",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "1684",
+    "place": "Medfield, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "alice-unknown-clark",
+   "note": "At Dedham, then a founder of Medfield."
+  },
+  {
+   "id": "alice-unknown-clark",
+   "name": "Alice (surname unknown) Clark",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "1710",
+    "place": "Medfield, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "joseph-clark-medfield",
+   "note": ""
+  },
+  {
+   "id": "samuel-bullen-medfield",
+   "name": "Samuel Bullen",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "1691",
+    "place": "Medfield, Massachusetts"
+   },
+   "marriedDate": "1641",
+   "marriedPlace": "",
+   "spouseId": "mary-morse-bullen",
+   "note": "At Watertown 1636. Immigrant."
+  },
+  {
+   "id": "mary-morse-bullen",
+   "name": "Mary Morse",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "1691",
+    "place": "Medfield, Massachusetts"
+   },
+   "marriedDate": "1641",
+   "marriedPlace": "",
+   "spouseId": "samuel-bullen-medfield",
+   "note": ""
+  },
+  {
+   "id": "samuel-morse-1585",
+   "name": "Samuel Morse",
+   "sex": "M",
+   "birth": {
+    "date": "1585",
+    "place": "England"
+   },
+   "death": {
+    "date": "1654",
+    "place": "Medfield, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "elizabeth-unknown-morse",
+   "note": "Came 1635; Watertown, Dedham, Medfield. Immigrant."
+  },
+  {
+   "id": "elizabeth-unknown-morse",
+   "name": "Elizabeth (surname unknown) Morse",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "samuel-morse-1585",
+   "note": ""
+  },
+  {
+   "id": "james-chase-1706",
+   "name": "James Chase",
+   "sex": "M",
+   "birth": {
+    "date": "12 Feb 1706",
+    "place": "Swansea, Massachusetts"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "11 May 1727",
+   "marriedPlace": "Swansea, Massachusetts",
+   "spouseId": "alice-anthony-1705",
+   "note": "Later of Middletown, R.I.; m. 2nd Lydia Thurston 30 Jun 1763."
+  },
+  {
+   "id": "alice-anthony-1705",
+   "name": "Alice Anthony",
+   "sex": "F",
+   "birth": {
+    "date": "22 May 1705",
+    "place": ""
+   },
+   "death": {
+    "date": "Mar 1762",
+    "place": ""
+   },
+   "marriedDate": "11 May 1727",
+   "marriedPlace": "Swansea, Massachusetts",
+   "spouseId": "james-chase-1706",
+   "note": ""
+  },
+  {
+   "id": "isaac-chase-swansea",
+   "name": "Isaac Chase",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "1760",
+    "place": "Swansea, Massachusetts"
+   },
+   "marriedDate": "10 Feb 1704",
+   "marriedPlace": "",
+   "spouseId": "elizabeth-blethen-chase",
+   "note": "Will 17 Oct 1757, proved 1 Apr 1760."
+  },
+  {
+   "id": "elizabeth-blethen-chase",
+   "name": "Elizabeth Blethen",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "before 2 Nov 1720",
+    "place": ""
+   },
+   "marriedDate": "10 Feb 1704",
+   "marriedPlace": "",
+   "spouseId": "isaac-chase-swansea",
+   "note": ""
+  },
+  {
+   "id": "john-blethen-salem",
+   "name": "John Blethen",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "jane-marks-blethen",
+   "note": ""
+  },
+  {
+   "id": "jane-marks-blethen",
+   "name": "Jane Marks",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "john-blethen-salem",
+   "note": ""
+  },
+  {
+   "id": "william-chase-3-swansea",
+   "name": "William Chase",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "1737",
+    "place": "Swansea, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "hannah-sherman-chase",
+   "note": "Will 25 Jan 1733, proved Aug 1737."
+  },
+  {
+   "id": "hannah-sherman-chase",
+   "name": "Hannah Sherman",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "before 6 Dec 1732",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "william-chase-3-swansea",
+   "note": ""
+  },
+  {
+   "id": "philip-sherman-portsmouth",
+   "name": "Philip Sherman",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "sarah-odding-sherman",
+   "note": "Of Portsmouth, R.I. Immigrant."
+  },
+  {
+   "id": "sarah-odding-sherman",
+   "name": "Sarah Odding",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "philip-sherman-portsmouth",
+   "note": ""
+  },
+  {
+   "id": "william-chase-2-yarmouth",
+   "name": "William Chase",
+   "sex": "M",
+   "birth": {
+    "date": "about 1622",
+    "place": "England"
+   },
+   "death": {
+    "date": "1685",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": ""
+  },
+  {
+   "id": "william-chase-immigrant",
+   "name": "William Chase",
+   "sex": "M",
+   "birth": {
+    "date": "about 1595",
+    "place": "England"
+   },
+   "death": {
+    "date": "May 1659",
+    "place": "Yarmouth, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "mary-unknown-chase",
+   "note": "Came 1630 with Winthrop’s fleet. Immigrant."
+  },
+  {
+   "id": "mary-unknown-chase",
+   "name": "Mary (surname unknown) Chase",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "william-chase-immigrant",
+   "note": ""
+  },
+  {
+   "id": "william-anthony-1675",
+   "name": "William Anthony",
+   "sex": "M",
+   "birth": {
+    "date": "31 Oct 1675",
+    "place": "Portsmouth, Rhode Island"
+   },
+   "death": {
+    "date": "28 Dec 1744",
+    "place": ""
+   },
+   "marriedDate": "14 Mar 1695",
+   "marriedPlace": "",
+   "spouseId": "mary-coggeshall-1675",
+   "note": ""
+  },
+  {
+   "id": "mary-coggeshall-1675",
+   "name": "Mary Coggeshall",
+   "sex": "F",
+   "birth": {
+    "date": "18 Sep 1675",
+    "place": ""
+   },
+   "death": {
+    "date": "after 1739",
+    "place": ""
+   },
+   "marriedDate": "14 Mar 1695",
+   "marriedPlace": "",
+   "spouseId": "william-anthony-1675",
+   "note": ""
+  },
+  {
+   "id": "abraham-anthony-1650",
+   "name": "Abraham Anthony",
+   "sex": "M",
+   "birth": {
+    "date": "1650",
+    "place": "Portsmouth, Rhode Island"
+   },
+   "death": {
+    "date": "10 Oct 1727",
+    "place": ""
+   },
+   "marriedDate": "26 Dec 1671",
+   "marriedPlace": "",
+   "spouseId": "alice-wodell-1650",
+   "note": ""
+  },
+  {
+   "id": "alice-wodell-1650",
+   "name": "Alice Wodell",
+   "sex": "F",
+   "birth": {
+    "date": "10 Feb 1650",
+    "place": ""
+   },
+   "death": {
+    "date": "1734",
+    "place": ""
+   },
+   "marriedDate": "26 Dec 1671",
+   "marriedPlace": "",
+   "spouseId": "abraham-anthony-1650",
+   "note": ""
+  },
+  {
+   "id": "john-anthony-portsmouth",
+   "name": "John Anthony",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "28 Jul 1675",
+    "place": "Portsmouth, Rhode Island"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": "Will proved 21 Aug 1675. Immigrant. Wife reported as Susanna."
+  },
+  {
+   "id": "william-wodell-portsmouth",
+   "name": "William Wodell",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": "Wife reported as Mary (Austin)."
+  },
+  {
+   "id": "john-coggeshall-portsmouth",
+   "name": "John Coggeshall",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "elizabeth-timberlake-coggeshall",
+   "note": ""
+  },
+  {
+   "id": "elizabeth-timberlake-coggeshall",
+   "name": "Elizabeth Timberlake",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "john-coggeshall-portsmouth",
+   "note": ""
+  },
+  {
+   "id": "john-coggeshall-major",
+   "name": "Major John Coggeshall",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": ""
+  },
+  {
+   "id": "john-coggeshall-president",
+   "name": "John Coggeshall",
+   "sex": "M",
+   "birth": {
+    "date": "about 1599",
+    "place": "Essex, England"
+   },
+   "death": {
+    "date": "1647",
+    "place": "Newport, Rhode Island"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "mary-unknown-coggeshall",
+   "note": "Came in the Lyon, 16 Sep 1632; first president of the Rhode Island colony; died in office."
+  },
+  {
+   "id": "mary-unknown-coggeshall",
+   "name": "Mary (surname unknown) Coggeshall",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "john-coggeshall-president",
+   "note": ""
+  },
+  {
+   "id": "nathan-hall-plymouth",
+   "name": "Nathan Hall",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "Massachusetts"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "ruth-johnson-hall",
+   "note": "Settled at Plymouth, Vermont, about 1795."
+  },
+  {
+   "id": "ruth-johnson-hall",
+   "name": "Ruth Johnson",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "nathan-hall-plymouth",
+   "note": ""
+  },
+  {
+   "id": "jedidiah-dudley-1699",
+   "name": "Jedidiah Dudley",
+   "sex": "M",
+   "birth": {
+    "date": "12 Oct 1699",
+    "place": "Saybrook, Connecticut"
+   },
+   "death": {
+    "date": "15 Aug 1756",
+    "place": "Saybrook, Connecticut"
+   },
+   "marriedDate": "23 Feb 1723",
+   "marriedPlace": "Saybrook, Connecticut",
+   "spouseId": "mary-marson-dudley",
+   "note": ""
+  },
+  {
+   "id": "mary-marson-dudley",
+   "name": "Mary Marson",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "23 Feb 1723",
+   "marriedPlace": "Saybrook, Connecticut",
+   "spouseId": "jedidiah-dudley-1699",
+   "note": ""
+  },
+  {
+   "id": "william-dudley-1665",
+   "name": "William Dudley",
+   "sex": "M",
+   "birth": {
+    "date": "8 Aug 1665",
+    "place": "Guilford, Connecticut"
+   },
+   "death": {
+    "date": "9 Feb 1716/17",
+    "place": "Saybrook, Connecticut"
+   },
+   "marriedDate": "18 Apr 1695",
+   "marriedPlace": "",
+   "spouseId": "mary-hill-dudley",
+   "note": ""
+  },
+  {
+   "id": "mary-hill-dudley",
+   "name": "Mary Hill",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "18 Apr 1695",
+   "marriedPlace": "",
+   "spouseId": "william-dudley-1665",
+   "note": ""
+  },
+  {
+   "id": "william-dudley-1639",
+   "name": "Deacon William Dudley",
+   "sex": "M",
+   "birth": {
+    "date": "8 Jun 1639",
+    "place": "at sea"
+   },
+   "death": {
+    "date": "May 1701",
+    "place": "Saybrook, Connecticut"
+   },
+   "marriedDate": "4 Nov 1661",
+   "marriedPlace": "",
+   "spouseId": "mary-stow-dudley",
+   "note": ""
+  },
+  {
+   "id": "mary-stow-dudley",
+   "name": "Mary Stow",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "after 1702",
+    "place": ""
+   },
+   "marriedDate": "4 Nov 1661",
+   "marriedPlace": "",
+   "spouseId": "william-dudley-1639",
+   "note": ""
+  },
+  {
+   "id": "william-dudley-guilford",
+   "name": "William Dudley",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "Richmond, Surrey, England"
+   },
+   "death": {
+    "date": "about 1684",
+    "place": "Guilford, Connecticut"
+   },
+   "marriedDate": "24 Aug 1636",
+   "marriedPlace": "Ockley, Surrey, England",
+   "spouseId": "jane-lutman-dudley",
+   "note": "Came 1639 with Rev. Henry Whitfield. Immigrant."
+  },
+  {
+   "id": "jane-lutman-dudley",
+   "name": "Jane Lutman",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "1674",
+    "place": "Guilford, Connecticut"
+   },
+   "marriedDate": "24 Aug 1636",
+   "marriedPlace": "Ockley, Surrey, England",
+   "spouseId": "william-dudley-guilford",
+   "note": ""
+  },
+  {
+   "id": "hannah-strong-1692",
+   "name": "Hannah Strong",
+   "sex": "F",
+   "birth": {
+    "date": "8 May 1692",
+    "place": "Windsor, Connecticut"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "8 Aug 1717",
+   "marriedPlace": "",
+   "spouseId": "samuel-chapman-captain",
+   "note": ""
+  },
+  {
+   "id": "simon-chapman-1669",
+   "name": "Simon Chapman",
+   "sex": "M",
+   "birth": {
+    "date": "30 Apr 1669",
+    "place": "Windsor, Connecticut"
+   },
+   "death": {
+    "date": "12 Oct 1749",
+    "place": "Windsor, Connecticut"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "sarah-unknown-chapman",
+   "note": ""
+  },
+  {
+   "id": "sarah-unknown-chapman",
+   "name": "Sarah (surname unknown) Chapman",
+   "sex": "F",
+   "birth": {
+    "date": "about 1675",
+    "place": ""
+   },
+   "death": {
+    "date": "21 May 1735",
+    "place": "Windsor, Connecticut"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "simon-chapman-1669",
+   "note": ""
+  },
+  {
+   "id": "edward-chapman-windsor",
+   "name": "Edward Chapman",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "19 Dec 1675",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "England",
+   "spouseId": "elizabeth-fox-chapman",
+   "note": "Freeman 1667; died of wounds from the Swamp Fight."
+  },
+  {
+   "id": "elizabeth-fox-chapman",
+   "name": "Elizabeth Fox",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "England",
+   "spouseId": "edward-chapman-windsor",
+   "note": "Niece of Deacon Henry Clark of Windsor; remarried Samuel Crow 1677 (Stiles)."
+  },
+  {
+   "id": "return-strong-lieutenant",
+   "name": "Lieutenant Return Strong",
+   "sex": "M",
+   "birth": {
+    "date": "10 Feb 1668/69",
+    "place": "Windsor, Connecticut"
+   },
+   "death": {
+    "date": "6 Aug 1708",
+    "place": "Windsor, Connecticut"
+   },
+   "marriedDate": "23 May 1689",
+   "marriedPlace": "",
+   "spouseId": "margaret-newberry-1662",
+   "note": ""
+  },
+  {
+   "id": "margaret-newberry-1662",
+   "name": "Margaret Newberry",
+   "sex": "F",
+   "birth": {
+    "date": "23 Oct 1662",
+    "place": "Windsor, Connecticut"
+   },
+   "death": {
+    "date": "1698 or 1699",
+    "place": "Windsor, Connecticut"
+   },
+   "marriedDate": "23 May 1689",
+   "marriedPlace": "",
+   "spouseId": "return-strong-lieutenant",
+   "note": ""
+  },
+  {
+   "id": "return-strong-1641",
+   "name": "Return Strong",
+   "sex": "M",
+   "birth": {
+    "date": "1640 or 1641",
+    "place": ""
+   },
+   "death": {
+    "date": "9 Apr 1726",
+    "place": "Northampton, Massachusetts"
+   },
+   "marriedDate": "11 May 1664",
+   "marriedPlace": "",
+   "spouseId": "sarah-warham-1642",
+   "note": "Tanner at Windsor."
+  },
+  {
+   "id": "sarah-warham-1642",
+   "name": "Sarah Warham",
+   "sex": "F",
+   "birth": {
+    "date": "28 Aug 1642",
+    "place": "Windsor, Connecticut"
+   },
+   "death": {
+    "date": "26 Dec 1678",
+    "place": "Windsor, Connecticut"
+   },
+   "marriedDate": "11 May 1664",
+   "marriedPlace": "",
+   "spouseId": "return-strong-1641",
+   "note": ""
+  },
+  {
+   "id": "john-strong-elder",
+   "name": "Elder John Strong",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "14 Apr 1699",
+    "place": "Northampton, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "abigail-ford-strong",
+   "note": "Immigrant."
+  },
+  {
+   "id": "abigail-ford-strong",
+   "name": "Abigail Ford",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "1688",
+    "place": "Northampton, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "john-strong-elder",
+   "note": ""
+  },
+  {
+   "id": "john-warham-rev",
+   "name": "Rev. John Warham",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "1 Apr 1670",
+    "place": "Windsor, Connecticut"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "jane-unknown-warham",
+   "note": "Minister of Windsor. Immigrant."
+  },
+  {
+   "id": "jane-unknown-warham",
+   "name": "Jane (surname unknown) Warham",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "23 Apr 1645",
+    "place": "Norwalk, Connecticut"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "john-warham-rev",
+   "note": "Widow of Thomas Newberry, whose son Benjamin is also in this tree."
+  },
+  {
+   "id": "benjamin-newberry-major",
+   "name": "Major Benjamin Newberry",
+   "sex": "M",
+   "birth": {
+    "date": "about 1624",
+    "place": "England"
+   },
+   "death": {
+    "date": "11 Sep 1689",
+    "place": "Windsor, Connecticut"
+   },
+   "marriedDate": "11 Jun 1646",
+   "marriedPlace": "Windsor, Connecticut",
+   "spouseId": "mary-allyn-1628",
+   "note": ""
+  },
+  {
+   "id": "mary-allyn-1628",
+   "name": "Mary Allyn",
+   "sex": "F",
+   "birth": {
+    "date": "about 1628",
+    "place": "Braunton, Devon, England"
+   },
+   "death": {
+    "date": "14 Dec 1703",
+    "place": "Windsor, Connecticut"
+   },
+   "marriedDate": "11 Jun 1646",
+   "marriedPlace": "Windsor, Connecticut",
+   "spouseId": "benjamin-newberry-major",
+   "note": ""
+  },
+  {
+   "id": "matthew-allyn-windsor",
+   "name": "Matthew Allyn",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "Devon, England"
+   },
+   "death": {
+    "date": "1 Feb 1670/71",
+    "place": "Windsor, Connecticut"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "margaret-wyott-allyn",
+   "note": "Deputy and magistrate of Connecticut. Immigrant."
+  },
+  {
+   "id": "margaret-wyott-allyn",
+   "name": "Margaret Wyott",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "Devon, England"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "matthew-allyn-windsor",
+   "note": ""
+  },
+  {
+   "id": "thomas-newberry-1594",
+   "name": "Thomas Newberry",
+   "sex": "M",
+   "birth": {
+    "date": "baptised 10 Nov 1594",
+    "place": "Yarcombe, Devon, England"
+   },
+   "death": {
+    "date": "after 12 Dec 1635",
+    "place": "Dorchester, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "joane-dabinott-newberry",
+   "note": "Came 1634. Immigrant. Will dated 12 Dec 1635. The book’s medieval pedigree is not accepted."
+  },
+  {
+   "id": "joane-dabinott-newberry",
+   "name": "Joane Dabinott",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "before 1634",
+    "place": "England"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "thomas-newberry-1594",
+   "note": ""
+  },
+  {
+   "id": "christopher-dabinott",
+   "name": "Christopher Dabinott",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "after 1625",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": "Leased Coweleyes in Marshwood, Dorset, in 1625."
+  },
+  {
+   "id": "richard-newberry-yarcombe",
+   "name": "Richard Newberry",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "grace-matthew-newberry",
+   "note": "Of Yarcombe, Devon."
+  },
+  {
+   "id": "grace-matthew-newberry",
+   "name": "Grace Matthew",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "richard-newberry-yarcombe",
+   "note": ""
+  },
+  {
+   "id": "john-collins-branford",
+   "name": "John Collins",
+   "sex": "M",
+   "birth": {
+    "date": "about 1644",
+    "place": ""
+   },
+   "death": {
+    "date": "10 Dec 1704",
+    "place": "Branford, Connecticut"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "mary-trowbridge-collins",
+   "note": "Middletown, Saybrook, Guilford, Branford. Second wife Mary Steevens, widow of Henry Kingsnorth."
+  },
+  {
+   "id": "mary-trowbridge-collins",
+   "name": "Mary Trowbridge",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "1668",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "john-collins-branford",
+   "note": ""
+  },
+  {
+   "id": "john-collins-boston",
+   "name": "John Collins",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "29 Mar 1670",
+    "place": "Boston, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "susanna-unknown-collins",
+   "note": "Shoemaker; Artillery Company 1644. Immigrant."
+  },
+  {
+   "id": "susanna-unknown-collins",
+   "name": "Susanna (surname unknown) Collins",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "john-collins-boston",
+   "note": ""
+  },
+  {
+   "id": "anna-white-porter",
+   "name": "Anna White",
+   "sex": "F",
+   "birth": {
+    "date": "baptised 13 Jul 1600",
+    "place": "Messing, Essex, England"
+   },
+   "death": {
+    "date": "1647",
+    "place": "Windsor, Connecticut"
+   },
+   "marriedDate": "18 Oct 1620",
+   "marriedPlace": "Messing, Essex, England",
+   "spouseId": "john-porter-windsor",
+   "note": ""
+  },
+  {
+   "id": "robert-white-messing",
+   "name": "Robert White",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "bridget-allgar-white",
+   "note": "Of Messing, Essex."
+  },
+  {
+   "id": "bridget-allgar-white",
+   "name": "Bridget Allgar",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "robert-white-messing",
+   "note": ""
+  },
+  {
+   "id": "william-allgar-shalford",
+   "name": "William Allgar",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": "Of Shalford, Essex."
+  },
+  {
+   "id": "margery-willard-1602",
+   "name": "Margery Willard",
+   "sex": "F",
+   "birth": {
+    "date": "baptised 6 Nov 1602",
+    "place": "Horsmonden, Kent, England"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "dolar-davis",
+   "note": "Sister of Major Simon Willard."
+  },
+  {
+   "id": "richard-willard-horsmonden",
+   "name": "Richard Willard",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 25 Feb 1617",
+    "place": "Horsmonden, Kent, England"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "margery-unknown-willard",
+   "note": ""
+  },
+  {
+   "id": "margery-unknown-willard",
+   "name": "Margery (surname unknown) Willard",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 12 Dec 1608",
+    "place": "Horsmonden, Kent, England"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "richard-willard-horsmonden",
+   "note": ""
+  },
+  {
+   "id": "john-hall-1661",
+   "name": "John Hall",
+   "sex": "M",
+   "birth": {
+    "date": "13 Dec 1661",
+    "place": "Concord, Massachusetts"
+   },
+   "death": {
+    "date": "14 Nov 1720",
+    "place": "Medford, Massachusetts"
+   },
+   "marriedDate": "21 Dec 1687",
+   "marriedPlace": "",
+   "spouseId": "jemima-sill-1667",
+   "note": ""
+  },
+  {
+   "id": "jemima-sill-1667",
+   "name": "Jemima Sill",
+   "sex": "F",
+   "birth": {
+    "date": "baptised 31 Mar 1667",
+    "place": "Cambridge, Massachusetts"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "21 Dec 1687",
+   "marriedPlace": "",
+   "spouseId": "john-hall-1661",
+   "note": ""
+  },
+  {
+   "id": "john-hall-medford",
+   "name": "John Hall",
+   "sex": "M",
+   "birth": {
+    "date": "about 1627",
+    "place": "England"
+   },
+   "death": {
+    "date": "18 Oct 1701",
+    "place": "Medford, Massachusetts"
+   },
+   "marriedDate": "4 Apr 1656",
+   "marriedPlace": "Cambridge, Massachusetts",
+   "spouseId": "elizabeth-green-1639",
+   "note": ""
+  },
+  {
+   "id": "elizabeth-green-1639",
+   "name": "Elizabeth Green",
+   "sex": "F",
+   "birth": {
+    "date": "Apr 1639",
+    "place": "Cambridge, Massachusetts"
+   },
+   "death": {
+    "date": "14 Feb 1713/14",
+    "place": "Medford, Massachusetts"
+   },
+   "marriedDate": "4 Apr 1656",
+   "marriedPlace": "Cambridge, Massachusetts",
+   "spouseId": "john-hall-medford",
+   "note": ""
+  },
+  {
+   "id": "mary-unknown-hall-cambridge",
+   "name": "Mary (surname unknown) Hall",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": "A widow, member of the Cambridge church. Husband’s name uncertain."
+  },
+  {
+   "id": "percival-green-cambridge",
+   "name": "Percival Green",
+   "sex": "M",
+   "birth": {
+    "date": "about 1603",
+    "place": "England"
+   },
+   "death": {
+    "date": "25 Dec 1639",
+    "place": "Cambridge, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "ellen-unknown-green",
+   "note": "Came in the Susan and Ellen, 1635. Immigrant."
+  },
+  {
+   "id": "ellen-unknown-green",
+   "name": "Ellen (surname unknown) Green",
+   "sex": "F",
+   "birth": {
+    "date": "about 1600",
+    "place": "England"
+   },
+   "death": {
+    "date": "27 May 1682",
+    "place": "Cambridge, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "percival-green-cambridge",
+   "note": "Remarried Thomas Fox about 1650."
+  },
+  {
+   "id": "joseph-sill-captain",
+   "name": "Captain Joseph Sill",
+   "sex": "M",
+   "birth": {
+    "date": "about 1636",
+    "place": "England"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "5 Dec 1660",
+   "marriedPlace": "Cambridge, Massachusetts",
+   "spouseId": "jemima-belcher-1642",
+   "note": ""
+  },
+  {
+   "id": "jemima-belcher-1642",
+   "name": "Jemima Belcher",
+   "sex": "F",
+   "birth": {
+    "date": "5 Apr 1642",
+    "place": "Cambridge, Massachusetts"
+   },
+   "death": {
+    "date": "about 1675",
+    "place": "Cambridge, Massachusetts"
+   },
+   "marriedDate": "5 Dec 1660",
+   "marriedPlace": "Cambridge, Massachusetts",
+   "spouseId": "joseph-sill-captain",
+   "note": ""
+  },
+  {
+   "id": "john-sill-cambridge",
+   "name": "John Sill",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "by 1652",
+    "place": "Cambridge, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "joanna-unknown-sill",
+   "note": "At Cambridge 1637. Immigrant."
+  },
+  {
+   "id": "joanna-unknown-sill",
+   "name": "Joanna (surname unknown) Sill",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "by Oct 1671",
+    "place": "Cambridge, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "john-sill-cambridge",
+   "note": ""
+  },
+  {
+   "id": "andrew-belcher-cambridge",
+   "name": "Andrew Belcher",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "1 Oct 1639",
+   "marriedPlace": "",
+   "spouseId": "elizabeth-danforth-belcher",
+   "note": "Innkeeper. Immigrant."
+  },
+  {
+   "id": "elizabeth-danforth-belcher",
+   "name": "Elizabeth Danforth",
+   "sex": "F",
+   "birth": {
+    "date": "about 1619",
+    "place": "England"
+   },
+   "death": {
+    "date": "26 Oct 1680",
+    "place": "Cambridge, Massachusetts"
+   },
+   "marriedDate": "1 Oct 1639",
+   "marriedPlace": "",
+   "spouseId": "andrew-belcher-cambridge",
+   "note": ""
+  },
+  {
+   "id": "nicholas-danforth-cambridge",
+   "name": "Nicholas Danforth",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "Apr 1638",
+    "place": "Cambridge, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "elizabeth-unknown-danforth",
+   "note": "Selectman and deputy. Immigrant."
+  },
+  {
+   "id": "elizabeth-unknown-danforth",
+   "name": "Elizabeth (surname unknown) Danforth",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "1629",
+    "place": "England"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "nicholas-danforth-cambridge",
+   "note": ""
+  },
+  {
+   "id": "james-fowle-woburn",
+   "name": "James Fowle",
+   "sex": "M",
+   "birth": {
+    "date": "12 Mar 1643",
+    "place": ""
+   },
+   "death": {
+    "date": "17 Dec 1690",
+    "place": "Woburn, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "abigail-carter-fowle",
+   "note": ""
+  },
+  {
+   "id": "abigail-carter-fowle",
+   "name": "Abigail Carter",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "james-fowle-woburn",
+   "note": ""
+  },
+  {
+   "id": "matthias-farnsworth-1612",
+   "name": "Matthias Farnsworth",
+   "sex": "M",
+   "birth": {
+    "date": "about 1612",
+    "place": "England"
+   },
+   "death": {
+    "date": "21 Jan 1688/89",
+    "place": "Groton, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": null,
+   "note": "Weaver; freeman 1670. Immigrant. The book thinks the first three children were by an unknown first wife, not Mary Farr."
+  },
+  {
+   "id": "john-nutting-groton",
+   "name": "John Nutting",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "sarah-unknown-nutting",
+   "note": ""
+  },
+  {
+   "id": "sarah-unknown-nutting",
+   "name": "Sarah (surname unknown) Nutting",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "john-nutting-groton",
+   "note": ""
+  },
+  {
+   "id": "nathaniel-foote-settler",
+   "name": "Nathaniel Foote",
+   "sex": "M",
+   "birth": {
+    "date": "about 1593",
+    "place": "England"
+   },
+   "death": {
+    "date": "1644",
+    "place": "Wethersfield, Connecticut"
+   },
+   "marriedDate": "about 1615",
+   "marriedPlace": "England",
+   "spouseId": "elizabeth-deming-foote",
+   "note": "Immigrant."
+  },
+  {
+   "id": "elizabeth-deming-foote",
+   "name": "Elizabeth Deming",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "England"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "about 1615",
+   "marriedPlace": "England",
+   "spouseId": "nathaniel-foote-settler",
+   "note": "Sister of John Deming of Wethersfield."
+  },
+  {
+   "id": "bridget-unknown-westwood",
+   "name": "Bridget (surname unknown) Westwood",
+   "sex": "F",
+   "birth": {
+    "date": "about 1602",
+    "place": "England"
+   },
+   "death": {
+    "date": "12 May 1676",
+    "place": "Hadley, Massachusetts"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "william-westwood-hadley",
+   "note": ""
+  }
+ ],
+ "links": [
+  {
+   "child": "thomas-temple-marlborough",
+   "father": "ebenezer-temple-1754",
+   "mother": "olive-gibbs-1758",
+   "grade": "Probable",
+   "why": "Same name, town, wife and marriage date (Jane Banks, 22 Aug 1805) as in the archive. The parents’ entry begins on p. 645 (n694), also seen: “Ebenezer Temple, son of Thomas and Sarah (Parker) Temple … m. Olive, dau. of Isaac and Lois (Townsend) Gibbs.”",
+   "source": {
+    "title": "History of the Town of Marlborough, New Hampshire",
+    "author": "Charles A. Bemis",
+    "year": 1881,
+    "iaId": "historyoftownofm00bemi",
+    "page": "645-646",
+    "leaf": 695,
+    "checked": "page image",
+    "quoteOriginal": "v. Thomas, b. Feb. 21, 1786; m., Aug. 22, 1805, Jane Banks."
+   }
+  },
+  {
+   "child": "ebenezer-temple-1754",
+   "father": "thomas-temple-1714",
+   "mother": "sarah-parker-1711",
+   "grade": "Probable",
+   "why": "Two town histories agree, with the same birth date, and both follow Ebenezer to Marlborough, N.H., and to Olive Gibbs.",
+   "source": {
+    "title": "History of Framingham, Massachusetts",
+    "author": "Josiah H. Temple",
+    "year": 1887,
+    "iaId": "historyofframing00temp",
+    "page": "720",
+    "leaf": 733,
+    "checked": "page image",
+    "quoteOriginal": "He m. (1) Apr. 9, 1736, Sarah Parker, dau. of Ebenezer, b. Aug. 2, 1711, d. June 20, 1768 … Ebenezer, b. Mar. 15, 1754; in Capt. Gleason’s co. of 8 mos. men 1775; sett. Marl., N. H.; selectman; d. Oct. 7, 1805; he m. in Hopk. Aug. 29, 1776, Olive Gibbs, dau. of Isaac; they had 9 chil."
+   }
+  },
+  {
+   "child": "thomas-temple-1714",
+   "father": "richard-temple-1668",
+   "mother": "deborah-parker-1674",
+   "grade": "Probable",
+   "why": "The town historian, himself of this family, names the same parents as Eaton’s Reading (p. 117) and Bemis (p. 645).",
+   "source": {
+    "title": "History of Framingham, Massachusetts",
+    "author": "Josiah H. Temple",
+    "year": 1887,
+    "iaId": "historyofframing00temp",
+    "page": "719",
+    "leaf": 732,
+    "checked": "text layer only",
+    "quoteOriginal": "2. Richard, s. of Robert 1, b. abt. 1668; sett. Reading; bo’t, Apr. 7, 1697, farm of Jeremiah Pike … d. Nov., 1737. He m. (1) ——; (2) Deborah Parker, dau. of dea. Thomas, d. 1751 or 2. He had 10 chil., the ninth of whom was 3. Thomas, b. Reading, May 7, 1714"
+   }
+  },
+  {
+   "child": "richard-temple-1668",
+   "father": "robert-temple-saco",
+   "mother": null,
+   "grade": "Probable",
+   "why": "Eaton, Temple and L. D. Temple’s genealogy all give this father. They are not independent, and no original record was seen.",
+   "source": {
+    "title": "Genealogical History of the Town of Reading, Mass.",
+    "author": "Lilley Eaton",
+    "year": 1874,
+    "iaId": "genealogicalhist1639eato",
+    "page": "117",
+    "leaf": 154,
+    "checked": "page image",
+    "quoteOriginal": "Temple, Richard, of Reading, son of Robert, of Saco, Me., who was killed by the Indians in 1676. Richard was b. 1668; m. 1696, Deborah, dau. of Dea. Thomas and Amy Parker, and d. 1737, aged 69."
+   }
+  },
+  {
+   "child": "deborah-parker-1674",
+   "father": "thomas-parker-jr-reading",
+   "mother": "deborah-unknown-parker",
+   "grade": "Possible",
+   "why": "The books call her daughter of Deacon Thomas (b. about 1605) and Amy, but their listed children end in 1658 and include no Deborah. The only fitting Deborah is this one, born 1674 to their son Thomas. This is a deduction, not a statement in any book.",
+   "source": {
+    "title": "Genealogical History of the Town of Reading, Mass.",
+    "author": "Lilley Eaton",
+    "year": 1874,
+    "iaId": "genealogicalhist1639eato",
+    "page": "101",
+    "leaf": 138,
+    "checked": "text layer only",
+    "quoteOriginal": "Parker, Thomas, son of Dea. Tho. and Amy; by wife Deborah had chil.: Thomas, b. 1668; Samuel, b. 1670; Sarah, b. 1672; Deborah, b. 1674"
+   }
+  },
+  {
+   "child": "thomas-parker-jr-reading",
+   "father": "thomas-parker-deacon-reading",
+   "mother": "amy-unknown-parker",
+   "grade": "Probable",
+   "why": "Named as a son in both the father’s and his own entry.",
+   "source": {
+    "title": "Genealogical History of the Town of Reading, Mass.",
+    "author": "Lilley Eaton",
+    "year": 1874,
+    "iaId": "genealogicalhist1639eato",
+    "page": "100",
+    "leaf": 137,
+    "checked": "page image",
+    "quoteOriginal": "Parker, Dea. Thomas, came over from England in the “Susan Ellen,” in 1635, at the age of 30 … His wife’s name was Amy … He d. in 1683, aged 78, and his wid. d. 1690. Chil.: Hananiah, b. 1638; Thomas; Joseph, b. 1642"
+   }
+  },
+  {
+   "child": "sarah-parker-1711",
+   "father": "ebenezer-parker-1676",
+   "mother": "rebecca-newhall-1675",
+   "grade": "Probable",
+   "why": "Framingham calls Sarah “dau. of Ebenezer, b. Aug. 2, 1711”; Eaton gives this couple a Sarah born 1711. Sarah also named sons Ebenezer and Hananiah.",
+   "source": {
+    "title": "Genealogical History of the Town of Reading, Mass.",
+    "author": "Lilley Eaton",
+    "year": 1874,
+    "iaId": "genealogicalhist1639eato",
+    "page": "101",
+    "leaf": 138,
+    "checked": "text layer only",
+    "quoteOriginal": "Parker, Ebenezer, son of Hananiah and Elizabeth, b. 1676; m. 1697, Rebecca Newhall, and had chil.: Elizabeth, b. 1698 … Rebecca, b. 1706; Sarah, b. 1711; Hananiah, b. 1714."
+   }
+  },
+  {
+   "child": "ebenezer-parker-1676",
+   "father": "hananiah-parker-1638",
+   "mother": "elizabeth-brown-parker",
+   "grade": "Probable",
+   "why": "Stated in Ebenezer’s own entry; Elizabeth died in 1698, so she was the wife in 1676.",
+   "source": {
+    "title": "Genealogical History of the Town of Reading, Mass.",
+    "author": "Lilley Eaton",
+    "year": 1874,
+    "iaId": "genealogicalhist1639eato",
+    "page": "101",
+    "leaf": 138,
+    "checked": "text layer only",
+    "quoteOriginal": "Parker, Ebenezer, son of Hananiah and Elizabeth, b. 1676; m. 1697, Rebecca Newhall"
+   }
+  },
+  {
+   "child": "hananiah-parker-1638",
+   "father": "thomas-parker-deacon-reading",
+   "mother": "amy-unknown-parker",
+   "grade": "Probable",
+   "why": "Stated in both entries.",
+   "source": {
+    "title": "Genealogical History of the Town of Reading, Mass.",
+    "author": "Lilley Eaton",
+    "year": 1874,
+    "iaId": "genealogicalhist1639eato",
+    "page": "100",
+    "leaf": 137,
+    "checked": "page image",
+    "quoteOriginal": "Parker, Lt. Hananiah, son of Dea. Thomas and Amy, b. 1638; m., 1st, 1663, Elizabeth, dau. of Nicholas Brown … his wife, Elizabeth, d. 1698 … He d. 1724, aged 85"
+   }
+  },
+  {
+   "child": "rebecca-newhall-1675",
+   "father": "thomas-newhall-1631",
+   "mother": "elizabeth-potter-newhall",
+   "grade": "Probable",
+   "why": "The genealogy names both the parents and the husband.",
+   "source": {
+    "title": "The Newhall Family of Lynn, Part I",
+    "author": "Henry F. Waters",
+    "year": 1882,
+    "iaId": "newhallfamilyofl01wate",
+    "page": "8-13",
+    "leaf": null,
+    "checked": "text layer only",
+    "quoteOriginal": "Their children, all born in Lynn, were: … 30 Rebecca, b. 17 July, 1675; m. Ebenezer Parker of Reading."
+   }
+  },
+  {
+   "child": "thomas-newhall-1631",
+   "father": "thomas-newhall-immigrant",
+   "mother": "mary-unknown-newhall",
+   "grade": "Probable",
+   "why": "Named first in the father’s will of 1 Apr 1668.",
+   "source": {
+    "title": "The Newhall Family of Lynn, Part I",
+    "author": "Henry F. Waters",
+    "year": 1882,
+    "iaId": "newhallfamilyofl01wate",
+    "page": "2-4",
+    "leaf": null,
+    "checked": "text layer only",
+    "quoteOriginal": "1 Thomas Newhall, married Mary ——. She died 25 Sept., 1665. He lived until the 25th May, 1674 … “I bequeath my twelve acres of salt marsh to my son Thomas Newhall & my son Joh[n]”"
+   }
+  },
+  {
+   "child": "elizabeth-potter-newhall",
+   "father": "nicholas-potter-salem",
+   "mother": null,
+   "grade": "Probable",
+   "why": "The genealogy quotes the father’s deed of 26 May 1675 naming his daughter as wife of Corporal Thomas Newhall.",
+   "source": {
+    "title": "The Newhall Family of Lynn, Part I",
+    "author": "Henry F. Waters",
+    "year": 1882,
+    "iaId": "newhallfamilyofl01wate",
+    "page": "8-13",
+    "leaf": null,
+    "checked": "text layer only",
+    "quoteOriginal": "The parentage of his wife Elizabeth is shown in a Deed of Nicholas Potter, of Salem, bricklayer, to his son Robert Potter of Lynn, in which he mentions his daughter, Robert’s sister, Elizth Newhall, wife of Corporal Thomas Newhall, 26th of May, 1675."
+   }
+  },
+  {
+   "child": "olive-gibbs-1758",
+   "father": "isaac-gibbs-1729",
+   "mother": "lois-townsend-1738",
+   "grade": "Probable",
+   "why": "Framingham and Marlborough histories agree on parents, birth date and husband.",
+   "source": {
+    "title": "History of Framingham, Massachusetts",
+    "author": "Josiah H. Temple",
+    "year": 1887,
+    "iaId": "historyofframing00temp",
+    "page": "561",
+    "leaf": 574,
+    "checked": "page image",
+    "quoteOriginal": "14. Isaac, s. of Isaac 10, l. in Sud.; came to Fram. 1760; rem. abt. 1780 to Marlb., N. H.; d. 1799. He m. 1755, in Hopk., Lois Townsend. Chil. Lois, b. Nov. 1756 … Olive, b. May 18, 1758, m. Ebenezer Temple of Fram. and Marlb., N. H."
+   }
+  },
+  {
+   "child": "lois-townsend-1738",
+   "father": "timothy-townsend-framingham",
+   "mother": "hannah-foster-townsend",
+   "grade": "Probable",
+   "why": "Husband, place and year all match.",
+   "source": {
+    "title": "History of Framingham, Massachusetts",
+    "author": "Josiah H. Temple",
+    "year": 1887,
+    "iaId": "historyofframing00temp",
+    "page": "726",
+    "leaf": 739,
+    "checked": "text layer only",
+    "quoteOriginal": "TOWNSEND, Timothy, in tn. off. Fram. 1763; chil. rec. in Hopk. 1740-54 … He m. Hannah Foster. Chil. Lois, b. Fram. June 11, 1738, m. in Hopk. 1755, Isaac Gibbs of Sud."
+   }
+  },
+  {
+   "child": "isaac-gibbs-1729",
+   "father": "isaac-gibbs-sudbury",
+   "mother": "thankful-wheeler-1707",
+   "grade": "Probable",
+   "why": "Birth date and numbered cross-reference (14) match.",
+   "source": {
+    "title": "History of Framingham, Massachusetts",
+    "author": "Josiah H. Temple",
+    "year": 1887,
+    "iaId": "historyofframing00temp",
+    "page": "560",
+    "leaf": 573,
+    "checked": "text layer only",
+    "quoteOriginal": "10. Isaac, s. of John 3, l. Sud., near Fram. line; d. a. 94. He m. Thankful Wheeler. Chil. Hepzibah, d. y.; Isaac, b. Jan. 28, 1728-9 14"
+   }
+  },
+  {
+   "child": "isaac-gibbs-sudbury",
+   "father": "john-gibbs-sudbury",
+   "mother": "sarah-cutler-gibbs",
+   "grade": "Probable",
+   "why": "Listed between children of the second marriage (Nathaniel; Sarah b. 1701).",
+   "source": {
+    "title": "History of Framingham, Massachusetts",
+    "author": "Josiah H. Temple",
+    "year": 1887,
+    "iaId": "historyofframing00temp",
+    "page": "560",
+    "leaf": 573,
+    "checked": "text layer only",
+    "quoteOriginal": "3. John, s. of Matthew 1, l. at Lanham; d. Apr. 2, 1718. He m. (1) Anna Gleason, dau. of Thomas; (2) May 31, 1694, Sarah Cutler of Reading. Chil. … Nathaniel, m. Bathshebah Parmenter; Isaac 10; Sarah, b. Dec. 6, 1701"
+   }
+  },
+  {
+   "child": "john-gibbs-sudbury",
+   "father": "matthew-gibbs-sudbury",
+   "mother": "mary-bradish-gibbs",
+   "grade": "Probable",
+   "why": "Numbered cross-reference in the same genealogy.",
+   "source": {
+    "title": "History of Framingham, Massachusetts",
+    "author": "Josiah H. Temple",
+    "year": 1887,
+    "iaId": "historyofframing00temp",
+    "page": "559",
+    "leaf": 572,
+    "checked": "text layer only",
+    "quoteOriginal": "d. before 1697. He m. abt. 1651, Mary Bradish, dau. of Robert; she was adm. to Chas. Ch. Sept. 23, 1652. Chil. Mary, b. 1652 … Thomas, b. Apr. 10, 1660, d. 1688; John 3."
+   }
+  },
+  {
+   "child": "mary-bradish-gibbs",
+   "father": "robert-bradish-cambridge",
+   "mother": "mary-unknown-bradish",
+   "grade": "Probable",
+   "why": "Two histories name the father. The mother is only Paige’s guess (“perhaps by first wife”): Mary’s marriage about 1651 needs a birth before 1638.",
+   "source": {
+    "title": "History of Cambridge, Massachusetts 1630-1877",
+    "author": "Lucius R. Paige",
+    "year": 1877,
+    "iaId": "historyofcambrid00paig",
+    "page": "496",
+    "leaf": 533,
+    "checked": "text layer only",
+    "quoteOriginal": "By his w. Mary, he had s. Joseph, b. May 1638. His w. d. Sept. 1638, and he m. Vashti —— … he had also, perhaps by first wife, James; Hannah; Mary, m. Matthew Gibbs."
+   }
+  },
+  {
+   "child": "thankful-wheeler-1707",
+   "father": "uriah-wheeler-sudbury",
+   "mother": "abigail-rice-1687",
+   "grade": "Possible",
+   "why": "Thankful was born at Sudbury 7 Aug 1707, within three years of this Sudbury marriage, and named sons Uriah and Asahel. The quoted book proves only the marriage; the birth is from Sudbury Vital Records and should be re-read.",
+   "source": {
+    "title": "A Genealogical History of the Rice Family",
+    "author": "Andrew Henshaw Ward",
+    "year": 1858,
+    "iaId": "genealogicalhist00ward",
+    "page": "17",
+    "leaf": 26,
+    "checked": "text layer only",
+    "quoteOriginal": "6 Abigail, Nov. 27, 1687, m. Uriah Wheeler of Sud., Dec. 28, 1704."
+   }
+  },
+  {
+   "child": "abigail-rice-1687",
+   "father": "john-rice-1647",
+   "mother": "tabitha-stone-1655",
+   "grade": "Probable",
+   "why": "Listed as sixth child of this couple.",
+   "source": {
+    "title": "A Genealogical History of the Rice Family",
+    "author": "Andrew Henshaw Ward",
+    "year": 1858,
+    "iaId": "genealogicalhist00ward",
+    "page": "17",
+    "leaf": 26,
+    "checked": "text layer only",
+    "quoteOriginal": "JOHN RICE [23.1] m. Tabitha Stone of Sud. Nov. 27, 1674 … 6 Abigail, Nov. 27, 1687, m. Uriah Wheeler of Sud., Dec. 28, 1704."
+   }
+  },
+  {
+   "child": "john-rice-1647",
+   "father": "edward-rice-1619",
+   "mother": "anna-unknown-rice",
+   "grade": "Probable",
+   "why": "John is no. 23.1 in the genealogy, i.e. a child of Edward; the text calls Edmund his grandfather. An earlier wife, Agnes Bent, is said to have died childless.",
+   "source": {
+    "title": "A Genealogical History of the Rice Family",
+    "author": "Andrew Henshaw Ward",
+    "year": 1858,
+    "iaId": "genealogicalhist00ward",
+    "page": "6",
+    "leaf": 15,
+    "checked": "text layer only",
+    "quoteOriginal": "(3) II. EDWARD RICE, [3.2]. His first wife is said (Barry’s History of Framingham) to have been Agnes Bent, and that she d. without issue … He resided at Sud., removed to Marlboro’, 1664, was deac. of the chh. there, and d. Aug. 15, 1712."
+   }
+  },
+  {
+   "child": "edward-rice-1619",
+   "father": "edmund-rice-sudbury",
+   "mother": null,
+   "grade": "Probable",
+   "why": "Same genealogy. John Rice is said to have lived on “part of the homestead of his grandfather Edmund Rice” (p. 17).",
+   "source": {
+    "title": "A Genealogical History of the Rice Family",
+    "author": "Andrew Henshaw Ward",
+    "year": 1858,
+    "iaId": "genealogicalhist00ward",
+    "page": "1",
+    "leaf": 10,
+    "checked": "text layer only",
+    "quoteOriginal": "Edmund Rice came from Barkhamstead, in the county of Hertfordshire, in England, and settled in Sudbury, Mass., in 1638 or 9 … with a wife and family of at least seven children that came over with him"
+   }
+  },
+  {
+   "child": "tabitha-stone-1655",
+   "father": "john-stone-1619",
+   "mother": "anna-unknown-stone",
+   "grade": "Probable",
+   "why": "Stated outright.",
+   "source": {
+    "title": "A Genealogical History of the Rice Family",
+    "author": "Andrew Henshaw Ward",
+    "year": 1858,
+    "iaId": "genealogicalhist00ward",
+    "page": "17",
+    "leaf": 26,
+    "checked": "text layer only",
+    "quoteOriginal": "m. Tabitha Stone of Sud. Nov. 27, 1674, dau. (b. 1655) of John (b. about 1619) and Anna Stone; son of Deacon Gregory Stone, freeman 1636, and d. at Cambridge, Nov. 30, 1672, aged 82."
+   }
+  },
+  {
+   "child": "john-stone-1619",
+   "father": "gregory-stone-cambridge",
+   "mother": null,
+   "grade": "Probable",
+   "why": "Stated outright.",
+   "source": {
+    "title": "A Genealogical History of the Rice Family",
+    "author": "Andrew Henshaw Ward",
+    "year": 1858,
+    "iaId": "genealogicalhist00ward",
+    "page": "17",
+    "leaf": 26,
+    "checked": "text layer only",
+    "quoteOriginal": "m. Tabitha Stone of Sud. Nov. 27, 1674, dau. (b. 1655) of John (b. about 1619) and Anna Stone; son of Deacon Gregory Stone, freeman 1636, and d. at Cambridge, Nov. 30, 1672, aged 82."
+   }
+  },
+  {
+   "child": "joseph-butler-1767",
+   "father": "isaac-butler-bolton",
+   "mother": "margaret-unknown-butler",
+   "grade": "Probable",
+   "why": "Same town, day and month; the record is a year earlier than the archive’s 1767. The same page has the children of “Joseph and Parne” Butler, including Lucy, 3 Jun 1800.",
+   "source": {
+    "title": "Vital Records of Bolton, Massachusetts",
+    "author": "",
+    "year": 1910,
+    "iaId": "vitalrecordsofbo00boltonm",
+    "page": "19",
+    "leaf": 22,
+    "checked": "page image",
+    "quoteOriginal": "Joseph, s. Isaac and Margeret, June 2, 1766."
+   }
+  },
+  {
+   "child": "parna-temple",
+   "father": "timothy-temple-1742",
+   "mother": "deborah-ball-temple",
+   "grade": "Probable",
+   "why": "A rare name at the right time and near Bolton. The archive’s birth date (22 Nov 1770) is a year and a day later. Marriage of Timothy Temple and Deborah Ball, both of Lancaster: Lancaster records, p. 103.",
+   "source": {
+    "title": "Vital Records of Shrewsbury, Massachusetts",
+    "author": "",
+    "year": 1904,
+    "iaId": "vitalrecordsofsh00shre",
+    "page": "103",
+    "leaf": 108,
+    "checked": "page image",
+    "quoteOriginal": "Parney, d. Timothy and Deborah, Nov. 21, 1769."
+   }
+  },
+  {
+   "child": "timothy-temple-1742",
+   "father": "benjamin-temple-1708",
+   "mother": "hannah-unknown-temple",
+   "grade": "Probable",
+   "why": "Birth record. Some Temple Pedigrees p. 20 (n25, also seen) gives the same date. That Timothy of Shrewsbury is the husband of Deborah rests on name, town and age, and on a son Benjamin b. 1772.",
+   "source": {
+    "title": "Vital Records of Shrewsbury, Massachusetts",
+    "author": "",
+    "year": 1904,
+    "iaId": "vitalrecordsofsh00shre",
+    "page": "104",
+    "leaf": 109,
+    "checked": "page image",
+    "quoteOriginal": "Timothy, s. Benjamin and Hannah, March 31, 1742."
+   }
+  },
+  {
+   "child": "benjamin-temple-1708",
+   "father": "richard-temple-1674",
+   "mother": "mary-barker-temple",
+   "grade": "Probable",
+   "why": "L. D. Temple’s genealogy; it queries only Benjamin’s birth year. The child list is on p. 15 (n20).",
+   "source": {
+    "title": "Some Temple Pedigrees",
+    "author": "Levi Daniel Temple",
+    "year": 1900,
+    "iaId": "sometemplepedigr00temp",
+    "page": "14",
+    "leaf": 19,
+    "checked": "page image",
+    "quoteOriginal": "Richard (Abraham, Richard, Abraham) of Stow, Shrewsbury and Concord, Mass. He was born in Concord, Oct. 6, 1674. He married (1) June 7, 1699, Mary Barker … He was a physician … He died Nov. 21, 1756"
+   }
+  },
+  {
+   "child": "richard-temple-1674",
+   "father": "abraham-temple-1652",
+   "mother": "deborah-hadlock-temple",
+   "grade": "Probable",
+   "why": "Same genealogy; born ten months after the marriage.",
+   "source": {
+    "title": "Some Temple Pedigrees",
+    "author": "Levi Daniel Temple",
+    "year": 1900,
+    "iaId": "sometemplepedigr00temp",
+    "page": "11",
+    "leaf": 16,
+    "checked": "text layer only",
+    "quoteOriginal": "Abraham (Abraham, Richard) of Concord, Mass., was born June 4, 1652, in Charlestown, Mass. He married Dec. 4, 1673, Deborah Hadlocke, daughter of John (died 1675)."
+   }
+  },
+  {
+   "child": "deborah-hadlock-temple",
+   "father": "john-hadlock-concord",
+   "mother": null,
+   "grade": "Probable",
+   "why": "Stated outright.",
+   "source": {
+    "title": "Some Temple Pedigrees",
+    "author": "Levi Daniel Temple",
+    "year": 1900,
+    "iaId": "sometemplepedigr00temp",
+    "page": "11",
+    "leaf": 16,
+    "checked": "text layer only",
+    "quoteOriginal": "Abraham (Abraham, Richard) of Concord, Mass., was born June 4, 1652, in Charlestown, Mass. He married Dec. 4, 1673, Deborah Hadlocke, daughter of John (died 1675)."
+   }
+  },
+  {
+   "child": "abraham-temple-1652",
+   "father": "richard-temple-1623",
+   "mother": "joanna-unknown-temple",
+   "grade": "Probable",
+   "why": "Same genealogy; the family was at Charlestown until 1654.",
+   "source": {
+    "title": "Some Temple Pedigrees",
+    "author": "Levi Daniel Temple",
+    "year": 1900,
+    "iaId": "sometemplepedigr00temp",
+    "page": "10",
+    "leaf": 15,
+    "checked": "text layer only",
+    "quoteOriginal": "Richard (Abraham) of Charlestown and Concord, born 1623 or earlier in England. He married Joanna ——, about 1645 … He removed in 1654 to Concord, Mass., where he died March 15, 1689. Joanna died Feb. 24, 1688."
+   }
+  },
+  {
+   "child": "richard-temple-1623",
+   "father": "abraham-temple-salem",
+   "mother": null,
+   "grade": "Possible",
+   "why": "The author heads the list of children “partly hypothetical”.",
+   "source": {
+    "title": "Some Temple Pedigrees",
+    "author": "Levi Daniel Temple",
+    "year": 1900,
+    "iaId": "sometemplepedigr00temp",
+    "page": "9",
+    "leaf": 14,
+    "checked": "text layer only",
+    "quoteOriginal": "Children (partly hypothetical): 2. i. Richard, b. 1623, or earlier, in England."
+   }
+  },
+  {
+   "child": "abijah-metcalf",
+   "father": "michael-metcalf-medway-jr",
+   "mother": "melatiah-hamant-1704",
+   "grade": "Probable",
+   "why": "Abijah’s printed age at death at Keene (2 Sep 1815, 80 years 2 months) gives exactly this birth. A sibling Amity and a Michael Metcalf are also found at Keene. The birth entry names the mother Mehitable, which the editors query as Melitiah; the siblings’ entries say Melatiah.",
+   "source": {
+    "title": "Vital Records of Medway, Massachusetts",
+    "author": "",
+    "year": 1905,
+    "iaId": "vitalrecordsofme00medw",
+    "page": "90",
+    "leaf": 95,
+    "checked": "page image",
+    "quoteOriginal": "Abijah, s. Michael and Mehitable [sic, ? Melitiah], July 2, 1735. [Medcalf, ch. Michael Jr., C.R.1.]"
+   }
+  },
+  {
+   "child": "michael-metcalf-medway-jr",
+   "father": "michael-metcalf-1680",
+   "mother": "lydia-unknown-metcalf",
+   "grade": "Possible",
+   "why": "The younger Michael is called “Jr.” in the Medway church record; the only older Michael there was this one, who with Lydia had a daughter Lydia at Medway 27 May 1721. No birth record naming the parents was found.",
+   "source": {
+    "title": "History of the Town of Medfield, Massachusetts",
+    "author": "William S. Tilden",
+    "year": 1887,
+    "iaId": "historyoftownofm00tild",
+    "page": "437",
+    "leaf": 862,
+    "checked": "page image",
+    "quoteOriginal": "12. Michael, 1680; settled in Medway."
+   }
+  },
+  {
+   "child": "michael-metcalf-1680",
+   "father": "michael-metcalf-1650",
+   "mother": "elizabeth-bowers-1654",
+   "grade": "Probable",
+   "why": "Eldest of five children listed.",
+   "source": {
+    "title": "History of the Town of Medfield, Massachusetts",
+    "author": "William S. Tilden",
+    "year": 1887,
+    "iaId": "historyoftownofm00tild",
+    "page": "437",
+    "leaf": 862,
+    "checked": "page image",
+    "quoteOriginal": "Michael (John) married in 1676 Elizabeth Bowers (4) … He died in 1691, leaving five children, the eldest but eleven years old … Children: 12. Michael, 1680; settled in Medway."
+   }
+  },
+  {
+   "child": "elizabeth-bowers-1654",
+   "father": "john-bowers-medfield",
+   "mother": null,
+   "grade": "Probable",
+   "why": "Birth year, death year and husband match.",
+   "source": {
+    "title": "History of the Town of Medfield, Massachusetts",
+    "author": "William S. Tilden",
+    "year": 1887,
+    "iaId": "historyoftownofm00tild",
+    "page": "320",
+    "leaf": 628,
+    "checked": "text layer only",
+    "quoteOriginal": "he, with his only son, was slain on the same day. His wife died in 1694. Children: … 4. Elizabeth, 1654-1724; m. in 1676 Michael Metcalf (3)."
+   }
+  },
+  {
+   "child": "michael-metcalf-1650",
+   "father": "john-metcalf-1622",
+   "mother": "mary-chickering-metcalf",
+   "grade": "Probable",
+   "why": "Metcalf Genealogy and Tilden agree.",
+   "source": {
+    "title": "Metcalf Genealogy",
+    "author": "",
+    "year": null,
+    "iaId": "metcalfgenealogy00metc",
+    "page": "17",
+    "leaf": 20,
+    "checked": "page image",
+    "quoteOriginal": "John, born Sept. 5, 1622, married Mary, daughter of Francis Chickering, March 22, 1647; died in Dedham, Mass., Nov. 27, 1675; left children: John, March 21, 1648. Michael, Aug. 20, 1650."
+   }
+  },
+  {
+   "child": "mary-chickering-metcalf",
+   "father": "francis-chickering-dedham",
+   "mother": null,
+   "grade": "Probable",
+   "why": "Stated outright.",
+   "source": {
+    "title": "Metcalf Genealogy",
+    "author": "",
+    "year": null,
+    "iaId": "metcalfgenealogy00metc",
+    "page": "17",
+    "leaf": 20,
+    "checked": "page image",
+    "quoteOriginal": "John, born Sept. 5, 1622, married Mary, daughter of Francis Chickering, March 22, 1647; died in Dedham, Mass., Nov. 27, 1675; left children: John, March 21, 1648. Michael, Aug. 20, 1650."
+   }
+  },
+  {
+   "child": "john-metcalf-1622",
+   "father": "michael-metcalf-1587",
+   "mother": "sarah-elwyn-1593",
+   "grade": "Probable",
+   "why": "Metcalf Genealogy; Tilden p. 436 agrees on the father.",
+   "source": {
+    "title": "Metcalf Genealogy",
+    "author": "",
+    "year": null,
+    "iaId": "metcalfgenealogy00metc",
+    "page": "17",
+    "leaf": 20,
+    "checked": "page image",
+    "quoteOriginal": "They were married in Hingham, Oct. 13, 1616. They sailed for New England, April 15, 1637. Their children: … 4. John, born Sept. 5, 1622"
+   }
+  },
+  {
+   "child": "michael-metcalf-1587",
+   "father": "leonard-metcalf-tatterford",
+   "mother": null,
+   "grade": "Possible",
+   "why": "A family genealogy only; no English record was read.",
+   "source": {
+    "title": "Metcalf Genealogy",
+    "author": "",
+    "year": null,
+    "iaId": "metcalfgenealogy00metc",
+    "page": "17",
+    "leaf": 20,
+    "checked": "page image",
+    "quoteOriginal": "Michael Metcalf, son of Rev. Leonard Metcalf, Rector of Tatterford, was born at Tatterford, Norfolk Co., England, June 17, 1587."
+   }
+  },
+  {
+   "child": "sarah-elwyn-1593",
+   "father": "thomas-elwyn-hingham",
+   "mother": "elisabeth-unknown-elwyn",
+   "grade": "Possible",
+   "why": "A family genealogy only; no English record was read.",
+   "source": {
+    "title": "Metcalf Genealogy",
+    "author": "",
+    "year": null,
+    "iaId": "metcalfgenealogy00metc",
+    "page": "17",
+    "leaf": 20,
+    "checked": "page image",
+    "quoteOriginal": "Sarah Elwyn, daughter of Thomas and Elisabeth Elwyn, was born at Hingham, Norfolk Co., England, June 17, 1593."
+   }
+  },
+  {
+   "child": "melatiah-hamant-1704",
+   "father": "timothy-hamant-1667",
+   "mother": "milletiah-clark-1674",
+   "grade": "Probable",
+   "why": "Year and husband match the Medway marriage of 2 Jul 1728 (VR p. 200).",
+   "source": {
+    "title": "History of the Town of Medfield, Massachusetts",
+    "author": "William S. Tilden",
+    "year": 1887,
+    "iaId": "historyoftownofm00tild",
+    "page": "402",
+    "leaf": 792,
+    "checked": "text layer only",
+    "quoteOriginal": "in 1696 Milletiah Clark (36) … He died at Arrowsick in 1718 … Children: Timothy, 1699. Samuel, 1701. Milletiah, 1704; m. in 1728 Michael Metcalf of Medway."
+   }
+  },
+  {
+   "child": "timothy-hamant-1667",
+   "father": "francis-hamant-medfield",
+   "mother": "sarah-unknown-hamant",
+   "grade": "Probable",
+   "why": "Stated in the family’s entry.",
+   "source": {
+    "title": "History of the Town of Medfield, Massachusetts",
+    "author": "William S. Tilden",
+    "year": 1887,
+    "iaId": "historyoftownofm00tild",
+    "page": "401",
+    "leaf": 790,
+    "checked": "text layer only",
+    "quoteOriginal": "He died in 1692, and his wife Sarah in 1708. Children: … Samuel, 1663. Elizabeth; m. Jeremiah Morse (24) … Timothy, 1667."
+   }
+  },
+  {
+   "child": "milletiah-clark-1674",
+   "father": "ephraim-clark-1646",
+   "mother": "mary-bullen-1642",
+   "grade": "Probable",
+   "why": "Husband named.",
+   "source": {
+    "title": "History of the Town of Medfield, Massachusetts",
+    "author": "William S. Tilden",
+    "year": 1887,
+    "iaId": "historyoftownofm00tild",
+    "page": "349",
+    "leaf": 686,
+    "checked": "text layer only",
+    "quoteOriginal": "He married in 1669 Mary Bullen (3), who died in 1726. He died in 1699. Children: … 36. Milletiah, 1674; m. Timothy Hamant (8)."
+   }
+  },
+  {
+   "child": "ephraim-clark-1646",
+   "father": "joseph-clark-medfield",
+   "mother": "alice-unknown-clark",
+   "grade": "Probable",
+   "why": "Stated in the family’s entry.",
+   "source": {
+    "title": "History of the Town of Medfield, Massachusetts",
+    "author": "William S. Tilden",
+    "year": 1887,
+    "iaId": "historyoftownofm00tild",
+    "page": "347",
+    "leaf": 682,
+    "checked": "text layer only",
+    "quoteOriginal": "He died in 1684; and his widow Alice, or Alse, as it was often written, died in 1710. Children: 2. Joseph, 1642. 3. Benjamin, 1644. 4. Ephraim, 1646."
+   }
+  },
+  {
+   "child": "mary-bullen-1642",
+   "father": "samuel-bullen-medfield",
+   "mother": "mary-morse-bullen",
+   "grade": "Probable",
+   "why": "Dates and husband match.",
+   "source": {
+    "title": "History of the Town of Medfield, Massachusetts",
+    "author": "William S. Tilden",
+    "year": 1887,
+    "iaId": "historyoftownofm00tild",
+    "page": "334",
+    "leaf": 656,
+    "checked": "text layer only",
+    "quoteOriginal": "He married in 1641 Mary Morse (8). He and his wife both died in 1691. Children: 2. Samuel, 1644. 3. Mary, 1642-1726; m. in 1669 Ephraim Clark (4)."
+   }
+  },
+  {
+   "child": "mary-morse-bullen",
+   "father": "samuel-morse-1585",
+   "mother": "elizabeth-unknown-morse",
+   "grade": "Probable",
+   "why": "Bullen’s entry refers to her as no. 8 in the Morse family, and calls Daniel Morse his brother-in-law (“brother”).",
+   "source": {
+    "title": "History of the Town of Medfield, Massachusetts",
+    "author": "William S. Tilden",
+    "year": 1887,
+    "iaId": "historyoftownofm00tild",
+    "page": "438",
+    "leaf": 864,
+    "checked": "text layer only",
+    "quoteOriginal": "Samuel Morse was born in England in 1585. He came to America in 1635, bringing his wife Elizabeth and seven children with him."
+   }
+  },
+  {
+   "child": "aaron-chase-of-prudence-island",
+   "father": "james-chase-1706",
+   "mother": "alice-anthony-1705",
+   "grade": "Probable",
+   "why": "The Chase genealogy numbers Aaron (Aaron, James, Isaac) as son of James and husband of Elizabeth Perry at Portsmouth (p. 9, n18, text only). The Friends’ record quoted proves the marriage of James and Alice; the same page has “Ruth, of Aaron and Elizabeth, Portsmouth, to John Weaver, of John and Mary, Jamestown, March 8, 1797.” It does not itself name Aaron’s parents.",
+   "source": {
+    "title": "Vital Record of Rhode Island, vol. 7, Friends and Ministers",
+    "author": "James N. Arnold",
+    "year": 1895,
+    "iaId": "cu31924098819992",
+    "page": "9",
+    "leaf": 68,
+    "checked": "page image",
+    "quoteOriginal": "James, of Isaac, to Alice Anthony, of William and Mary, Swanzey, May 11, 1727."
+   }
+  },
+  {
+   "child": "james-chase-1706",
+   "father": "isaac-chase-swansea",
+   "mother": "elizabeth-blethen-chase",
+   "grade": "Probable",
+   "why": "Genealogy and Friends’ record agree on the father.",
+   "source": {
+    "title": "Genealogy of a Portion of the Descendants of William Chase",
+    "author": "",
+    "year": 1886,
+    "iaId": "genealogyofporti00chas",
+    "page": "6",
+    "leaf": 15,
+    "checked": "page image",
+    "quoteOriginal": "ISAAC CHASE (William, William, William) … married 1st, Feb. 10, 1704, Elizabeth, daughter of John and Jane (Marks) Blethen of Salem, Mass. … i James b. Feb. 12, 1706, m. 1st May 11, 1727, Alice Anthony"
+   }
+  },
+  {
+   "child": "elizabeth-blethen-chase",
+   "father": "john-blethen-salem",
+   "mother": "jane-marks-blethen",
+   "grade": "Probable",
+   "why": "Stated outright.",
+   "source": {
+    "title": "Genealogy of a Portion of the Descendants of William Chase",
+    "author": "",
+    "year": 1886,
+    "iaId": "genealogyofporti00chas",
+    "page": "6",
+    "leaf": 15,
+    "checked": "page image",
+    "quoteOriginal": "ISAAC CHASE (William, William, William) … married 1st, Feb. 10, 1704, Elizabeth, daughter of John and Jane (Marks) Blethen of Salem, Mass."
+   }
+  },
+  {
+   "child": "isaac-chase-swansea",
+   "father": "william-chase-3-swansea",
+   "mother": "hannah-sherman-chase",
+   "grade": "Probable",
+   "why": "Wife and date match. The page is badly printed and was read only in the text layer.",
+   "source": {
+    "title": "Genealogy of a Portion of the Descendants of William Chase",
+    "author": "",
+    "year": 1886,
+    "iaId": "genealogyofporti00chas",
+    "page": "2",
+    "leaf": 11,
+    "checked": "text layer only",
+    "quoteOriginal": "4. WILLIAM … married 1st Hannah, daughter of Philip and Sarah (Odding) Sherman; 2d, December 6, 1732, Priscilla, daughter of —— Perry. His will is dated January 25, 1733 … iii Isaac b. m. 1st, 12th mo., 10, 1704, Eliza[beth] Blethen"
+   }
+  },
+  {
+   "child": "hannah-sherman-chase",
+   "father": "philip-sherman-portsmouth",
+   "mother": "sarah-odding-sherman",
+   "grade": "Probable",
+   "why": "Stated outright; Austin’s Rhode Island dictionary also names the couple.",
+   "source": {
+    "title": "Genealogy of a Portion of the Descendants of William Chase",
+    "author": "",
+    "year": 1886,
+    "iaId": "genealogyofporti00chas",
+    "page": "2",
+    "leaf": 11,
+    "checked": "text layer only",
+    "quoteOriginal": "4. WILLIAM … married 1st Hannah, daughter of Philip and Sarah (Odding) Sherman; 2d, December 6, 1732, Priscilla, daughter of —— Perry. His will is dated January 25, 1733 … iii Isaac b. m. 1st, 12th mo., 10, 1704, Eliza[beth] Blethen"
+   }
+  },
+  {
+   "child": "william-chase-3-swansea",
+   "father": "william-chase-2-yarmouth",
+   "mother": null,
+   "grade": "Probable",
+   "why": "Lineage note in the genealogy (William, William, William). Mother unknown.",
+   "source": {
+    "title": "Genealogy of a Portion of the Descendants of William Chase",
+    "author": "",
+    "year": 1886,
+    "iaId": "genealogyofporti00chas",
+    "page": "6",
+    "leaf": 15,
+    "checked": "page image",
+    "quoteOriginal": "ISAAC CHASE (William, William, William) … married 1st, Feb. 10, 1704, Elizabeth, daughter of John and Jane (Marks) Blethen of Salem, Mass."
+   }
+  },
+  {
+   "child": "william-chase-2-yarmouth",
+   "father": "william-chase-immigrant",
+   "mother": "mary-unknown-chase",
+   "grade": "Probable",
+   "why": "John Eliot’s Roxbury church record, quoted in the genealogy.",
+   "source": {
+    "title": "Genealogy of a Portion of the Descendants of William Chase",
+    "author": "",
+    "year": 1886,
+    "iaId": "genealogyofporti00chas",
+    "page": "1",
+    "leaf": 10,
+    "checked": "text layer only",
+    "quoteOriginal": "“William Chase, he came with the first company, bringing with him his wife Mary and his son William.”"
+   }
+  },
+  {
+   "child": "alice-anthony-1705",
+   "father": "william-anthony-1675",
+   "mother": "mary-coggeshall-1675",
+   "grade": "Probable",
+   "why": "Friends’ marriage record names both parents.",
+   "source": {
+    "title": "Vital Record of Rhode Island, vol. 7, Friends and Ministers",
+    "author": "James N. Arnold",
+    "year": 1895,
+    "iaId": "cu31924098819992",
+    "page": "9",
+    "leaf": 68,
+    "checked": "page image",
+    "quoteOriginal": "James, of Isaac, to Alice Anthony, of William and Mary, Swanzey, May 11, 1727."
+   }
+  },
+  {
+   "child": "william-anthony-1675",
+   "father": "abraham-anthony-1650",
+   "mother": "alice-wodell-1650",
+   "grade": "Probable",
+   "why": "Stated outright.",
+   "source": {
+    "title": "Genealogy of the Anthony Family",
+    "author": "Charles L. Anthony",
+    "year": 1904,
+    "iaId": "genealogyofantho00anth_0",
+    "page": "65",
+    "leaf": 68,
+    "checked": "page image",
+    "quoteOriginal": "191. William Anthony (180), son of Abraham and Alice Wodell Anthony, m. Mary Coggeshall, Mar. 14, 1695. Mary was b. Sept. 18, 1675, d. after 1739. William d. Dec. 28, 1744. She was daughter of John and Elizabeth (Timber Lake) Coggeshall of Portsmouth, R. I. John Coggeshall was son of Major John, son of John, who was first president of R. I."
+   }
+  },
+  {
+   "child": "abraham-anthony-1650",
+   "father": "john-anthony-portsmouth",
+   "mother": null,
+   "grade": "Probable",
+   "why": "Named in the father’s will.",
+   "source": {
+    "title": "Genealogy of the Anthony Family",
+    "author": "Charles L. Anthony",
+    "year": 1904,
+    "iaId": "genealogyofantho00anth_0",
+    "page": "24",
+    "leaf": 29,
+    "checked": "text layer only",
+    "quoteOriginal": "“To all my children, viz., John, Joseph, Abraham, Susanna and Elizabeth, the rest of estate, equally.” … 6. Abraham Anthony (176), b. 1650, m. Alice Wodell."
+   }
+  },
+  {
+   "child": "alice-wodell-1650",
+   "father": "william-wodell-portsmouth",
+   "mother": null,
+   "grade": "Probable",
+   "why": "The Anthony genealogy says the two brothers married the Wodell sisters, daughters of William; Austin’s dictionary agrees.",
+   "source": {
+    "title": "Genealogy of the Anthony Family",
+    "author": "Charles L. Anthony",
+    "year": 1904,
+    "iaId": "genealogyofantho00anth_0",
+    "page": "24",
+    "leaf": 29,
+    "checked": "text layer only",
+    "quoteOriginal": "Abraham Anthony (6) m. Alice Wodell. These two Anthony brothers m. the Wodell sisters; their father was William"
+   }
+  },
+  {
+   "child": "mary-coggeshall-1675",
+   "father": "john-coggeshall-portsmouth",
+   "mother": "elizabeth-timberlake-coggeshall",
+   "grade": "Probable",
+   "why": "Stated outright. The same page corrects an earlier claim that the president was Mary’s father.",
+   "source": {
+    "title": "Genealogy of the Anthony Family",
+    "author": "Charles L. Anthony",
+    "year": 1904,
+    "iaId": "genealogyofantho00anth_0",
+    "page": "65",
+    "leaf": 68,
+    "checked": "page image",
+    "quoteOriginal": "191. William Anthony (180), son of Abraham and Alice Wodell Anthony, m. Mary Coggeshall, Mar. 14, 1695. Mary was b. Sept. 18, 1675, d. after 1739. William d. Dec. 28, 1744. She was daughter of John and Elizabeth (Timber Lake) Coggeshall of Portsmouth, R. I. John Coggeshall was son of Major John, son of John, who was first president of R. I."
+   }
+  },
+  {
+   "child": "john-coggeshall-portsmouth",
+   "father": "john-coggeshall-major",
+   "mother": null,
+   "grade": "Probable",
+   "why": "Stated outright; one compiled source.",
+   "source": {
+    "title": "Genealogy of the Anthony Family",
+    "author": "Charles L. Anthony",
+    "year": 1904,
+    "iaId": "genealogyofantho00anth_0",
+    "page": "65",
+    "leaf": 68,
+    "checked": "page image",
+    "quoteOriginal": "191. William Anthony (180), son of Abraham and Alice Wodell Anthony, m. Mary Coggeshall, Mar. 14, 1695. Mary was b. Sept. 18, 1675, d. after 1739. William d. Dec. 28, 1744. She was daughter of John and Elizabeth (Timber Lake) Coggeshall of Portsmouth, R. I. John Coggeshall was son of Major John, son of John, who was first president of R. I."
+   }
+  },
+  {
+   "child": "john-coggeshall-major",
+   "father": "john-coggeshall-president",
+   "mother": "mary-unknown-coggeshall",
+   "grade": "Probable",
+   "why": "Same page; the son John is said to have come with both parents in 1632.",
+   "source": {
+    "title": "Genealogy of the Anthony Family",
+    "author": "Charles L. Anthony",
+    "year": 1904,
+    "iaId": "genealogyofantho00anth_0",
+    "page": "65",
+    "leaf": 68,
+    "checked": "page image",
+    "quoteOriginal": "John Coggeshall (Coxall, Coxsall, etc.), was born in the County of Essex, Eng., in 1599, or some say, 1581. Came to Colonies in 1632, on ship Lion, Sept. 16, with wife, Mary and three children, John (your John, I judge), Joshua and Ann."
+   }
+  },
+  {
+   "child": "jonathan-hall-plymouth",
+   "father": "nathan-hall-plymouth",
+   "mother": "ruth-johnson-hall",
+   "grade": "Probable",
+   "why": "The only Hall family found at Plymouth with a Jonathan of the right generation (a brother Nathan was born there in 1809). His wife is not named, so this rests on name and place.",
+   "source": {
+    "title": "History of Windsor County, Vermont",
+    "author": "Lewis Cass Aldrich and Frank R. Holmes",
+    "year": 1891,
+    "iaId": "historyofwindsor00aldr",
+    "page": "964",
+    "leaf": 1157,
+    "checked": "page image",
+    "quoteOriginal": "Nathan Hall came from Massachusetts and settled in Plymouth, Vt., about the year 1795. He married Ruth Johnson, by whom he had children as follows: Delia, Jonathan, Moses, Nathan, jr., Daniel, George and Sybil."
+   }
+  },
+  {
+   "child": "esther-dudley",
+   "father": "jedidiah-dudley-1699",
+   "mother": "mary-marson-dudley",
+   "grade": "Probable",
+   "why": "Husband and place match the archive. The Dudley book gives the marriage as 1767; check against the archive’s date.",
+   "source": {
+    "title": "History of the Dudley Family",
+    "author": "Dean Dudley",
+    "year": null,
+    "iaId": "historyofdudleyf01dudl",
+    "page": "354",
+    "leaf": 417,
+    "checked": "page image",
+    "quoteOriginal": "18. JEDIDIAH DUDLEY (William, William, William) was born Oct. 12, 1699; m. Mary Marson, Feb. 23, 1723, and died Aug. 15, 1756 … iii. Esther, b. May 18, 1735; bap. Feb. 7, 1744; m. John Chapman in 1767, and had 3 children."
+   }
+  },
+  {
+   "child": "jedidiah-dudley-1699",
+   "father": "william-dudley-1665",
+   "mother": "mary-hill-dudley",
+   "grade": "Probable",
+   "why": "Dates and wife match.",
+   "source": {
+    "title": "History of the Dudley Family",
+    "author": "Dean Dudley",
+    "year": null,
+    "iaId": "historyofdudleyf01dudl",
+    "page": "346",
+    "leaf": 409,
+    "checked": "text layer only",
+    "quoteOriginal": "6. WILLIAM DUDLEY (William, William) was born at Guilford, Aug. 8, 1665; married Mary Hill, April 18, 1695 … 18. iii. Jedidiah, b. Oct. 12, 1699; m. Mary Marson, Feb. 23, 1723."
+   }
+  },
+  {
+   "child": "william-dudley-1665",
+   "father": "william-dudley-1639",
+   "mother": "mary-stow-dudley",
+   "grade": "Probable",
+   "why": "Stated outright.",
+   "source": {
+    "title": "History of the Dudley Family",
+    "author": "Dean Dudley",
+    "year": null,
+    "iaId": "historyofdudleyf01dudl",
+    "page": "344",
+    "leaf": 407,
+    "checked": "text layer only",
+    "quoteOriginal": "The children of Dea. William and his wife Mary (Stow) Dudley were: i. Mary, b. Sept. 6, 1662 … ii. William, b. Aug. 8, 1665; m. Mary Hill."
+   }
+  },
+  {
+   "child": "william-dudley-1639",
+   "father": "william-dudley-guilford",
+   "mother": "jane-lutman-dudley",
+   "grade": "Probable",
+   "why": "Stated outright. The marriage is cited from the Ockley parish register (p. 341, n404).",
+   "source": {
+    "title": "History of the Dudley Family",
+    "author": "Dean Dudley",
+    "year": null,
+    "iaId": "historyofdudleyf01dudl",
+    "page": "343",
+    "leaf": 406,
+    "checked": "text layer only",
+    "quoteOriginal": "Children of William and Jane (Lutman) Dudley: i. William, b. at sea, June 8, 1639; m. Mary Stow, Nov. 4, 1661"
+   }
+  },
+  {
+   "child": "ruth-chapman-steele",
+   "father": "samuel-chapman-captain",
+   "mother": "hannah-strong-1692",
+   "grade": "Probable",
+   "why": "Gives the missing mother. The date, 13 Oct 1733, conflicts with the archive’s “about 1728” from age at death; the book mentions no husband for Ruth.",
+   "source": {
+    "title": "The History of the Descendants of Elder John Strong, vol. 2",
+    "author": "Benjamin W. Dwight",
+    "year": 1871,
+    "iaId": "historyofdescend21dwig",
+    "page": "1084",
+    "leaf": 646,
+    "checked": "page image",
+    "quoteOriginal": "HANNAH STRONG b. May 8, 1692, m. Aug. 8, 1717, Capt. Samuel Chapman b. March 2, 1695-6 (son of Simon Chapman of Windsor, Ct.), a farmer at Windsor and after 1726 at Tolland, Ct. He was killed in the French war. … vi. RUTH Chapman b. Oct. 13, 1733, at Tolland."
+   }
+  },
+  {
+   "child": "samuel-chapman-captain",
+   "father": "simon-chapman-1669",
+   "mother": "sarah-unknown-chapman",
+   "grade": "Probable",
+   "why": "Stiles, Dwight and the Chapman genealogy agree.",
+   "source": {
+    "title": "The History and Genealogies of Ancient Windsor, vol. 2",
+    "author": "Henry R. Stiles",
+    "year": 1892,
+    "iaId": "historygenealogi02stil",
+    "page": "147",
+    "leaf": 164,
+    "checked": "text layer only",
+    "quoteOriginal": "Simon (Edward), d. 12 Oct., 1749, æ. 79. Sarah, wife of Simon, d. 21 May, 1735, æ. 60. Children (b. W.): 1. Samuel (Capt.), b. 2 Mch., 1695/6."
+   }
+  },
+  {
+   "child": "simon-chapman-1669",
+   "father": "edward-chapman-windsor",
+   "mother": "elizabeth-fox-chapman",
+   "grade": "Probable",
+   "why": "Simon is named in the division of Edward’s estate.",
+   "source": {
+    "title": "The History and Genealogies of Ancient Windsor, vol. 2",
+    "author": "Henry R. Stiles",
+    "year": 1892,
+    "iaId": "historygenealogi02stil",
+    "page": "147",
+    "leaf": 164,
+    "checked": "text layer only",
+    "quoteOriginal": "CHAPMAN, Edward, m. Elizabeth Fox (niece of Dea. Henry Clark of W.) in Eng. … died, Dec. 19, of wounds received in the attack on the Narragansett Fort … div. £61 to the wid.; to son Henry, £30; Simon, £18"
+   }
+  },
+  {
+   "child": "hannah-strong-1692",
+   "father": "return-strong-lieutenant",
+   "mother": "margaret-newberry-1662",
+   "grade": "Probable",
+   "why": "Child of the first wife, with husband named.",
+   "source": {
+    "title": "The History of the Descendants of Elder John Strong, vol. 2",
+    "author": "Benjamin W. Dwight",
+    "year": 1871,
+    "iaId": "historyofdescend21dwig",
+    "page": "1084",
+    "leaf": 646,
+    "checked": "page image",
+    "quoteOriginal": "LIEUT. RETURN STRONG (son of Return Strong and Sarah Warham) b. Feb. 10, 1668-9, m. May 23, 1689, Margaret Newberry b. Oct. 23, 1662 (dau. of Capt. Benjamin Newberry of Windsor, and Mary Allyn). … By first wife: i. HANNAH Strong b. May 8, 1692, m. Samuel Chapman."
+   }
+  },
+  {
+   "child": "return-strong-lieutenant",
+   "father": "return-strong-1641",
+   "mother": "sarah-warham-1642",
+   "grade": "Probable",
+   "why": "Stated outright.",
+   "source": {
+    "title": "The History of the Descendants of Elder John Strong, vol. 2",
+    "author": "Benjamin W. Dwight",
+    "year": 1871,
+    "iaId": "historyofdescend21dwig",
+    "page": "1084",
+    "leaf": 646,
+    "checked": "page image",
+    "quoteOriginal": "LIEUT. RETURN STRONG (son of Return Strong and Sarah Warham) b. Feb. 10, 1668-9, m. May 23, 1689, Margaret Newberry b. Oct. 23, 1662 (dau. of Capt. Benjamin Newberry of Windsor, and Mary Allyn)."
+   }
+  },
+  {
+   "child": "return-strong-1641",
+   "father": "john-strong-elder",
+   "mother": "abigail-ford-strong",
+   "grade": "Probable",
+   "why": "Stated outright.",
+   "source": {
+    "title": "The History of the Descendants of Elder John Strong, vol. 2",
+    "author": "Benjamin W. Dwight",
+    "year": 1871,
+    "iaId": "historyofdescend21dwig",
+    "page": "1076",
+    "leaf": 630,
+    "checked": "page image",
+    "quoteOriginal": "RETURN STRONG (son of Elder John Strong and Abigail Ford) b. in 1640-1, m. May 11, 1664, Sarah Warham b. Aug. 28, 1642 (dau. of Rev. John and Jane Warham of Windsor): a tanner at Windsor … She d. Dec. 26, 1678, aged 36 … He d. April 9, 1726."
+   }
+  },
+  {
+   "child": "sarah-warham-1642",
+   "father": "john-warham-rev",
+   "mother": "jane-unknown-warham",
+   "grade": "Probable",
+   "why": "Stated outright.",
+   "source": {
+    "title": "The History of the Descendants of Elder John Strong, vol. 2",
+    "author": "Benjamin W. Dwight",
+    "year": 1871,
+    "iaId": "historyofdescend21dwig",
+    "page": "1076",
+    "leaf": 630,
+    "checked": "page image",
+    "quoteOriginal": "RETURN STRONG (son of Elder John Strong and Abigail Ford) b. in 1640-1, m. May 11, 1664, Sarah Warham b. Aug. 28, 1642 (dau. of Rev. John and Jane Warham of Windsor): a tanner at Windsor … She d. Dec. 26, 1678, aged 36 … He d. April 9, 1726."
+   }
+  },
+  {
+   "child": "margaret-newberry-1662",
+   "father": "benjamin-newberry-major",
+   "mother": "mary-allyn-1628",
+   "grade": "Probable",
+   "why": "Stated outright.",
+   "source": {
+    "title": "The History of the Descendants of Elder John Strong, vol. 2",
+    "author": "Benjamin W. Dwight",
+    "year": 1871,
+    "iaId": "historyofdescend21dwig",
+    "page": "1084",
+    "leaf": 646,
+    "checked": "page image",
+    "quoteOriginal": "LIEUT. RETURN STRONG (son of Return Strong and Sarah Warham) b. Feb. 10, 1668-9, m. May 23, 1689, Margaret Newberry b. Oct. 23, 1662 (dau. of Capt. Benjamin Newberry of Windsor, and Mary Allyn)."
+   }
+  },
+  {
+   "child": "mary-allyn-1628",
+   "father": "matthew-allyn-windsor",
+   "mother": "margaret-wyott-allyn",
+   "grade": "Probable",
+   "why": "Stated outright.",
+   "source": {
+    "title": "Newberry Genealogy",
+    "author": "J. Gardner Bartlett",
+    "year": 1914,
+    "iaId": "newberrygenealog00bart",
+    "page": "53",
+    "leaf": 66,
+    "checked": "page image",
+    "quoteOriginal": "Maj. Benjamin Newberry married at Windsor, Conn., 11 June 1646, Mary Allyn, born in or near Braunton, co. Devon, England, about 1628, daughter of Hon. Matthew and Margaret (Wyott) Allyn, later of Windsor, Conn."
+   }
+  },
+  {
+   "child": "benjamin-newberry-major",
+   "father": "thomas-newberry-1594",
+   "mother": "joane-dabinott-newberry",
+   "grade": "Probable",
+   "why": "A chancery lawsuit cited by Bartlett shows Benjamin as grandson of Christopher Dabinott.",
+   "source": {
+    "title": "Newberry Genealogy",
+    "author": "J. Gardner Bartlett",
+    "year": 1914,
+    "iaId": "newberrygenealog00bart",
+    "page": "28",
+    "leaf": 41,
+    "checked": "text layer only",
+    "quoteOriginal": "Christopher Dabinott, the father-in-law of Thomas Newberry the New England colonist, in 1625 bought an estate called “Coweleyes” in Marshwood for ninety-nine years or through his life and the lives of his grandsons Joseph and Benjamin Newberry"
+   }
+  },
+  {
+   "child": "joane-dabinott-newberry",
+   "father": "christopher-dabinott",
+   "mother": null,
+   "grade": "Probable",
+   "why": "From the same lawsuit; her forename is given elsewhere in the book.",
+   "source": {
+    "title": "Newberry Genealogy",
+    "author": "J. Gardner Bartlett",
+    "year": 1914,
+    "iaId": "newberrygenealog00bart",
+    "page": "28",
+    "leaf": 41,
+    "checked": "text layer only",
+    "quoteOriginal": "Christopher Dabinott, the father-in-law of Thomas Newberry the New England colonist, in 1625 bought an estate called “Coweleyes” in Marshwood for ninety-nine years or through his life and the lives of his grandsons Joseph and Benjamin Newberry"
+   }
+  },
+  {
+   "child": "thomas-newberry-1594",
+   "father": "richard-newberry-yarcombe",
+   "mother": "grace-matthew-newberry",
+   "grade": "Possible",
+   "why": "Bartlett cites the Yarcombe baptism and a 1623 chancery suit; English origin, one compiled source.",
+   "source": {
+    "title": "Newberry Genealogy",
+    "author": "J. Gardner Bartlett",
+    "year": 1914,
+    "iaId": "newberrygenealog00bart",
+    "page": "35",
+    "leaf": 48,
+    "checked": "text layer only",
+    "quoteOriginal": "was baptized at Yarcombe, co. Devon, England, 10 Nov. 1594, fourth son of Richard and Grace (Matthew) Newberye"
+   }
+  },
+  {
+   "child": "mary-collins-chapman",
+   "father": "john-collins-branford",
+   "mother": "mary-trowbridge-collins",
+   "grade": "Possible",
+   "why": "The father is good: the book cites Chapman’s genealogy p. 190 for “Mary Collins, of Guilford, the daughter of John Collins”. The mother is an inference: a child of the 1669 marriage would have been at most 11 in 1681. Savage assigns her to that second wife.",
+   "source": {
+    "title": "Genealogy of the Lineal Descendants of John Steevens of Guilford",
+    "author": "",
+    "year": 1906,
+    "iaId": "genealogyoflinea00inholm",
+    "page": "13",
+    "leaf": 26,
+    "checked": "page image",
+    "quoteOriginal": "As this Mary is without doubt the one who married Nathaniel Chapman in 1681, she must have been born before John, to Mary Trowbridge Collins."
+   }
+  },
+  {
+   "child": "john-collins-branford",
+   "father": "john-collins-boston",
+   "mother": "susanna-unknown-collins",
+   "grade": "Probable",
+   "why": "Savage agrees.",
+   "source": {
+    "title": "Genealogy of the Lineal Descendants of John Steevens of Guilford",
+    "author": "",
+    "year": 1906,
+    "iaId": "genealogyoflinea00inholm",
+    "page": "13",
+    "leaf": 26,
+    "checked": "page image",
+    "quoteOriginal": "John Collins and wife emigrated from England in 1638. Was member Ancient and Honorable Artillery Co. in 1644. Had one child John by wife Susannah, born about 1644"
+   }
+  },
+  {
+   "child": "samuel-porter-hadley",
+   "father": "john-porter-windsor",
+   "mother": "anna-white-porter",
+   "grade": "Probable",
+   "why": "Gives the missing mother. The nine eldest children were born in England after the 1620 marriage, and “John Porter, Sen’rs, wife” died in 1647; no other wife is recorded.",
+   "source": {
+    "title": "The History and Genealogies of Ancient Windsor, vol. 2",
+    "author": "Henry R. Stiles",
+    "year": 1892,
+    "iaId": "historygenealogi02stil",
+    "page": "620",
+    "leaf": 693,
+    "checked": "page image",
+    "quoteOriginal": "“1620, Oct. 18. John Porter of Felsted & Anna White of Messing.” … “John Porter, Sen’rs, wife” d. 1647."
+   }
+  },
+  {
+   "child": "anna-white-porter",
+   "father": "robert-white-messing",
+   "mother": "bridget-allgar-white",
+   "grade": "Probable",
+   "why": "The parish register is cited for the baptism.",
+   "source": {
+    "title": "The History and Genealogies of Ancient Windsor, vol. 2",
+    "author": "Henry R. Stiles",
+    "year": 1892,
+    "iaId": "historygenealogi02stil",
+    "page": "620",
+    "leaf": 693,
+    "checked": "page image",
+    "quoteOriginal": "Anna, as we find from the Messing Parish Register, was bp. 13 July, 1600, and was the dau. of Rob’t White of M., by his wife, Bridget (dau. of William) Allgar of Shalford, County Essex"
+   }
+  },
+  {
+   "child": "bridget-allgar-white",
+   "father": "william-allgar-shalford",
+   "mother": null,
+   "grade": "Possible",
+   "why": "Mentioned in passing, without a record cited.",
+   "source": {
+    "title": "The History and Genealogies of Ancient Windsor, vol. 2",
+    "author": "Henry R. Stiles",
+    "year": 1892,
+    "iaId": "historygenealogi02stil",
+    "page": "620",
+    "leaf": 693,
+    "checked": "page image",
+    "quoteOriginal": "Anna, as we find from the Messing Parish Register, was bp. 13 July, 1600, and was the dau. of Rob’t White of M., by his wife, Bridget (dau. of William) Allgar of Shalford, County Essex"
+   }
+  },
+  {
+   "child": "john-davis-barnstable",
+   "father": "dolar-davis",
+   "mother": "margery-willard-1602",
+   "grade": "Probable",
+   "why": "Gives the missing mother. The quotation proves the marriage; that John was Margery’s son follows from his place among the children of the first marriage.",
+   "source": {
+    "title": "Willard Memoir",
+    "author": "Joseph Willard",
+    "year": 1858,
+    "iaId": "willardmemoirorl1858will2",
+    "page": "106",
+    "leaf": 131,
+    "checked": "text layer only",
+    "quoteOriginal": "A sister of our progenitor, Major Simon Willard, came with him to New England. Her name was Margery. She was married to Captain Dolour Davis, of Barnstable"
+   }
+  },
+  {
+   "child": "margery-willard-1602",
+   "father": "richard-willard-horsmonden",
+   "mother": "margery-unknown-willard",
+   "grade": "Probable",
+   "why": "Baptism and burials from the Horsmonden register.",
+   "source": {
+    "title": "Willard Memoir",
+    "author": "Joseph Willard",
+    "year": 1858,
+    "iaId": "willardmemoirorl1858will2",
+    "page": "54",
+    "leaf": 79,
+    "checked": "text layer only",
+    "quoteOriginal": "Margery, the second wife, 12th December, 1608. The latter was mother of Margery, 1602; Simon, 1605; and Catherine, 1607."
+   }
+  },
+  {
+   "child": "andrew-hall-1698",
+   "father": "john-hall-1661",
+   "mother": "jemima-sill-1667",
+   "grade": "Probable",
+   "why": "Same name, year and town; Paige has 15 May 1698, the archive 5 May.",
+   "source": {
+    "title": "History of Cambridge, Massachusetts 1630-1877",
+    "author": "Lucius R. Paige",
+    "year": 1877,
+    "iaId": "historyofcambrid00paig",
+    "page": "570",
+    "leaf": 607,
+    "checked": "page image",
+    "quoteOriginal": "6. JOHN, s. of John (5), m. Jemima, dau. of Capt. Joseph Sill, 21 Dec. 1687, and had … Andrew, b. 15 May 1698 … JOHN the f. resided in Medf. and d. 14 Nov. 1720."
+   }
+  },
+  {
+   "child": "john-hall-1661",
+   "father": "john-hall-medford",
+   "mother": "elizabeth-green-1639",
+   "grade": "Probable",
+   "why": "Stated outright.",
+   "source": {
+    "title": "History of Cambridge, Massachusetts 1630-1877",
+    "author": "Lucius R. Paige",
+    "year": 1877,
+    "iaId": "historyofcambrid00paig",
+    "page": "570",
+    "leaf": 607,
+    "checked": "page image",
+    "quoteOriginal": "5. JOHN, s. of Mary (1), m. Elizabeth, dau. of Percival Green, 4 Ap. 1656, and had Elizabeth, b. 18 Sept. 1658, m. John Oldham; John, b. 13 Dec. 1661"
+   }
+  },
+  {
+   "child": "john-hall-medford",
+   "father": null,
+   "mother": "mary-unknown-hall-cambridge",
+   "grade": "Probable",
+   "why": "Mitchell’s church register names John as Mary’s son.",
+   "source": {
+    "title": "History of Cambridge, Massachusetts 1630-1877",
+    "author": "Lucius R. Paige",
+    "year": 1877,
+    "iaId": "historyofcambrid00paig",
+    "page": "570",
+    "leaf": 607,
+    "checked": "page image",
+    "quoteOriginal": "HALL, MARY, a widow, is named by Mitchell as a member of his church. “Her children were all adult at the time of her joining. But two of them are since joined to the Church of Concord, viz., John, and Susanna.”"
+   }
+  },
+  {
+   "child": "elizabeth-green-1639",
+   "father": "percival-green-cambridge",
+   "mother": "ellen-unknown-green",
+   "grade": "Probable",
+   "why": "Husband named.",
+   "source": {
+    "title": "History of Cambridge, Massachusetts 1630-1877",
+    "author": "Lucius R. Paige",
+    "year": 1877,
+    "iaId": "historyofcambrid00paig",
+    "page": "567",
+    "leaf": 604,
+    "checked": "text layer only",
+    "quoteOriginal": "By his w. Ellen, he had John, b. — June 1636; Elizabeth, b. — Ap. 1639, m. John Hall of Concord 4 Ap. 1656 … Percival the f. d. 25 Dec. 1639, a. 36"
+   }
+  },
+  {
+   "child": "jemima-sill-1667",
+   "father": "joseph-sill-captain",
+   "mother": "jemima-belcher-1642",
+   "grade": "Probable",
+   "why": "Paige names the father at Jemima’s marriage; the Sill book has the baptism.",
+   "source": {
+    "title": "Genealogy of the Descendants of John Sill",
+    "author": "",
+    "year": 1859,
+    "iaId": "genealogyofdesce00sill",
+    "page": "8",
+    "leaf": 18,
+    "checked": "text layer only",
+    "quoteOriginal": "Joseph Sill, Only son of John of Cambridge, was born in England in 1636; married Jemima Belcher, 5th of December, 1660 … Dau. — 1. Jemima, born ——, baptized 31st March, 1667."
+   }
+  },
+  {
+   "child": "joseph-sill-captain",
+   "father": "john-sill-cambridge",
+   "mother": "joanna-unknown-sill",
+   "grade": "Probable",
+   "why": "Stated outright.",
+   "source": {
+    "title": "Genealogy of the Descendants of John Sill",
+    "author": "",
+    "year": 1859,
+    "iaId": "genealogyofdesce00sill",
+    "page": "6",
+    "leaf": 16,
+    "checked": "text layer only",
+    "quoteOriginal": "John Sill And his wife Joanna came from England in 1637, and located in Cambridge, Mass. … They had two children born in England: Joseph in 1636, and"
+   }
+  },
+  {
+   "child": "jemima-belcher-1642",
+   "father": "andrew-belcher-cambridge",
+   "mother": "elizabeth-danforth-belcher",
+   "grade": "Probable",
+   "why": "Husband and date match the Sill book.",
+   "source": {
+    "title": "History of Cambridge, Massachusetts 1630-1877",
+    "author": "Lucius R. Paige",
+    "year": 1877,
+    "iaId": "historyofcambrid00paig",
+    "page": "486",
+    "leaf": 523,
+    "checked": "text layer only",
+    "quoteOriginal": "Belcher, Andrew, m. Elizabeth, dau. of Nicholas Danforth, 1 Oct. 1639, and had Elizabeth … Jemima, b. in Camb. 5 Ap. 1642, m. Joseph Sill 5 Dec. 1660"
+   }
+  },
+  {
+   "child": "elizabeth-danforth-belcher",
+   "father": "nicholas-danforth-cambridge",
+   "mother": "elizabeth-unknown-danforth",
+   "grade": "Probable",
+   "why": "Named at her marriage (p. 486) as well.",
+   "source": {
+    "title": "History of Cambridge, Massachusetts 1630-1877",
+    "author": "Lucius R. Paige",
+    "year": 1877,
+    "iaId": "historyofcambrid00paig",
+    "page": "529",
+    "leaf": 566,
+    "checked": "text layer only",
+    "quoteOriginal": "Danforth, Nicholas, was here in 1635 … d. in April 1638. His w. Elizabeth d. in England in 1629. Their children, all born in England"
+   }
+  },
+  {
+   "child": "elizabeth-fowle-walker",
+   "father": "james-fowle-woburn",
+   "mother": "abigail-carter-fowle",
+   "grade": "Probable",
+   "why": "The same note marries Abigail, daughter of Timothy and Elizabeth (Fowle) Walker, to Andrew Hall of Medford.",
+   "source": {
+    "title": "Woburn Records of Births, Deaths and Marriages (marriage intentions volume)",
+    "author": "",
+    "year": null,
+    "iaId": "woburnrecordsofb01wobu",
+    "page": "175",
+    "leaf": 182,
+    "checked": "text layer only",
+    "quoteOriginal": "Elizabeth (Fowle) Walker. Widow of Timothy Walker and dau. of James and Abigail (Carter) Fowle, mar. Stephen Hall of Medford."
+   }
+  },
+  {
+   "child": "mathias-farnsworth-senior",
+   "father": "matthias-farnsworth-1612",
+   "mother": null,
+   "grade": "Probable",
+   "why": "Wife and dates match. Mother left blank on purpose.",
+   "source": {
+    "title": "Farnsworth Memorial",
+    "author": "Moses F. Farnsworth",
+    "year": null,
+    "iaId": "farnsworthmemori0000mose",
+    "page": "45",
+    "leaf": 52,
+    "checked": "text layer only",
+    "quoteOriginal": "2. Matthias, b. 1649; m. 1681, Sarah Nutting, daut. of John and Sarah; she b. 29 May, 1663; he d. abt. 1693."
+   }
+  },
+  {
+   "child": "sarah-nutting",
+   "father": "john-nutting-groton",
+   "mother": "sarah-unknown-nutting",
+   "grade": "Probable",
+   "why": "Stated outright.",
+   "source": {
+    "title": "Farnsworth Memorial",
+    "author": "Moses F. Farnsworth",
+    "year": null,
+    "iaId": "farnsworthmemori0000mose",
+    "page": "45",
+    "leaf": 52,
+    "checked": "text layer only",
+    "quoteOriginal": "m. 1681, Sarah Nutting, daut. of John and Sarah; she b. 29 May, 1663"
+   }
+  },
+  {
+   "child": "elizabeth-unknown-churchill",
+   "father": "nathaniel-foote-settler",
+   "mother": "elizabeth-deming-foote",
+   "grade": "Probable",
+   "why": "Supplies the unknown surname: the death date (8 Sep 1700, aged about 84) is the same as in the archive. Mother: Goodwin’s introduction, p. vii (n16).",
+   "source": {
+    "title": "The Foote Family",
+    "author": "Nathaniel Goodwin",
+    "year": 1849,
+    "iaId": "footefamilyordes1849good",
+    "page": "268",
+    "leaf": 277,
+    "checked": "page image",
+    "quoteOriginal": "DESCENDANTS IN THE LINE OF ELIZABETH FOOTE, DAUGHTER OF NATHANIEL FOOTE, THE SETTLER … Elizabeth Foote was married to Josiah Churchill, of Wethersfield, (Conn.,) 1638 … His widow, Mrs. Elizabeth Churchill, died September 8, 1700, aged about 84."
+   }
+  },
+  {
+   "child": "sarah-westwood-cooke",
+   "father": "william-westwood-hadley",
+   "mother": "bridget-unknown-westwood",
+   "grade": "Probable",
+   "why": "Gives the missing mother; Bridget came with William in 1634 and outlived him, so was the wife at Sarah’s birth about 1644.",
+   "source": {
+    "title": "History of Hadley (genealogies)",
+    "author": "Sylvester Judd",
+    "year": null,
+    "iaId": "historyofhadleyi00judd",
+    "page": "152",
+    "leaf": 731,
+    "checked": "text layer only",
+    "quoteOriginal": "He m. Bridget, who d. May 12, 1676, ae. abt. 74. Child — Sarah, b. abt. 1644, m. May 30, 1661, Aaron Cook, and d. March 24, 1730, ae. 86."
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "joseph-butler-1767",
+   "what": "Bolton VR p. 19: born 2 Jun 1766 (archive: 1767)."
+  },
+  {
+   "id": "parna-temple",
+   "what": "Shrewsbury VR p. 103: born 21 Nov 1769 at Shrewsbury (archive: 22 Nov 1770)."
+  },
+  {
+   "id": "lucy-butler",
+   "what": "Birth 3 Jun 1800 is recorded at Bolton, Massachusetts (VR p. 19); check the archive’s place."
+  },
+  {
+   "id": "thomas-temple-marlborough",
+   "what": "Born 21 Feb 1786; m. Jane Banks 22 Aug 1805 (Bemis p. 646)."
+  },
+  {
+   "id": "abijah-metcalf",
+   "what": "Born 2 Jul 1735, Medway, Massachusetts; died 2 Sep 1815, Keene, New Hampshire, aged 80 years 2 months."
+  },
+  {
+   "id": "esther-dudley",
+   "what": "Born 18 May 1735, Saybrook, Connecticut; baptised 7 Feb 1744; m. John Chapman 1767 (Dudley p. 354)."
+  },
+  {
+   "id": "ruth-chapman-steele",
+   "what": "Dwight: born 13 Oct 1733, Tolland (archive: about 1728, from age at death). Conflict unresolved."
+  },
+  {
+   "id": "samuel-chapman-captain",
+   "what": "Born 2 Mar 1695/96, Windsor; m. Hannah Strong 8 Aug 1717."
+  },
+  {
+   "id": "andrew-hall-1698",
+   "what": "Paige: born 15 May 1698 (archive: 5 May, as in Brooks’s Medford)."
+  },
+  {
+   "id": "elizabeth-unknown-churchill",
+   "what": "Was Elizabeth Foote; m. Josiah Churchill 1638."
+  },
+  {
+   "id": "sarah-nutting",
+   "what": "Born 29 May 1663."
+  },
+  {
+   "id": "elizabeth-fowle-walker",
+   "what": "Born 28 Sep 1681; m. Timothy Walker 2 Mar 1699 (text layer; page not re-read)."
+  },
+  {
+   "id": "sarah-jones-chapman",
+   "what": "Married John Chapman 15 Apr 1730, Saybrook (VR p. 66, n75; text layer)."
+  },
+  {
+   "id": "john-porter-windsor",
+   "what": "M. Anna White 18 Oct 1620, Messing, Essex; died 21, buried 22 Apr 1648."
+  },
+  {
+   "id": "aaron-chase-of-prudence-island",
+   "what": "Born 15 Mar 1734 (Chase genealogy); the Anthony genealogy prints 15 Mar 1725."
+  },
+  {
+   "who": "John Weaver (father of the John Weaver who m. Ruth Chase)",
+   "what": "The Friends’ marriage of 8 Mar 1797 names the groom’s parents as John and Mary, of Jamestown (Arnold vol. 7 p. 9, n68, page seen)."
+  }
+ ],
+ "leads": [
+  {
+   "who": "jane-banks",
+   "lead": "Keene births: “Banks, William and Tamer. Children: Edward, b. Dec. 24, 1779; Israel, b. May 20, 1781; Azubah, b. Mar. 20, 1782; Jenna, b. Nov. 11, 1784; Lucinda, b. Aug. 22, 1787.” “Jenna” may be Jane: right age, next town. No record joins the two, so not linked.",
+   "source": {
+    "title": "Vital Statistics of the Town of Keene",
+    "iaId": "cu31924028836075",
+    "page": "births, Banks",
+    "leaf": null,
+    "checked": "text layer only"
+   }
+  },
+  {
+   "who": "elizabeth-brown-parker",
+   "lead": "Eaton p. 100 calls her daughter of Nicholas Brown; Eaton elsewhere (n88) says “perhaps another sister” of John Browne of the hill, and that Savage makes her daughter of Jonathan. Three candidates, not linked."
+  },
+  {
+   "who": "mary-barker-temple",
+   "lead": "Perhaps the Mary b. Concord 15 Oct 1677 to John Barker and Judith Simonds (m. 9 Dec 1668). Not proved."
+  },
+  {
+   "who": "james-fowle-woburn",
+   "lead": "Savage (vol. 2 p. 191) gives parents George Fowle (d. 19 Sep 1682 aged 72) and Mary (d. 15 Feb 1677 aged 63). Not linked: the passage was not re-read for an exact quotation."
+  },
+  {
+   "who": "elizabeth-timberlake-coggeshall",
+   "lead": "Probably daughter of Henry and Mary Timberlake (Austin). The text layer is too poor to quote."
+  },
+  {
+   "who": "abigail-ford-strong",
+   "lead": "Usually called daughter of Thomas Ford of Windsor; Stiles prints “John”. Not linked."
+  },
+  {
+   "who": "robert-temple-saco",
+   "lead": "L. D. Temple puts him, with a question mark, as son of Abraham of Salem (p. 9). Hypothetical."
+  },
+  {
+   "who": "elizabeth-perry-chase",
+   "lead": "An Isabel Perry m. William Chase 5 Jan 1738; only a hint of a Perry–Chase connection."
+  },
+  {
+   "who": "anna-white-porter",
+   "lead": "Stiles says a kinship to Elder John White of Hartford “is not yet proven”."
+  },
+  {
+   "who": "peck / austin / croff (coordinator’s families)",
+   "lead": "Seen in passing: Peck Genealogy pp. 279-283 has Oliver Peck m. Lucy Austin, daughter Lucretia b. 28 Jul 1840 m. George Metcalf; Oliver’s stepmother was “Widow Hannah Austin”, perhaps Lucy’s mother. Phelps genealogy has no Othniel b. about 1776."
+  }
+ ],
+ "notFound": [
+  {
+   "who": "Mercy Ellis, wife of Abijah Metcalf",
+   "whatWasChecked": "Vital records of Medway, Wrentham, Dedham, Medfield, Walpole, Holliston and Bellingham; Tilden’s Medfield. A Dedham Mercy b. 5 Jul 1748 (Joshua and Elizabeth) was judged too young."
+  },
+  {
+   "who": "elizabeth-perry-chase (parents)",
+   "whatWasChecked": "Arnold vol. 7; Chase and Anthony genealogies; Perrys of Rhode Island; Materials toward a Perry genealogy."
+  },
+  {
+   "who": "sarah-jones-chapman (parents)",
+   "whatWasChecked": "Saybrook vital records (marriage only) and the Chapman genealogy."
+  },
+  {
+   "who": "Rhoda Cowles",
+   "whatWasChecked": "Both scans of the Cowles genealogy; Saybrook vital records."
+  },
+  {
+   "who": "Susanna Blodget",
+   "whatWasChecked": "Blodget genealogy scans 0, 1, 2 and 5 (3 and 4 not read); Boston births and marriages. Only the marriage was found."
+  },
+  {
+   "who": "Recompense Stimpson",
+   "whatWasChecked": "Boston births 1700-1800. The Wadsworth genealogy is access-restricted."
+  },
+  {
+   "who": "nathan-hall-plymouth (origin)",
+   "whatWasChecked": "Halls of New England; two histories of Windsor County, Vermont; one web search."
+  },
+  {
+   "who": "isaac-butler-bolton (parents)",
+   "whatWasChecked": "Bolton vital records; Bemis; the Thomas Butler genealogy."
+  },
+  {
+   "who": "deborah-ball-temple (parents)",
+   "whatWasChecked": "Lancaster records; Shrewsbury vital records."
+  },
+  {
+   "who": "Timothy Walker of Woburn (parents)",
+   "whatWasChecked": "Woburn records; Sewall’s Woburn."
+  },
+  {
+   "who": "Anna Pardee Rice",
+   "whatWasChecked": "Ward’s Rice genealogy: no Pardee."
+  },
+  {
+   "who": "Peter Graves and Susannah Hagar",
+   "whatWasChecked": "Bond’s Watertown; Westminster and Southborough vital records."
+  }
+ ]
+}

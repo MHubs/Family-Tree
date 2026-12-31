@@ -17,6 +17,7 @@ const tw=(s,f)=>{mctx.font=`${f}px "Libre Caslon Text",Georgia,serif`;return mct
 function drawTree(){T.svg=$('#fan');T.nodes=layout();let h='',defs='';
   for(const b in BR)defs+=`<pattern id="h-${b}" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" stroke="none" fill="${mix(BR[b].c,.8)}"/><path d="M0 0V6" stroke="${BR[b].c}" stroke-width="2.4"/></pattern>`;
   T.nodes.forEach((n,i)=>{const r0=RIN[n.g],r1=RIN[n.g+1],am=(n.a0+n.a1)/2,rm=(r0+r1)/2,dep=r1-r0,arc=rm*(n.a0-n.a1),c=BR[n.b],p=P[n.id];
+    if(!p&&!n.lead&&arc<26)return; // slivers of unknown parents would blur into solid blocks
     const poss=n.grade==='Possible',fill=p?(poss?`url(#h-${n.b})`:mix(c.c,Math.min(.45,(n.g-1)*.045)+(n.grade==='Probable'?.18:0))):n.lead?`url(#h-${n.b})`:'none';
     const cls=p?'seg':n.lead?'seg ld':'seg mt',lab=p?p.name:n.lead?n.lead.name:'';
     h+=`<g class="${cls}" data-i="${i}" ${p||n.lead?`tabindex="0" role="button" aria-label="${esc(lab+(p?', '+rel(n.id):', lead'))}"`:''}><path d="${seg(r0,r1,n.a0,n.a1)}" fill="${fill}"${n.lead||poss?` stroke="${c.d}" stroke-dasharray="3 2.5" stroke-opacity=".6"`:!p?` stroke="${c.d}" stroke-opacity=".32"`:''}/>`;

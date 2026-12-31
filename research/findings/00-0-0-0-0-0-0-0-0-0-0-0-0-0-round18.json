@@ -1,0 +1,2541 @@
+{
+ "people": [
+  {
+   "id": "louis-hay",
+   "name": "Loren Hay",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1832",
+    "place": "Schoharie County, New York",
+    "sources": [
+     "src-r18-hay-1850",
+     "src-r18-hay-1875"
+    ]
+   },
+   "death": {
+    "date": "28 May 1890",
+    "place": "Freehold, New York",
+    "sources": [
+     "src-r18-loren-death"
+    ]
+   },
+   "story": "Loren probably grew up on James Hay’s farm at Conesville. He raised his own family at Durham, in the Catskills. The 1890 census of Union veterans lists him with his wife Lucinda.",
+   "notes": "The 1880 census calls him Louis, and this archive did too until round 18. The 1875 census and his son Harry’s marriage return call him Loren. Other records spell it Lorin."
+  },
+  {
+   "id": "lucinda-hay",
+   "name": "Lucinda M. Phelps",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "30 Jun 1836",
+    "place": "Conesville, New York",
+    "sources": [
+     "src-r18-chapman-phelps"
+    ]
+   },
+   "death": {
+    "date": "26 May 1903",
+    "place": "",
+    "sources": [
+     "src-r18-lucinda-estate"
+    ]
+   },
+   "story": "Lucinda was one of eight children of a farmer at Conesville. She was thirteen in the 1850 census and at school. Her eldest son carried her surname as his middle name.",
+   "notes": "Her maiden name comes from her son’s marriage return of 1893. Another Lucinda Phelps, about two years younger, also lived at Conesville. The middle initial M and the family list point to this one."
+  },
+  {
+   "id": "j-arch-hay",
+   "name": "John Arch Hay",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "3 Jun 1876",
+    "place": "Durham, New York",
+    "sources": [
+     "src-r18-arch-ss",
+     "src-r2-hay-graves",
+     "src-r2-hay-1880"
+    ]
+   },
+   "notes": "The 1910 census calls him John A.; a cemetery index and a federal index give the full name John Arch Hay."
+  },
+  {
+   "id": "lulu-hay",
+   "name": "Lulu V. Lamb",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "notes": "Her maiden name is given in two records of her son George: his marriage in 1932 and a federal index. Her parents are not proven."
+  },
+  {
+   "id": "harry-phelps-hay",
+   "name": "Harry Phelps Hay",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1868",
+    "place": "",
+    "sources": [
+     "src-r18-hay-1875"
+    ]
+   },
+   "occupation": "Teacher",
+   "story": "Harry moved to Illinois and taught at Bartlett, near Chicago. His marriage return of 1893 is the record that gives his mother’s maiden name.",
+   "notes": "The 1875 census says he was born in Albany County. His marriage return says Durham."
+  },
+  {
+   "id": "fred-hay-1872",
+   "name": "Fredrick Hay",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1872",
+    "place": "Greene County, New York",
+    "sources": [
+     "src-r18-hay-1875"
+    ]
+   }
+  },
+  {
+   "id": "kate-hay-1874",
+   "name": "Kate Hay",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1874",
+    "place": "",
+    "sources": [
+     "src-r18-hay-1875"
+    ]
+   }
+  },
+  {
+   "id": "amanda-schultz-hay",
+   "name": "Amanda Schultz",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1873",
+    "place": "Roselle, Illinois",
+    "sources": [
+     "src-r18-hay-schultz"
+    ]
+   }
+  },
+  {
+   "id": "george-l-hay",
+   "name": "George Lamb Hay",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "24 Jun 1908",
+    "place": "Catskill, New York",
+    "sources": [
+     "src-r18-george-hay-ss",
+     "src-r2-hay-1910"
+    ]
+   },
+   "death": {
+    "date": "19 Mar 1988",
+    "place": "",
+    "sources": [
+     "src-r18-george-hay-ss"
+    ]
+   }
+  },
+  {
+   "id": "doris-heath-hay",
+   "name": "Doris C. Heath",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "james-hay-1799",
+   "name": "James Hay",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1798–1799",
+    "place": "New York",
+    "sources": [
+     "src-r18-hay-1850",
+     "src-r18-hay-1855"
+    ]
+   },
+   "occupation": "Farmer",
+   "story": "James farmed at Conesville and then at Broome, in Schoharie County. In 1855 three generations lived in his house: his wife, his younger children and his widowed mother, who was 87. His son Samuel lived next door.",
+   "notes": "The 1855 census says he was born in Schoharie County. An index has him baptised at Durham, just over the county line, on 3 November 1799."
+  },
+  {
+   "id": "eliza-hay-1807",
+   "name": "Eliza Hay, wife of James",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1807",
+    "place": "Greene County, New York",
+    "sources": [
+     "src-r18-hay-1850",
+     "src-r18-hay-1855"
+    ]
+   },
+   "notes": "Shared trees give her maiden name as Brand. No record has been seen that says so."
+  },
+  {
+   "id": "daniel-hay-durham",
+   "name": "Daniel Hay",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "notes": "Known here only from the baptism of his son. He had died by June 1855, when his widow was living with James."
+  },
+  {
+   "id": "catharine-rider-hay",
+   "name": "Anna Catharine Rider",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1768",
+    "place": "Dutchess County, New York",
+    "sources": [
+     "src-r18-hay-1855"
+    ]
+   },
+   "story": "Anna was living with her son James in 1855, a widow of 87.",
+   "notes": "She is Catharine Rider in the index of her son’s baptism and Anna C. Hay in the 1855 census. That these are one woman is probable."
+  },
+  {
+   "id": "daniel-n-hay",
+   "name": "Daniel N. Hay",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1827",
+    "place": "",
+    "sources": [
+     "src-r18-hay-1850"
+    ]
+   }
+  },
+  {
+   "id": "samuel-s-hay",
+   "name": "Samuel S. Hay",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1829",
+    "place": "",
+    "sources": [
+     "src-r18-hay-1850"
+    ]
+   }
+  },
+  {
+   "id": "cemantha-hay",
+   "name": "Cemantha Hay",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1834",
+    "place": "",
+    "sources": [
+     "src-r18-hay-1850"
+    ]
+   }
+  },
+  {
+   "id": "smith-hay",
+   "name": "Smith Hay",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1836",
+    "place": "",
+    "sources": [
+     "src-r18-hay-1850"
+    ]
+   },
+   "death": {
+    "date": "Sep 1916",
+    "place": "",
+    "sources": [
+     "src-r18-smith-index"
+    ]
+   },
+   "story": "Smith lived at Catskill, the town where his nephew Arch settled. His will left his coins and Confederate money, which had been his late son’s, to a granddaughter. The raccoon overcoat went to his son-in-law."
+  },
+  {
+   "id": "mary-c-hay",
+   "name": "Mary C. Hay",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1838",
+    "place": "",
+    "sources": [
+     "src-r18-hay-1850"
+    ]
+   }
+  },
+  {
+   "id": "martha-a-hay",
+   "name": "Martha A. Hay",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1842",
+    "place": "",
+    "sources": [
+     "src-r18-hay-1850"
+    ]
+   }
+  },
+  {
+   "id": "george-w-phelps-1799",
+   "name": "George W. Phelps",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1799",
+    "place": "New York",
+    "sources": [
+     "src-r18-phelps-1850"
+    ]
+   },
+   "occupation": "Farmer",
+   "story": "George farmed at Conesville. In 1850 the next house was that of Othniel Phelps, aged 74, who may have been his father."
+  },
+  {
+   "id": "mary-chapman-phelps",
+   "name": "Mary C. Chapman",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "5 Feb 1801",
+    "place": "",
+    "sources": [
+     "src-r18-chapman-phelps"
+    ]
+   },
+   "story": "Mary’s family is set out in a Chapman genealogy of 1854, printed while she was living. It traces her father’s line back to one of the first settlers of Saybrook, Connecticut."
+  },
+  {
+   "id": "william-wallace-phelps",
+   "name": "William Wallace Phelps",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "17 Jun 1825",
+    "place": "",
+    "sources": [
+     "src-r18-chapman-phelps"
+    ]
+   }
+  },
+  {
+   "id": "helen-m-phelps",
+   "name": "Helen M. Phelps",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "27 Apr 1827",
+    "place": "",
+    "sources": [
+     "src-r18-chapman-phelps"
+    ]
+   }
+  },
+  {
+   "id": "john-m-phelps",
+   "name": "John M. Phelps",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "20 Dec 1829",
+    "place": "",
+    "sources": [
+     "src-r18-chapman-phelps"
+    ]
+   }
+  },
+  {
+   "id": "mary-phelps-1831",
+   "name": "Mary Phelps",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "3 Mar 1831",
+    "place": "",
+    "sources": [
+     "src-r18-chapman-phelps"
+    ]
+   }
+  },
+  {
+   "id": "kate-phelps-1833",
+   "name": "Catharine Phelps",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "21 Nov 1833",
+    "place": "",
+    "sources": [
+     "src-r18-chapman-phelps"
+    ]
+   }
+  },
+  {
+   "id": "george-c-phelps",
+   "name": "George C. Phelps",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "28 Mar 1838",
+    "place": "",
+    "sources": [
+     "src-r18-chapman-phelps"
+    ]
+   }
+  },
+  {
+   "id": "abby-ann-phelps",
+   "name": "Abby Ann Phelps",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "3 May 1841",
+    "place": "",
+    "sources": [
+     "src-r18-chapman-phelps"
+    ]
+   }
+  },
+  {
+   "id": "samuel-chapman-1773",
+   "name": "Samuel Chapman of Windham",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "Jan 1773",
+    "place": "Saybrook, Connecticut",
+    "sources": [
+     "src-r18-chapman-samuel"
+    ]
+   },
+   "occupation": "Farmer",
+   "story": "Samuel left Connecticut for the Catskills and was still farming at Windham, New York, when the family genealogy was compiled. He married four times, the last time at 76."
+  },
+  {
+   "id": "rhoda-cowles",
+   "name": "Rhoda Cowles",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "1810",
+    "place": "",
+    "sources": [
+     "src-r18-chapman-samuel"
+    ]
+   }
+  },
+  {
+   "id": "john-chapman-1731",
+   "name": "John Chapman",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "28 Apr 1731",
+    "place": "Saybrook, Connecticut",
+    "sources": [
+     "src-r18-chapman-john3"
+    ]
+   }
+  },
+  {
+   "id": "esther-dudley",
+   "name": "Esther Dudley",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "notes": "The genealogy does not give her parents."
+  },
+  {
+   "id": "john-chapman-1694",
+   "name": "John Chapman",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "18 May 1694",
+    "place": "Saybrook, Connecticut",
+    "sources": [
+     "src-r18-chapman-john2"
+    ]
+   },
+   "notes": "The genealogy cites Guilford probate for his death, but the printed year is hard to read in the scan."
+  },
+  {
+   "id": "sarah-jones-chapman",
+   "name": "Sarah Jones",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "nathaniel-chapman-1653",
+   "name": "Deacon Nathaniel Chapman",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "16 Feb 1653",
+    "place": "Saybrook, Connecticut",
+    "sources": [
+     "src-r18-chapman-nathaniel"
+    ]
+   },
+   "death": {
+    "date": "5 Apr 1726",
+    "place": "Saybrook, Connecticut",
+    "sources": [
+     "src-r18-chapman-nathaniel"
+    ]
+   },
+   "story": "Nathaniel was a deacon and a large landholder, and represented Saybrook in the General Court at 24 sessions. He inherited the family homestead from his father."
+  },
+  {
+   "id": "mary-collins-chapman",
+   "name": "Mary Collins",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "",
+    "place": "Guilford, Connecticut",
+    "sources": [
+     "src-r18-chapman-nathaniel"
+    ]
+   }
+  },
+  {
+   "id": "robert-chapman-saybrook",
+   "name": "Robert Chapman of Saybrook",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1616",
+    "place": "",
+    "sources": [
+     "src-r18-chapman-robert"
+    ]
+   },
+   "death": {
+    "date": "13 Oct 1687",
+    "place": "Saybrook, Connecticut",
+    "sources": [
+     "src-r18-chapman-robert"
+    ]
+   },
+   "story": "Robert reached Saybrook in 1635 as one of the men sent to hold the mouth of the Connecticut River, according to the family genealogy. He was town clerk and sat for Saybrook in the General Court more than forty times.",
+   "notes": "The birth year and the origin at Hull, England, are family tradition."
+  },
+  {
+   "id": "ann-chapman-saybrook",
+   "name": "Ann Blith or Bliss",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "20 Nov 1685",
+    "place": "Saybrook, Connecticut",
+    "sources": [
+     "src-r18-chapman-robert"
+    ]
+   },
+   "notes": "The marriage entry reads Blith. The genealogist thought it should be Bliss."
+  },
+  {
+   "id": "john-b-chapman",
+   "name": "John B. Chapman",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "30 Jul 1803",
+    "place": "",
+    "sources": [
+     "src-r18-chapman-samuel"
+    ]
+   }
+  },
+  {
+   "id": "abigail-chapman-1808",
+   "name": "Abigail Chapman",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "26 Jan 1808",
+    "place": "",
+    "sources": [
+     "src-r18-chapman-samuel"
+    ]
+   }
+  },
+  {
+   "id": "jesse-chapman-1810",
+   "name": "Jesse L. Chapman",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "10 Feb 1810",
+    "place": "",
+    "sources": [
+     "src-r18-chapman-samuel"
+    ]
+   }
+  },
+  {
+   "id": "kathryn-hubbard-daley",
+   "name": "Kathryn (Hubbard) Daley",
+   "sex": "F",
+   "living": true,
+   "branch": "hubbard"
+  },
+  {
+   "id": "deborah-hubbard",
+   "name": "Deborah Hubbard",
+   "sex": "F",
+   "living": true,
+   "branch": "hubbard"
+  },
+  {
+   "id": "elizabeth-hubbard-bennett",
+   "name": "Elizabeth (Hubbard) Bennett",
+   "sex": "F",
+   "living": true,
+   "branch": "hubbard"
+  },
+  {
+   "id": "mike-bemis",
+   "name": "Mike Bemis",
+   "sex": "M",
+   "living": true,
+   "branch": "bemis"
+  },
+  {
+   "id": "greg-bemis",
+   "name": "Greg Bemis",
+   "sex": "M",
+   "living": true,
+   "branch": "bemis"
+  },
+  {
+   "id": "joanne-bemis",
+   "name": "Joanne Bemis",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis",
+   "story": "Joanne was Mike Bemis’s first wife and the mother of Dylan and Erik. Hugh Bemis’s obituary says that she died before him."
+  },
+  {
+   "id": "dylan-bemis",
+   "name": "Dylan Bemis",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis",
+   "story": "Hugh Bemis’s obituary names Dylan as a grandson who died before him."
+  },
+  {
+   "id": "erik-bemis",
+   "name": "Erik Bemis",
+   "sex": "M",
+   "living": true,
+   "branch": "bemis"
+  },
+  {
+   "id": "dan-daley",
+   "name": "Dan Daley",
+   "sex": "M",
+   "living": true,
+   "branch": "hubbard"
+  },
+  {
+   "id": "dave-bennett",
+   "name": "Dave Bennett",
+   "sex": "M",
+   "living": true,
+   "branch": "hubbard"
+  },
+  {
+   "id": "tara-bemis",
+   "name": "Tara Bemis",
+   "sex": "F",
+   "living": true,
+   "branch": "bemis"
+  },
+  {
+   "id": "tina-bemis",
+   "name": "Tina Bemis",
+   "sex": "F",
+   "living": true,
+   "branch": "bemis"
+  },
+  {
+   "id": "connor-daley",
+   "name": "Connor Daley",
+   "sex": null,
+   "living": true,
+   "branch": "hubbard"
+  },
+  {
+   "id": "cameron-daley",
+   "name": "Cameron Daley",
+   "sex": null,
+   "living": true,
+   "branch": "hubbard"
+  },
+  {
+   "id": "kaeli-bennett",
+   "name": "Kaeli Bennett",
+   "sex": null,
+   "living": true,
+   "branch": "hubbard"
+  },
+  {
+   "id": "emma-bemis-cousin",
+   "name": "Emma Bemis",
+   "sex": null,
+   "living": true,
+   "branch": "bemis"
+  },
+  {
+   "id": "jack-bemis",
+   "name": "Jack Bemis",
+   "sex": null,
+   "living": true,
+   "branch": "bemis"
+  },
+  {
+   "id": "meaghan-sheehan",
+   "name": "Meaghan Sheehan",
+   "sex": "F",
+   "living": true,
+   "branch": "bemis"
+  },
+  {
+   "id": "janice-boucher-rouille",
+   "name": "Janice (Boucher) Rouille",
+   "sex": "F",
+   "living": true,
+   "branch": "boucher"
+  },
+  {
+   "id": "martha-jenkins-foote",
+   "name": "Martha Babcock Jenkins",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "5 Oct 1879",
+    "place": "",
+    "sources": [
+     "src-r18-foote-report"
+    ]
+   },
+   "death": {
+    "date": "6 May 1973",
+    "place": "New Haven, Connecticut",
+    "sources": [
+     "src-r18-foote-report"
+    ]
+   },
+   "story": "Martha outlived her husband by 31 years. If the Hubbard Chest passed to her, her estate of 1973 is as important as his."
+  },
+  {
+   "id": "william-jenkins-foote",
+   "name": "William Jenkins Foote",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "27 Apr 1905",
+    "place": "",
+    "sources": [
+     "src-r18-foote-report"
+    ]
+   },
+   "death": {
+    "date": "6 Sep 1976",
+    "place": "",
+    "sources": [
+     "src-r18-foote-report"
+    ]
+   },
+   "story": "An editor at the Hartford Courant."
+  },
+  {
+   "id": "mary-foote-moore",
+   "name": "Mary Foote",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "2 Jun 1910",
+    "place": "",
+    "sources": [
+     "src-r18-foote-report"
+    ]
+   },
+   "death": {
+    "date": "23 Jan 1975",
+    "place": "",
+    "sources": [
+     "src-r18-foote-report"
+    ]
+   },
+   "story": "She married John Denis Moore, later the United States ambassador to Ireland."
+  },
+  {
+   "id": "edward-jenkins-foote",
+   "name": "Edward Jenkins Foote",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "2 Jun 1910",
+    "place": "",
+    "sources": [
+     "src-r18-foote-report"
+    ]
+   },
+   "death": {
+    "date": "5 Jan 1924",
+    "place": "",
+    "sources": [
+     "src-r18-foote-report"
+    ]
+   },
+   "story": "Mary’s twin. He died at thirteen."
+  },
+  {
+   "id": "margaret-foote-oppenheimer",
+   "name": "Margaret Spencer Foote",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1921",
+    "place": "",
+    "sources": [
+     "src-r18-foote-report"
+    ]
+   },
+   "death": {
+    "date": "7 Dec 2014",
+    "place": "",
+    "sources": [
+     "src-r18-foote-report"
+    ]
+   },
+   "story": "She married Franz Martin Oppenheimer in 1944."
+  },
+  {
+   "id": "mary-foote-painter",
+   "name": "Mary Foote",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "1872",
+    "place": "",
+    "sources": [
+     "src-r18-mary-foote-papers"
+    ]
+   },
+   "death": {
+    "date": "1968",
+    "place": "",
+    "sources": [
+     "src-r18-mary-foote-papers"
+    ]
+   },
+   "occupation": "Painter",
+   "story": "Mary was a portrait painter, Harry’s sister and a niece of Mary Linsley Hubbard. Her papers are at Yale, and they include a furniture appraisal that nobody has yet checked for the Hubbard Chest."
+  },
+  {
+   "id": "mathilde-lanoue",
+   "name": "Mathilde Lanoue",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "20 Jun 1914",
+    "place": "",
+    "sources": [
+     "src-r18-mathilde-burial"
+    ]
+   },
+   "burial": {
+    "date": "22 Jun 1914",
+    "place": "Henryville, Quebec, Canada",
+    "sources": [
+     "src-r18-mathilde-burial"
+    ]
+   },
+   "notes": "The burial says she was 79. By her baptism she was 78. Two of her sons, Joseph and Médor, were at the burial."
+  },
+  {
+   "id": "joseph-boucher-1914",
+   "name": "Joseph Boucher",
+   "sex": "M",
+   "living": false,
+   "branch": "boucher",
+   "notes": "Known from his mother’s burial in 1914, where he signed the register."
+  },
+  {
+   "id": "medor-boucher-1914",
+   "name": "Médor Boucher",
+   "sex": "M",
+   "living": false,
+   "branch": "boucher",
+   "notes": "Known from his mother’s burial in 1914, where he signed the register."
+  }
+ ],
+ "parentage": [
+  {
+   "child": "j-arch-hay",
+   "father": "louis-hay",
+   "mother": "lucinda-hay",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The 1880 census at Durham has Arch, 4, with Harry, Fred and Kate. Those three are Loren and Lucinda’s children in 1875, before Arch was born. A federal index says that John Arch Hay of Catskill was born at Durham in June 1876. No record of him as an adult has yet been seen that names his parents.",
+   "sources": [
+    "src-r18-hay-1880",
+    "src-r18-hay-1875",
+    "src-r18-arch-ss",
+    "src-r2-hay-graves"
+   ]
+  },
+  {
+   "child": "harry-phelps-hay",
+   "father": "louis-hay",
+   "mother": "lucinda-hay",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Listed as a child of Loren and Lucinda in the 1875 state census. His marriage return names both parents.",
+   "sources": [
+    "src-r18-hay-schultz",
+    "src-r18-hay-1875"
+   ]
+  },
+  {
+   "child": "fred-hay-1872",
+   "father": "louis-hay",
+   "mother": "lucinda-hay",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Listed as a child of Loren and Lucinda in the 1875 state census.",
+   "sources": [
+    "src-r18-hay-1875"
+   ]
+  },
+  {
+   "child": "kate-hay-1874",
+   "father": "louis-hay",
+   "mother": "lucinda-hay",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Listed as a child of Loren and Lucinda in the 1875 state census.",
+   "sources": [
+    "src-r18-hay-1875"
+   ]
+  },
+  {
+   "child": "george-l-hay",
+   "father": "j-arch-hay",
+   "mother": "lulu-hay",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Listed as son in 1910. His marriage in 1932 names his parents as John A. Hay and Lulu Lamb.",
+   "sources": [
+    "src-r2-hay-1910",
+    "src-r18-george-hay-marriage",
+    "src-r18-george-hay-ss"
+   ]
+  },
+  {
+   "child": "louis-hay",
+   "father": "james-hay-1799",
+   "mother": "eliza-hay-1807",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Lorin, 18, is in James and Eliza’s house at Conesville in 1850. The rare name, the age and the birthplace all fit Loren of Durham. The 1850 census does not state relationships.",
+   "sources": [
+    "src-r18-hay-1850",
+    "src-r18-hay-1875",
+    "src-r18-loren-death"
+   ]
+  },
+  {
+   "child": "james-hay-1799",
+   "father": "daniel-hay-durham",
+   "mother": "catharine-rider-hay",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The 1855 census calls Anna C. Hay, 87, James’s mother. An index of his baptism at Durham in 1799 names his parents as Daniel Hay and Catharine Rider. The register itself has not been read.",
+   "sources": [
+    "src-r18-hay-1855",
+    "src-r18-james-hay-baptism"
+   ]
+  },
+  {
+   "child": "daniel-n-hay",
+   "father": "james-hay-1799",
+   "mother": "eliza-hay-1807",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "In James’s household in 1850, which does not state relationships.",
+   "sources": [
+    "src-r18-hay-1850"
+   ]
+  },
+  {
+   "child": "samuel-s-hay",
+   "father": "james-hay-1799",
+   "mother": "eliza-hay-1807",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "In James’s household in 1850, which does not state relationships.",
+   "sources": [
+    "src-r18-hay-1850"
+   ]
+  },
+  {
+   "child": "cemantha-hay",
+   "father": "james-hay-1799",
+   "mother": "eliza-hay-1807",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "In James’s household in 1850, which does not state relationships.",
+   "sources": [
+    "src-r18-hay-1850"
+   ]
+  },
+  {
+   "child": "smith-hay",
+   "father": "james-hay-1799",
+   "mother": "eliza-hay-1807",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Called child in James’s household in 1855.",
+   "sources": [
+    "src-r18-hay-1855",
+    "src-r18-hay-1850"
+   ]
+  },
+  {
+   "child": "mary-c-hay",
+   "father": "james-hay-1799",
+   "mother": "eliza-hay-1807",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Called child in James’s household in 1855.",
+   "sources": [
+    "src-r18-hay-1855",
+    "src-r18-hay-1850"
+   ]
+  },
+  {
+   "child": "martha-a-hay",
+   "father": "james-hay-1799",
+   "mother": "eliza-hay-1807",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Called child in James’s household in 1855.",
+   "sources": [
+    "src-r18-hay-1855",
+    "src-r18-hay-1850"
+   ]
+  },
+  {
+   "child": "lucinda-hay",
+   "father": "george-w-phelps-1799",
+   "mother": "mary-chapman-phelps",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The Chapman genealogy of 1854 lists Lucinda M., born 30 June 1836, among George and Mary’s eight children at Conesville, and the 1850 census shows the family. That she is the Lucinda Phelps who married Loren Hay rests on the name, the age, the middle initial and the birthplace.",
+   "sources": [
+    "src-r18-chapman-phelps",
+    "src-r18-phelps-1850",
+    "src-r18-hay-schultz",
+    "src-r18-hay-1875"
+   ]
+  },
+  {
+   "child": "william-wallace-phelps",
+   "father": "george-w-phelps-1799",
+   "mother": "mary-chapman-phelps",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed in the Chapman genealogy of 1854, and in George’s household in 1850.",
+   "sources": [
+    "src-r18-chapman-phelps",
+    "src-r18-phelps-1850"
+   ]
+  },
+  {
+   "child": "helen-m-phelps",
+   "father": "george-w-phelps-1799",
+   "mother": "mary-chapman-phelps",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed in the Chapman genealogy of 1854, and in George’s household in 1850.",
+   "sources": [
+    "src-r18-chapman-phelps",
+    "src-r18-phelps-1850"
+   ]
+  },
+  {
+   "child": "john-m-phelps",
+   "father": "george-w-phelps-1799",
+   "mother": "mary-chapman-phelps",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed in the Chapman genealogy of 1854.",
+   "sources": [
+    "src-r18-chapman-phelps"
+   ]
+  },
+  {
+   "child": "mary-phelps-1831",
+   "father": "george-w-phelps-1799",
+   "mother": "mary-chapman-phelps",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed in the Chapman genealogy of 1854, and in George’s household in 1850.",
+   "sources": [
+    "src-r18-chapman-phelps",
+    "src-r18-phelps-1850"
+   ]
+  },
+  {
+   "child": "kate-phelps-1833",
+   "father": "george-w-phelps-1799",
+   "mother": "mary-chapman-phelps",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed in the Chapman genealogy of 1854, and in George’s household in 1850.",
+   "sources": [
+    "src-r18-chapman-phelps",
+    "src-r18-phelps-1850"
+   ]
+  },
+  {
+   "child": "george-c-phelps",
+   "father": "george-w-phelps-1799",
+   "mother": "mary-chapman-phelps",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed in the Chapman genealogy of 1854, and in George’s household in 1850.",
+   "sources": [
+    "src-r18-chapman-phelps",
+    "src-r18-phelps-1850"
+   ]
+  },
+  {
+   "child": "abby-ann-phelps",
+   "father": "george-w-phelps-1799",
+   "mother": "mary-chapman-phelps",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed in the Chapman genealogy of 1854, and in George’s household in 1850.",
+   "sources": [
+    "src-r18-chapman-phelps",
+    "src-r18-phelps-1850"
+   ]
+  },
+  {
+   "child": "mary-chapman-phelps",
+   "father": "samuel-chapman-1773",
+   "mother": "rhoda-cowles",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Given in the Chapman genealogy, printed in 1854 while Mary was living.",
+   "sources": [
+    "src-r18-chapman-phelps",
+    "src-r18-chapman-samuel"
+   ]
+  },
+  {
+   "child": "samuel-chapman-1773",
+   "father": "john-chapman-1731",
+   "mother": "esther-dudley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From the Chapman genealogy of 1854. The compiler used the Saybrook records. The original entries have not been read for this archive.",
+   "sources": [
+    "src-r18-chapman-samuel",
+    "src-r18-chapman-john3"
+   ]
+  },
+  {
+   "child": "john-chapman-1731",
+   "father": "john-chapman-1694",
+   "mother": "sarah-jones-chapman",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From the Chapman genealogy of 1854. The compiler used the Saybrook records. The original entries have not been read for this archive.",
+   "sources": [
+    "src-r18-chapman-john3",
+    "src-r18-chapman-john2"
+   ]
+  },
+  {
+   "child": "john-chapman-1694",
+   "father": "nathaniel-chapman-1653",
+   "mother": "mary-collins-chapman",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "From the Chapman genealogy of 1854. The compiler used the Saybrook records. The original entries have not been read for this archive.",
+   "sources": [
+    "src-r18-chapman-john2",
+    "src-r18-chapman-nathaniel"
+   ]
+  },
+  {
+   "child": "nathaniel-chapman-1653",
+   "father": "robert-chapman-saybrook",
+   "mother": "ann-chapman-saybrook",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The genealogy says that Robert, as town clerk, recorded his own marriage and his children’s births. Those entries have not been read for this archive.",
+   "sources": [
+    "src-r18-chapman-nathaniel",
+    "src-r18-chapman-robert"
+   ]
+  },
+  {
+   "child": "john-b-chapman",
+   "father": "samuel-chapman-1773",
+   "mother": "rhoda-cowles",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed in the Chapman genealogy of 1854.",
+   "sources": [
+    "src-r18-chapman-samuel"
+   ]
+  },
+  {
+   "child": "abigail-chapman-1808",
+   "father": "samuel-chapman-1773",
+   "mother": "rhoda-cowles",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed in the Chapman genealogy of 1854.",
+   "sources": [
+    "src-r18-chapman-samuel"
+   ]
+  },
+  {
+   "child": "jesse-chapman-1810",
+   "father": "samuel-chapman-1773",
+   "mother": "rhoda-cowles",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed in the Chapman genealogy of 1854.",
+   "sources": [
+    "src-r18-chapman-samuel"
+   ]
+  },
+  {
+   "child": "kathryn-hubbard-daley",
+   "father": "john-stimpson-hubbard-1930",
+   "mother": "barbara-jean-bright-1930",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named as their child in both parents’ obituaries.",
+   "sources": [
+    "src-obit-john-hubbard-2021",
+    "src-obit-barbara-hubbard-2019"
+   ]
+  },
+  {
+   "child": "deborah-hubbard",
+   "father": "john-stimpson-hubbard-1930",
+   "mother": "barbara-jean-bright-1930",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named as their child in both parents’ obituaries.",
+   "sources": [
+    "src-obit-john-hubbard-2021",
+    "src-obit-barbara-hubbard-2019"
+   ]
+  },
+  {
+   "child": "elizabeth-hubbard-bennett",
+   "father": "john-stimpson-hubbard-1930",
+   "mother": "barbara-jean-bright-1930",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "Named as their child in both parents’ obituaries.",
+   "sources": [
+    "src-obit-john-hubbard-2021",
+    "src-obit-barbara-hubbard-2019"
+   ]
+  },
+  {
+   "child": "mike-bemis",
+   "father": "hugh-raymond-bemis-1935",
+   "mother": "claire-lorrine-boucher",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named in Hugh’s obituary as one of the three children he had with Claire.",
+   "sources": [
+    "src-obit-hugh-bemis-2023"
+   ]
+  },
+  {
+   "child": "greg-bemis",
+   "father": "hugh-raymond-bemis-1935",
+   "mother": "claire-lorrine-boucher",
+   "fatherGrade": "Proven",
+   "motherGrade": "Probable",
+   "why": "Named in Hugh’s obituary as one of the three children he had with Claire.",
+   "sources": [
+    "src-obit-hugh-bemis-2023"
+   ]
+  },
+  {
+   "child": "dylan-bemis",
+   "father": "mike-bemis",
+   "mother": "joanne-bemis",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "First-hand family knowledge. Hugh’s obituary names him as a grandson.",
+   "sources": [
+    "src-r18-owner",
+    "src-obit-hugh-bemis-2023",
+    "src-r18-dylan-notice"
+   ]
+  },
+  {
+   "child": "erik-bemis",
+   "father": "mike-bemis",
+   "mother": "joanne-bemis",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "First-hand family knowledge. Hugh’s obituary names him as a grandson.",
+   "sources": [
+    "src-r18-owner",
+    "src-obit-hugh-bemis-2023",
+    "src-r18-dylan-notice"
+   ]
+  },
+  {
+   "child": "connor-daley",
+   "father": "dan-daley",
+   "mother": "kathryn-hubbard-daley",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "First-hand family knowledge.",
+   "sources": [
+    "src-r18-owner",
+    "src-obit-john-hubbard-2021",
+    "src-obit-barbara-hubbard-2019"
+   ]
+  },
+  {
+   "child": "cameron-daley",
+   "father": "dan-daley",
+   "mother": "kathryn-hubbard-daley",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "First-hand family knowledge.",
+   "sources": [
+    "src-r18-owner",
+    "src-obit-john-hubbard-2021",
+    "src-obit-barbara-hubbard-2019"
+   ]
+  },
+  {
+   "child": "kaeli-bennett",
+   "father": "dave-bennett",
+   "mother": "elizabeth-hubbard-bennett",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "First-hand family knowledge.",
+   "sources": [
+    "src-r18-owner",
+    "src-obit-john-hubbard-2021",
+    "src-obit-barbara-hubbard-2019"
+   ]
+  },
+  {
+   "child": "emma-bemis-cousin",
+   "father": "greg-bemis",
+   "mother": "tara-bemis",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "First-hand family knowledge.",
+   "sources": [
+    "src-r18-owner",
+    "src-obit-hugh-bemis-2023"
+   ]
+  },
+  {
+   "child": "jack-bemis",
+   "father": "greg-bemis",
+   "mother": "tara-bemis",
+   "fatherGrade": "Proven",
+   "motherGrade": "Proven",
+   "why": "First-hand family knowledge.",
+   "sources": [
+    "src-r18-owner",
+    "src-obit-hugh-bemis-2023"
+   ]
+  },
+  {
+   "child": "meaghan-sheehan",
+   "father": null,
+   "mother": "tina-bemis",
+   "fatherGrade": "Unresolved",
+   "motherGrade": "Proven",
+   "why": "First-hand family knowledge. Mike Bemis is Meaghan’s stepfather.",
+   "sources": [
+    "src-r18-owner"
+   ]
+  },
+  {
+   "child": "janice-boucher-rouille",
+   "father": "rene-g-boucher-1906",
+   "mother": "ursula-henrietta-boucher-1909",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named as Claire’s sister in Hugh Bemis’s obituary.",
+   "sources": [
+    "src-obit-hugh-bemis-2023"
+   ]
+  },
+  {
+   "child": "william-jenkins-foote",
+   "father": "harry-ward-foote-1875",
+   "mother": "martha-jenkins-foote",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed in a compiled genealogy and on the Ward cemetery page.",
+   "sources": [
+    "src-r18-foote-report",
+    "src-r11-ward-cemetery"
+   ]
+  },
+  {
+   "child": "mary-foote-moore",
+   "father": "harry-ward-foote-1875",
+   "mother": "martha-jenkins-foote",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed in a compiled genealogy and on the Ward cemetery page.",
+   "sources": [
+    "src-r18-foote-report",
+    "src-r11-ward-cemetery"
+   ]
+  },
+  {
+   "child": "edward-jenkins-foote",
+   "father": "harry-ward-foote-1875",
+   "mother": "martha-jenkins-foote",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed in a compiled genealogy and on the Ward cemetery page.",
+   "sources": [
+    "src-r18-foote-report",
+    "src-r11-ward-cemetery"
+   ]
+  },
+  {
+   "child": "margaret-foote-oppenheimer",
+   "father": "harry-ward-foote-1875",
+   "mother": "martha-jenkins-foote",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Listed in a compiled genealogy and on the Ward cemetery page.",
+   "sources": [
+    "src-r18-foote-report",
+    "src-r11-ward-cemetery"
+   ]
+  },
+  {
+   "child": "mary-foote-painter",
+   "father": null,
+   "mother": "hannah-jane-hubbard-1840",
+   "fatherGrade": "Unresolved",
+   "motherGrade": "Probable",
+   "why": "Listed as Hannah’s daughter on the Ward cemetery page.",
+   "sources": [
+    "src-r11-ward-cemetery"
+   ]
+  },
+  {
+   "child": "joseph-boucher-1914",
+   "father": "louis-boucher-henryville",
+   "mother": "mathilde-lanoue",
+   "fatherGrade": "Probable",
+   "motherGrade": "Proven",
+   "why": "Called a son of the deceased in Mathilde’s burial entry, which calls her the widow of Louis Boucher.",
+   "sources": [
+    "src-r18-mathilde-burial"
+   ]
+  },
+  {
+   "child": "medor-boucher-1914",
+   "father": "louis-boucher-henryville",
+   "mother": "mathilde-lanoue",
+   "fatherGrade": "Probable",
+   "motherGrade": "Proven",
+   "why": "Called a son of the deceased in Mathilde’s burial entry, which calls her the widow of Louis Boucher.",
+   "sources": [
+    "src-r18-mathilde-burial"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "louis-hay",
+   "b": "lucinda-hay",
+   "date": "before 1869",
+   "place": "",
+   "grade": "Proven",
+   "why": "Husband and wife in the 1875 census, and named as the parents of H. Phelps Hay in 1893.",
+   "sources": [
+    "src-r18-hay-1875",
+    "src-r18-hay-schultz"
+   ]
+  },
+  {
+   "a": "j-arch-hay",
+   "b": "lulu-hay",
+   "date": "before 1905",
+   "place": "",
+   "grade": "Proven",
+   "why": "Husband and wife in 1910 and in the 1905 state census index. Two records of their son give her maiden name.",
+   "sources": [
+    "src-r2-hay-1910",
+    "src-r18-george-hay-marriage",
+    "src-r18-george-hay-ss"
+   ]
+  },
+  {
+   "a": "harry-phelps-hay",
+   "b": "amanda-schultz-hay",
+   "date": "15 Aug 1893",
+   "place": "Elgin, Illinois",
+   "grade": "Proven",
+   "why": "Read on the marriage return.",
+   "sources": [
+    "src-r18-hay-schultz"
+   ]
+  },
+  {
+   "a": "george-l-hay",
+   "b": "doris-heath-hay",
+   "date": "4 Jul 1932",
+   "place": "Ulster County, New York",
+   "grade": "Proven",
+   "why": "Marriage index naming his parents.",
+   "sources": [
+    "src-r18-george-hay-marriage"
+   ]
+  },
+  {
+   "a": "james-hay-1799",
+   "b": "eliza-hay-1807",
+   "date": "before 1828",
+   "place": "",
+   "grade": "Proven",
+   "why": "Husband and wife in the 1855 state census.",
+   "sources": [
+    "src-r18-hay-1855"
+   ]
+  },
+  {
+   "a": "daniel-hay-durham",
+   "b": "catharine-rider-hay",
+   "date": "before 1799",
+   "place": "",
+   "grade": "Probable",
+   "why": "Named as parents in the index of James’s baptism.",
+   "sources": [
+    "src-r18-james-hay-baptism"
+   ]
+  },
+  {
+   "a": "george-w-phelps-1799",
+   "b": "mary-chapman-phelps",
+   "date": "17 Mar 1824",
+   "place": "",
+   "grade": "Probable",
+   "why": "Given in the Chapman genealogy of 1854. The 1850 census lists them together.",
+   "sources": [
+    "src-r18-chapman-phelps",
+    "src-r18-phelps-1850"
+   ]
+  },
+  {
+   "a": "samuel-chapman-1773",
+   "b": "rhoda-cowles",
+   "date": "6 Apr 1795",
+   "place": "",
+   "grade": "Probable",
+   "why": "Given in the Chapman genealogy of 1854.",
+   "sources": [
+    "src-r18-chapman-samuel"
+   ]
+  },
+  {
+   "a": "john-chapman-1731",
+   "b": "esther-dudley",
+   "date": "1767",
+   "place": "",
+   "grade": "Probable",
+   "why": "Given in the Chapman genealogy of 1854.",
+   "sources": [
+    "src-r18-chapman-john3"
+   ]
+  },
+  {
+   "a": "john-chapman-1694",
+   "b": "sarah-jones-chapman",
+   "date": "15 Apr 1730",
+   "place": "",
+   "grade": "Probable",
+   "why": "Given in the Chapman genealogy of 1854.",
+   "sources": [
+    "src-r18-chapman-john2"
+   ]
+  },
+  {
+   "a": "nathaniel-chapman-1653",
+   "b": "mary-collins-chapman",
+   "date": "29 Jun 1681",
+   "place": "",
+   "grade": "Probable",
+   "why": "Given in the Chapman genealogy of 1854.",
+   "sources": [
+    "src-r18-chapman-nathaniel"
+   ]
+  },
+  {
+   "a": "robert-chapman-saybrook",
+   "b": "ann-chapman-saybrook",
+   "date": "29 Apr 1642",
+   "place": "Saybrook, Connecticut",
+   "grade": "Probable",
+   "why": "Given in the Chapman genealogy of 1854.",
+   "sources": [
+    "src-r18-chapman-robert"
+   ]
+  },
+  {
+   "a": "mike-bemis",
+   "b": "joanne-bemis",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "First-hand family knowledge: Joanne was Mike’s first wife. Hugh’s obituary calls her a daughter-in-law.",
+   "sources": [
+    "src-r18-owner",
+    "src-obit-hugh-bemis-2023",
+    "src-r18-dylan-notice"
+   ]
+  },
+  {
+   "a": "dan-daley",
+   "b": "kathryn-hubbard-daley",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "First-hand family knowledge, and both Hubbard obituaries.",
+   "sources": [
+    "src-r18-owner",
+    "src-obit-john-hubbard-2021",
+    "src-obit-barbara-hubbard-2019"
+   ]
+  },
+  {
+   "a": "dave-bennett",
+   "b": "elizabeth-hubbard-bennett",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "First-hand family knowledge, and both Hubbard obituaries.",
+   "sources": [
+    "src-r18-owner",
+    "src-obit-john-hubbard-2021",
+    "src-obit-barbara-hubbard-2019"
+   ]
+  },
+  {
+   "a": "greg-bemis",
+   "b": "tara-bemis",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "First-hand family knowledge, and Hugh Bemis’s obituary.",
+   "sources": [
+    "src-r18-owner",
+    "src-obit-hugh-bemis-2023"
+   ]
+  },
+  {
+   "a": "mike-bemis",
+   "b": "tina-bemis",
+   "date": "",
+   "place": "",
+   "grade": "Proven",
+   "why": "First-hand family knowledge, and Hugh Bemis’s obituary.",
+   "sources": [
+    "src-r18-owner",
+    "src-obit-hugh-bemis-2023"
+   ]
+  },
+  {
+   "a": "harry-ward-foote-1875",
+   "b": "martha-jenkins-foote",
+   "date": "22 Jun 1904",
+   "place": "",
+   "grade": "Probable",
+   "why": "Given on the Ward cemetery page and in a compiled genealogy.",
+   "sources": [
+    "src-r11-ward-cemetery",
+    "src-r18-foote-report"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-r18-hay-1855",
+   "type": "other",
+   "date": "June 1855",
+   "year": 1855,
+   "place": "Broome, New York",
+   "people": [
+    "james-hay-1799",
+    "catharine-rider-hay",
+    "eliza-hay-1807"
+   ],
+   "title": "Three generations at Broome",
+   "text": "James Hay’s mother Anna, a widow of 87, was living with him, his wife and three of his children.",
+   "sources": [
+    "src-r18-hay-1855"
+   ],
+   "artifact": "art-r18-hay-1855",
+   "story": true
+  },
+  {
+   "id": "ev-r18-chapman-1635",
+   "type": "other",
+   "date": "Nov 1635",
+   "year": 1635,
+   "place": "Saybrook, Connecticut",
+   "people": [
+    "robert-chapman-saybrook"
+   ],
+   "title": "Robert Chapman comes to Saybrook",
+   "text": "By the family genealogy, he came with the men sent to hold the mouth of the Connecticut River.",
+   "sources": [
+    "src-r18-chapman-robert"
+   ],
+   "artifact": "art-r18-chapman-robert",
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r18-hay-schultz",
+   "title": "Return of the marriage of H. Phelps Hay and Amanda Schultz",
+   "type": "marriage",
+   "date": "15 Aug 1893",
+   "repository": "FamilySearch",
+   "reference": "Kane County, Illinois, marriage returns; image 139 of 1,571",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:9392-9X1H-Q",
+   "level": "original image",
+   "quote": "“Full Name of Groom H Phelps Hay … Place of Birth Durham, Greene Co. N.Y. Father’s Name Loren Hay. Mother’s Maiden Name Lucinda Phelps”",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-hay-1875",
+   "title": "Loren Hay’s household, New York state census, Durham",
+   "type": "census",
+   "date": "June 1875",
+   "repository": "FamilySearch",
+   "reference": "Durham, Greene County; image 390 of 695",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-G5MV-K7Z",
+   "level": "original image",
+   "quote": "Loren Hay 42, born Schoharie; Lucinda, wife, 38; Harry 6, born Albany; Fredrick 3, born Greene; Kate 1.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-hay-1880",
+   "title": "Hay household, 1880 census, Durham",
+   "type": "census",
+   "date": "June 1880",
+   "repository": "FamilySearch",
+   "reference": "Durham, Greene County; image 442 of 706. The page is very faint, so this follows the index",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33SQ-GYBK-KQZ",
+   "level": "original image",
+   "quote": "Louis Hay 48; Lucinda 44; Harry 11; Fred 9; Kate 7; Arch 4.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-hay-1850",
+   "title": "James Hay’s household, 1850 census, Conesville",
+   "type": "census",
+   "date": "Oct 1850",
+   "repository": "FamilySearch",
+   "reference": "Conesville, Schoharie County; image 29, lines 25–33",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6QQ9-993",
+   "level": "original image",
+   "quote": "James Hay 51, farmer, $5000; Eliza 43; Daniel N 23; Samuel S 21; Lorin 18; Cemantha 16; Smith 14; Mary C 12; Martha A 8.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-hay-1855",
+   "title": "James Hay’s household, New York state census, Broome",
+   "type": "census",
+   "date": "June 1855",
+   "repository": "FamilySearch",
+   "reference": "Broome, Schoharie County, election district 3; image 6 of 12, lines 32–40",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:33S7-LBLJ-DPC",
+   "level": "original image",
+   "quote": "James Hay 56, born Schoharie; Eliz, wife, 47, born Greene; Anna C, 87, mother, born Dutchess, widowed; Smith, Mary C and Martha A, children. Next door: Samuel S Hay 25 and his wife Emma.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-james-hay-baptism",
+   "title": "Baptism of James Hay",
+   "type": "index",
+   "date": "3 Nov 1799",
+   "repository": "FamilySearch",
+   "reference": "New York, Births and Christenings, 1640–1962; index entry only",
+   "url": "https://www.familysearch.org/en/search/record/results",
+   "level": "index",
+   "quote": "James Hay, christened 3 November 1799 at Durham, Greene County; parents Daniel Hay and Catharine Rider.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-loren-death",
+   "title": "Death of Loren Hay",
+   "type": "index",
+   "date": "28 May 1890",
+   "repository": "FamilySearch",
+   "reference": "New York, State Death Index, 1880–1956; index entry only",
+   "url": "https://www.familysearch.org/en/search/record/results",
+   "level": "index",
+   "quote": "Loren Hay, died 28 May 1890 at Freehold, Greene County.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-loren-veteran",
+   "title": "Loren Hay in the 1890 census of Union veterans and widows",
+   "type": "index",
+   "date": "June 1890",
+   "repository": "FamilySearch",
+   "reference": "Durham, Greene County; index entry only",
+   "url": "https://www.familysearch.org/en/search/record/results",
+   "level": "index",
+   "quote": "Loren Hay; wife Lucinda A.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-lucinda-estate",
+   "title": "Lucinda M. Hay in the general index to surrogate’s records",
+   "type": "probate index",
+   "date": "died 26 May 1903",
+   "repository": "FamilySearch",
+   "reference": "Greene County, New York, general index A–Z, 1800–1930, H, p. 186; film 5512765, image 191; packet no. 4723",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-899K-TWWZ",
+   "level": "original image",
+   "quote": "“Lucinda M. Hay 1903 May 26”. Letters of administration, no will.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-smith-will",
+   "title": "Will of Smith Hay of Catskill",
+   "type": "will",
+   "date": "14 Dec 1909, proved 20 Sep 1917",
+   "repository": "FamilySearch",
+   "reference": "Greene County, New York, wills, book W, p. 173; film 5533616, image 588",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99T-6KXY",
+   "level": "original image",
+   "quote": "Leaves his estate to his wife Rachel, his daughter Elvie Hay Davis, her husband and their daughter, and mentions “my deceased son Etherige S. Hay”. No brothers or nephews are named.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-smith-index",
+   "title": "Smith Hay in the general index to surrogate’s records",
+   "type": "probate index",
+   "date": "died Sep 1916",
+   "repository": "FamilySearch",
+   "reference": "Greene County, New York, general index A–Z, 1800–1930, H, p. 193; film 5512765, image 198",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L99K-TWWT",
+   "level": "original image",
+   "quote": "“Smith Hay 1916 Sept”; will book W, page 173.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-george-hay-marriage",
+   "title": "Marriage of George L. Hay and Doris C. Heath",
+   "type": "index",
+   "date": "4 Jul 1932",
+   "repository": "FamilySearch",
+   "reference": "New York, County Marriages; Ulster County; index entry only",
+   "url": "https://www.familysearch.org/en/search/record/results",
+   "level": "index",
+   "quote": "Groom’s parents: John A. Hay and Lulu Lamb.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-george-hay-ss",
+   "title": "Federal index entry for George Lamb Hay",
+   "type": "index",
+   "date": "1908–1988",
+   "repository": "FamilySearch",
+   "reference": "Numerical Identification Files; index entry only",
+   "url": "https://www.familysearch.org/en/search/record/results",
+   "level": "index",
+   "quote": "George Lamb Hay, born 24 June 1908 at Catskill, died 19 March 1988; parents John A. Hay and Lulu V. Lamb.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-arch-ss",
+   "title": "Federal index entry for John Arch Hay",
+   "type": "index",
+   "date": "3 Jun 1876",
+   "repository": "FamilySearch",
+   "reference": "Numerical Identification Files; index entry only",
+   "url": "https://www.familysearch.org/en/search/record/results",
+   "level": "index",
+   "quote": "John Arch Hay, born 3 June 1876 at Durham, New York.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-lamb-1900",
+   "title": "George Lamb’s household, 1900 census, Cornwall",
+   "type": "index",
+   "date": "June 1900",
+   "repository": "FamilySearch",
+   "reference": "Cornwall-on-Hudson, Orange County; index entry only",
+   "url": "https://www.familysearch.org/en/search/record/results",
+   "level": "index",
+   "quote": "George Lamb, born May 1846; wife Mary E.; daughter Lula, born June 1882; other children Warren, Edward, Clarence and Carrie.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-hay-shared-tree",
+   "title": "Shared family tree: Lorin Hay, James A. Hay, George Washington Phelps",
+   "type": "website",
+   "date": "read 2026",
+   "repository": "FamilySearch Family Tree",
+   "reference": "Profiles LX1V-Q64, K2QL-CR7, LQR7-87K",
+   "url": "https://www.familysearch.org/en/tree/person/details/LX1V-Q64",
+   "level": "user-submitted tree",
+   "quote": "Summary: James A. Hay married Eliza Brand; George W. Phelps was the son of Othniel Phelps and Polly Fero. Used only for clues.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-phelps-1850",
+   "title": "The Phelps families of Conesville, 1850 census",
+   "type": "census",
+   "date": "Sept 1850",
+   "repository": "FamilySearch",
+   "reference": "Conesville, Schoharie County; image 2, lines 14–25",
+   "url": "https://www.familysearch.org/ark:/61903/3:1:S3HT-6QQ9-MJ1",
+   "level": "original image",
+   "quote": "Othniel Phelps 74, farmer, and Hannah 65. Next door: George W. Phelps 51, farmer; Mary 50; Hellen 22; Wallace 25; Mary 18; Catharine M 16; Lucinda M 13; George C 12; Abby A 9.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-chapman-phelps",
+   "title": "The Chapman Family (1854): Mary C. Chapman and George Phelps",
+   "type": "book",
+   "date": "1854",
+   "repository": "Internet Archive",
+   "reference": "F. W. Chapman, The Chapman Family, Hartford 1854, p. 233, no. 2830",
+   "url": "https://archive.org/details/chapmanfamilyord00chap",
+   "level": "published book",
+   "quote": "“Mary C. Chapman, daughter of Samuel Chapman, born February 5, 1801, was married, March 17, 1824, to George Phelps, by whom she had eight children. Residence, Conesville, New York.” The children include Lucinda M., born June 30, 1836.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-chapman-samuel",
+   "title": "The Chapman Family (1854): Samuel Chapman of Windham, New York",
+   "type": "book",
+   "date": "1854",
+   "repository": "Internet Archive",
+   "reference": "F. W. Chapman, The Chapman Family, Hartford 1854, no. 2611",
+   "url": "https://archive.org/details/chapmanfamilyord00chap",
+   "level": "published book",
+   "quote": "“Samuel Chapman, son of John Chapman, born at Say-Brook, January, 1773, has been married four times: 1, to Rhoda Cowles, April 6, 1795 …”",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-chapman-john3",
+   "title": "The Chapman Family (1854): John Chapman and Esther Dudley",
+   "type": "book",
+   "date": "1854",
+   "repository": "Internet Archive",
+   "reference": "F. W. Chapman, The Chapman Family, Hartford 1854, p. 195, no. 2552",
+   "url": "https://archive.org/details/chapmanfamilyord00chap",
+   "level": "published book",
+   "quote": "“John Chapman, son of John Chapman, born April 28, 1731, married Esther Dudley, in the year 1767.” They lived in the ferry district of Saybrook.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-chapman-john2",
+   "title": "The Chapman Family (1854): John Chapman and Sarah Jones",
+   "type": "book",
+   "date": "1854",
+   "repository": "Internet Archive",
+   "reference": "F. W. Chapman, The Chapman Family, Hartford 1854, pp. 192–193, no. 2537",
+   "url": "https://archive.org/details/chapmanfamilyord00chap",
+   "level": "published book",
+   "quote": "“John Chapman, son of Deacon Nathanael Chapman, born May 18, 1694, married Sarah Jones, April 15, 1730.”",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-chapman-nathaniel",
+   "title": "The Chapman Family (1854): Deacon Nathaniel Chapman",
+   "type": "book",
+   "date": "1854",
+   "repository": "Internet Archive",
+   "reference": "F. W. Chapman, The Chapman Family, Hartford 1854, from p. 189, no. 5",
+   "url": "https://archive.org/details/chapmanfamilyord00chap",
+   "level": "published book",
+   "quote": "Born 16 February 1653; married Mary Collins of Guilford 29 June 1681; died 5 April 1726. A deacon at Saybrook, he sat in the General Court at 24 sessions.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-chapman-robert",
+   "title": "The Chapman Family (1854): Robert Chapman, the first settler",
+   "type": "book",
+   "date": "1854",
+   "repository": "Internet Archive",
+   "reference": "F. W. Chapman, The Chapman Family, Hartford 1854, p. 37",
+   "url": "https://archive.org/details/chapmanfamilyord00chap",
+   "level": "published book",
+   "quote": "“Robert Chapman, the first settler, who came from Hull, in England, to Boston, in August, 1635, and in the month of November, to Say-Brook, married Ann Blith, April 29th, 1642.” A note adds: “Probably this should be Bliss.”",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-owner",
+   "title": "Family knowledge supplied by Maxwell Hubbard: aunts, uncles and cousins",
+   "type": "family testimony",
+   "date": "30 Dec 2026",
+   "repository": "This archive",
+   "reference": "Message to the researcher",
+   "url": "",
+   "level": "testimony",
+   "quote": "",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-dylan-notice",
+   "title": "Newspaper obituary of Dylan Bemis",
+   "type": "obituary",
+   "date": "2015",
+   "repository": "Legacy.com, Burlington Free Press",
+   "reference": "Seen only as a search-engine summary; the page refuses automated reading",
+   "url": "https://www.legacy.com/obituaries/burlingtonfreepress/obituary.aspx?pid=174976852",
+   "level": "search summary",
+   "quote": "Summary: gives his parents as Michael and Joanne Bemis and his brother as Erik.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-foote-report",
+   "title": "Descendants of Nathaniel Foote",
+   "type": "website",
+   "date": "2020",
+   "repository": "Sumner–Olson family history site",
+   "reference": "Report in PDF form",
+   "url": "https://olsonsumner.wordpress.com/wp-content/uploads/2020/06/nathaniel-foote-descendant-report.pdf",
+   "level": "compiled genealogy",
+   "quote": "Summary: lists Harry Ward Foote, his wife Martha and their four children, with dates.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-mary-foote-papers",
+   "title": "Mary Foote papers, YCAL MSS 607",
+   "type": "website",
+   "date": "finding aid read 2026",
+   "repository": "Beinecke Library, Yale University",
+   "reference": "Finding aid, folders “Furniture appraisal” and “List of things in storage at Smedley’s”",
+   "url": "https://ead-pdfs.library.yale.edu/1689.pdf",
+   "level": "archive finding aid",
+   "quote": "Summary: papers of the painter Mary Foote, including a furniture appraisal and a list of things in storage.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-yale-gallery",
+   "title": "Guilford-type chests in the Yale University Art Gallery",
+   "type": "website",
+   "date": "read 2026",
+   "repository": "Yale University Art Gallery",
+   "reference": "Objects 1887.5, 1887.6, 1930.2192, 1930.2262, 1930.2265, 1930.2271, 1930.2765 and 1950.68",
+   "url": "https://artgallery.yale.edu/collections/objects/434",
+   "level": "museum catalogue",
+   "quote": "Summary: none of the eight descriptions names Hubbard, Foote, Jenkins or Linsley.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r18-mathilde-burial",
+   "title": "Burial of Mathilde Lanoue",
+   "type": "burial",
+   "date": "22 Jun 1914",
+   "repository": "Bibliothèque et Archives nationales du Québec",
+   "reference": "Fonds CE604,S7, register of 1914, folio 6, S. 8",
+   "url": "https://collections.banq.qc.ca/ark:/52327/3914475",
+   "level": "original image",
+   "quote": "“Le vingt-deux juin mil neuf cent quatorze … avons inhumé dans le cimetière de cette paroisse le corps de Mathilda Lanoue, veuve de Louis Boucher, décédée la surveille, à l’âge de soixante-dix-neuf ans”",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r18-hay-marriage",
+   "file": "hay-phelps-marriage-1893.jpg",
+   "title": "The record that named Lucinda Phelps",
+   "date": "15 Aug 1893",
+   "reference": "Kane County, Illinois, marriage returns; image 139 of 1,571",
+   "imageNumber": "9392-9X1H-Q",
+   "summary": "The marriage return of the Hays’ eldest son, a teacher in Illinois.",
+   "facts": [
+    "Father: Loren Hay",
+    "Mother’s maiden name: Lucinda Phelps",
+    "Born at Durham, Greene County, New York"
+   ],
+   "transcription": "“Full Name of Groom H Phelps Hay … Place of Birth Durham, Greene Co. N.Y. Father’s Name Loren Hay. Mother’s Maiden Name Lucinda Phelps”",
+   "translation": null,
+   "people": [
+    "harry-phelps-hay",
+    "louis-hay",
+    "lucinda-hay",
+    "amanda-schultz-hay"
+   ],
+   "place": "Elgin, Illinois",
+   "source": "src-r18-hay-schultz",
+   "related": []
+  },
+  {
+   "id": "art-r18-hay-1875",
+   "file": "hay-durham-1875.jpg",
+   "title": "Loren and Lucinda Hay at Durham, 1875",
+   "date": "June 1875",
+   "reference": "Durham, Greene County; image 390 of 695",
+   "imageNumber": "33SQ-G5MV-K7Z",
+   "summary": "Five lines from the state census, a year before Arch was born.",
+   "facts": [
+    "Loren, 42, born in Schoharie County",
+    "Children Harry, Fredrick and Kate"
+   ],
+   "transcription": "Loren Hay 42, born Schoharie; Lucinda, wife, 38; Harry 6, born Albany; Fredrick 3, born Greene; Kate 1.",
+   "translation": null,
+   "people": [
+    "louis-hay",
+    "lucinda-hay",
+    "harry-phelps-hay",
+    "fred-hay-1872",
+    "kate-hay-1874"
+   ],
+   "place": "Durham, New York",
+   "source": "src-r18-hay-1875",
+   "related": []
+  },
+  {
+   "id": "art-r18-hay-1850",
+   "file": "hay-conesville-1850.jpg",
+   "title": "Lorin Hay on his father’s farm, 1850",
+   "date": "Oct 1850",
+   "reference": "Conesville, Schoharie County; image 29, lines 25–33",
+   "imageNumber": "S3HT-6QQ9-993",
+   "summary": "James and Eliza Hay with seven young people. Lorin is 18 and called a farmer.",
+   "facts": [
+    "The farm was worth $5,000",
+    "This census does not state relationships"
+   ],
+   "transcription": "James Hay 51, farmer, $5000; Eliza 43; Daniel N 23; Samuel S 21; Lorin 18; Cemantha 16; Smith 14; Mary C 12; Martha A 8.",
+   "translation": null,
+   "people": [
+    "james-hay-1799",
+    "eliza-hay-1807",
+    "louis-hay",
+    "smith-hay"
+   ],
+   "place": "Conesville, New York",
+   "source": "src-r18-hay-1850",
+   "related": []
+  },
+  {
+   "id": "art-r18-hay-1855",
+   "file": "hay-broome-1855.jpg",
+   "title": "Three generations in one house, 1855",
+   "date": "June 1855",
+   "reference": "Broome, Schoharie County, election district 3; image 6 of 12, lines 32–40",
+   "imageNumber": "33S7-LBLJ-DPC",
+   "summary": "James Hay with his wife, his children and his mother Anna, who was 87 and born in Dutchess County.",
+   "facts": [
+    "“Anna C Hay, 87, mother”",
+    "Son Samuel is next door"
+   ],
+   "transcription": "James Hay 56, born Schoharie; Eliz, wife, 47, born Greene; Anna C, 87, mother, born Dutchess, widowed; Smith, Mary C and Martha A, children. Next door: Samuel S Hay 25 and his wife Emma.",
+   "translation": null,
+   "people": [
+    "james-hay-1799",
+    "eliza-hay-1807",
+    "catharine-rider-hay",
+    "samuel-s-hay",
+    "smith-hay"
+   ],
+   "place": "Broome, New York",
+   "source": "src-r18-hay-1855",
+   "related": []
+  },
+  {
+   "id": "art-r18-phelps-1850",
+   "file": "phelps-conesville-1850.jpg",
+   "title": "Lucinda Phelps at thirteen, 1850",
+   "date": "Sept 1850",
+   "reference": "Conesville, Schoharie County; image 2, lines 14–25",
+   "imageNumber": "S3HT-6QQ9-MJ1",
+   "summary": "George and Mary Phelps with seven of their children. Othniel Phelps, 74, is in the house before.",
+   "facts": [
+    "Lucinda M., 13, was at school",
+    "The children match a family list printed in 1854"
+   ],
+   "transcription": "Othniel Phelps 74, farmer, and Hannah 65. Next door: George W. Phelps 51, farmer; Mary 50; Hellen 22; Wallace 25; Mary 18; Catharine M 16; Lucinda M 13; George C 12; Abby A 9.",
+   "translation": null,
+   "people": [
+    "george-w-phelps-1799",
+    "mary-chapman-phelps",
+    "lucinda-hay"
+   ],
+   "place": "Conesville, New York",
+   "source": "src-r18-phelps-1850",
+   "related": []
+  },
+  {
+   "id": "art-r18-chapman-phelps",
+   "file": "chapman-mary-phelps-1854.jpg",
+   "title": "Lucinda in the Chapman genealogy",
+   "date": "1854",
+   "reference": "F. W. Chapman, The Chapman Family, Hartford 1854, p. 233, no. 2830",
+   "imageNumber": "",
+   "summary": "Page 233 gives Mary Chapman’s marriage to George Phelps and the birth dates of their eight children.",
+   "facts": [
+    "Married 17 March 1824",
+    "Lucinda M. born 30 June 1836"
+   ],
+   "transcription": "“Mary C. Chapman, daughter of Samuel Chapman, born February 5, 1801, was married, March 17, 1824, to George Phelps, by whom she had eight children. Residence, Conesville, New York.” The children include Lucinda M., born June 30, 1836.",
+   "translation": null,
+   "people": [
+    "mary-chapman-phelps",
+    "george-w-phelps-1799",
+    "lucinda-hay",
+    "john-b-chapman"
+   ],
+   "place": "Conesville, New York",
+   "source": "src-r18-chapman-phelps",
+   "related": []
+  },
+  {
+   "id": "art-r18-chapman-robert",
+   "file": "chapman-robert-first-settler.jpg",
+   "title": "Robert Chapman, the first settler",
+   "date": "1854",
+   "reference": "F. W. Chapman, The Chapman Family, Hartford 1854, p. 37",
+   "imageNumber": "",
+   "summary": "The first page of descendants in the Chapman genealogy. Someone has pencilled page numbers beside Nathaniel and Sarah.",
+   "facts": [
+    "Said to have come from Hull, England",
+    "Nathaniel born 16 February 1653"
+   ],
+   "transcription": "“Robert Chapman, the first settler, who came from Hull, in England, to Boston, in August, 1635, and in the month of November, to Say-Brook, married Ann Blith, April 29th, 1642.” A note adds: “Probably this should be Bliss.”",
+   "translation": null,
+   "people": [
+    "robert-chapman-saybrook",
+    "ann-chapman-saybrook",
+    "nathaniel-chapman-1653"
+   ],
+   "place": "Saybrook, Connecticut",
+   "source": "src-r18-chapman-robert",
+   "related": []
+  },
+  {
+   "id": "art-r18-mathilde",
+   "file": "lanoue-mathilde-burial-1914.jpg",
+   "title": "The burial of Mathilde Lanoue",
+   "date": "22 Jun 1914",
+   "reference": "Fonds CE604,S7, register of 1914, folio 6, S. 8",
+   "imageNumber": "",
+   "summary": "Her sons Joseph and Médor signed the register. She had been a widow for more than forty years.",
+   "facts": [
+    "Died two days before the burial",
+    "Aged 79, says the priest"
+   ],
+   "transcription": "“Le vingt-deux juin mil neuf cent quatorze … avons inhumé dans le cimetière de cette paroisse le corps de Mathilda Lanoue, veuve de Louis Boucher, décédée la surveille, à l’âge de soixante-dix-neuf ans”",
+   "translation": "On the twenty-second of June nineteen hundred and fourteen we buried in the cemetery of this parish the body of Mathilda Lanoue, widow of Louis Boucher, who died two days ago, aged seventy-nine.",
+   "people": [
+    "mathilde-lanoue",
+    "louis-boucher-henryville",
+    "joseph-boucher-1914",
+    "medor-boucher-1914"
+   ],
+   "place": "Henryville, Quebec, Canada",
+   "source": "src-r18-mathilde-burial",
+   "related": []
+  }
+ ],
+ "leads": [
+  {
+   "id": "lead-r18-lamb",
+   "child": "lulu-hay",
+   "role": "other",
+   "name": "George Lamb and Mary E. Lamb",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "The 1900 census at Cornwall-on-Hudson has Lula Lamb, born June 1882, with these parents. Lulu Hay was born on 27 June 1882.",
+   "caution": "The match rests on a name and a month of birth. Nothing seen yet puts the Cornwall girl in Catskill.",
+   "settle": "The Hay–Lamb marriage, about 1903, or Lulu’s death certificate of 1967.",
+   "sources": [
+    "src-r18-lamb-1900",
+    "src-r18-george-hay-marriage",
+    "src-r2-hay-graves"
+   ]
+  },
+  {
+   "id": "lead-r18-brand",
+   "child": "eliza-hay-1807",
+   "role": "other",
+   "name": "Brand as her maiden name",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "Shared trees call James Hay’s wife Eliza Brand. Brands lived at Conesville.",
+   "caution": "No record has been seen that gives her maiden name.",
+   "settle": "A death record of one of her children, or a Brand will naming her.",
+   "sources": [
+    "src-r18-hay-shared-tree"
+   ]
+  },
+  {
+   "id": "lead-r18-othniel",
+   "child": "george-w-phelps-1799",
+   "role": "other",
+   "name": "Othniel Phelps",
+   "dates": "",
+   "grade": "Possible",
+   "claim": "Othniel, 74, was in the next house in 1850, and shared trees make him George’s father.",
+   "caution": "Living next door is not proof. The Phelps genealogy of 1899 was searched for Conesville and for this Othniel, and the family was not found.",
+   "settle": "Othniel’s will or estate papers in Schoharie County, about 1856.",
+   "sources": [
+    "src-r18-phelps-1850",
+    "src-r18-hay-shared-tree"
+   ]
+  },
+  {
+   "id": "lead-r18-chest-widow",
+   "child": "harry-ward-foote-1875",
+   "role": "other",
+   "name": "The chest in his widow’s estate",
+   "dates": "",
+   "grade": "Unresolved",
+   "claim": "Martha Foote lived until 1973, so the chest may have stayed with her and passed to one of the children.",
+   "caution": "No will or inventory of either has been seen. This is only the most natural path.",
+   "settle": "New Haven Probate Court: the estates of Harry Ward Foote (1942) and Martha J. Foote (1973).",
+   "sources": [
+    "src-r18-foote-report",
+    "src-r11-ward-cemetery"
+   ]
+  },
+  {
+   "id": "lead-r18-chest-yale",
+   "child": "harry-ward-foote-1875",
+   "role": "other",
+   "name": "The chest at Yale",
+   "dates": "",
+   "grade": "Unresolved",
+   "claim": "Harry taught at Yale, and his sister’s papers went to the library there. A gift of the chest is possible.",
+   "caution": "The gallery’s eight Guilford-type chests and cupboards on its website do not mention the family. The Yale-wide catalogue could not be searched, because it blocks automated visits.",
+   "settle": "The gallery’s gift files, and the “Furniture appraisal” folder in the Mary Foote papers.",
+   "sources": [
+    "src-r18-yale-gallery",
+    "src-r18-mary-foote-papers"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Conesville, New York",
+   "lat": 42.38,
+   "lon": -74.35
+  },
+  {
+   "name": "Broome, New York",
+   "lat": 42.5,
+   "lon": -74.28
+  },
+  {
+   "name": "Freehold, New York",
+   "lat": 42.36,
+   "lon": -74.05
+  },
+  {
+   "name": "Schoharie County, New York",
+   "lat": 42.59,
+   "lon": -74.44
+  },
+  {
+   "name": "Greene County, New York",
+   "lat": 42.28,
+   "lon": -74.13
+  },
+  {
+   "name": "Dutchess County, New York",
+   "lat": 41.76,
+   "lon": -73.74
+  },
+  {
+   "name": "Ulster County, New York",
+   "lat": 41.89,
+   "lon": -74.26
+  },
+  {
+   "name": "Saybrook, Connecticut",
+   "lat": 41.29,
+   "lon": -72.38
+  },
+  {
+   "name": "Elgin, Illinois",
+   "lat": 42.04,
+   "lon": -88.28
+  },
+  {
+   "name": "Roselle, Illinois",
+   "lat": 41.98,
+   "lon": -88.08
+  }
+ ],
+ "openSlots": [
+  {
+   "person": "eliza-hay-1807",
+   "missing": "father and mother",
+   "nextRecord": "A Brand or other will in Greene or Schoharie County that names Eliza Hay."
+  },
+  {
+   "person": "daniel-hay-durham",
+   "missing": "father and mother",
+   "nextRecord": "The register behind the 1799 baptism at Durham, and his probate in Greene or Schoharie County."
+  },
+  {
+   "person": "catharine-rider-hay",
+   "missing": "father and mother",
+   "nextRecord": "Dutch Reformed and Lutheran baptisms in Dutchess County, about 1768."
+  },
+  {
+   "person": "george-w-phelps-1799",
+   "missing": "father and mother",
+   "nextRecord": "Othniel Phelps’s estate in Schoharie County, about 1856."
+  },
+  {
+   "person": "rhoda-cowles",
+   "missing": "father and mother",
+   "nextRecord": "Cowles families of Connecticut and Greene County, before 1795."
+  },
+  {
+   "person": "esther-dudley",
+   "missing": "father and mother",
+   "nextRecord": "Guilford and Saybrook vital records, about 1745."
+  },
+  {
+   "person": "mary-collins-chapman",
+   "missing": "father and mother",
+   "nextRecord": "Guilford vital records and the Collins estates, before 1681."
+  },
+  {
+   "person": "sarah-jones-chapman",
+   "missing": "father and mother",
+   "nextRecord": "Saybrook vital records, about 1705."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "Is there a will for Harry Ward Foote?",
+   "checked": "FamilySearch catalog: the New Haven probate volumes online stop at 1916. Web searches for his and Martha’s estates. FamilySearch full-text search was not working, so it could not be used.",
+   "result": "Not found online",
+   "detail": "His estate (1942) and his widow Martha’s (1973) would be at the New Haven Probate Court."
+  },
+  {
+   "question": "Was the Hubbard Chest given to Yale?",
+   "checked": "Yale University Art Gallery web pages for eight Guilford-type chests and cupboards; Metropolitan Museum pages; Connecticut Museum of Culture and History; recent Christie’s and Bonhams sales",
+   "result": "No sign of it",
+   "detail": "None names Hubbard, Foote, Jenkins or Linsley. The Yale-wide catalogue (LUX) blocks automated visits and was not searched."
+  },
+  {
+   "question": "Who were the parents of J. Arch Hay’s father?",
+   "checked": "1850 census of Conesville, 1855 census of Broome and 1875 census of Durham read on the image; index of the 1799 baptism; Greene County wills index, letter H, images 171, 176, 182, 184, 185, 188, 190, 191 and 198",
+   "result": "James and Eliza Hay, probably",
+   "detail": "Lucinda Hay’s estate packet, no. 4723, is not among the filmed packets, which stop at no. 4415 for the letter H."
+  },
+  {
+   "question": "Does the Phelps genealogy of 1899 have George W. Phelps of Conesville?",
+   "checked": "Both volumes, text search for Conesville, Loren or Lorin Hay, Othniel and Schoharie",
+   "result": "Not found",
+   "detail": "Several other men called Othniel Phelps are listed, none at Conesville."
+  },
+  {
+   "question": "Where did J. Arch Hay marry Lulu Lamb?",
+   "checked": "FamilySearch records, Hay with spouse Lamb, New York, 1900–1906, first page of results",
+   "result": "Not found",
+   "detail": "The marriage was before 1905."
+  },
+  {
+   "question": "Did Smith Hay’s will name his brothers’ children?",
+   "checked": "Greene County wills, book W, p. 173, read on the image",
+   "result": "No",
+   "detail": "It names only his wife, daughter, son-in-law, granddaughter and late son."
+  }
+ ]
+}

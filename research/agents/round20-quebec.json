@@ -1,0 +1,4137 @@
+{
+ "people": [
+  {
+   "id": "francois-peloquin-1721",
+   "name": "François Péloquin",
+   "sex": "M",
+   "birth": {
+    "date": "2 Jun 1721",
+    "place": "Île-Dupas, Quebec, Canada"
+   },
+   "death": {
+    "date": "buried 10 Jan 1756",
+    "place": "Sorel, Quebec, Canada"
+   },
+   "marriedDate": "17 May 1745",
+   "marriedPlace": "Sorel, Quebec, Canada",
+   "spouseId": "marie-anne-lavallee",
+   "note": "",
+   "gen": 9
+  },
+  {
+   "id": "marie-anne-lavallee",
+   "name": "Marie-Anne Lavallée",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "17 May 1745",
+   "marriedPlace": "Sorel, Quebec, Canada",
+   "spouseId": "francois-peloquin-1721",
+   "note": "Remarried 18 Apr 1757 at Sorel to Michel Gautier.",
+   "gen": 9
+  },
+  {
+   "id": "felix-peloquin-1700",
+   "name": "Félix Péloquin",
+   "sex": "M",
+   "birth": {
+    "date": "about 1700",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "1720",
+   "marriedPlace": "",
+   "spouseId": "marie-pelletier-1697",
+   "note": "",
+   "gen": 10
+  },
+  {
+   "id": "marie-pelletier-1697",
+   "name": "Marie Pelletier",
+   "sex": "F",
+   "birth": {
+    "date": "about 1697",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 2 Feb 1770",
+    "place": "Sorel, Quebec, Canada"
+   },
+   "marriedDate": "1720",
+   "marriedPlace": "",
+   "spouseId": "felix-peloquin-1700",
+   "note": "",
+   "gen": 10
+  },
+  {
+   "id": "francois-peloquin-credit",
+   "name": "François Péloquin dit Crédit",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "20 Jul 1699",
+   "marriedPlace": "Trois-Rivières, Quebec, Canada",
+   "spouseId": "marie-niquet",
+   "note": "Soldier. Couillard-Després gives his burial as 13 Jul 1727 at Saint-Ours.",
+   "gen": 11
+  },
+  {
+   "id": "marie-niquet",
+   "name": "Marie Niquet",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 29 Nov 1706",
+    "place": "Trois-Rivières, Quebec, Canada"
+   },
+   "marriedDate": "20 Jul 1699",
+   "marriedPlace": "Trois-Rivières, Quebec, Canada",
+   "spouseId": "francois-peloquin-credit",
+   "note": "Widow of Dominique Jutras.",
+   "gen": 11
+  },
+  {
+   "id": "pierre-rene-niquet",
+   "name": "Pierre-René Niquet",
+   "sex": "M",
+   "birth": {
+    "date": "about 1642",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 22 Oct 1722",
+    "place": "Saint-François-du-Lac, Quebec, Canada"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "francoise-lemoine",
+   "note": "Burial from vol. 6 p. 149, read in the text layer only.",
+   "gen": 12
+  },
+  {
+   "id": "francoise-lemoine",
+   "name": "Françoise Lemoine",
+   "sex": "F",
+   "birth": {
+    "date": "about 1644",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "pierre-rene-niquet",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "jean-lavallee-1674",
+   "name": "Jean Lavallée",
+   "sex": "M",
+   "birth": {
+    "date": "14 Feb 1674",
+    "place": "Sorel, Quebec, Canada"
+   },
+   "death": {
+    "date": "buried 31 Dec 1743",
+    "place": "Sorel, Quebec, Canada"
+   },
+   "marriedDate": "9 Nov 1702",
+   "marriedPlace": "Saint-François-du-Lac, Quebec, Canada",
+   "spouseId": "jeanne-hus",
+   "note": "",
+   "gen": 10
+  },
+  {
+   "id": "jeanne-hus",
+   "name": "Jeanne-Catherine Hus",
+   "sex": "F",
+   "birth": {
+    "date": "about 1680",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 3 Jan 1744",
+    "place": "Sorel, Quebec, Canada"
+   },
+   "marriedDate": "9 Nov 1702",
+   "marriedPlace": "Saint-François-du-Lac, Quebec, Canada",
+   "spouseId": "jean-lavallee-1674",
+   "note": "Vol. 1 has a Catherine Hus baptised 6 May 1680 at Sorel in this family.",
+   "gen": 10
+  },
+  {
+   "id": "jean-lavallee-1652",
+   "name": "Jean Lavallée",
+   "sex": "M",
+   "birth": {
+    "date": "about 1652",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "about 1672",
+   "marriedPlace": "",
+   "spouseId": "marguerite-dusson",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "marguerite-dusson",
+   "name": "Marguerite Dusson (or Bisson)",
+   "sex": "F",
+   "birth": {
+    "date": "about 1656",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "about 1672",
+   "marriedPlace": "",
+   "spouseId": "jean-lavallee-1652",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "paul-hus",
+   "name": "Paul Hus",
+   "sex": "M",
+   "birth": {
+    "date": "about 1643",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "jeanne-baillargeon",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "jeanne-baillargeon",
+   "name": "Jeanne Baillargeon",
+   "sex": "F",
+   "birth": {
+    "date": "about 1655",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "paul-hus",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "mathurin-baillargeon",
+   "name": "Mathurin Baillargeon",
+   "sex": "M",
+   "birth": {
+    "date": "about 1626",
+    "place": "Auberry, Angoumois, France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "7 Aug 1650",
+   "marriedPlace": "",
+   "spouseId": "marie-metayer",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "marie-metayer",
+   "name": "Marie Métayer",
+   "sex": "F",
+   "birth": {
+    "date": "about 1636",
+    "place": "Longère, Poitou, France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "7 Aug 1650",
+   "marriedPlace": "",
+   "spouseId": "mathurin-baillargeon",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "thomas-baillargeon",
+   "name": "Thomas Baillargeon",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "marie-mignot-baillargeon",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "marie-mignot-baillargeon",
+   "name": "Marie Mignot",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "thomas-baillargeon",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "etienne-metayer",
+   "name": "Étienne Métayer",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "jeanne-robineau",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "jeanne-robineau",
+   "name": "Jeanne Robineau",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "etienne-metayer",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "francois-pelletier-1663",
+   "name": "François Pelletier",
+   "sex": "M",
+   "birth": {
+    "date": "2 Dec 1663",
+    "place": "Sillery, Quebec, Canada"
+   },
+   "death": {
+    "date": "before 9 Jan 1698",
+    "place": ""
+   },
+   "marriedDate": "2 May 1689",
+   "marriedPlace": "Champlain, Quebec, Canada",
+   "spouseId": "madeleine-thunay",
+   "note": "Vol. 1 prints the child as “Françoise”, but “married 2 May 1689 to Madeleine Thunès” shows a son; vol. 6 calls him François, born 1663.",
+   "gen": 11
+  },
+  {
+   "id": "madeleine-thunay",
+   "name": "Madeleine Thunay (Thunès) dit Dufresne",
+   "sex": "F",
+   "birth": {
+    "date": "about 1676",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "2 May 1689",
+   "marriedPlace": "Champlain, Quebec, Canada",
+   "spouseId": "francois-pelletier-1663",
+   "note": "Remarried 9 Jan 1698 at Montréal to Pierre Maillet. Born about 1676 and married in 1689, so about 13, as Tanguay prints it.",
+   "gen": 11
+  },
+  {
+   "id": "francois-pelletier-sorel",
+   "name": "François Pelletier",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "26 Sep 1661",
+   "marriedPlace": "Québec, Quebec, Canada",
+   "spouseId": "marguerite-morisseau",
+   "note": "First wife Dorothée “la Sauvagesse”, buried 13 Apr 1661 at Québec. She is not the mother of this line.",
+   "gen": 12
+  },
+  {
+   "id": "marguerite-morisseau",
+   "name": "Marguerite-Madeleine Morisseau",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "26 Sep 1661",
+   "marriedPlace": "Québec, Quebec, Canada",
+   "spouseId": "francois-pelletier-sorel",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "nicolas-pelletier-gallardon",
+   "name": "Nicolas Pelletier",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "Gallardon, Beauce, France"
+   },
+   "death": {
+    "date": "before 1675",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "jeanne-roussy",
+   "note": "Master carpenter.",
+   "gen": 13
+  },
+  {
+   "id": "jeanne-roussy",
+   "name": "Jeanne Roussy",
+   "sex": "F",
+   "birth": {
+    "date": "about 1622",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 12 Dec 1689",
+    "place": "Sorel, Quebec, Canada"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "nicolas-pelletier-gallardon",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "julien-morisseau",
+   "name": "Julien Morisseau",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "Villeroy, Picardy, France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "anne-brelancour",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "anne-brelancour",
+   "name": "Anne Brelancour",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": "Saint-Pierre, Picardy, France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "julien-morisseau",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "felix-thunay",
+   "name": "Félix Thunay dit Dufresne",
+   "sex": "M",
+   "birth": {
+    "date": "about 1633",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 27 Jul 1683",
+    "place": "Batiscan, Quebec, Canada"
+   },
+   "marriedDate": "about 1666",
+   "marriedPlace": "",
+   "spouseId": "elisabeth-lefebvre-thunay",
+   "note": "Surgeon. Vol. 1 calls him “Dufresne, Pierre-Félix, chirurgien”.",
+   "gen": 12
+  },
+  {
+   "id": "elisabeth-lefebvre-thunay",
+   "name": "Elisabeth (Isabelle) Lefebvre",
+   "sex": "F",
+   "birth": {
+    "date": "15 May 1651",
+    "place": "Trois-Rivières, Quebec, Canada"
+   },
+   "death": {
+    "date": "buried 10 Sep 1687",
+    "place": ""
+   },
+   "marriedDate": "about 1666",
+   "marriedPlace": "",
+   "spouseId": "felix-thunay",
+   "note": "Remarried 13 Jan 1687 at Batiscan to Jean Colet.",
+   "gen": 12
+  },
+  {
+   "id": "pierre-lefebvre-1616",
+   "name": "Pierre Lefebvre",
+   "sex": "M",
+   "birth": {
+    "date": "about 1616",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "jeanne-aunois",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "jeanne-aunois",
+   "name": "Jeanne Aunois",
+   "sex": "F",
+   "birth": {
+    "date": "about 1621",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 11 Feb 1697",
+    "place": "Trois-Rivières, Quebec, Canada"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "pierre-lefebvre-1616",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "louis-ethier-1697",
+   "name": "Louis Éthier",
+   "sex": "M",
+   "birth": {
+    "date": "about 1697",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 2 Aug 1776",
+    "place": "Hôpital-Général, Montréal, Quebec, Canada"
+   },
+   "marriedDate": "1747",
+   "marriedPlace": "",
+   "spouseId": "genevieve-saint-martin",
+   "note": "Tanguay gives no parents and marks him as a first-generation settler. His recorded children run from 1748 to 1757, late for a man born in 1697, so that birth year is worth checking.",
+   "gen": 9
+  },
+  {
+   "id": "genevieve-saint-martin",
+   "name": "Geneviève Saint-Martin",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "1747",
+   "marriedPlace": "",
+   "spouseId": "louis-ethier-1697",
+   "note": "",
+   "gen": 9
+  },
+  {
+   "id": "jean-saint-martin-1684",
+   "name": "Jean Saint-Martin",
+   "sex": "M",
+   "birth": {
+    "date": "about 1684",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 11 Mar 1756",
+    "place": "Lanoraie, Quebec, Canada"
+   },
+   "marriedDate": "26 Feb 1709",
+   "marriedPlace": "Contrecœur, Quebec, Canada",
+   "spouseId": "anne-lantier",
+   "note": "Soldier.",
+   "gen": 10
+  },
+  {
+   "id": "anne-lantier",
+   "name": "Anne Lantier",
+   "sex": "F",
+   "birth": {
+    "date": "about 1689",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": " "
+   },
+   "marriedDate": "26 Feb 1709",
+   "marriedPlace": "Contrecœur, Quebec, Canada",
+   "spouseId": "jean-saint-martin-1684",
+   "note": "Her father is given as Mathieu, but no entry for him was found.",
+   "gen": 10
+  },
+  {
+   "id": "joseph-dufaut-saint-ours",
+   "name": "Joseph Dufaut",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "1744",
+   "marriedPlace": "Contrecœur, Quebec, Canada",
+   "spouseId": "marie-josephe-allaire",
+   "note": "",
+   "gen": 9
+  },
+  {
+   "id": "marie-josephe-allaire",
+   "name": "Marie-Josèphe Allaire",
+   "sex": "F",
+   "birth": {
+    "date": "29 Oct 1725",
+    "place": "Saint-Ours, Quebec, Canada"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "1744",
+   "marriedPlace": "Contrecœur, Quebec, Canada",
+   "spouseId": "joseph-dufaut-saint-ours",
+   "note": "",
+   "gen": 9
+  },
+  {
+   "id": "jean-joseph-dufaut-1685",
+   "name": "Jean-Joseph Dufaut",
+   "sex": "M",
+   "birth": {
+    "date": "4 Apr 1685",
+    "place": "Boucherville, Quebec, Canada"
+   },
+   "death": {
+    "date": "buried 22 May 1721",
+    "place": "Sainte-Anne-de-la-Pocatière, Quebec, Canada"
+   },
+   "marriedDate": "14 Jan 1710",
+   "marriedPlace": "Rivière-Ouelle, Quebec, Canada",
+   "spouseId": "angelique-emond",
+   "note": "Tanguay prints only “Ste-Anne”; la Pocatière is the likely reading.",
+   "gen": 10
+  },
+  {
+   "id": "angelique-emond",
+   "name": "Marie-Angélique Émond",
+   "sex": "F",
+   "birth": {
+    "date": "20 Sep 1695",
+    "place": "Rivière-Ouelle, Quebec, Canada"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "14 Jan 1710",
+   "marriedPlace": "Rivière-Ouelle, Quebec, Canada",
+   "spouseId": "jean-joseph-dufaut-1685",
+   "note": "Remarried 5 Feb 1722 to François Hudon.",
+   "gen": 10
+  },
+  {
+   "id": "gilles-dufaut",
+   "name": "Gilles Dufaut",
+   "sex": "M",
+   "birth": {
+    "date": "about 1645",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 4 Mar 1706",
+    "place": "Champlain, Quebec, Canada"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "francoise-simon",
+   "note": "Carpenter.",
+   "gen": 11
+  },
+  {
+   "id": "francoise-simon",
+   "name": "Françoise Simon",
+   "sex": "F",
+   "birth": {
+    "date": "about 1646",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 15 May 1699",
+    "place": "Québec, Quebec, Canada"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "gilles-dufaut",
+   "note": "Widow of Claude Coignac.",
+   "gen": 11
+  },
+  {
+   "id": "pierre-emond-1665",
+   "name": "Pierre Émond",
+   "sex": "M",
+   "birth": {
+    "date": "about 1665",
+    "place": "Rochefort, Saintonge, France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "31 Jan 1690",
+   "marriedPlace": "Rivière-Ouelle, Quebec, Canada",
+   "spouseId": "agnes-grondin",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "agnes-grondin",
+   "name": "Marie-Agnès Grondin",
+   "sex": "F",
+   "birth": {
+    "date": "19 Mar 1673",
+    "place": "Beauport, Quebec, Canada"
+   },
+   "death": {
+    "date": "buried 24 Nov 1752",
+    "place": "Québec, Quebec, Canada"
+   },
+   "marriedDate": "31 Jan 1690",
+   "marriedPlace": "Rivière-Ouelle, Quebec, Canada",
+   "spouseId": "pierre-emond-1665",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "isaac-emond",
+   "name": "Isaac Émond",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "marie-garineau",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "marie-garineau",
+   "name": "Marie Garineau",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "isaac-emond",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "jean-grondin-1630",
+   "name": "Jean Grondin",
+   "sex": "M",
+   "birth": {
+    "date": "about 1630",
+    "place": "Brouage, Saintonge, France"
+   },
+   "death": {
+    "date": "buried 1 Oct 1714",
+    "place": "Rivière-Ouelle, Quebec, Canada"
+   },
+   "marriedDate": "14 Aug 1669",
+   "marriedPlace": "Québec, Quebec, Canada",
+   "spouseId": "sainte-mignot",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "sainte-mignot",
+   "name": "Sainte Mignot",
+   "sex": "F",
+   "birth": {
+    "date": "6 Jan 1653",
+    "place": "Québec, Quebec, Canada"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "14 Aug 1669",
+   "marriedPlace": "Québec, Quebec, Canada",
+   "spouseId": "jean-grondin-1630",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "pierre-grondin-brouage",
+   "name": "Pierre Grondin",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "marie-rigoulet",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "marie-rigoulet",
+   "name": "Marie Rigoulet",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "pierre-grondin-brouage",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "jean-mignot-chatillon",
+   "name": "Jean Mignot dit Châtillon",
+   "sex": "M",
+   "birth": {
+    "date": "about 1628",
+    "place": "Diocese of Bayeux, Normandy, France"
+   },
+   "death": {
+    "date": "before 3 Feb 1684",
+    "place": ""
+   },
+   "marriedDate": "10 Nov 1648",
+   "marriedPlace": "Québec, Quebec, Canada",
+   "spouseId": "louise-cloutier",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "louise-cloutier",
+   "name": "Louise Cloutier",
+   "sex": "F",
+   "birth": {
+    "date": "about 1631",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 22 Jun 1699",
+    "place": "Château-Richer, Quebec, Canada"
+   },
+   "marriedDate": "10 Nov 1648",
+   "marriedPlace": "Québec, Quebec, Canada",
+   "spouseId": "jean-mignot-chatillon",
+   "note": "Married first François Marguerie, 26 Oct 1645, and third Jean Mataut, 3 Feb 1684.",
+   "gen": 13
+  },
+  {
+   "id": "nicolas-mignot-bayeux",
+   "name": "Nicolas Mignot",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "madeleine-de-brie",
+   "note": "",
+   "gen": 14
+  },
+  {
+   "id": "madeleine-de-brie",
+   "name": "Madeleine de Brie",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "nicolas-mignot-bayeux",
+   "note": "",
+   "gen": 14
+  },
+  {
+   "id": "zacharie-cloutier",
+   "name": "Zacharie Cloutier",
+   "sex": "M",
+   "birth": {
+    "date": "about 1590",
+    "place": "France"
+   },
+   "death": {
+    "date": "buried 17 Sep 1677",
+    "place": "Château-Richer, Quebec, Canada"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "sainte-dupont",
+   "note": "",
+   "gen": 14
+  },
+  {
+   "id": "sainte-dupont",
+   "name": "Sainte Dupont",
+   "sex": "F",
+   "birth": {
+    "date": "about 1596",
+    "place": "France"
+   },
+   "death": {
+    "date": "buried 14 Jul 1680",
+    "place": "Château-Richer, Quebec, Canada"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "zacharie-cloutier",
+   "note": "",
+   "gen": 14
+  },
+  {
+   "id": "etienne-allaire-ile",
+   "name": "Étienne Allaire",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "before 1753",
+    "place": ""
+   },
+   "marriedDate": "24 Nov 1705",
+   "marriedPlace": "Saint-François, Île d’Orléans, Quebec, Canada",
+   "spouseId": "marie-anne-bilodeau",
+   "note": "Settled at Saint-Ours from Île d’Orléans.",
+   "gen": 10
+  },
+  {
+   "id": "marie-anne-bilodeau",
+   "name": "Marie-Anne Bilodeau",
+   "sex": "F",
+   "birth": {
+    "date": "16 Oct 1685",
+    "place": "Sainte-Famille, Île d’Orléans, Quebec, Canada"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "24 Nov 1705",
+   "marriedPlace": "Saint-François, Île d’Orléans, Quebec, Canada",
+   "spouseId": "etienne-allaire-ile",
+   "note": "Tanguay has her buried 27 Jan 1751 at Saint-Ours; Couillard-Després says that burial was not hers.",
+   "gen": 10
+  },
+  {
+   "id": "charles-allaire-1635",
+   "name": "Charles Allaire",
+   "sex": "M",
+   "birth": {
+    "date": "about 1635",
+    "place": "France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "10 Nov 1663",
+   "marriedPlace": "Québec, Quebec, Canada",
+   "spouseId": "catherine-fievre",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "catherine-fievre",
+   "name": "Catherine Fièvre",
+   "sex": "F",
+   "birth": {
+    "date": "about 1646",
+    "place": "Niort, Poitou, France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "10 Nov 1663",
+   "marriedPlace": "Québec, Quebec, Canada",
+   "spouseId": "charles-allaire-1635",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "sebastien-allaire",
+   "name": "Sébastien Allaire",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": "Saint-Philbert, diocese of Luçon, France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "perrine-fleurisson",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "perrine-fleurisson",
+   "name": "Perrine Fleurisson",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "sebastien-allaire",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "fiacre-fievre",
+   "name": "Fiacre Fièvre",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "jacquette-de-sol",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "jacquette-de-sol",
+   "name": "Jacquette de Sol",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "fiacre-fievre",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "jean-bilodeau-1658",
+   "name": "Jean Bilodeau",
+   "sex": "M",
+   "birth": {
+    "date": "about 1658",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 3 Sep 1699",
+    "place": "Saint-François, Île d’Orléans, Quebec, Canada"
+   },
+   "marriedDate": "20 Nov 1684",
+   "marriedPlace": "Sainte-Famille, Île d’Orléans, Quebec, Canada",
+   "spouseId": "marie-jahan",
+   "note": "First wife Elisabeth Lehoux, buried 10 Aug 1683. She is not the mother of this line. His father is given as Jacques Bilodeau; the immigrant’s own entry was not found.",
+   "gen": 11
+  },
+  {
+   "id": "marie-jahan",
+   "name": "Marie Jahan",
+   "sex": "F",
+   "birth": {
+    "date": "9 Feb 1667",
+    "place": "Sainte-Famille, Île d’Orléans, Quebec, Canada"
+   },
+   "death": {
+    "date": "buried 26 Sep 1719",
+    "place": "Saint-François, Île d’Orléans, Quebec, Canada"
+   },
+   "marriedDate": "20 Nov 1684",
+   "marriedPlace": "Sainte-Famille, Île d’Orléans, Quebec, Canada",
+   "spouseId": "jean-bilodeau-1658",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "jacques-jahan-laviolette",
+   "name": "Jacques Jahan dit Laviolette",
+   "sex": "M",
+   "birth": {
+    "date": "about 1631",
+    "place": "Blois, France"
+   },
+   "death": {
+    "date": "buried 4 Apr 1699",
+    "place": "Québec, Quebec, Canada"
+   },
+   "marriedDate": "24 Sep 1658",
+   "marriedPlace": "Québec, Quebec, Canada",
+   "spouseId": "marie-ferra",
+   "note": "Master tanner.",
+   "gen": 12
+  },
+  {
+   "id": "marie-ferra",
+   "name": "Marie Ferra",
+   "sex": "F",
+   "birth": {
+    "date": "about 1638",
+    "place": "Creveaux, Picardy, France"
+   },
+   "death": {
+    "date": "buried 17 Feb 1713",
+    "place": "Saint-Jean, Île d’Orléans, Quebec, Canada"
+   },
+   "marriedDate": "24 Sep 1658",
+   "marriedPlace": "Québec, Quebec, Canada",
+   "spouseId": "jacques-jahan-laviolette",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "sebastien-jahan",
+   "name": "Sébastien Jahan",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "jeanne-oudinot",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "jeanne-oudinot",
+   "name": "Jeanne Oudinot",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "sebastien-jahan",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "jean-ferra",
+   "name": "Jean Ferra",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "joinette-hubert",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "joinette-hubert",
+   "name": "Joinette Hubert",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "jean-ferra",
+   "note": "",
+   "gen": 13
+  },
+  {
+   "id": "gabriel-blais-1699",
+   "name": "Gabriel Blais",
+   "sex": "M",
+   "birth": {
+    "date": "27 Mar 1699",
+    "place": "Saint-Jean, Île d’Orléans, Quebec, Canada"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "31 May 1718",
+   "marriedPlace": "Boucherville, Quebec, Canada",
+   "spouseId": "catherine-bau",
+   "note": "",
+   "gen": 9
+  },
+  {
+   "id": "catherine-bau",
+   "name": "Catherine Bau",
+   "sex": "F",
+   "birth": {
+    "date": "16 Apr 1698",
+    "place": "Boucherville, Quebec, Canada"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "31 May 1718",
+   "marriedPlace": "Boucherville, Quebec, Canada",
+   "spouseId": "gabriel-blais-1699",
+   "note": "",
+   "gen": 9
+  },
+  {
+   "id": "pierre-blais-1639",
+   "name": "Pierre Blais",
+   "sex": "M",
+   "birth": {
+    "date": "about 1639",
+    "place": "Diocese of Angoulême, France"
+   },
+   "death": {
+    "date": "buried 18 Feb 1700",
+    "place": "Saint-Jean, Île d’Orléans, Quebec, Canada"
+   },
+   "marriedDate": "5 Jun 1689",
+   "marriedPlace": "Saint-Jean, Île d’Orléans, Quebec, Canada",
+   "spouseId": "elisabeth-royer",
+   "note": "First wife Anne Perrot, buried 30 Jun 1688.",
+   "gen": 10
+  },
+  {
+   "id": "elisabeth-royer",
+   "name": "Elisabeth Royer",
+   "sex": "F",
+   "birth": {
+    "date": "14 Sep 1669",
+    "place": "Sainte-Famille, Île d’Orléans, Quebec, Canada"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "5 Jun 1689",
+   "marriedPlace": "Saint-Jean, Île d’Orléans, Quebec, Canada",
+   "spouseId": "pierre-blais-1639",
+   "note": "Remarried 16 Nov 1700 to Robert Pépin.",
+   "gen": 10
+  },
+  {
+   "id": "mathurin-blais",
+   "name": "Mathurin Blais",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "francoise-penigaud",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "francoise-penigaud",
+   "name": "Françoise Penigaud",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "mathurin-blais",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "jean-royer-1636",
+   "name": "Jean Royer",
+   "sex": "M",
+   "birth": {
+    "date": "about 1636",
+    "place": "Diocese of Le Mans, France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "2 Nov 1663",
+   "marriedPlace": "Château-Richer, Quebec, Canada",
+   "spouseId": "marie-targer",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "marie-targer",
+   "name": "Marie Targer",
+   "sex": "F",
+   "birth": {
+    "date": "about 1641",
+    "place": "La Rochelle, France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "2 Nov 1663",
+   "marriedPlace": "Château-Richer, Quebec, Canada",
+   "spouseId": "jean-royer-1636",
+   "note": "Remarried to Robert Tourneroche.",
+   "gen": 11
+  },
+  {
+   "id": "jean-royer-le-mans",
+   "name": "Jean Royer the elder",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "marie-paise",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "marie-paise",
+   "name": "Marie Païse",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "jean-royer-le-mans",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "daniel-targer",
+   "name": "Daniel Targer",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "louise-martin-targer",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "louise-martin-targer",
+   "name": "Louise Martin",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "daniel-targer",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "rene-bau-1673",
+   "name": "René Bau dit Lalouette",
+   "sex": "M",
+   "birth": {
+    "date": "15 Feb 1673",
+    "place": "Boucherville, Quebec, Canada"
+   },
+   "death": {
+    "date": "buried 18 Dec 1726",
+    "place": "Montréal, Quebec, Canada"
+   },
+   "marriedDate": "11 Feb 1694",
+   "marriedPlace": "Boucherville, Quebec, Canada",
+   "spouseId": "madeleine-guertin",
+   "note": "",
+   "gen": 10
+  },
+  {
+   "id": "madeleine-guertin",
+   "name": "Marie-Madeleine Guertin",
+   "sex": "F",
+   "birth": {
+    "date": "18 Oct 1669",
+    "place": "Montréal, Quebec, Canada"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "11 Feb 1694",
+   "marriedPlace": "Boucherville, Quebec, Canada",
+   "spouseId": "rene-bau-1673",
+   "note": "Widow of George Laporte.",
+   "gen": 10
+  },
+  {
+   "id": "jean-bau-lalouette",
+   "name": "Jean Bau dit Lalouette",
+   "sex": "M",
+   "birth": {
+    "date": "about 1654",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "etiennette-lore",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "etiennette-lore",
+   "name": "Étiennette Loré",
+   "sex": "F",
+   "birth": {
+    "date": "about 1649",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "jean-bau-lalouette",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "louis-guertin-sabotier",
+   "name": "Louis Guertin dit Le Sabotier",
+   "sex": "M",
+   "birth": {
+    "date": "about 1635",
+    "place": "Daumeray, Anjou, France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "26 Jan 1659",
+   "marriedPlace": "Montréal, Quebec, Canada",
+   "spouseId": "elisabeth-le-camus",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "elisabeth-le-camus",
+   "name": "Elisabeth Le Camus",
+   "sex": "F",
+   "birth": {
+    "date": "about 1645",
+    "place": "Paris, France"
+   },
+   "death": {
+    "date": "buried 20 Jun 1680",
+    "place": "Montréal, Quebec, Canada"
+   },
+   "marriedDate": "26 Jan 1659",
+   "marriedPlace": "Montréal, Quebec, Canada",
+   "spouseId": "louis-guertin-sabotier",
+   "note": "The month of burial is June or July; the print is worn.",
+   "gen": 11
+  },
+  {
+   "id": "louis-guertin-daumeray",
+   "name": "Louis Guertin the elder",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "georgette-leduc",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "georgette-leduc",
+   "name": "Georgette Leduc",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "louis-guertin-daumeray",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "pierre-le-camus",
+   "name": "Pierre Le Camus",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "jeanne-charles",
+   "note": "Physician.",
+   "gen": 12
+  },
+  {
+   "id": "jeanne-charles",
+   "name": "Jeanne Charles",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "pierre-le-camus",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "francois-dumas-1694",
+   "name": "François Dumas",
+   "sex": "M",
+   "birth": {
+    "date": "2 Jul 1694",
+    "place": "Saint-Jean, Île d’Orléans, Quebec, Canada"
+   },
+   "death": {
+    "date": "buried 9 Dec 1749",
+    "place": "Saint-Laurent, Île d’Orléans, Quebec, Canada"
+   },
+   "marriedDate": "11 Aug 1717",
+   "marriedPlace": "Saint-Laurent, Île d’Orléans, Quebec, Canada",
+   "spouseId": "marguerite-rouleau",
+   "note": "",
+   "gen": 9
+  },
+  {
+   "id": "marguerite-rouleau",
+   "name": "Marguerite Rouleau",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "11 Aug 1717",
+   "marriedPlace": "Saint-Laurent, Île d’Orléans, Quebec, Canada",
+   "spouseId": "francois-dumas-1694",
+   "note": "",
+   "gen": 9
+  },
+  {
+   "id": "francois-dumas-1669",
+   "name": "François Dumas",
+   "sex": "M",
+   "birth": {
+    "date": "15 Jul 1669",
+    "place": "Sainte-Famille, Île d’Orléans, Quebec, Canada"
+   },
+   "death": {
+    "date": "buried 5 Apr 1733",
+    "place": "Saint-Laurent, Île d’Orléans, Quebec, Canada"
+   },
+   "marriedDate": "about 1690",
+   "marriedPlace": "",
+   "spouseId": "marie-francoise-gervais",
+   "note": "Second wife Jeanne Rouleau, sister of his son’s wife.",
+   "gen": 10
+  },
+  {
+   "id": "marie-francoise-gervais",
+   "name": "Marie-Françoise Gervais",
+   "sex": "F",
+   "birth": {
+    "date": "27 Jun 1673",
+    "place": "Sainte-Famille, Île d’Orléans, Quebec, Canada"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "about 1690",
+   "marriedPlace": "",
+   "spouseId": "francois-dumas-1669",
+   "note": "",
+   "gen": 10
+  },
+  {
+   "id": "francois-dumas-1636",
+   "name": "François Dumas",
+   "sex": "M",
+   "birth": {
+    "date": "about 1636",
+    "place": "Paris, France"
+   },
+   "death": {
+    "date": "buried 24 Feb 1714",
+    "place": "Saint-Laurent, Île d’Orléans, Quebec, Canada"
+   },
+   "marriedDate": "1668",
+   "marriedPlace": "",
+   "spouseId": "marguerite-foye",
+   "note": "Interpreter of the Iroquois, in Tanguay. Forgues gives a different Dumas origin, in the diocese of Angoulême, on another page.",
+   "gen": 11
+  },
+  {
+   "id": "marguerite-foye",
+   "name": "Marguerite Foye",
+   "sex": "F",
+   "birth": {
+    "date": "about 1636",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "1668",
+   "marriedPlace": "",
+   "spouseId": "francois-dumas-1636",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "charles-dumas-paris",
+   "name": "Charles Dumas",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "anne-lemaire",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "anne-lemaire",
+   "name": "Anne Lemaire",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "charles-dumas-paris",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "marin-gervais",
+   "name": "Marin Gervais",
+   "sex": "M",
+   "birth": {
+    "date": "about 1637",
+    "place": "Diocese of Séez, Normandy, France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "16 Oct 1672",
+   "marriedPlace": "Sainte-Famille, Île d’Orléans, Quebec, Canada",
+   "spouseId": "francoise-mauvoisin",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "francoise-mauvoisin",
+   "name": "Françoise Mauvoisin",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "16 Oct 1672",
+   "marriedPlace": "Sainte-Famille, Île d’Orléans, Quebec, Canada",
+   "spouseId": "marin-gervais",
+   "note": "Widow of Nicolas Gariteau.",
+   "gen": 11
+  },
+  {
+   "id": "julien-gervais",
+   "name": "Julien Gervais",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "nicolasse-fauvre",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "nicolasse-fauvre",
+   "name": "Nicolasse Fauvré",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "julien-gervais",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "gabriel-rouleau-1665",
+   "name": "Gabriel Rouleau",
+   "sex": "M",
+   "birth": {
+    "date": "15 Jul 1665",
+    "place": "Château-Richer, Quebec, Canada"
+   },
+   "death": {
+    "date": "buried 20 Dec 1730",
+    "place": "Saint-Laurent, Île d’Orléans, Quebec, Canada"
+   },
+   "marriedDate": "25 Nov 1687",
+   "marriedPlace": "Saint-Laurent, Île d’Orléans, Quebec, Canada",
+   "spouseId": "jeanne-dufresne",
+   "note": "",
+   "gen": 10
+  },
+  {
+   "id": "jeanne-dufresne",
+   "name": "Jeanne Dufresne",
+   "sex": "F",
+   "birth": {
+    "date": "24 Nov 1666",
+    "place": "Sainte-Famille, Île d’Orléans, Quebec, Canada"
+   },
+   "death": {
+    "date": "buried 6 Feb 1711",
+    "place": "Saint-Laurent, Île d’Orléans, Quebec, Canada"
+   },
+   "marriedDate": "25 Nov 1687",
+   "marriedPlace": "Saint-Laurent, Île d’Orléans, Quebec, Canada",
+   "spouseId": "gabriel-rouleau-1665",
+   "note": "Widow of René Minaud (Minos).",
+   "gen": 10
+  },
+  {
+   "id": "gabriel-rouleau-sanssoucy",
+   "name": "Gabriel Rouleau dit Sanssoucy",
+   "sex": "M",
+   "birth": {
+    "date": "about 1618",
+    "place": "Tourouvre, Perche, France"
+   },
+   "death": {
+    "date": "buried 23 Feb 1673",
+    "place": "Sainte-Famille, Île d’Orléans, Quebec, Canada"
+   },
+   "marriedDate": "about 1652",
+   "marriedPlace": "",
+   "spouseId": "mathurine-leroux",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "mathurine-leroux",
+   "name": "Mathurine Leroux",
+   "sex": "F",
+   "birth": {
+    "date": "about 1636",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "about 1652",
+   "marriedPlace": "",
+   "spouseId": "gabriel-rouleau-sanssoucy",
+   "note": "Remarried 6 Feb 1674 to Martin Mercier.",
+   "gen": 11
+  },
+  {
+   "id": "pierre-dufresne-1627",
+   "name": "Pierre Dufresne",
+   "sex": "M",
+   "birth": {
+    "date": "about 1627",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 1 Dec 1687",
+    "place": "Saint-Laurent, Île d’Orléans, Quebec, Canada"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "anne-palin",
+   "note": "Died suddenly. The year is smudged in print.",
+   "gen": 11
+  },
+  {
+   "id": "anne-palin",
+   "name": "Anne Palin (Patin)",
+   "sex": "F",
+   "birth": {
+    "date": "about 1634",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "pierre-dufresne-1627",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "louis-boutin-1671",
+   "name": "Louis Boutin",
+   "sex": "M",
+   "birth": {
+    "date": "15 Feb 1671",
+    "place": "Charlesbourg, Quebec, Canada"
+   },
+   "death": {
+    "date": "buried 13 Sep 1736",
+    "place": "Saint-Vallier, Quebec, Canada"
+   },
+   "marriedDate": "4 Nov 1720",
+   "marriedPlace": "Saint-Jean, Île d’Orléans, Quebec, Canada",
+   "spouseId": "anne-charlotte-choret",
+   "note": "First wife Marie-Madeleine Hély, 25 Nov 1698. She is not the mother of this line. The baptism place is a superscript and could be Québec.",
+   "gen": 9
+  },
+  {
+   "id": "anne-charlotte-choret",
+   "name": "Anne-Charlotte Choret",
+   "sex": "F",
+   "birth": {
+    "date": "about 1698",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 15 Jul 1729",
+    "place": "Saint-Vallier, Quebec, Canada"
+   },
+   "marriedDate": "4 Nov 1720",
+   "marriedPlace": "Saint-Jean, Île d’Orléans, Quebec, Canada",
+   "spouseId": "louis-boutin-1671",
+   "note": "Widow of Emmanuel Ricosse. Parents not found.",
+   "gen": 9
+  },
+  {
+   "id": "antoine-boutin-1642",
+   "name": "Antoine Boutin",
+   "sex": "M",
+   "birth": {
+    "date": "about 1642",
+    "place": "Vernon, Poitou, France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "29 Oct 1665",
+   "marriedPlace": "Québec, Quebec, Canada",
+   "spouseId": "genevieve-gaudin",
+   "note": "",
+   "gen": 10
+  },
+  {
+   "id": "genevieve-gaudin",
+   "name": "Geneviève Gaudin",
+   "sex": "F",
+   "birth": {
+    "date": "30 Jan 1649",
+    "place": "Québec, Quebec, Canada"
+   },
+   "death": {
+    "date": "buried 4 Dec 1726",
+    "place": ""
+   },
+   "marriedDate": "29 Oct 1665",
+   "marriedPlace": "Québec, Quebec, Canada",
+   "spouseId": "antoine-boutin-1642",
+   "note": "Remarried about 1677 to Jean Béland.",
+   "gen": 10
+  },
+  {
+   "id": "jean-boutin-vernon",
+   "name": "Jean Boutin",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "georgette-raimbault",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "georgette-raimbault",
+   "name": "Georgette Raimbault",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "jean-boutin-vernon",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "barthelemy-gaudin",
+   "name": "Barthélemy Gaudin",
+   "sex": "M",
+   "birth": {
+    "date": "about 1608",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 19 Mar 1697",
+    "place": "Pointe-aux-Trembles, Québec, Quebec, Canada"
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "marthe-coignac",
+   "note": "Cooper.",
+   "gen": 11
+  },
+  {
+   "id": "marthe-coignac",
+   "name": "Marthe Coignat (Coignac)",
+   "sex": "F",
+   "birth": {
+    "date": "about 1606",
+    "place": ""
+   },
+   "death": {
+    "date": "buried 29 May 1689",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "barthelemy-gaudin",
+   "note": "The Boutin entry calls her Marie Coignac; her own family’s entry says Marthe Coignat.",
+   "gen": 11
+  },
+  {
+   "id": "toussaint-hunault",
+   "name": "Toussaint Hunault dit Deschamps",
+   "sex": "M",
+   "birth": {
+    "date": "about 1628",
+    "place": "Diocese of Beauvais, France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "23 Nov 1654",
+   "marriedPlace": "Montréal, Quebec, Canada",
+   "spouseId": "marie-lorgueil",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "marie-lorgueil",
+   "name": "Marie Lorgueil",
+   "sex": "F",
+   "birth": {
+    "date": "about 1638",
+    "place": "Rouen, France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "23 Nov 1654",
+   "marriedPlace": "Montréal, Quebec, Canada",
+   "spouseId": "toussaint-hunault",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "nicolas-hunault",
+   "name": "Nicolas Hunault",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "marie-benoit-hunault",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "marie-benoit-hunault",
+   "name": "Marie Benoit",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "nicolas-hunault",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "pierre-lorgueil",
+   "name": "Pierre Lorgueil",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "marie-bruyere",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "marie-bruyere",
+   "name": "Marie Bruyère",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "pierre-lorgueil",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "jacques-bourgeois",
+   "name": "Jacques Bourgeois",
+   "sex": "M",
+   "birth": {
+    "date": "about 1621",
+    "place": "France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "about 1643",
+   "marriedPlace": "Port-Royal, Nova Scotia, Canada",
+   "spouseId": "jeanne-trahan",
+   "note": "Surgeon. Said in 1699 that he came in 1642.",
+   "gen": 11
+  },
+  {
+   "id": "jeanne-trahan",
+   "name": "Jeanne Trahan",
+   "sex": "F",
+   "birth": {
+    "date": "about 1631",
+    "place": "France"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "about 1643",
+   "marriedPlace": "Port-Royal, Nova Scotia, Canada",
+   "spouseId": "jacques-bourgeois",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "pierre-comeau-cooper",
+   "name": "Pierre Comeau the elder",
+   "sex": "M",
+   "birth": {
+    "date": "about 1596",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "rose-bayon",
+   "note": "Cooper. Aged 75 in the 1671 census.",
+   "gen": 11
+  },
+  {
+   "id": "rose-bayon",
+   "name": "Rose Bayon (Bayols)",
+   "sex": "F",
+   "birth": {
+    "date": "about 1631",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "pierre-comeau-cooper",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "vincent-brun",
+   "name": "Vincent Brun",
+   "sex": "M",
+   "birth": {
+    "date": "about 1611",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "renee-breau",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "renee-breau",
+   "name": "Renée Breau (“brode”)",
+   "sex": "F",
+   "birth": {
+    "date": "about 1616",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "vincent-brun",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "antoine-bourg",
+   "name": "Antoine Bourg",
+   "sex": "M",
+   "birth": {
+    "date": "about 1609",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "antoinette-landry",
+   "note": "Aged 62 in the 1671 census. The 1686 census says 95.",
+   "gen": 11
+  },
+  {
+   "id": "antoinette-landry",
+   "name": "Antoinette Landry",
+   "sex": "F",
+   "birth": {
+    "date": "about 1618",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "antoine-bourg",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "francois-gautrot",
+   "name": "François Gautrot",
+   "sex": "M",
+   "birth": {
+    "date": "about 1613",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "edmee-lejeune",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "edmee-lejeune",
+   "name": "Edmée Lejeune",
+   "sex": "F",
+   "birth": {
+    "date": "about 1624",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "francois-gautrot",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "rene-landry-l-aine",
+   "name": "René Landry the elder",
+   "sex": "M",
+   "birth": {
+    "date": "about 1618",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "perrine-bourg",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "perrine-bourg",
+   "name": "Perrine Bourg",
+   "sex": "F",
+   "birth": {
+    "date": "about 1626",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "rene-landry-l-aine",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "jean-terriot",
+   "name": "Jean Terriot",
+   "sex": "M",
+   "birth": {
+    "date": "about 1601",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "perrine-rau",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "perrine-rau",
+   "name": "Perrine Rau (Bau)",
+   "sex": "F",
+   "birth": {
+    "date": "about 1611",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "jean-terriot",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "jean-antoine-belliveau",
+   "name": "Jean-Antoine Belliveau",
+   "sex": "M",
+   "birth": {
+    "date": "about 1652",
+    "place": "Acadia"
+   },
+   "death": {
+    "date": "after 1728",
+    "place": "Tracadie, Île Saint-Jean, Prince Edward Island, Canada"
+   },
+   "marriedDate": "about 1671",
+   "marriedPlace": "",
+   "spouseId": "jeanne-bourg",
+   "note": "Death: Gaudet says only that he went to Tracadie in 1728 and died there very old.",
+   "gen": 11
+  },
+  {
+   "id": "jeanne-bourg",
+   "name": "Jeanne Bourg",
+   "sex": "F",
+   "birth": {
+    "date": "about 1653",
+    "place": "Acadia"
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "about 1671",
+   "marriedPlace": "",
+   "spouseId": "jean-antoine-belliveau",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "antoine-belliveau",
+   "name": "Antoine Belliveau",
+   "sex": "M",
+   "birth": {
+    "date": "about 1621",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "about 1650",
+   "marriedPlace": "",
+   "spouseId": "andree-guion",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "andree-guion",
+   "name": "Andrée Guion",
+   "sex": "F",
+   "birth": {
+    "date": "about 1615",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "about 1650",
+   "marriedPlace": "",
+   "spouseId": "antoine-belliveau",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "charles-melanson",
+   "name": "Charles Melanson",
+   "sex": "M",
+   "birth": {
+    "date": "about 1643",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "marie-dugas",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "marie-dugas",
+   "name": "Marie Dugas",
+   "sex": "F",
+   "birth": {
+    "date": "about 1648",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "charles-melanson",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "abraham-dugas",
+   "name": "Abraham Dugas",
+   "sex": "M",
+   "birth": {
+    "date": "about 1616",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "marguerite-doucet",
+   "note": "Gunsmith.",
+   "gen": 12
+  },
+  {
+   "id": "marguerite-doucet",
+   "name": "Marguerite Doucet",
+   "sex": "F",
+   "birth": {
+    "date": "about 1625",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "abraham-dugas",
+   "note": "",
+   "gen": 12
+  },
+  {
+   "id": "jean-charles-belliveau",
+   "name": "Jean-Charles Belliveau, called le Jeune",
+   "sex": "M",
+   "birth": {
+    "date": "about 1674",
+    "place": "Port-Royal, Nova Scotia, Canada"
+   },
+   "death": {
+    "date": "",
+    "place": "Port-Royal, Nova Scotia, Canada"
+   },
+   "marriedDate": "about 1696",
+   "marriedPlace": "",
+   "spouseId": "madeleine-melanson",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "madeleine-melanson",
+   "name": "Madeleine Melanson",
+   "sex": "F",
+   "birth": {
+    "date": "about 1679",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "about 1696",
+   "marriedPlace": "",
+   "spouseId": "jean-charles-belliveau",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "bernard-gaudet",
+   "name": "Bernard Gaudet",
+   "sex": "M",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "jeanne-terriot",
+   "note": "",
+   "gen": 11
+  },
+  {
+   "id": "jeanne-terriot",
+   "name": "Jeanne Terriot",
+   "sex": "F",
+   "birth": {
+    "date": "",
+    "place": ""
+   },
+   "death": {
+    "date": "",
+    "place": ""
+   },
+   "marriedDate": "",
+   "marriedPlace": "",
+   "spouseId": "bernard-gaudet",
+   "note": "",
+   "gen": 11
+  }
+ ],
+ "links": [
+  {
+   "child": "pierre-peloquin-1748",
+   "father": "francois-peloquin-1721",
+   "mother": "marie-anne-lavallee",
+   "grade": "Probable",
+   "why": "Same baptism date and place as in the archive, and the same marriage: 27 Sep 1773 at Sorel to Marguerite Ethier.",
+   "source": {
+    "volume": "Tanguay vol. 6",
+    "iaId": "dictionnaireg06tang",
+    "page": "289",
+    "leaf": 296,
+    "quoteOriginal": "III.—PELLOQUIN, François, [Félix II … Lavallée, Marie-Anne [Jean II … Pierre, b 18 mai 1748; m 27 sept. 1773, à Marguerite Ethier"
+   }
+  },
+  {
+   "child": "francois-peloquin-1721",
+   "father": "felix-peloquin-1700",
+   "mother": "marie-pelletier-1697",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 6",
+    "iaId": "dictionnaireg06tang",
+    "page": "288",
+    "leaf": 295,
+    "quoteOriginal": "1720. II.—PELLOQUIN, Félix [François I, b 1700. Pelletier, Marie [François III, b 1697; s 2 février 1770, à Sorel. François, b 2 juin 1721, à l’Ile-Dupas; m 17 mai 1745, à Marie-Anne Lavallée; s 10 janvier 1756"
+   }
+  },
+  {
+   "child": "felix-peloquin-1700",
+   "father": "francois-peloquin-credit",
+   "mother": "marie-niquet",
+   "grade": "Probable",
+   "why": "Bracket “François I” on Félix. François’s own entry does not list Félix, but his only wife in 1699–1706 was Marie Niquet, and Félix is born about 1700. The footnote “Dit Crédit—Félix” links the names.",
+   "source": {
+    "volume": "Tanguay vol. 6",
+    "iaId": "dictionnaireg06tang",
+    "page": "288",
+    "leaf": 295,
+    "quoteOriginal": "1699, (20 juillet) Trois-Rivières. I.—PELLOQUIN (1), François, soldat. 1° Niquet, Marie, [Pierre-René I. veuve de Dominique Jutras; s 29 nov. 1706. … (1) Dit Crédit—Félix"
+   }
+  },
+  {
+   "child": "marie-niquet",
+   "father": "pierre-rene-niquet",
+   "mother": "francoise-lemoine",
+   "grade": "Probable",
+   "why": "The parents’ entry lists Marie, married 9 Jan 1681 at Sorel to Dominique Jutras, the first husband named at her 1699 marriage.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "452",
+    "leaf": 503,
+    "quoteOriginal": "I.—NIQUET, Pierre-René, b 1642. Lemoine, Françoise, b 1644. … Marie, b…; m 9 janv. 1681, à Dominique Jutras, à Sorel"
+   }
+  },
+  {
+   "child": "marie-anne-lavallee",
+   "father": "jean-lavallee-1674",
+   "mother": "jeanne-hus",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 5",
+    "iaId": "dictionnaireg05tang",
+    "page": "199-200",
+    "leaf": 210,
+    "quoteOriginal": "1702, (9 nov.) St-Frs-du-Lac. II.—LAVALLÉE, Jean, [Jean I. Hus, Jeanne-Catherine, [Paul I … Marie-Anne, b… 1° m 17 mai 1745, à François Péloquin; 2° m 18 avril 1757, à Michel Gautier",
+    "also": "p. 200 is leaf 211"
+   }
+  },
+  {
+   "child": "jean-lavallee-1674",
+   "father": "jean-lavallee-1652",
+   "mother": "marguerite-dusson",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 5",
+    "iaId": "dictionnaireg05tang",
+    "page": "199",
+    "leaf": 210,
+    "quoteOriginal": "1672. I.—LAVALLÉE (3), Jean, b 1652. Dusson (4), Marguerite, b 1656. Jean, b 14 février 1674, à Sorel; m 9 nov. 1702, à Jeanne Hus, à St-Frs-du-Lac; s 31 déc. 1743"
+   }
+  },
+  {
+   "child": "jeanne-hus",
+   "father": "paul-hus",
+   "mother": "jeanne-baillargeon",
+   "grade": "Probable",
+   "why": "Bracket “Paul I”. The only Paul Hus of generation I has a Catherine baptised in 1680, the year given for Jeanne-Catherine.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "314",
+    "leaf": 365,
+    "quoteOriginal": "I.—HUS, Paul, b 1643. Baillargeon, Jeanne, [Mathurin I. b 1655. … Catherine, b 6 mai 1680"
+   }
+  },
+  {
+   "child": "jeanne-baillargeon",
+   "father": "mathurin-baillargeon",
+   "mother": "marie-metayer",
+   "grade": "Probable",
+   "why": "Bracket “Mathurin I”. Jeanne, born about 1655, falls in his first marriage (1650).",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "22",
+    "leaf": 73,
+    "quoteOriginal": "1650 (7 août). I.—BAILLARGEON, Mathurin, né en 1626, fils de Thomas et de Marie Mignot, d’Auberry, en Angoumois. Metayer, Marie, née en 1636, fille d’Etienne et de Jeanne Robineau, de Longère, en Poitou"
+   }
+  },
+  {
+   "child": "mathurin-baillargeon",
+   "father": "thomas-baillargeon",
+   "mother": "marie-mignot-baillargeon",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "22",
+    "leaf": 73,
+    "quoteOriginal": "BAILLARGEON, Mathurin, né en 1626, fils de Thomas et de Marie Mignot, d’Auberry, en Angoumois. Metayer, Marie, née en 1636, fille d’Etienne et de Jeanne Robineau, de Longère, en Poitou"
+   }
+  },
+  {
+   "child": "marie-metayer",
+   "father": "etienne-metayer",
+   "mother": "jeanne-robineau",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "22",
+    "leaf": 73,
+    "quoteOriginal": "BAILLARGEON, Mathurin, né en 1626, fils de Thomas et de Marie Mignot, d’Auberry, en Angoumois. Metayer, Marie, née en 1636, fille d’Etienne et de Jeanne Robineau, de Longère, en Poitou"
+   }
+  },
+  {
+   "child": "marie-pelletier-1697",
+   "father": "francois-pelletier-1663",
+   "mother": "madeleine-thunay",
+   "grade": "Probable",
+   "why": "The parents’ entry lists Marie, b 1697, m 1720 to Félix Pelloquin, s 2 Feb 1770.",
+   "source": {
+    "volume": "Tanguay vol. 6",
+    "iaId": "dictionnaireg06tang",
+    "page": "276",
+    "leaf": 283,
+    "quoteOriginal": "1689, (2 mai) Champlain. III.—PELLETIER, François, [François II. b 1663. Thunès (4), Madeleine, b 1676. [Félix I. … Marie, b 1697; m 1720, à Félix Pelloquin; s 2 février 1770"
+   }
+  },
+  {
+   "child": "francois-pelletier-1663",
+   "father": "francois-pelletier-sorel",
+   "mother": "marguerite-morisseau",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date. The volume prints “Françoise” by mistake.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "470",
+    "leaf": 521,
+    "quoteOriginal": "II.—PELLETIER, François, [Nicolas I. … 1661, (26 septembre) Québec. 2° Morisseau, Marguerite-Madeleine, [Julien I. … Françoise, b 2 déc. 1663; m 2 mai 1689, à Madeleine Thunès, à Champlain"
+   }
+  },
+  {
+   "child": "francois-pelletier-sorel",
+   "father": "nicolas-pelletier-gallardon",
+   "mother": "jeanne-roussy",
+   "grade": "Probable",
+   "why": "The parents’ entry lists François with both of his wives.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "470",
+    "leaf": 521,
+    "quoteOriginal": "I.—PELTIER, Nicolas, maître-charpentier, de St. Pierre de Galardon, en Beauce; s avant 1675. Roussy, Jeanne, b 1622; s 12 déc. 1689, à Sorel. … François, b…; m à Dorothée La Sauvagesse; 2° m 26 sept. 1661, à Marguerite Mousseau"
+   }
+  },
+  {
+   "child": "marguerite-morisseau",
+   "father": "julien-morisseau",
+   "mother": "anne-brelancour",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "446",
+    "leaf": 497,
+    "quoteOriginal": "I.—MORISSEAU, Julien, de Villeroye, en Picardie. Brelancour, Anne, de St. Pierre, en Picardie. Marguerite, b…; m 26 sept. 1661, à François Pelletier, à Québec"
+   }
+  },
+  {
+   "child": "madeleine-thunay",
+   "father": "felix-thunay",
+   "mother": "elisabeth-lefebvre-thunay",
+   "grade": "Probable",
+   "why": "Vol. 1 lists Madeleine, b 1676, with both husbands under the surgeon Pierre-Félix Dufresne and Elizabeth Lefebvre; vol. 7 gives the same couple as Félix Thunay and Isabelle Lefebvre.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "209",
+    "leaf": 260,
+    "quoteOriginal": "I.—DUFRESNE, Pierre-Félix, chirurgien, établi à Batiscan. Lefebvre, Elizabeth. … Madeleine, b 1676; 1° m à François Pelletier; 2° m 9 janv. 1698, à Pierre Maillet, à Montréal",
+    "also": "vol. 7 p. 311, dictionnaireg07tang leaf 328: “1666. I.—THUNAY, Félix, b 1633; chirurgien; s 27 juillet 1683, à Batiscan. Lefebvre, Isabelle, [Pierre I. b 1651”"
+   }
+  },
+  {
+   "child": "elisabeth-lefebvre-thunay",
+   "father": "pierre-lefebvre-1616",
+   "mother": "jeanne-aunois",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "365",
+    "leaf": 416,
+    "quoteOriginal": "I.—LEFEBVRE, Pierre, b 1616. Aunois, Jeanne, b 1621; s 11 fév. 1697, aux Trois-Rivières. … Elizabeth, b 15 mai 1651; 1° m à Félix Thunès; 2° m 13 janv. 1687, à Jean Colet; s 10 sept. 1687"
+   }
+  },
+  {
+   "child": "marguerite-ethier-1758",
+   "father": "louis-ethier-1697",
+   "mother": "genevieve-saint-martin",
+   "grade": "Probable",
+   "why": "Same marriage: 27 Sep 1773 at Sorel to Pierre Péloquin. The birth differs: Tanguay has Marguerite baptised 7 Dec 1757 at Lavaltrie, against 3 Dec 1758 at Sorel in the archive. The marriage carries the match.",
+   "source": {
+    "volume": "Tanguay vol. 3",
+    "iaId": "dictionnaireg03tang",
+    "page": "598",
+    "leaf": 605,
+    "quoteOriginal": "I.—ETHIER, Louis, b 1697; s 2 août 1776, à l’Hôpital-Général, M. St-Martin, Geneviève. [Jean I. … Marguerite, b 7 déc. 1757; m 27 sept. 1773, à Pierre Péloquin.—Louis, b 3 déc. 1757"
+   }
+  },
+  {
+   "child": "genevieve-saint-martin",
+   "father": "jean-saint-martin-1684",
+   "mother": "anne-lantier",
+   "grade": "Probable",
+   "why": "The parents’ entry lists Geneviève, m 1747 to Louis Ethier.",
+   "source": {
+    "volume": "Tanguay vol. 7",
+    "iaId": "dictionnaireg07tang",
+    "page": "226",
+    "leaf": 243,
+    "quoteOriginal": "1709, (26 février) Contrecœur. I.—ST. MARTIN, Jean, b 1684; soldat; s 11 mars 1756, à Lanoraie. Lantier, Anne, [Mathieu I. b 1689. … Geneviève, b… m 1747, à Louis Ethier"
+   }
+  },
+  {
+   "child": "antoine-dufault-1751",
+   "father": "joseph-dufaut-saint-ours",
+   "mother": "marie-josephe-allaire",
+   "grade": "Probable",
+   "why": "An Antoine baptised at Saint-Ours on 13 Sep 1751, one day after the archive’s birth date, in the only Dufaut family Tanguay shows baptising children there then. His marriage is not in Tanguay.",
+   "source": {
+    "volume": "Tanguay vol. 3",
+    "iaId": "dictionnaireg03tang",
+    "page": "501",
+    "leaf": 508,
+    "quoteOriginal": "1745. III.—DUFAUT, Joseph. [Jean-Joseph II. Alaire, Marie-Joseph. … Antoine, b 13 sept. 1751, à St-Ours"
+   }
+  },
+  {
+   "child": "joseph-dufaut-saint-ours",
+   "father": "jean-joseph-dufaut-1685",
+   "mother": "angelique-emond",
+   "grade": "Probable",
+   "why": "Tanguay’s bracket after the name gives the father and generation; name and date fit, but the parents’ entry does not list this child by name. Jean-Joseph had one marriage in this work.",
+   "source": {
+    "volume": "Tanguay vol. 3",
+    "iaId": "dictionnaireg03tang",
+    "page": "501",
+    "leaf": 508,
+    "quoteOriginal": "III.—DUFAUT, Joseph. [Jean-Joseph II",
+    "also": "p. 500, leaf 507: “Jean-Joseph, b 4 avril 1685; m 14 janvier 1710, à Angélique Emond, à la Rivière-Ouelle; s 22 mai 1721, à Ste-Anne”"
+   }
+  },
+  {
+   "child": "jean-joseph-dufaut-1685",
+   "father": "gilles-dufaut",
+   "mother": "francoise-simon",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 3",
+    "iaId": "dictionnaireg03tang",
+    "page": "500",
+    "leaf": 507,
+    "quoteOriginal": "I.—DUFAUT, Gilles, b 1645; charpentier; s 4 mars 1706, à Champlain. Simon, Françoise, b 1646; veuve de Claude Coignac; s 15 mai 1699, à Québec. … Jean-Joseph, b 4 avril 1685; m 14 janvier 1710, à Angélique Emond"
+   }
+  },
+  {
+   "child": "angelique-emond",
+   "father": "pierre-emond-1665",
+   "mother": "agnes-grondin",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date. The husband is printed “Jean-Baptiste Dufos”, with the same date.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "224",
+    "leaf": 275,
+    "quoteOriginal": "1690, (31 janvier) Rivière-Ouelle. I.—EMOND, Pierre, b 1665, fils d’Isaac et de Marie Garineau, de St. Louis de Rochefort, évêché de Xaintes. Grondin, Agnès, [Jean I. s 24 nov. 1752, à Québec. … Marie-Angélique, b 20 sept. 1695; 1° m 14 janv. 1710, à Jean-Baptiste Dufos; 2° m 5 fév. 1722, à François Hudon"
+   }
+  },
+  {
+   "child": "pierre-emond-1665",
+   "father": "isaac-emond",
+   "mother": "marie-garineau",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "224",
+    "leaf": 275,
+    "quoteOriginal": "1690, (31 janvier) Rivière-Ouelle. I.—EMOND, Pierre, b 1665, fils d’Isaac et de Marie Garineau, de St. Louis de Rochefort, évêché de Xaintes. Grondin, Agnès, [Jean I. s 24 nov. 1752, à Québec. … Marie-Angélique, b 20 sept. 1695; 1° m 14 janv. 1710, à Jean-Baptiste Dufos; 2° m 5 fév. 1722, à François Hudon"
+   }
+  },
+  {
+   "child": "agnes-grondin",
+   "father": "jean-grondin-1630",
+   "mother": "sainte-mignot",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "284",
+    "leaf": 335,
+    "quoteOriginal": "1669, (14 août) Québec. I.—GRONDIN, Jean, b 1630, fils de Pierre et de Marie Rigoulet, de Ste. Marie de Brouage, évêché de Xaintes; s 1er oct. 1714, à la Rivière-Ouelle. Mignot, Xainte, [Jean I. … Marie-Agnès, b 19 mars 1673, à Beauport; m 31 janv. 1690, à Pierre Emond"
+   }
+  },
+  {
+   "child": "jean-grondin-1630",
+   "father": "pierre-grondin-brouage",
+   "mother": "marie-rigoulet",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "284",
+    "leaf": 335,
+    "quoteOriginal": "1669, (14 août) Québec. I.—GRONDIN, Jean, b 1630, fils de Pierre et de Marie Rigoulet, de Ste. Marie de Brouage, évêché de Xaintes; s 1er oct. 1714, à la Rivière-Ouelle. Mignot, Xainte, [Jean I. … Marie-Agnès, b 19 mars 1673, à Beauport; m 31 janv. 1690, à Pierre Emond"
+   }
+  },
+  {
+   "child": "sainte-mignot",
+   "father": "jean-mignot-chatillon",
+   "mother": "louise-cloutier",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "432",
+    "leaf": 483,
+    "quoteOriginal": "1648, (10 novembre) Québec. I.—MIGNOT dit Chatillon, Jean, b 1628, fils de Nicolas et de Madeleine De Brie, évêché de Bayeux. Cloutier, Louise, [Zacharie I. veuve de François Marguerie. … Sainte, b 6 janv. 1653; m 14 août 1669, à Jean Grondin"
+   }
+  },
+  {
+   "child": "jean-mignot-chatillon",
+   "father": "nicolas-mignot-bayeux",
+   "mother": "madeleine-de-brie",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "432",
+    "leaf": 483,
+    "quoteOriginal": "1648, (10 novembre) Québec. I.—MIGNOT dit Chatillon, Jean, b 1628, fils de Nicolas et de Madeleine De Brie, évêché de Bayeux. Cloutier, Louise, [Zacharie I. veuve de François Marguerie. … Sainte, b 6 janv. 1653; m 14 août 1669, à Jean Grondin"
+   }
+  },
+  {
+   "child": "louise-cloutier",
+   "father": "zacharie-cloutier",
+   "mother": "sainte-dupont",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "132",
+    "leaf": 183,
+    "quoteOriginal": "I.—CLOUTIER, Zacharie, b 1590, établi au Château-Richer; s 17 sept. 1677. Dupont, Xainte, b 1596; s 14 juillet 1680. … Louise, b 1631; 1° m 26 oct. 1645, à François Marguerie; 2° m 10 nov. 1648, à Jean Mignot; 3° m 3 fév. 1684, à Jean Mataut; s 22 juin 1699"
+   }
+  },
+  {
+   "child": "marie-josephe-allaire",
+   "father": "etienne-allaire-ile",
+   "mother": "marie-anne-bilodeau",
+   "grade": "Probable",
+   "why": "Tanguay lists a Marie-Joseph baptised 29 Oct 1725 at Saint-Ours in this family. The Saint-Ours history names Marie-Josephte among its children and says she married Joseph Dufault at Contrecœur in 1744.",
+   "source": {
+    "volume": "Tanguay vol. 2",
+    "iaId": "dictionnairegn02tang",
+    "page": "11",
+    "leaf": 38,
+    "quoteOriginal": "1705, (24 nov.) St-François, I. O. III.—ALAIRE, Etienne … Bilodeau, Marie-Anne, [Jean II. … Marie-Joseph, b 29 oct. 1725",
+    "also": "Couillard-Després, Histoire de la seigneurie de Saint-Ours, t. 1 p. 302, histoiredelaseig01coui (text layer): “Marie-Josephte, en 1744, épouse, à Contrecœur, Joseph Dufault”"
+   }
+  },
+  {
+   "child": "etienne-allaire-ile",
+   "father": "charles-allaire-1635",
+   "mother": "catherine-fievre",
+   "grade": "Probable",
+   "why": "Charles I’s entry lists Étienne with the 1705 marriage to Marie-Anne Bilodeau. Étienne’s own heading says “Charles II”, but that Charles married only in 1691 and his son Étienne was baptised in 1712, so the heading is a mistake.",
+   "source": {
+    "volume": "Tanguay vol. 2",
+    "iaId": "dictionnairegn02tang",
+    "page": "11",
+    "leaf": 38,
+    "quoteOriginal": "1663, (10 nov.) Québec. I.—ALAIRE, Charles, b 1635. Fièvre, Catherine, b 1646, en France. … Etienne, b… m 24 nov. 1705, à Marie-Anne Bilodeau"
+   }
+  },
+  {
+   "child": "charles-allaire-1635",
+   "father": "sebastien-allaire",
+   "mother": "perrine-fleurisson",
+   "grade": "Probable",
+   "why": "Tanguay calls him the brother of Jean Allaire, whose parents are named in the entry just above.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "3",
+    "leaf": 54,
+    "quoteOriginal": "1663, (10 novembre) Québec. I.—ALAIRE, Charles, b 1635, frère du précédent. Fièvre, Catherine, b 1646, fille de Fiacre et de Jacquette de Sol, de St. André, ville de Niart.",
+    "also": "the brother above him is “ALAIRE, Jean, b 1634, fils de Sébastien et de Perinne Fleurissone, de St. Philibert, évêché de Luçon”"
+   }
+  },
+  {
+   "child": "catherine-fievre",
+   "father": "fiacre-fievre",
+   "mother": "jacquette-de-sol",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "3",
+    "leaf": 54,
+    "quoteOriginal": "1663, (10 novembre) Québec. I.—ALAIRE, Charles, b 1635, frère du précédent. Fièvre, Catherine, b 1646, fille de Fiacre et de Jacquette de Sol, de St. André, ville de Niart.",
+    "also": "the brother above him is “ALAIRE, Jean, b 1634, fils de Sébastien et de Perinne Fleurissone, de St. Philibert, évêché de Luçon”"
+   }
+  },
+  {
+   "child": "marie-anne-bilodeau",
+   "father": "jean-bilodeau-1658",
+   "mother": "marie-jahan",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date. The husband is printed “Etienne Dalère”.",
+   "source": {
+    "volume": "Tanguay vol. 2",
+    "iaId": "dictionnairegn02tang",
+    "page": "281",
+    "leaf": 310,
+    "quoteOriginal": "1682, (26 oct.) Ste-Famille. II.—BILODEAU, Jean, [Jacques I. b 1658; s 3 sept. 1699, à St-François, I. O. … 1684, (20 nov.) 2° Jean, Marie. [Jacques I. Marie-Anne, b 16 oct. 1685; m 24 nov. 1705, à Etienne Dalère"
+   }
+  },
+  {
+   "child": "marie-jahan",
+   "father": "jacques-jahan-laviolette",
+   "mother": "marie-ferra",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "316",
+    "leaf": 367,
+    "quoteOriginal": "1658, (24 septembre) Québec. I.—JAHAN dit Laviolette, Jacques, maître-tanneur, b 1631, fils de Sébastien et de Jeanne Oudinot, ville de Blois; s 4 avril 1699, à 72 ans. Ferra, Marie, b 1638, fille de Jean et de Joinette Hubert, de Creveaux, en Picardie; s 17 fév. 1713 … Marie, b 9 fév. 1667, à Ste. Famille; m 20 nov. 1684, à Jean Bilodeau; s 26 sept. 1719, à St. François"
+   }
+  },
+  {
+   "child": "jacques-jahan-laviolette",
+   "father": "sebastien-jahan",
+   "mother": "jeanne-oudinot",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "316",
+    "leaf": 367,
+    "quoteOriginal": "1658, (24 septembre) Québec. I.—JAHAN dit Laviolette, Jacques, maître-tanneur, b 1631, fils de Sébastien et de Jeanne Oudinot, ville de Blois; s 4 avril 1699, à 72 ans. Ferra, Marie, b 1638, fille de Jean et de Joinette Hubert, de Creveaux, en Picardie; s 17 fév. 1713 … Marie, b 9 fév. 1667, à Ste. Famille; m 20 nov. 1684, à Jean Bilodeau; s 26 sept. 1719, à St. François"
+   }
+  },
+  {
+   "child": "marie-ferra",
+   "father": "jean-ferra",
+   "mother": "joinette-hubert",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "316",
+    "leaf": 367,
+    "quoteOriginal": "1658, (24 septembre) Québec. I.—JAHAN dit Laviolette, Jacques, maître-tanneur, b 1631, fils de Sébastien et de Jeanne Oudinot, ville de Blois; s 4 avril 1699, à 72 ans. Ferra, Marie, b 1638, fille de Jean et de Joinette Hubert, de Creveaux, en Picardie; s 17 fév. 1713 … Marie, b 9 fév. 1667, à Ste. Famille; m 20 nov. 1684, à Jean Bilodeau; s 26 sept. 1719, à St. François"
+   }
+  },
+  {
+   "child": "catherine-blais",
+   "father": "gabriel-blais-1699",
+   "mother": "catherine-bau",
+   "grade": "Probable",
+   "why": "Same marriage as in the archive: 18 Feb 1754 at Pointe-aux-Trembles to Pierre Phaneuf. Their son Joseph is there too, baptised 18 Feb 1761.",
+   "source": {
+    "volume": "Tanguay vol. 2",
+    "iaId": "dictionnairegn02tang",
+    "page": "301",
+    "leaf": 332,
+    "quoteOriginal": "1718, (31 mai) Boucherville. II.—BLAIS, Gabriel, [Pierre I. b 1699. Bau, Catherine, [René II. b 1698. … Catherine, b 1734; m 18 février 1754, à Pierre Phanef",
+    "also": "vol. 6 p. 339, dictionnaireg06tang leaf 346: “Blais, Catherine, b 1734. [Gabriel II … Joseph-Marie, b 18 février 1761, à Lachenaye”"
+   }
+  },
+  {
+   "child": "gabriel-blais-1699",
+   "father": "pierre-blais-1639",
+   "mother": "elisabeth-royer",
+   "grade": "Probable",
+   "why": "The parents’ entry lists Gabriel, baptised in 1699, under the second marriage; vol. 2 brackets him “Pierre I, b 1699”.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "57",
+    "leaf": 108,
+    "quoteOriginal": "1669, (12 octobre) Ste. Famille. I.—BLAIS, Pierre, b 1639, fils de Mathurin et de Françoise Penigaud, de Dam, évêché d’Angoulême; s 18 fév. 1700, St. Jean. … 1689, (5 juin) St. Jean. 2° Royer, Elizabeth. [Jean I. … Gabriel, b 27 mars 1699"
+   }
+  },
+  {
+   "child": "pierre-blais-1639",
+   "father": "mathurin-blais",
+   "mother": "francoise-penigaud",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "57",
+    "leaf": 108,
+    "quoteOriginal": "1669, (12 octobre) Ste. Famille. I.—BLAIS, Pierre, b 1639, fils de Mathurin et de Françoise Penigaud, de Dam, évêché d’Angoulême; s 18 fév. 1700, St. Jean. … 1689, (5 juin) St. Jean. 2° Royer, Elizabeth. [Jean I. … Gabriel, b 27 mars 1699"
+   }
+  },
+  {
+   "child": "elisabeth-royer",
+   "father": "jean-royer-1636",
+   "mother": "marie-targer",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "536",
+    "leaf": 587,
+    "quoteOriginal": "I.—ROYER, Jean, b 1636, fils de Jean et de Marie Païse, évêché du Mans. … 1663, (2 novembre) Château-Richer. 2° Targer, Marie, b 1641, fille de Daniel et de Louise Martin, de LaRochelle. … Elizabeth, b 14 sept. 1669; 1° m 5 juin 1689, à Pierre Blay"
+   }
+  },
+  {
+   "child": "jean-royer-1636",
+   "father": "jean-royer-le-mans",
+   "mother": "marie-paise",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "536",
+    "leaf": 587,
+    "quoteOriginal": "I.—ROYER, Jean, b 1636, fils de Jean et de Marie Païse, évêché du Mans. … 1663, (2 novembre) Château-Richer. 2° Targer, Marie, b 1641, fille de Daniel et de Louise Martin, de LaRochelle. … Elizabeth, b 14 sept. 1669; 1° m 5 juin 1689, à Pierre Blay"
+   }
+  },
+  {
+   "child": "marie-targer",
+   "father": "daniel-targer",
+   "mother": "louise-martin-targer",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "536",
+    "leaf": 587,
+    "quoteOriginal": "I.—ROYER, Jean, b 1636, fils de Jean et de Marie Païse, évêché du Mans. … 1663, (2 novembre) Château-Richer. 2° Targer, Marie, b 1641, fille de Daniel et de Louise Martin, de LaRochelle. … Elizabeth, b 14 sept. 1669; 1° m 5 juin 1689, à Pierre Blay"
+   }
+  },
+  {
+   "child": "catherine-bau",
+   "father": "rene-bau-1673",
+   "mother": "madeleine-guertin",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 2",
+    "iaId": "dictionnairegn02tang",
+    "page": "135",
+    "leaf": 164,
+    "quoteOriginal": "1694, (11 février) Boucherville. II.—BAU, René, [Jean I. s 18 déc. 1726, à Montréal. Guertin, Madeleine, [Louis I. veuve de George Laporte. … Catherine, b… m 31 mai 1718, à Gabriel Blay"
+   }
+  },
+  {
+   "child": "rene-bau-1673",
+   "father": "jean-bau-lalouette",
+   "mother": "etiennette-lore",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "29",
+    "leaf": 80,
+    "quoteOriginal": "I.—BAU dit Lalouette, Jean, b 1654. Loré, Etiennette, b 1649. René, b 15 fév. 1673, à Boucherville; m 11 fév. 1694, à Madeleine Guertin"
+   }
+  },
+  {
+   "child": "madeleine-guertin",
+   "father": "louis-guertin-sabotier",
+   "mother": "elisabeth-le-camus",
+   "grade": "Probable",
+   "why": "The parents’ entry lists Madeleine, b 18 Oct 1669, with both husbands.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "288",
+    "leaf": 339,
+    "quoteOriginal": "1659, (26 janvier) Montréal. I.—GUERTIN dit Le Sabotier, Louis, b 1635, fils de Louis et de Georgette LeDuc, de Daumeray, près d’Angers. Le Camus, Elizabeth, b 1645, fille de Pierre (médecin) et de Jeanne Charles, de Paris"
+   }
+  },
+  {
+   "child": "louis-guertin-sabotier",
+   "father": "louis-guertin-daumeray",
+   "mother": "georgette-leduc",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "288",
+    "leaf": 339,
+    "quoteOriginal": "1659, (26 janvier) Montréal. I.—GUERTIN dit Le Sabotier, Louis, b 1635, fils de Louis et de Georgette LeDuc, de Daumeray, près d’Angers. Le Camus, Elizabeth, b 1645, fille de Pierre (médecin) et de Jeanne Charles, de Paris"
+   }
+  },
+  {
+   "child": "elisabeth-le-camus",
+   "father": "pierre-le-camus",
+   "mother": "jeanne-charles",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "288",
+    "leaf": 339,
+    "quoteOriginal": "1659, (26 janvier) Montréal. I.—GUERTIN dit Le Sabotier, Louis, b 1635, fils de Louis et de Georgette LeDuc, de Daumeray, près d’Angers. Le Camus, Elizabeth, b 1645, fille de Pierre (médecin) et de Jeanne Charles, de Paris"
+   }
+  },
+  {
+   "child": "pierre-dumas-saint-denis",
+   "father": "francois-dumas-1694",
+   "mother": "marguerite-rouleau",
+   "grade": "Possible",
+   "why": "The only Dumas × Boutin couple found in the seven volumes, and the wife has the same rare name, Périnne-Charlotte. Doubt: Tanguay follows the couple only on Île d’Orléans, to 1761, and does not list the daughter Marie-Marthe who married at Saint-Denis in 1792. Charlotte was born in 1727.",
+   "source": {
+    "volume": "Tanguay vol. 3",
+    "iaId": "dictionnaireg03tang",
+    "page": "520",
+    "leaf": 527,
+    "quoteOriginal": "1747, (2 oct.) St-Laurent, I. O. IV.—DUMAS, Pierre, [François III. b 1725. Boutin, Périnne-Charlotte, [Louis II. b 1727. Pierre, b 8 août 1748 … Pierre-Bernard, b 6 avril 1761"
+   }
+  },
+  {
+   "child": "marie-charlotte-boutin",
+   "father": "louis-boutin-1671",
+   "mother": "anne-charlotte-choret",
+   "grade": "Possible",
+   "why": "Same rare name and husband. Baptised 4 Aug 1727, in Louis’s second marriage. Doubt: Tanguay follows the couple only on Île d’Orléans, to 1761, and does not list the daughter Marie-Marthe who married at Saint-Denis in 1792. Charlotte was born in 1727.",
+   "source": {
+    "volume": "Tanguay vol. 2",
+    "iaId": "dictionnairegn02tang",
+    "page": "436",
+    "leaf": 475,
+    "quoteOriginal": "1698, (25 nov.) St-Jean. II.—BOUTIN, Louis, [Antoine I. b 1671; s 13 sept. 1736, à St-Valier. … 1720, (4 nov.) 2° Choret, Anne-Charlotte, b 1698; veuve d’Emanuel Ricosse; s 15 juillet 1729"
+   }
+  },
+  {
+   "child": "francois-dumas-1694",
+   "father": "francois-dumas-1669",
+   "mother": "marie-francoise-gervais",
+   "grade": "Probable",
+   "why": "Bracket “François II”, born 1694, in his first marriage (about 1690).",
+   "source": {
+    "volume": "Tanguay vol. 3",
+    "iaId": "dictionnaireg03tang",
+    "page": "517",
+    "leaf": 524,
+    "quoteOriginal": "François, b 15 juillet 1669, à Ste-Famille; 1° m 1690, à Marie-Françoise Gervais; 2° m 6 avril 1717, à Jeanne Rouleau; s 5 avril 1733",
+    "also": "p. 518, leaf 525: “1717, (11 août) St-Laurent. III.—DUMAS, François, [François II. b 1694; s 9 déc. 1749. Rouleau, Marguerite. [Gabriel II. … Pierre, b 13 juillet 1725; m 2 oct. 1747, à Charlotte Boutin”"
+   }
+  },
+  {
+   "child": "francois-dumas-1669",
+   "father": "francois-dumas-1636",
+   "mother": "marguerite-foye",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "211",
+    "leaf": 262,
+    "quoteOriginal": "1668. I.—DUMAS, François, b 1636, interprète des Iroquois, fils de Charles et d’Anne Lemaire, de St. Sauveur de Paris. 1° Foye, Marguerite, b 1636. François, b 15 juillet 1669, à Ste. Famille; m à Marie-Françoise Gervais"
+   }
+  },
+  {
+   "child": "francois-dumas-1636",
+   "father": "charles-dumas-paris",
+   "mother": "anne-lemaire",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "211",
+    "leaf": 262,
+    "quoteOriginal": "1668. I.—DUMAS, François, b 1636, interprète des Iroquois, fils de Charles et d’Anne Lemaire, de St. Sauveur de Paris. 1° Foye, Marguerite, b 1636. François, b 15 juillet 1669, à Ste. Famille; m à Marie-Françoise Gervais"
+   }
+  },
+  {
+   "child": "marie-francoise-gervais",
+   "father": "marin-gervais",
+   "mother": "francoise-mauvoisin",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "265",
+    "leaf": 316,
+    "quoteOriginal": "1672, (16 octobre) Ste. Famille. I.—GERVAIS, Marin, b 1637, fils de Julien et de Nicolasse Fauvré, de Chausseroye, évêché de Séez, en Normandie. Mauvoisin, Françoise, veuve de Nicolas Gariteau. Marie-Françoise, b 27 juin 1673; m 1690, à François Dumas"
+   }
+  },
+  {
+   "child": "marin-gervais",
+   "father": "julien-gervais",
+   "mother": "nicolasse-fauvre",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "265",
+    "leaf": 316,
+    "quoteOriginal": "1672, (16 octobre) Ste. Famille. I.—GERVAIS, Marin, b 1637, fils de Julien et de Nicolasse Fauvré, de Chausseroye, évêché de Séez, en Normandie. Mauvoisin, Françoise, veuve de Nicolas Gariteau. Marie-Françoise, b 27 juin 1673; m 1690, à François Dumas"
+   }
+  },
+  {
+   "child": "marguerite-rouleau",
+   "father": "gabriel-rouleau-1665",
+   "mother": "jeanne-dufresne",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 7",
+    "iaId": "dictionnaireg07tang",
+    "page": "51",
+    "leaf": 68,
+    "quoteOriginal": "1687, (25 nov.) St-Laurent. II.—ROULEAU, Gabriel, [Gabriel I. b 1665; s 20 déc. 1730. 1° Dufresne, Jeanne, [Pierre I. b 1666; s 6 février 1711. … Marguerite, b… m 11 août 1717, à François Dumas"
+   }
+  },
+  {
+   "child": "gabriel-rouleau-1665",
+   "father": "gabriel-rouleau-sanssoucy",
+   "mother": "mathurine-leroux",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "529",
+    "leaf": 580,
+    "quoteOriginal": "I.—ROULEAU dit Sanssoucy, Gabriel, b 1618, de Tourouve, au Perche; s 23 fév. 1673, à Ste. Famille. Leroux, Mathurine, b 1636. … Gabriel, b 15 juillet 1665; 1° m 25 nov. 1687, à Jeanne Dufresne"
+   }
+  },
+  {
+   "child": "jeanne-dufresne",
+   "father": "pierre-dufresne-1627",
+   "mother": "anne-palin",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "209",
+    "leaf": 260,
+    "quoteOriginal": "I.—DUFRESNE, Pierre, b 1627; s 1er déc. 1687 (mort subite), à St. Laurent. Palin, Anne, b 1634. … Jeanne, b 24 nov. 1666; 1° m 27 oct. 1682, à René Minos; 2° m 25 nov. 1687, à Gabriel Rouleau"
+   }
+  },
+  {
+   "child": "louis-boutin-1671",
+   "father": "antoine-boutin-1642",
+   "mother": "genevieve-gaudin",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "82",
+    "leaf": 133,
+    "quoteOriginal": "1665, Québec. I.—BOUTIN, Antoine, b 1642, fils de Jean et de Georgette Raimbault, de Vernon, en Poitou. Gaudin, Geneviève, b 1646, fille de Barthélemy et de Marie Coignac. … Louis, b 15 février 1671; m 25 novembre 1698, St. Jean, à Madeleine Elie"
+   }
+  },
+  {
+   "child": "antoine-boutin-1642",
+   "father": "jean-boutin-vernon",
+   "mother": "georgette-raimbault",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "82",
+    "leaf": 133,
+    "quoteOriginal": "1665, Québec. I.—BOUTIN, Antoine, b 1642, fils de Jean et de Georgette Raimbault, de Vernon, en Poitou. Gaudin, Geneviève, b 1646, fille de Barthélemy et de Marie Coignac. … Louis, b 15 février 1671; m 25 novembre 1698, St. Jean, à Madeleine Elie"
+   }
+  },
+  {
+   "child": "genevieve-gaudin",
+   "father": "barthelemy-gaudin",
+   "mother": "marthe-coignac",
+   "grade": "Probable",
+   "why": "The bracketed father and generation in Tanguay match, and the parents’ own entry lists the child with the same spouse and marriage date.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "255",
+    "leaf": 306,
+    "quoteOriginal": "I.—GAUDIN, Barthélemi, tonnelier, b 1608; s 19 mars 1697, à la Pointe-aux-Trembles, Q. Coignat, Marthe, b 1606; s 29 mai 1689. Geneviève, b 30 janv. 1649, à Québec; m 29 oct. 1665, à Antoine Boutin; 2° m 1677, à Jean Bélan; s 4 déc. 1726"
+   }
+  },
+  {
+   "child": "francoise-huneault",
+   "father": "toussaint-hunault",
+   "mother": "marie-lorgueil",
+   "grade": "Probable",
+   "why": "The parents’ entry lists Françoise with her second husband, Jean Charpentier. The archive’s couple is Jean Charpentier and Françoise Huneault. A second Toussaint Hunaut, with Marie Arcouet, is a different family and does not list her.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "312",
+    "leaf": 363,
+    "quoteOriginal": "1654, (23 novembre) Montréal. I.—HUNAULT dit Deschamps, Toussaint, b 1628, fils de Nicolas et de Marie Benoit, de St. Pierre, évêché de Bellovacenas. Lorgueil, Marie, b 1638, fille de Pierre et de Marie Bruyère, de St. Vivien, de Rouen. … Françoise, b 5 déc. 1667; 1° m 9 déc. 1681, à Nicolas Jolly; 2° m 1693, à Jean Charpentier"
+   }
+  },
+  {
+   "child": "toussaint-hunault",
+   "father": "nicolas-hunault",
+   "mother": "marie-benoit-hunault",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry. “Bellovacenas” is Latin for Beauvais.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "312",
+    "leaf": 363,
+    "quoteOriginal": "1654, (23 novembre) Montréal. I.—HUNAULT dit Deschamps, Toussaint, b 1628, fils de Nicolas et de Marie Benoit, de St. Pierre, évêché de Bellovacenas. Lorgueil, Marie, b 1638, fille de Pierre et de Marie Bruyère, de St. Vivien, de Rouen. … Françoise, b 5 déc. 1667; 1° m 9 déc. 1681, à Nicolas Jolly; 2° m 1693, à Jean Charpentier"
+   }
+  },
+  {
+   "child": "marie-lorgueil",
+   "father": "pierre-lorgueil",
+   "mother": "marie-bruyere",
+   "grade": "Probable",
+   "why": "Tanguay states the parents in the marriage entry.",
+   "source": {
+    "volume": "Tanguay vol. 1",
+    "iaId": "dictionnairegn01tang",
+    "page": "312",
+    "leaf": 363,
+    "quoteOriginal": "1654, (23 novembre) Montréal. I.—HUNAULT dit Deschamps, Toussaint, b 1628, fils de Nicolas et de Marie Benoit, de St. Pierre, évêché de Bellovacenas. Lorgueil, Marie, b 1638, fille de Pierre et de Marie Bruyère, de St. Vivien, de Rouen. … Françoise, b 5 déc. 1667; 1° m 9 déc. 1681, à Nicolas Jolly; 2° m 1693, à Jean Charpentier"
+   }
+  },
+  {
+   "child": "jeanne-bourgeois",
+   "father": "jacques-bourgeois",
+   "mother": "jeanne-trahan",
+   "grade": "Probable",
+   "why": "Gaudet’s Bourgeois family lists Jeanne, b 1667, m 1689 to Pierre Comeau dit des Loups Marins, the husband and nickname in the archive. The 1671 census has a Jeanne aged 4.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "1-2",
+    "leaf": 22,
+    "quoteOriginal": "j. Jeanne, née 1667; mariée à Port Royal, en 1689, à Pierre Comeau dit des Loups Marins, fils de Pierre et de Rose Bayols; inhumée à Port Royal, le 10 juin 1716",
+    "also": "p. 2 is leaf 23; 1671 census p. 57, leaf 78"
+   }
+  },
+  {
+   "child": "pierre-comeau",
+   "father": "pierre-comeau-cooper",
+   "mother": "rose-bayon",
+   "grade": "Probable",
+   "why": "Gaudet names his parents at the marriage to Jeanne Bourgeois. The 1671 census shows this couple with two sons called Pierre, aged 18 and 13.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "2",
+    "leaf": 23,
+    "quoteOriginal": "Pierre Comeau dit des Loups Marins, fils de Pierre et de Rose Bayols",
+    "also": "1671 census p. 61, leaf 82: “Pierre Commeaux aagé de soixante et quinze ans sa femme Rose Bayou aagée de quarante ans”"
+   }
+  },
+  {
+   "child": "sebastien-brun",
+   "father": "vincent-brun",
+   "mother": "renee-breau",
+   "grade": "Probable",
+   "why": "The 1671 census has “Bastien”, 15, with this couple, the only Brun household. In 1686 Bastien Brun and Huguette Bourg are listed with a son Antoine, aged 1.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "59",
+    "leaf": 80,
+    "quoteOriginal": "Vincent Brun aagé de soixante ans, sa femme Renée brode aagée de 55 ans … Les non mariez Bastien aagé de 15 ans",
+    "also": "1686 census, Rameau t. 2 p. 396, unecoloniefoda02rame leaf 405: “Bastien Brun et Huguette Bourg … Antoine, 1 an”"
+   }
+  },
+  {
+   "child": "huguette-bourg",
+   "father": "antoine-bourg",
+   "mother": "antoinette-landry",
+   "grade": "Probable",
+   "why": "The only Huguette Bourg in the 1671 census, aged 14, is their daughter.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "60",
+    "leaf": 81,
+    "quoteOriginal": "Anthoine Bourc aagé de soixante et deux ans, sa femme Anthoinette Landry aagée de cinquante trois ans … Jeanne âgée de 18 ans, Renée aagée de 16 ans, huguette aagée de 14 ans"
+   }
+  },
+  {
+   "child": "jeanne-gautrot",
+   "father": "francois-gautrot",
+   "mother": "edmee-lejeune",
+   "grade": "Probable",
+   "why": "The 1671 census has Jeanne, 7, with this couple, the only parents of unmarried Gautrots. Gaudet gives Pierre Lanoue’s wife as born in 1664.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "59",
+    "leaf": 80,
+    "quoteOriginal": "François Gautrot aagé de 58 ans, sa femme Edmée Le Jeune aagée de 47 ans … Jeanne aagée de 7 ans",
+    "also": "p. 15, leaf 36: “PIERRE LANOUE, tonnelier, & JEANNE GAUTROT … née 1664, à Port-Royal. Mariés en 1681”"
+   }
+  },
+  {
+   "child": "marie-landry-granger",
+   "father": "rene-landry-l-aine",
+   "mother": "perrine-bourg",
+   "grade": "Probable",
+   "why": "The 1671 census gives them two married daughters called Marie, 25 and 23. The same census has just two wives called Marie Landry, both 24: those of Laurent Granger and Germain Doucet. No other Landry parents appear. The census does not say which Marie married whom.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "61",
+    "leaf": 82,
+    "quoteOriginal": "René Landry Lesnés, aagé de 53 ans, sa femme Perrinne Bourc, aagée de 45 ans, Leurs enfans 7, quattre de mariez … Marie aagée de 25 ans, Marie aagée de 23 ans",
+    "also": "p. 60, leaf 81: “Laurent Grangé aagé de 34 ans sa femme Marie Landry aagée de 24 ans”"
+   }
+  },
+  {
+   "child": "catherine-terriot",
+   "father": "jean-terriot",
+   "mother": "perrine-rau",
+   "grade": "Probable",
+   "why": "The 1671 census gives them a married daughter Catherine, 21; the only Catherine Terriot listed as a wife is Pierre Guilbault’s, aged 20.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "58",
+    "leaf": 79,
+    "quoteOriginal": "Jehan Terriau aagé de soixante et dix ans, sa femme Perrine Bau aagée de soixante ans … Ceux qui sont mariez … Catherine aagée de vingt et un ans",
+    "also": "p. 60, leaf 81: “Pierre Guilbault aagé de 32 ans, sa femme Catherine Terriau aagée de 20 ans”"
+   }
+  },
+  {
+   "child": "charles-belliveau",
+   "father": "jean-antoine-belliveau",
+   "mother": "jeanne-bourg",
+   "grade": "Probable",
+   "why": "Gaudet’s entry for Charles and Marie Melanson includes Marguerite, b 30 Dec 1704, m 16 Oct 1725 to Joseph Lanoue, as in the archive.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "22",
+    "leaf": 43,
+    "quoteOriginal": "JEAN-ANTOINE BELLIVEAU & JEANNE BOURG, mariés en 1671 … b. Jean-Charles, né 1674; marié en 1696, à Madeleine Melanson, née 1679, fille de Charles et de Marie Dugas … d. Charles, né 1678; marié en 1699, à Marie Melanson, née 1681, fille de Charles et de Marie Dugas"
+   }
+  },
+  {
+   "child": "marie-melancon",
+   "father": "charles-melanson",
+   "mother": "marie-dugas",
+   "grade": "Probable",
+   "why": "Named with her husband Charles Belliveau.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "22",
+    "leaf": 43,
+    "quoteOriginal": "JEAN-ANTOINE BELLIVEAU & JEANNE BOURG, mariés en 1671 … b. Jean-Charles, né 1674; marié en 1696, à Madeleine Melanson, née 1679, fille de Charles et de Marie Dugas … d. Charles, né 1678; marié en 1699, à Marie Melanson, née 1681, fille de Charles et de Marie Dugas"
+   }
+  },
+  {
+   "child": "jean-antoine-belliveau",
+   "father": "antoine-belliveau",
+   "mother": "andree-guion",
+   "grade": "Probable",
+   "why": "Stated by Gaudet, and in the 1671 census (Jehan, 19).",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "22",
+    "leaf": 43,
+    "quoteOriginal": "ANTOINE BELLIVEAU & ANDRÉE GOUIN, né 1621, mariés vers 1650. a. Jean-Antoine, né 1652; marié 1° en 1671, à Jeanne Bourg, née 1653, fille de Antoine et de Antoinette Landry"
+   }
+  },
+  {
+   "child": "jeanne-bourg",
+   "father": "antoine-bourg",
+   "mother": "antoinette-landry",
+   "grade": "Probable",
+   "why": "Stated by Gaudet; the 1671 census lists her at 18.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "22",
+    "leaf": 43,
+    "quoteOriginal": "Jeanne Bourg, née 1653, fille de Antoine et de Antoinette Landry"
+   }
+  },
+  {
+   "child": "marie-dugas",
+   "father": "abraham-dugas",
+   "mother": "marguerite-doucet",
+   "grade": "Probable",
+   "why": "The 1671 census has their married daughter Marie, 23, and Charles Melanson’s wife Marie Dugas, 23.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "62",
+    "leaf": 83,
+    "quoteOriginal": "Habrahan Dugast aagé de 55 ans, sa femme Marie Judith [sic pour Marguerite] Doucet aagée de 46 ans, Leurs enfans 8, deux de mariez, Marie aagée de 23 ans … Charle Melanson aagé 28 ans, sa femme Marie Dugast aagée de 23"
+   }
+  },
+  {
+   "child": "pierre-belliveau",
+   "father": "jean-charles-belliveau",
+   "mother": "madeleine-melanson",
+   "grade": "Probable",
+   "why": "Gaudet’s entry for Pierre dit Piau and Jeanne Gaudet, married 12 Jan 1728, lists Marguerite, b 11 Dec 1728, wife of Charles Granger, son of Claude and Jeanne Guilbeau, as in the archive.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "23",
+    "leaf": 44,
+    "quoteOriginal": "e. Pierre (dit Piau), b. 4 août 1706; marié 12 janvier 1728, à Jeanne Gaudet, fille de Bernard et de Jeanne Terriot. Il est mort à Memeramcouk",
+    "also": "p. 25, leaf 46: “a. Marguerite, née 11 déc. 1728, b. 10 janvier 1729; marié le 5 février, à Charles Granger, fils de Claude et de Jeanne Guilbeau”"
+   }
+  },
+  {
+   "child": "jeanne-godet",
+   "father": "bernard-gaudet",
+   "mother": "jeanne-terriot",
+   "grade": "Probable",
+   "why": "Parents named with her marriage to Pierre Belliveau.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "23",
+    "leaf": 44,
+    "quoteOriginal": "Pierre (dit Piau) … marié 12 janvier 1728, à Jeanne Gaudet, fille de Bernard et de Jeanne Terriot"
+   }
+  },
+  {
+   "child": "jean-charles-belliveau",
+   "father": "jean-antoine-belliveau",
+   "mother": "jeanne-bourg",
+   "grade": "Probable",
+   "why": "Stated by Gaudet.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "22",
+    "leaf": 43,
+    "quoteOriginal": "JEAN-ANTOINE BELLIVEAU & JEANNE BOURG, mariés en 1671 … b. Jean-Charles, né 1674; marié en 1696, à Madeleine Melanson, née 1679, fille de Charles et de Marie Dugas … d. Charles, né 1678; marié en 1699, à Marie Melanson, née 1681, fille de Charles et de Marie Dugas"
+   }
+  },
+  {
+   "child": "madeleine-melanson",
+   "father": "charles-melanson",
+   "mother": "marie-dugas",
+   "grade": "Probable",
+   "why": "Stated by Gaudet.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "22",
+    "leaf": 43,
+    "quoteOriginal": "JEAN-ANTOINE BELLIVEAU & JEANNE BOURG, mariés en 1671 … b. Jean-Charles, né 1674; marié en 1696, à Madeleine Melanson, née 1679, fille de Charles et de Marie Dugas … d. Charles, né 1678; marié en 1699, à Marie Melanson, née 1681, fille de Charles et de Marie Dugas"
+   }
+  }
+ ],
+ "updates": [
+  {
+   "id": "marguerite-ethier-1758",
+   "what": "Tanguay: baptised 7 Dec 1757, Lavaltrie (archive: 3 Dec 1758, Sorel)."
+  },
+  {
+   "id": "antoine-dufault-1751",
+   "what": "Tanguay: baptised 13 Sep 1751, Saint-Ours."
+  },
+  {
+   "id": "catherine-blais",
+   "what": "Born about 1734."
+  },
+  {
+   "id": "francoise-huneault",
+   "what": "Baptised 5 Dec 1667 Montréal; married Nicolas Joly 9 Dec 1681, Jean Charpentier about 1693; buried 2 May 1748 Lachenaye."
+  },
+  {
+   "id": "pierre-dumas-saint-denis",
+   "what": "If the match holds: baptised 13 Jul 1725 Saint-Laurent I.O., married there 2 Oct 1747."
+  },
+  {
+   "id": "marie-charlotte-boutin",
+   "what": "If the match holds: baptised 4 Aug 1727."
+  },
+  {
+   "id": "marguerite-belliveau-1705",
+   "what": "Born 30 Dec 1704 (Gaudet p. 23)."
+  },
+  {
+   "id": "marguerite-belliveau-granger",
+   "what": "Born 11 Dec 1728, baptised 10 Jan 1729 (Gaudet p. 25)."
+  },
+  {
+   "id": "joseph-lanoue-1703",
+   "what": "Died 27 Apr 1782 at Saint-Philippe (Gaudet p. 15)."
+  },
+  {
+   "id": "charles-belliveau",
+   "what": "Born about 1678; married 1699."
+  },
+  {
+   "id": "marie-melancon",
+   "what": "Born about 1681."
+  },
+  {
+   "id": "pierre-belliveau",
+   "what": "Baptised 4 Aug 1706; married 12 Jan 1728; died at Memramcook."
+  },
+  {
+   "id": "jeanne-bourgeois",
+   "what": "Born about 1667; married 1689; buried 10 Jun 1716 Port-Royal."
+  },
+  {
+   "id": "pierre-lanoue-senior",
+   "what": "Cooper, born about 1647 in France; married 1681 Port-Royal."
+  },
+  {
+   "id": "jeanne-gautrot",
+   "what": "Born about 1664."
+  },
+  {
+   "id": "laurent-granger",
+   "what": "Sailor, aged 34 in 1671."
+  },
+  {
+   "id": "marie-landry-granger",
+   "what": "Aged 24 in 1671."
+  },
+  {
+   "id": "pierre-guilbeau",
+   "what": "Aged 32 in 1671."
+  },
+  {
+   "id": "catherine-terriot",
+   "what": "Aged 20 or 21 in 1671."
+  },
+  {
+   "id": "sebastien-brun",
+   "what": "Aged 15 in 1671."
+  },
+  {
+   "id": "huguette-bourg",
+   "what": "Aged 14 in 1671."
+  }
+ ],
+ "leads": [
+  {
+   "who": "josephe-dubord-1753",
+   "lead": "The child baptised 16 Oct 1753 at Lanoraie was daughter of François Dubord dit Lafontaine (b 1723, son of Balthazar) and Marguerite Venne (s 18 Dec 1758), but Tanguay has the same child BURIED 28 Mar 1758 at Lanoraie. She cannot then be the 1771 bride. The archive’s 1753 baptism needs checking against the 1771 marriage act. Not linked.",
+   "source": {
+    "volume": "Tanguay vol. 3",
+    "iaId": "dictionnaireg03tang",
+    "page": "481",
+    "leaf": 488,
+    "quoteOriginal": "III.—DUBORD, François, [Balthazar II. b 1723. 1° Venne, Marguerite, b 1728; s 18 déc. 1758, à Lanoraie. … Marie-Joseph, b 16 oct. 1753; s 28 mars 1758"
+   },
+   "ifConfirmed": "François ← Balthazar Dubord (b 18 Dec 1694 Champlain) × Marie-Joseph Ripau (m 30 Jan 1720 Grondines; vol. 3 p. 480, leaf 487) ← Guillin Dubord × Catherine Guérard (vol. 3 p. 479); Marie-Joseph ← Jacques-Roch Ripau × Marie-Anne Aubert (vol. 6 p. 573) ← Jacques Aubert × Antoinette Meunier (vol. 1 p. 14). Apart from vol. 3 pp. 480-481, read in the text layer only."
+  },
+  {
+   "who": "michel-boucher × louise-bourassa",
+   "lead": "Tanguay has Joseph-Michel Boucher (b 1735, son of Jean-François) m 14 Feb 1757 at Saint-Nicolas to Marie-Françoise Bourassa, daughter of Louis Bourassa and Françoise Boucher. The mesaieux.com index calls that bride Marie-Louise-Françoise. It is the only Michel Boucher × Bourassa couple found, but Saint-Nicolas is near Québec and the son married at Longueuil in 1794. Not linked.",
+   "source": {
+    "volume": "Tanguay vol. 2",
+    "iaId": "dictionnairegn02tang",
+    "page": "386",
+    "leaf": null,
+    "quoteOriginal": "1757, (14 février) St-Nicolas. V.—BOUCHER, Joseph-Michel, [Jean-Frs IV. b 1735. Bourassa, Marie-Françoise",
+    "also": "bride’s parents vol. 2 p. 407; both read in the text layer only"
+   }
+  },
+  {
+   "who": "jean-morin-saint-denis × marie-amable-martin",
+   "lead": "The mesaieux.com index has this marriage at Saint-Denis in 1783. That act should name both sets of parents."
+  },
+  {
+   "who": "pierre-caron-1789 × madeleine-pepin-lachance",
+   "lead": "The mesaieux.com index has the 1813 marriage at Saint-Ferréol with the bride as Marie-Madeleine. No parents shown."
+  },
+  {
+   "who": "jacques-benoit × marguerite-davignon",
+   "lead": "François Davignon dit Beauregard × Madeleine Maillot (m 24 May 1719) had children at Saint-Antoine-de-Chambly, among them Louise-Marguerite, b 7 Dec 1751. A search summary says a WikiTree profile of a Joseph Benoit (1778-1822) names Jacques Benoit-Livernois and Louise-Marguerite Davignon as parents, with a Chambly baptism; the page itself came back empty. A granddaughter of François by one of his sons is also possible.",
+   "source": {
+    "volume": "Tanguay vol. 3",
+    "iaId": "dictionnaireg03tang",
+    "page": "257",
+    "leaf": null,
+    "quoteOriginal": "DAVIGNON dit Beauregard, François … Louise-Marguerite, b 7 déc. 1751"
+   }
+  },
+  {
+   "who": "joseph-houle-laprairie × marie-desanges-bissonnet",
+   "lead": "Tanguay has Marie-Desanges RISSERAC, daughter of Jean-Baptiste Risserac and Marie Maurice, m 28 Oct 1765 at Chambly to Joseph Houle. The archive’s surname is Bissonnet, from a 1798 marriage. Reread that act for “Risserac”. No Bissonnet couple fits. Joseph Houle’s parents are not given.",
+   "source": {
+    "volume": "Tanguay vol. 6",
+    "iaId": "dictionnaireg06tang",
+    "page": "574",
+    "leaf": 581,
+    "quoteOriginal": "Marie-Desanges, b… m 28 oct. 1765, à Joseph Houle, à Chambly"
+   }
+  },
+  {
+   "who": "louis-chapdelaine-the-elder",
+   "lead": "All the Saint-Ours Chapdelaines in Tanguay descend from André Chapdelaine dit Larivière (contract 16 Sep 1691) and Anne Chèvrefils or his second wife Marie-Anne Joly. The Louis × Robitaille couple is not listed, so the link is not shown.",
+   "source": {
+    "volume": "Tanguay vol. 2",
+    "iaId": "dictionnairegn02tang",
+    "page": "616-617",
+    "leaf": null,
+    "quoteOriginal": "I.—CHAPDELAINE, André … 1° Chevrefils, Anne, [François I"
+   }
+  },
+  {
+   "who": "francoise-dumas (Dufault, d. 1792 Saint-Ours)",
+   "lead": "Jean-François Dumas (b 1720, son of Pierre) × Jeanne Leclerc had children at Saint-Ours 1751-56. No Françoise shown to be the bride.",
+   "source": {
+    "volume": "Tanguay vol. 3",
+    "iaId": "dictionnaireg03tang",
+    "page": "520",
+    "leaf": 527,
+    "quoteOriginal": ""
+   }
+  },
+  {
+   "who": "joseph-godu",
+   "lead": "Joseph Godu × Madeleine Goulet have an entry (daughter Marie-Madeleine b 27 Aug 1750, Saint-Antoine-de-Chambly) but no parents.",
+   "source": {
+    "volume": "Tanguay vol. 4",
+    "iaId": "dictionnaireg04tang",
+    "page": "315",
+    "leaf": null,
+    "quoteOriginal": ""
+   }
+  },
+  {
+   "who": "bernard-gaudet × jeanne-terriot",
+   "lead": "The 1686 census has one Bernard Gaudet, 13, son of Pierre Gaudet and Anne Blanchard. No source here ties him to Jeanne Terriot. Pierre would be a son of Denis Gaudet and Martine Gauthier, who had two sons called Pierre in 1671.",
+   "source": {
+    "volume": "Rameau de Saint-Père, Une colonie féodale (1889), t. 2",
+    "iaId": "unecoloniefoda02rame",
+    "page": "398",
+    "leaf": 407,
+    "quoteOriginal": "Pierre Gaudet et Anne Blanchard, 5 fils : Giraud, 20 ans; Bernard, 13 ans"
+   }
+  },
+  {
+   "who": "jeanne-trahan",
+   "lead": "Guillaume Trahan, about 60 in 1671, is the only Trahan household head, but neither census nor Gaudet calls Jeanne his daughter.",
+   "source": {
+    "volume": "Gaudet, Généalogie des familles acadiennes avec documents (1906)",
+    "iaId": "gnalogiedesf00gaud",
+    "page": "59",
+    "leaf": 80,
+    "quoteOriginal": "Guilleaume Trahan aagé de soixante ans ou environ"
+   }
+  },
+  {
+   "who": "perrine-bourg, antoinette-landry",
+   "lead": "René Landry’s wife Perrine Bourg and Antoine Bourg’s wife Antoinette Landry may be siblings of each other’s husbands. The census does not say so."
+  },
+  {
+   "who": "pierre-leblanc-grand-pre × francoise-landry-leblanc",
+   "lead": "The 1686 census has Pierre Leblanc, 1, son of Pierre Leblanc and Marie Terriot, but there were several Pierre Leblancs at Grand-Pré. Not linked.",
+   "source": {
+    "volume": "Rameau de Saint-Père, Une colonie féodale (1889), t. 2",
+    "iaId": "unecoloniefoda02rame",
+    "page": "397",
+    "leaf": 406,
+    "quoteOriginal": "Pierre Leblanc et Marie Tériot, 1 fils : Pierre, 1 an"
+   }
+  }
+ ],
+ "notFound": [
+  {
+   "who": "jacques-caron × marguerite-allaire",
+   "whatWasChecked": "All seven Tanguay volumes by both surnames; Forgues (Île d’Orléans families) searched for Caron; one web search."
+  },
+  {
+   "who": "madeleine-pepin-lachance (parents)",
+   "whatWasChecked": "Forgues text search; one web search. The Pépin-Lachance pages in Forgues (pp. 258-261) were not read line by line."
+  },
+  {
+   "who": "jean-baptiste-labossiere-1789 × marguerite-normand",
+   "whatWasChecked": "All seven Tanguay volumes by both surnames; Couillard-Després, Saint-Ours, both volumes. Only earlier Labossières, not linked."
+  },
+  {
+   "who": "augustin-audette × angelique-bourgault",
+   "whatWasChecked": "Text search of Forgues, Saint-Ours and Saint-Denis histories. Forgues pp. 12-16 not read line by line."
+  },
+  {
+   "who": "joseph-chenette × agathe-girouard",
+   "whatWasChecked": "Text search of the Saint-Denis and Saint-Ours histories."
+  },
+  {
+   "who": "jacques-valentin-gregoire",
+   "whatWasChecked": "Text search of the Saint-Ours history."
+  },
+  {
+   "who": "joseph-chapdelaine-of-saint-jude × marguerite-pichet",
+   "whatWasChecked": "Same books; no hit."
+  },
+  {
+   "who": "silvain-dupuis",
+   "whatWasChecked": "Gaudet and Rameau; nothing beyond the archive’s own lead."
+  },
+  {
+   "who": "james-simpson × marie-anne-kennedy",
+   "whatWasChecked": "All seven Tanguay volumes by both surnames."
+  },
+  {
+   "who": "madeleine-lauzon",
+   "whatWasChecked": "Tanguay lists the 1744 marriage to Jean Phaneuf (vol. 6 p. 339) without parents."
+  },
+  {
+   "who": "jean-charpentier (parents)",
+   "whatWasChecked": "Vols. 1 and 3; his entry gives no parents."
+  },
+  {
+   "who": "anne-charlotte-choret (parents)",
+   "whatWasChecked": "Choret families in vols. 1 and 3; none lists her."
+  },
+  {
+   "who": "anne-lantier’s father Mathieu",
+   "whatWasChecked": "Vols. 1 and 5; no such entry."
+  },
+  {
+   "who": "jean-bilodeau-1658’s parents",
+   "whatWasChecked": "Vol. 1 pp. 51-52 and vol. 2; the entry of Jacques Bilodeau was not found."
+  },
+  {
+   "who": "Site refused",
+   "whatWasChecked": "The Wolfe genealogy at websites.umich.edu showed a Cloudflare challenge (403), so it was not used further. Geni and WikiTree pages came back empty through the fetch tool."
+  }
+ ]
+}

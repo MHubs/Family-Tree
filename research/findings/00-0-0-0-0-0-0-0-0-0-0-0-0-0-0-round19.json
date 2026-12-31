@@ -1,0 +1,1241 @@
+{
+ "people": [
+  {
+   "id": "joanne-bemis",
+   "name": "Joanne Laura Rathe",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "14 Nov 1965",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-r19-joanne-death",
+     "src-r19-joanne-grave"
+    ]
+   },
+   "death": {
+    "date": "25 Oct 2008",
+    "place": "Williston, Vermont",
+    "sources": [
+     "src-r19-joanne-death",
+     "src-r19-joanne-grave"
+    ]
+   },
+   "burial": {
+    "date": "after 25 Oct 2008",
+    "place": "New Mount Calvary Cemetery, Burlington, Vermont",
+    "sources": [
+     "src-r19-joanne-grave"
+    ]
+   },
+   "story": "Joanne was Mike Bemis’s first wife and the mother of Dylan and Erik. She died at 42. She and Dylan are buried in the same cemetery in Burlington.",
+   "notes": "The birthplace is garbled in the state index. Burlington comes from a summary of her Find a Grave page."
+  },
+  {
+   "id": "dylan-bemis",
+   "name": "Dylan Michael Bemis",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis",
+   "birth": {
+    "date": "14 Dec 1992",
+    "place": "Burlington, Vermont",
+    "sources": [
+     "src-r19-dylan-birth"
+    ]
+   },
+   "death": {
+    "date": "27 May 2015",
+    "place": "Newport, Vermont",
+    "sources": [
+     "src-r19-dylan-grave",
+     "src-r18-dylan-notice"
+    ]
+   },
+   "burial": {
+    "date": "after 27 May 2015",
+    "place": "New Mount Calvary Cemetery, Burlington, Vermont",
+    "sources": [
+     "src-r19-dylan-grave"
+    ]
+   },
+   "story": "Dylan was the son of Mike and Joanne. He died at 22 and is buried in the same cemetery as his mother.",
+   "notes": "The place of death comes from a search summary of his newspaper obituary, not from the page itself."
+  },
+  {
+   "id": "louis-p-rathe",
+   "name": "Louis P. Rathe",
+   "sex": "M",
+   "living": false,
+   "branch": "bemis"
+  },
+  {
+   "id": "suzanne-tougas-rathe",
+   "name": "Suzanne Tougas",
+   "sex": "F",
+   "living": false,
+   "branch": "bemis"
+  },
+  {
+   "id": "matthew-marvin",
+   "name": "Matthew Marvin",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "baptised 26 Mar 1600",
+    "place": "Great Bentley, Essex, England",
+    "sources": [
+     "src-r19-marvin-children"
+    ]
+   },
+   "death": {
+    "date": "about 1680",
+    "place": "Norwalk, Connecticut",
+    "sources": [
+     "src-r19-marvin-children"
+    ]
+   },
+   "story": "Matthew was fifteen when his father left him the family house at Great Bentley. He sailed on the Increase in April 1635 with his wife and five children, and was one of the earliest settlers of Hartford. He moved to Norwalk about 1650.",
+   "notes": "His will is dated 20 December 1678 and the exact date of death is not known."
+  },
+  {
+   "id": "edward-marvin-great-bentley",
+   "name": "Edward Marvin",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1550",
+    "place": "Essex, England",
+    "sources": [
+     "src-r19-marvin-reinold",
+     "src-r19-marvin-will-1554"
+    ]
+   },
+   "death": {
+    "date": "between 13 Nov 1615 and 17 Jan 1616",
+    "place": "Great Bentley, Essex, England",
+    "sources": [
+     "src-r19-marvin-will-1615"
+    ]
+   },
+   "story": "Edward was a small child when his father’s will gave him a house at Wrabness. Sixty years later he left his own “howsses & Landes” there to his eldest son. He signed his will with a mark."
+  },
+  {
+   "id": "margaret-marvin-great-bentley",
+   "name": "Margaret, wife of Edward Marvin",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "notes": "Her maiden name is not known. She outlived Edward, who had two of his sons pay her six pounds a year each."
+  },
+  {
+   "id": "reinold-marvin-ramsey",
+   "name": "Reinold Marvin",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "about 1514",
+    "place": "England",
+    "sources": [
+     "src-r19-marvin-reinold"
+    ]
+   },
+   "death": {
+    "date": "after 22 Dec 1554",
+    "place": "Ramsey, Essex, England",
+    "sources": [
+     "src-r19-marvin-will-1554",
+     "src-r19-marvin-reinold"
+    ]
+   },
+   "occupation": "Yeoman",
+   "story": "Reinold farmed at Ramsey, near Harwich. His will gave each of his three sons a house and land, left money to mend Ramsey bridge, and gave a ewe to each of three maids. He signed it “Rynalde mervyn”.",
+   "notes": "The will has no date of probate, but it is recorded among wills of December 1554. The book leaves open the chance that he lived a few years longer."
+  },
+  {
+   "id": "johan-marvin-ramsey",
+   "name": "Johan, wife of Reinold Marvin",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "notes": "Her maiden name is not known."
+  },
+  {
+   "id": "edward-marvin-wrabness",
+   "name": "Edward Marvin the younger",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "thomas-marvin-ramsey",
+   "name": "Thomas Marvin",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "richard-marvin-bentley",
+   "name": "Richard Marvin",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "robert-marvin-bentley",
+   "name": "Robert Marvin",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "john-marvin-1593",
+   "name": "John Marvin",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "baptised 7 Jun 1593",
+    "place": "Great Bentley, Essex, England",
+    "sources": [
+     "src-r19-marvin-children"
+    ]
+   },
+   "notes": "He is not in his father’s will and probably died young."
+  },
+  {
+   "id": "reinold-marvin-lyme",
+   "name": "Reinold Marvin of Lyme",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "baptised 7 Jun 1593",
+    "place": "Great Bentley, Essex, England",
+    "sources": [
+     "src-r19-marvin-children"
+    ]
+   },
+   "death": {
+    "date": "1662",
+    "place": "Lyme, Connecticut",
+    "sources": [
+     "src-r19-marvin-children"
+    ]
+   },
+   "story": "Reinold followed his brother Matthew to Connecticut and lived at Hartford, Farmington and Lyme."
+  },
+  {
+   "id": "elizabeth-marvin-hayes",
+   "name": "Elizabeth Marvin",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "notes": "She married John Hayes, her father’s executor."
+  },
+  {
+   "id": "richard-marvin-ramsey",
+   "name": "Richard Marvin of Ramsey",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "john-marvin-ramsey",
+   "name": "John Marvin of Ramsey",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "audre-marvin",
+   "name": "Audre Marvin",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "margere-marvin",
+   "name": "Margere Marvin",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "barbara-marvin",
+   "name": "Barbara Marvin",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "john-lothrop-minister",
+   "name": "Rev. John Lothrop",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "baptised 20 Dec 1584",
+    "place": "Etton, Yorkshire, England",
+    "sources": [
+     "src-r19-lothrop-etton"
+    ]
+   }
+  },
+  {
+   "id": "thomas-lothrop-barnstable",
+   "name": "Thomas Lothrop",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "1707",
+    "place": "Barnstable, Massachusetts",
+    "sources": [
+     "src-r19-lothrop-thomas-barnstable"
+    ]
+   }
+  },
+  {
+   "id": "thomas-lowthropp-etton",
+   "name": "Thomas Lowthropp",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "birth": {
+    "date": "before 1558",
+    "place": "Cherry Burton, Yorkshire, England",
+    "sources": [
+     "src-r19-lothrop-robert-will",
+     "src-r19-lothrop-etton"
+    ]
+   },
+   "death": {
+    "date": "between 5 Oct 1606 and 13 Jan 1607",
+    "place": "Etton, Yorkshire, England",
+    "sources": [
+     "src-r19-lothrop-thomas-will"
+    ]
+   },
+   "story": "Thomas farmed at Etton, a few miles from Beverley. He married three times and had more than twenty children baptised or named. In 1558 his father left him a dapple grey gelding, a coat of mail, a battle axe and a steel cap.",
+   "notes": "Web trees give his birth as about 1536. No record has been seen for that."
+  },
+  {
+   "id": "mary-lowthropp-etton",
+   "name": "Mary, second wife of Thomas Lowthropp",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "burial": {
+    "date": "6 Jan 1588",
+    "place": "Etton, Yorkshire, England",
+    "sources": [
+     "src-r19-lothrop-etton"
+    ]
+   },
+   "notes": "Her maiden name is not known. Web trees offer several."
+  },
+  {
+   "id": "robert-lowthroppe-cherry-burton",
+   "name": "Robert Lowthroppe",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "between 16 Jul and 20 Oct 1558",
+    "place": "Cherry Burton, Yorkshire, England",
+    "sources": [
+     "src-r19-lothrop-robert-will"
+    ]
+   },
+   "story": "Robert had land in several villages near Beverley. His will hands out horses, cows, pewter, a buckskin doublet and two violet jackets. He left five shillings to the church for forgotten tithes."
+  },
+  {
+   "id": "ellen-lowthroppe-cherry-burton",
+   "name": "Ellen, wife of Robert Lowthroppe",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "death": {
+    "date": "about 1572",
+    "place": "Cherry Burton, Yorkshire, England",
+    "sources": [
+     "src-r19-lothrop-ellen-will"
+    ]
+   },
+   "notes": "Her maiden name is not known. She had a sister Margaret."
+  },
+  {
+   "id": "john-lowthroppe-cherry-burton",
+   "name": "John Lowthroppe",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "story": "John was taxed at Cherry Burton in 1545 at twice the rate of anyone else in the parish.",
+   "notes": "Nothing is known of his parents."
+  },
+  {
+   "id": "john-lowthroppe-dalton",
+   "name": "John Lowthroppe of South Dalton",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "lawrence-lowthroppe",
+   "name": "Lawrence Lowthroppe",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard"
+  },
+  {
+   "id": "margaret-lowthroppe-hodgeson",
+   "name": "Margaret Lowthroppe",
+   "sex": "F",
+   "living": false,
+   "branch": "hubbard",
+   "notes": "She married Robert Hodgeson by 1572."
+  },
+  {
+   "id": "thomas-lowthropp-dengie",
+   "name": "Thomas Lowthropp of Dengie",
+   "sex": "M",
+   "living": false,
+   "branch": "hubbard",
+   "occupation": "Rector of Dengie, Essex",
+   "death": {
+    "date": "between 20 Oct 1628 and May 1629",
+    "place": "Dengie, Essex, England",
+    "sources": [
+     "src-r19-lothrop-etton"
+    ]
+   },
+   "story": "Thomas went to Queens’ College, Cambridge, a few years before his brother John. His will left something to his brothers John and William."
+  }
+ ],
+ "parentage": [
+  {
+   "child": "joanne-bemis",
+   "father": "louis-p-rathe",
+   "mother": "suzanne-tougas-rathe",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The index of her death record names both parents. The record itself has not been seen.",
+   "sources": [
+    "src-r19-joanne-death"
+   ]
+  },
+  {
+   "child": "matthew-marvin",
+   "father": "edward-marvin-great-bentley",
+   "mother": "margaret-marvin-great-bentley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Edward’s will, printed in full, names his son Mathewe, and the register has the baptism in 1600. The settler Matthew matches by name and age, and his brother Reinold, also in the will, came to Connecticut too. The original will and register have not been read.",
+   "sources": [
+    "src-r19-marvin-will-1615",
+    "src-r19-marvin-children"
+   ]
+  },
+  {
+   "child": "edward-marvin-great-bentley",
+   "father": "reinold-marvin-ramsey",
+   "mother": "johan-marvin-ramsey",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Reinold gave his son Edward a house and land at Wrabness in 1554. Edward of Great Bentley owned land at Wrabness in 1615. Reinold’s will calls Johan “hys mother”. The original wills have not been read.",
+   "sources": [
+    "src-r19-marvin-will-1554",
+    "src-r19-marvin-will-1615"
+   ]
+  },
+  {
+   "child": "edward-marvin-wrabness",
+   "father": "edward-marvin-great-bentley",
+   "mother": "margaret-marvin-great-bentley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in Edward’s will of 1615.",
+   "sources": [
+    "src-r19-marvin-will-1615"
+   ]
+  },
+  {
+   "child": "thomas-marvin-ramsey",
+   "father": "edward-marvin-great-bentley",
+   "mother": "margaret-marvin-great-bentley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in Edward’s will of 1615.",
+   "sources": [
+    "src-r19-marvin-will-1615"
+   ]
+  },
+  {
+   "child": "richard-marvin-bentley",
+   "father": "edward-marvin-great-bentley",
+   "mother": "margaret-marvin-great-bentley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in Edward’s will of 1615.",
+   "sources": [
+    "src-r19-marvin-will-1615"
+   ]
+  },
+  {
+   "child": "robert-marvin-bentley",
+   "father": "edward-marvin-great-bentley",
+   "mother": "margaret-marvin-great-bentley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in Edward’s will of 1615.",
+   "sources": [
+    "src-r19-marvin-will-1615"
+   ]
+  },
+  {
+   "child": "john-marvin-1593",
+   "father": "edward-marvin-great-bentley",
+   "mother": "margaret-marvin-great-bentley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Great Bentley register, as printed.",
+   "sources": [
+    "src-r19-marvin-children"
+   ]
+  },
+  {
+   "child": "reinold-marvin-lyme",
+   "father": "edward-marvin-great-bentley",
+   "mother": "margaret-marvin-great-bentley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in Edward’s will, and in the register as printed.",
+   "sources": [
+    "src-r19-marvin-will-1615",
+    "src-r19-marvin-children"
+   ]
+  },
+  {
+   "child": "elizabeth-marvin-hayes",
+   "father": "edward-marvin-great-bentley",
+   "mother": "margaret-marvin-great-bentley",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in Edward’s will of 1615.",
+   "sources": [
+    "src-r19-marvin-will-1615"
+   ]
+  },
+  {
+   "child": "richard-marvin-ramsey",
+   "father": "reinold-marvin-ramsey",
+   "mother": "johan-marvin-ramsey",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in Reinold’s will of 1554, as printed.",
+   "sources": [
+    "src-r19-marvin-will-1554"
+   ]
+  },
+  {
+   "child": "john-marvin-ramsey",
+   "father": "reinold-marvin-ramsey",
+   "mother": "johan-marvin-ramsey",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in Reinold’s will of 1554, as printed.",
+   "sources": [
+    "src-r19-marvin-will-1554"
+   ]
+  },
+  {
+   "child": "audre-marvin",
+   "father": "reinold-marvin-ramsey",
+   "mother": "johan-marvin-ramsey",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in Reinold’s will of 1554, as printed.",
+   "sources": [
+    "src-r19-marvin-will-1554"
+   ]
+  },
+  {
+   "child": "margere-marvin",
+   "father": "reinold-marvin-ramsey",
+   "mother": "johan-marvin-ramsey",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in Reinold’s will of 1554, as printed.",
+   "sources": [
+    "src-r19-marvin-will-1554"
+   ]
+  },
+  {
+   "child": "barbara-marvin",
+   "father": "reinold-marvin-ramsey",
+   "mother": "johan-marvin-ramsey",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in Reinold’s will of 1554, as printed.",
+   "sources": [
+    "src-r19-marvin-will-1554"
+   ]
+  },
+  {
+   "child": "thomas-lothrop-barnstable",
+   "father": "john-lothrop-minister",
+   "mother": null,
+   "fatherGrade": "Proven",
+   "motherGrade": "Unresolved",
+   "why": "John’s own church record, as printed, calls him “My sonn Thomas” in 1637 and 1639, and his will names Thomas as his eldest son.",
+   "sources": [
+    "src-r19-lothrop-thomas-barnstable",
+    "src-r5-hinckley-cbr"
+   ]
+  },
+  {
+   "child": "john-lothrop-minister",
+   "father": "thomas-lowthropp-etton",
+   "mother": "mary-lowthropp-etton",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "The book prints his baptism at Etton in 1584, while Mary was Thomas’s wife. It identifies him with the minister, who studied at Queens’ College, Cambridge, as did his brother Thomas. His father’s will does not name him. The register has not been read.",
+   "sources": [
+    "src-r19-lothrop-etton",
+    "src-r19-lothrop-thomas-will"
+   ]
+  },
+  {
+   "child": "thomas-lowthropp-etton",
+   "father": "robert-lowthroppe-cherry-burton",
+   "mother": "ellen-lowthroppe-cherry-burton",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Robert’s will of 1558 and Ellen’s of 1572 both name a son Thomas. Robert left Thomas land at Walkington, and Thomas of Etton left land at Walkington to his own son. The wills were read only as printed abstracts.",
+   "sources": [
+    "src-r19-lothrop-robert-will",
+    "src-r19-lothrop-thomas-will",
+    "src-r19-lothrop-ellen-will"
+   ]
+  },
+  {
+   "child": "robert-lowthroppe-cherry-burton",
+   "father": "john-lowthroppe-cherry-burton",
+   "mother": null,
+   "fatherGrade": "Possible",
+   "motherGrade": "Unresolved",
+   "why": "The 1884 book says so, but prints no record that names Robert’s father. Its evidence is that John was the chief taxpayer in the same parish in 1545.",
+   "sources": [
+    "src-r19-lothrop-john-elder"
+   ]
+  },
+  {
+   "child": "john-lowthroppe-dalton",
+   "father": "robert-lowthroppe-cherry-burton",
+   "mother": "ellen-lowthroppe-cherry-burton",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in Robert’s will of 1558, as printed.",
+   "sources": [
+    "src-r19-lothrop-robert-will"
+   ]
+  },
+  {
+   "child": "lawrence-lowthroppe",
+   "father": "robert-lowthroppe-cherry-burton",
+   "mother": "ellen-lowthroppe-cherry-burton",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in Robert’s will of 1558, as printed.",
+   "sources": [
+    "src-r19-lothrop-robert-will"
+   ]
+  },
+  {
+   "child": "margaret-lowthroppe-hodgeson",
+   "father": "robert-lowthroppe-cherry-burton",
+   "mother": "ellen-lowthroppe-cherry-burton",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Named in Robert’s will of 1558, as printed.",
+   "sources": [
+    "src-r19-lothrop-robert-will"
+   ]
+  },
+  {
+   "child": "thomas-lowthropp-dengie",
+   "father": "thomas-lowthropp-etton",
+   "mother": "mary-lowthropp-etton",
+   "fatherGrade": "Probable",
+   "motherGrade": "Probable",
+   "why": "Baptised at Etton, as printed, during Thomas’s second marriage. His will names his brothers John and William.",
+   "sources": [
+    "src-r19-lothrop-etton"
+   ]
+  }
+ ],
+ "marriages": [
+  {
+   "a": "louis-p-rathe",
+   "b": "suzanne-tougas-rathe",
+   "date": "",
+   "place": "",
+   "grade": "Probable",
+   "why": "Named together as Joanne’s parents.",
+   "sources": [
+    "src-r19-joanne-death"
+   ]
+  },
+  {
+   "a": "edward-marvin-great-bentley",
+   "b": "margaret-marvin-great-bentley",
+   "date": "before 1593",
+   "place": "",
+   "grade": "Probable",
+   "why": "Edward’s will names his wife Margaret.",
+   "sources": [
+    "src-r19-marvin-will-1615"
+   ]
+  },
+  {
+   "a": "reinold-marvin-ramsey",
+   "b": "johan-marvin-ramsey",
+   "date": "before 1554",
+   "place": "",
+   "grade": "Probable",
+   "why": "Reinold’s will names his wife Johan.",
+   "sources": [
+    "src-r19-marvin-will-1554"
+   ]
+  },
+  {
+   "a": "thomas-lothrop-barnstable",
+   "b": "sarah-learned",
+   "date": "11 Dec 1639",
+   "place": "Boston, Massachusetts",
+   "grade": "Probable",
+   "why": "His father’s church record, as printed.",
+   "sources": [
+    "src-r19-lothrop-thomas-barnstable"
+   ]
+  },
+  {
+   "a": "thomas-lowthropp-etton",
+   "b": "mary-lowthropp-etton",
+   "date": "about 1575",
+   "place": "",
+   "grade": "Probable",
+   "why": "The book lists her as his second wife. His first wife was buried in July 1574 and their first child was baptised in July 1576.",
+   "sources": [
+    "src-r19-lothrop-etton"
+   ]
+  },
+  {
+   "a": "robert-lowthroppe-cherry-burton",
+   "b": "ellen-lowthroppe-cherry-burton",
+   "date": "before 1558",
+   "place": "",
+   "grade": "Probable",
+   "why": "Robert’s will names his wife Ellen.",
+   "sources": [
+    "src-r19-lothrop-robert-will"
+   ]
+  }
+ ],
+ "events": [
+  {
+   "id": "ev-r19-will-1554",
+   "type": "other",
+   "date": "22 Dec 1554",
+   "year": 1554,
+   "place": "Ramsey, Essex, England",
+   "people": [
+    "reinold-marvin-ramsey",
+    "edward-marvin-great-bentley"
+   ],
+   "title": "A yeoman makes his will",
+   "text": "Reinold Marvin left each of his three young sons a house and land, and gave money to mend Ramsey bridge.",
+   "sources": [
+    "src-r19-marvin-will-1554"
+   ],
+   "artifact": "art-r19-marvin-1554",
+   "story": true
+  },
+  {
+   "id": "ev-r19-will-1558",
+   "type": "other",
+   "date": "16 Jul 1558",
+   "year": 1558,
+   "place": "Cherry Burton, Yorkshire, England",
+   "people": [
+    "robert-lowthroppe-cherry-burton",
+    "thomas-lowthropp-etton"
+   ],
+   "title": "Horses, pewter and armour",
+   "text": "Robert Lowthroppe shared out his farms and goods. Thomas got a dapple grey gelding and a coat of mail.",
+   "sources": [
+    "src-r19-lothrop-robert-will"
+   ],
+   "artifact": "art-r19-lothrop-1558",
+   "story": true
+  },
+  {
+   "id": "ev-r19-will-1615",
+   "type": "other",
+   "date": "13 Nov 1615",
+   "year": 1615,
+   "place": "Great Bentley, Essex, England",
+   "people": [
+    "edward-marvin-great-bentley",
+    "matthew-marvin"
+   ],
+   "title": "Matthew inherits the house",
+   "text": "Edward Marvin left the family house to Matthew, his youngest son, who was fifteen. Twenty years later Matthew sailed for New England.",
+   "sources": [
+    "src-r19-marvin-will-1615"
+   ],
+   "artifact": "art-r19-marvin-1615",
+   "story": true
+  }
+ ],
+ "sources": [
+  {
+   "id": "src-r19-joanne-death",
+   "title": "Death of Joanne R. Rathe Bemis",
+   "type": "index",
+   "date": "25 Oct 2008",
+   "repository": "FamilySearch",
+   "reference": "Vermont, Vital Records, 1760–2008; index entry only",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:KN3V-468",
+   "level": "index",
+   "quote": "Joanne R Rathe Bemis, born 14 November 1965, died 25 October 2008 at Williston, Chittenden County. Parents Louis P. Rathe and Suzanne Tougas; husband Michael Bemis.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r19-joanne-grave",
+   "title": "Burial of Joanne Laura Rathe Bemis",
+   "type": "index",
+   "date": "2008",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave Index; index entry only",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:4KVS-1VN2",
+   "level": "index",
+   "quote": "Joanne Laura Rathe Bemis, 14 November 1965 – 25 October 2008, New Mount Calvary Cemetery, Burlington.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r19-dylan-birth",
+   "title": "Birth of Dylan Michael Bemis",
+   "type": "index",
+   "date": "14 Dec 1992",
+   "repository": "FamilySearch",
+   "reference": "Vermont, Vital Records, 1760–2008; index entry only",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:KNMF-WQ1",
+   "level": "index",
+   "quote": "Dylan Michael Bemis, born 14 December 1992 at Burlington. Parents Michael Bemis and Joanne Rathe.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r19-dylan-grave",
+   "title": "Burial of Dylan Michael Bemis",
+   "type": "index",
+   "date": "2015",
+   "repository": "FamilySearch",
+   "reference": "Find a Grave Index; index entry only",
+   "url": "https://www.familysearch.org/ark:/61903/1:1:4KVS-1X3Z",
+   "level": "index",
+   "quote": "Dylan Michael Bemis, 1992 – 27 May 2015, New Mount Calvary Cemetery, Burlington.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r19-marvin-will-1554",
+   "title": "Will of Raynold Marven of Ramsey",
+   "type": "book",
+   "date": "22 Dec 1554",
+   "repository": "Internet Archive",
+   "reference": "W. T. R. Marvin, The English Ancestry of Reinold and Matthew Marvin, Boston 1900, pp. 78–79, printing the will in full from the original at Somerset House",
+   "url": "https://archive.org/details/englishancestryo00marv",
+   "level": "published book",
+   "quote": "“Item I gyve to Edwarde my Sonne a tenament lying in Wrabnes with ye landes therto be longyng bothe free and copye after the decesse of hys mother”",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r19-marvin-will-1615",
+   "title": "Will of Edward Marvin of Great Bentley",
+   "type": "book",
+   "date": "13 Nov 1615, proved 17 Jan 1616",
+   "repository": "Internet Archive",
+   "reference": "W. T. R. Marvin, The English Ancestry of Reinold and Matthew Marvin, Boston 1900, pp. 112–115, printing the will in full from the original at Somerset House",
+   "url": "https://archive.org/details/englishancestryo00marv",
+   "level": "published book",
+   "quote": "“Item I geve & bequethe unto Mathewe my sonne my howsse that I nowe dwelle in wth all the Landes thare unto belonging Called Edons alles Dreybrockes”",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r19-marvin-children",
+   "title": "The children of Edward Marvin",
+   "type": "book",
+   "date": "baptisms 1593–1600",
+   "repository": "Internet Archive",
+   "reference": "W. T. R. Marvin, The English Ancestry of Reinold and Matthew Marvin, Boston 1900, pp. 110–111 and 158–159, using the Great Bentley register",
+   "url": "https://archive.org/details/englishancestryo00marv",
+   "level": "published book",
+   "quote": "“Matthew, bap. at Great Bentley, 26 March, 1599/1600”. In April 1635 Matthew Marvin sailed for New England in the Increase.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r19-marvin-reinold",
+   "title": "Reinold Marvin of Ramsey",
+   "type": "book",
+   "date": "about 1514 – about 1554",
+   "repository": "Internet Archive",
+   "reference": "W. T. R. Marvin, The English Ancestry of Reinold and Matthew Marvin, Boston 1900, pp. 75–78",
+   "url": "https://archive.org/details/englishancestryo00marv",
+   "level": "published book",
+   "quote": "“Reinold married Johan —, who survived him and was made sole executrix of his Will.” He was taxed at Ramsey in 1540.",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r19-marvin-guess",
+   "title": "The author’s guess at Reinold’s father",
+   "type": "book",
+   "date": "1900",
+   "repository": "Internet Archive",
+   "reference": "W. T. R. Marvin, The English Ancestry of Reinold and Matthew Marvin, Boston 1900, pp. 30–31",
+   "url": "https://archive.org/details/englishancestryo00marv",
+   "level": "published book",
+   "quote": "“… leaving the correctness of the conjecture to be proved or disproved by future investigation”",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r19-lothrop-robert-will",
+   "title": "Will of Robert Lowthroppe of Cherry Burton",
+   "type": "book",
+   "date": "16 Jul 1558, proved at York 20 Oct 1558",
+   "repository": "Internet Archive",
+   "reference": "E. B. Huntington, A Genealogical Memoir of the Lo-Lathrop Family, Ridgefield 1884, pp. 15–17, abstract",
+   "url": "https://archive.org/details/genealogicalmemo00byuhunt",
+   "level": "published book",
+   "quote": "“To wife Ellen, during widowhood, and then to son Thomas all leases and terms of years of his two ‘fermolds’ in Burton and Rainthorpe.”",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r19-lothrop-thomas-will",
+   "title": "Will of Thomas Lowthropp of Etton",
+   "type": "book",
+   "date": "5 Oct 1606, proved 13 Jan 1607",
+   "repository": "Internet Archive",
+   "reference": "E. B. Huntington, A Genealogical Memoir of the Lo-Lathrop Family, Ridgefield 1884, pp. 17–18, abstract",
+   "url": "https://archive.org/details/genealogicalmemo00byuhunt",
+   "level": "published book",
+   "quote": "“Robert, all my freehold land in So. Dalton and Walkinton.” The book adds: “neither of the sons who were educated is named in the will.”",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r19-lothrop-etton",
+   "title": "Children of Thomas Lowthropp in the Etton register",
+   "type": "book",
+   "date": "1568–1605",
+   "repository": "Internet Archive",
+   "reference": "E. B. Huntington, A Genealogical Memoir of the Lo-Lathrop Family, Ridgefield 1884, pp. 17–19",
+   "url": "https://archive.org/details/genealogicalmemo00byuhunt",
+   "level": "published book",
+   "quote": "“John, baptized in Etton, Dec. 20, 1584, and became the pioneer and founder of the LOTHROP-LATHROP family in America.”",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r19-lothrop-ellen-will",
+   "title": "Will of Ellen Lowthroppe",
+   "type": "book",
+   "date": "1572",
+   "repository": "Internet Archive",
+   "reference": "E. B. Huntington, A Genealogical Memoir of the Lo-Lathrop Family, Ridgefield 1884, p. 15, summary",
+   "url": "https://archive.org/details/genealogicalmemo00byuhunt",
+   "level": "published book",
+   "quote": "“The names preserved to us in this will are the eldest son Thomas, and his children Robert, Elizabeth, and Isabell …”",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r19-lothrop-john-elder",
+   "title": "John Lowthroppe of Cherry Burton",
+   "type": "book",
+   "date": "1545",
+   "repository": "Internet Archive",
+   "reference": "E. B. Huntington, A Genealogical Memoir of the Lo-Lathrop Family, Ridgefield 1884, p. 15",
+   "url": "https://archive.org/details/genealogicalmemo00byuhunt",
+   "level": "published book",
+   "quote": "In the 37th year of Henry VIII “he appears on a Yorkshire subsidy roll, assessed twice as much as any other inhabitant of the parish.”",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r19-lothrop-thomas-barnstable",
+   "title": "Marriage of Thomas Lothrop and the widow Ewer",
+   "type": "book",
+   "date": "11 Dec 1639",
+   "repository": "Internet Archive",
+   "reference": "E. B. Huntington, A Genealogical Memoir of the Lo-Lathrop Family, Ridgefield 1884, p. 38, quoting his father’s own church record",
+   "url": "https://archive.org/details/genealogicalmemo00byuhunt",
+   "level": "published book",
+   "quote": "“My sonn Thomas and brother Larnett’s daughter, widow Ewer, were married in the Bay (Boston) Dec. 11, 1639.”",
+   "accessed": "2026-12-30"
+  },
+  {
+   "id": "src-r19-lothrop-web",
+   "title": "Modern web trees for John Lothrop",
+   "type": "website",
+   "date": "read 2026",
+   "repository": "WikiTree and others",
+   "reference": "Seen only as search summaries",
+   "url": "https://www.wikitree.com/wiki/Lothrop-3",
+   "level": "search summary",
+   "quote": "Summary: they agree on the 1584 baptism and on Thomas, Robert and John, but give his mother several different names.",
+   "accessed": "2026-12-30"
+  }
+ ],
+ "artifacts": [
+  {
+   "id": "art-r19-marvin-1554",
+   "file": "marvin-reinold-will-1554.jpg",
+   "title": "Reinold Marvin’s will, 1554",
+   "date": "22 Dec 1554",
+   "reference": "W. T. R. Marvin, The English Ancestry of Reinold and Matthew Marvin, Boston 1900, pp. 78–79, printing the will in full from the original at Somerset House",
+   "imageNumber": "",
+   "summary": "The opening of the will, as printed in 1900. It gives Edward the house at Wrabness.",
+   "facts": [
+    "Edward: a tenement at Wrabness",
+    "Signed “Rynalde mervyn”"
+   ],
+   "transcription": "“Item I gyve to Edwarde my Sonne a tenament lying in Wrabnes with ye landes therto be longyng bothe free and copye after the decesse of hys mother”",
+   "translation": null,
+   "people": [
+    "reinold-marvin-ramsey",
+    "johan-marvin-ramsey",
+    "edward-marvin-great-bentley"
+   ],
+   "place": "Ramsey, Essex, England",
+   "source": "src-r19-marvin-will-1554",
+   "related": []
+  },
+  {
+   "id": "art-r19-marvin-1615",
+   "file": "marvin-edward-will-1615.jpg",
+   "title": "Edward Marvin’s will, 1615",
+   "date": "13 Nov 1615",
+   "reference": "W. T. R. Marvin, The English Ancestry of Reinold and Matthew Marvin, Boston 1900, pp. 112–115, printing the will in full from the original at Somerset House",
+   "imageNumber": "",
+   "summary": "Part of the will, as printed in 1900. Reinold and Matthew, who both went to Connecticut, are named one after the other.",
+   "facts": [
+    "Reinold: the land called Moysses",
+    "Matthew: the family house"
+   ],
+   "transcription": "“Item I geve & bequethe unto Mathewe my sonne my howsse that I nowe dwelle in wth all the Landes thare unto belonging Called Edons alles Dreybrockes”",
+   "translation": null,
+   "people": [
+    "edward-marvin-great-bentley",
+    "matthew-marvin",
+    "reinold-marvin-lyme"
+   ],
+   "place": "Great Bentley, Essex, England",
+   "source": "src-r19-marvin-will-1615",
+   "related": []
+  },
+  {
+   "id": "art-r19-lothrop-1558",
+   "file": "lothrop-robert-will-1558.jpg",
+   "title": "Robert Lowthroppe’s will, 1558",
+   "date": "16 Jul 1558",
+   "reference": "E. B. Huntington, A Genealogical Memoir of the Lo-Lathrop Family, Ridgefield 1884, pp. 15–17, abstract",
+   "imageNumber": "",
+   "summary": "Part of an abstract printed in 1884. It names his wife Ellen and his children John, Thomas, Lawrence and Margaret.",
+   "facts": [
+    "Thomas: land at Walkington and a dapple grey gelding",
+    "His wife: Ellen"
+   ],
+   "transcription": "“To wife Ellen, during widowhood, and then to son Thomas all leases and terms of years of his two ‘fermolds’ in Burton and Rainthorpe.”",
+   "translation": null,
+   "people": [
+    "robert-lowthroppe-cherry-burton",
+    "ellen-lowthroppe-cherry-burton",
+    "thomas-lowthropp-etton"
+   ],
+   "place": "Cherry Burton, Yorkshire, England",
+   "source": "src-r19-lothrop-robert-will",
+   "related": []
+  },
+  {
+   "id": "art-r19-lothrop-1584",
+   "file": "lothrop-john-baptism-1584.jpg",
+   "title": "John Lothrop’s baptism, 1584",
+   "date": "20 Dec 1584",
+   "reference": "E. B. Huntington, A Genealogical Memoir of the Lo-Lathrop Family, Ridgefield 1884, pp. 17–19",
+   "imageNumber": "",
+   "summary": "The entry as reported in the 1884 Lathrop memoir.",
+   "facts": [
+    "Baptised at Etton"
+   ],
+   "transcription": "“John, baptized in Etton, Dec. 20, 1584, and became the pioneer and founder of the LOTHROP-LATHROP family in America.”",
+   "translation": null,
+   "people": [
+    "john-lothrop-minister",
+    "thomas-lowthropp-etton"
+   ],
+   "place": "Etton, Yorkshire, England",
+   "source": "src-r19-lothrop-etton",
+   "related": []
+  }
+ ],
+ "leads": [
+  {
+   "id": "lead-r19-marvin-father",
+   "child": "reinold-marvin-ramsey",
+   "role": "other",
+   "name": "John Marvin, and Roger Marvin of Ipswich",
+   "dates": "",
+   "grade": "Unresolved",
+   "claim": "The 1900 book suggests that Reinold’s father was a John, born about 1480, and that John descended from Roger Marvin, who made his will at Ipswich in 1475.",
+   "caution": "The author calls this a conjecture. Even the first name of Reinold’s father is a guess, so none of these men are in the tree.",
+   "settle": "Wills or manor court rolls at Ramsey or Harwich, 1500–1555, naming Reinold, John, Thomas and Christian as children.",
+   "sources": [
+    "src-r19-marvin-guess"
+   ]
+  },
+  {
+   "id": "lead-r19-lothrop-wives",
+   "child": "thomas-lowthropp-etton",
+   "role": "other",
+   "name": "Ellen Aston and Mary Howell",
+   "dates": "",
+   "grade": "Unresolved",
+   "claim": "Some web trees give Robert’s wife as Ellen Aston and Thomas’s second wife as Mary Howell.",
+   "caution": "No record is cited in what was seen, and the trees disagree with each other.",
+   "settle": "A marriage entry, or a will of an Aston or Howell family that names a Lowthropp.",
+   "sources": [
+    "src-r19-lothrop-web"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "name": "Ramsey, Essex, England",
+   "lat": 51.93,
+   "lon": 1.22
+  },
+  {
+   "name": "Great Bentley, Essex, England",
+   "lat": 51.85,
+   "lon": 1.06
+  },
+  {
+   "name": "Wrabness, Essex, England",
+   "lat": 51.94,
+   "lon": 1.17
+  },
+  {
+   "name": "Essex, England",
+   "lat": 51.8,
+   "lon": 0.6
+  },
+  {
+   "name": "Etton, Yorkshire, England",
+   "lat": 53.88,
+   "lon": -0.5
+  },
+  {
+   "name": "Cherry Burton, Yorkshire, England",
+   "lat": 53.86,
+   "lon": -0.49
+  },
+  {
+   "name": "Dengie, Essex, England",
+   "lat": 51.68,
+   "lon": 0.88
+  },
+  {
+   "name": "Burlington, Vermont",
+   "lat": 44.4759,
+   "lon": -73.2121
+  },
+  {
+   "name": "Williston, Vermont",
+   "lat": 44.44,
+   "lon": -73.07
+  },
+  {
+   "name": "Newport, Vermont",
+   "lat": 44.94,
+   "lon": -72.21
+  },
+  {
+   "name": "New Mount Calvary Cemetery, Burlington, Vermont",
+   "lat": 44.5,
+   "lon": -73.21
+  },
+  {
+   "name": "Norwalk, Connecticut",
+   "lat": 41.12,
+   "lon": -73.41
+  },
+  {
+   "name": "Lyme, Connecticut",
+   "lat": 41.32,
+   "lon": -72.33
+  }
+ ],
+ "openSlots": [
+  {
+   "person": "reinold-marvin-ramsey",
+   "missing": "father and mother",
+   "nextRecord": "Wills and manor rolls for Ramsey and Harwich, 1500–1555."
+  },
+  {
+   "person": "johan-marvin-ramsey",
+   "missing": "father and mother",
+   "nextRecord": "Essex wills before 1555 that name a daughter Johan Marvin."
+  },
+  {
+   "person": "margaret-marvin-great-bentley",
+   "missing": "father and mother",
+   "nextRecord": "Essex marriage registers, about 1575–1582."
+  },
+  {
+   "person": "robert-lowthroppe-cherry-burton",
+   "missing": "proof of his father, and his mother",
+   "nextRecord": "The will of John Lowthroppe, about 1545–1558, in the York probate registers."
+  },
+  {
+   "person": "ellen-lowthroppe-cherry-burton",
+   "missing": "father and mother",
+   "nextRecord": "Her will of 1572 in the York probate registers, for her sister Margaret’s married name."
+  },
+  {
+   "person": "mary-lowthropp-etton",
+   "missing": "father and mother",
+   "nextRecord": "A marriage entry for 1574–1576 at Etton or nearby."
+  }
+ ],
+ "searchLog": [
+  {
+   "question": "What are Joanne’s and Dylan’s dates?",
+   "checked": "FamilySearch: Vermont Vital Records 1760–2008 and the Find a Grave Index. Legacy.com and Find a Grave refuse automated reading.",
+   "result": "Found",
+   "detail": "All dates come from indexes. Dylan’s place of death comes from a search summary."
+  },
+  {
+   "question": "Is there a 14th generation?",
+   "checked": "Marvin (1900), pp. 5–7, 29–33, 73–80, 105–115 and 158–160; Lo-Lathrop memoir (1884), pp. 15–19 and 38; a text search of the Porter genealogy (1893) for Messing, Felsted, Robert White and Allgar",
+   "result": "Yes, on the Lothrop line",
+   "detail": "Robert and Ellen Lowthroppe, Probable. John Lowthroppe is a Possible 15th. The Marvin line reaches the 13th."
+  },
+  {
+   "question": "Who were the parents of John Porter of Windsor’s wife?",
+   "checked": "Descendants of John Porter of Windsor (1893), text search for Messing, Felsted, Anna White, Rose White, Robert White and Allgar",
+   "result": "Not found in that book",
+   "detail": "The White family books have not been read."
+  }
+ ]
+}
