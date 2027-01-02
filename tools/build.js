@@ -44,6 +44,12 @@ D.artifacts.forEach(a=>a.related=(a.related||[]).filter(r=>artIds.has(r)));
 D.events.forEach(e=>{per(e.people,e.id);src(e.sources,e.id);need((e.sources||[]).length,e.id+': event has no source');if(e.artifact&&!artIds.has(e.artifact)){warn.push(`${e.id}: artifact ${e.artifact} missing`);e.artifact=null}});
 D.leads.forEach(l=>{per([l.child],l.id);src(l.sources,l.id)});
 D.openSlots.forEach(o=>per([o.person],'openSlot'));
+// notable tab: research/notable.json, written by tools/notable.js
+const nb=path.join(root,'research/notable.json');D.notable={cousins:[],voyages:[],leaders:[]};
+if(fs.existsSync(nb)){const j=JSON.parse(fs.readFileSync(nb,'utf8'));for(const s of j.sources)D.sources[s.id]??=Object.fromEntries(Object.entries(s).filter(([k])=>k!=='id'));
+  for(const k of ['cousins','voyages','leaders'])D.notable[k]=j[k];
+  for(const c of j.cousins){per([c.person||c.via],'notable '+(c.name||c.person));if(!c.person){src(c.sources,'notable '+c.name);need((c.sources||[]).length,`notable ${c.name}: no source`);need(!!c.line!==!!c.steps,`notable ${c.name}: needs a line or a number of steps`)}}
+  for(const x of [...j.voyages.flatMap(v=>v.people),...j.leaders]){per([x.person],'notable');src(x.sources,'notable '+x.person);need(x.sources.length,`notable ${x.person}: no source`);need(!isL(x.person),`notable ${x.person}: living`)}}
 // implied events
 const has=(t,id)=>D.events.some(e=>e.type===t&&e.people.includes(id));
 const verb={birth:'Birth',death:'Death',burial:'Burial'};

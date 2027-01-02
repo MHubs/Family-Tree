@@ -35,7 +35,7 @@ const thumb=(a,cls='')=>`<button class="thumb ${cls}" data-a="${esc(a.id)}" titl
 const ICON={x:'<svg viewBox="0 0 16 16"><path d="m4 4 8 8M12 4l-8 8"/></svg>',minus:'<svg viewBox="0 0 16 16"><path d="M3.5 8h9"/></svg>',plus:'<svg viewBox="0 0 16 16"><path d="M3.5 8h9M8 3.5v9"/></svg>',full:'<svg viewBox="0 0 16 16"><path d="M3 6V3h3M10 3h3v3M13 10v3h-3M6 13H3v-3"/></svg>',info:'<svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="5.5"/><path d="M8 7.3v3.4M8 5.2v.1"/></svg>',l:'<svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5"/></svg>',r:'<svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg>'};
 /* routing: #/view[/item][?p=person] */
 const S={view:'tree',item:null,p:null};
-function parseHash(){const m=location.hash.match(/^#\/(\w+)(?:\/([^?]+))?(?:\?p=(.+))?$/);S.view=m&&['tree','artifacts','timeline','places','summary'].includes(m[1])?m[1]:'tree';S.item=m&&m[2]?decodeURIComponent(m[2]):null;S.p=m&&m[3]&&P[decodeURIComponent(m[3])]?decodeURIComponent(m[3]):null}
+function parseHash(){const m=location.hash.match(/^#\/(\w+)(?:\/([^?]+))?(?:\?p=(.+))?$/);S.view=m&&['tree','artifacts','timeline','places','notable','stats','summary'].includes(m[1])?m[1]:'tree';S.item=m&&m[2]?decodeURIComponent(m[2]):null;S.p=m&&m[3]&&P[decodeURIComponent(m[3])]?decodeURIComponent(m[3]):null}
 function go(o){const n={...S,...o};location.hash=`#/${n.view}${n.item?'/'+encodeURIComponent(n.item):''}${n.p?'?p='+encodeURIComponent(n.p):''}`}
 /* popover */
 let popEl;function closePop(){popEl?.remove();popEl=null}

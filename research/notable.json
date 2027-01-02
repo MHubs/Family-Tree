@@ -1,0 +1,914 @@
+{
+ "sources": [
+  {
+   "id": "src-n-mayflowerhistory",
+   "title": "Famous Descendants",
+   "repository": "MayflowerHistory.com",
+   "url": "https://mayflowerhistory.com/famous-descendants",
+   "date": "read 1 January 2027",
+   "level": "web page",
+   "quote": "Prints each line of descent, name by name, from the famous person to the passenger."
+  },
+  {
+   "id": "src-n-roberts-lathrop",
+   "title": "Notable Descendants of Rev. John Lathrop, by Gary Boyd Roberts",
+   "repository": "American Ancestors (New England Historic Genealogical Society)",
+   "url": "https://www.americanancestors.org/gary-boyd-roberts/barnstable",
+   "date": "read 1 January 2027",
+   "level": "web page",
+   "quote": "Prints each descent couple by couple, and cites the family genealogies behind it."
+  },
+  {
+   "id": "src-n-lathrop-memoir",
+   "title": "Genealogical Memoir of the Lo-Lathrop Family, by E. B. Huntington",
+   "repository": "Internet Archive",
+   "url": "https://archive.org/details/genealogicalmemo00byuhunt",
+   "date": "1884",
+   "reference": "No. 316, Hope Lathrop",
+   "level": "machine-read text",
+   "quote": "“married, May 3, 1760, Hannah Hubbard, of Tolland.”"
+  },
+  {
+   "id": "src-n-obama-bush",
+   "title": "Obama related to Pitt, Clinton to Jolie",
+   "repository": "CBS News and Associated Press",
+   "url": "https://www.cbsnews.com/news/obama-related-to-pitt-clinton-to-jolie/",
+   "date": "March 2008",
+   "level": "web page",
+   "quote": "Reports the New England Historic Genealogical Society’s finding that the two men are tenth cousins once removed through Samuel Hinckley."
+  },
+  {
+   "id": "src-n-capecod",
+   "title": "Kissin’ Cousins on Both Sides of the Aisle",
+   "repository": "Sand In My Shoes, a Cape Cod genealogy blog",
+   "url": "https://www.sandinmyshoescapecod.com/2015/03/kissin-cousins-on-both-sides-of-aisle.html",
+   "date": "11 March 2015",
+   "level": "web page",
+   "quote": "Summary: makes Samuel Hinckley the tenth great-grandfather of Barack Obama."
+  },
+  {
+   "id": "src-n-perche",
+   "title": "Zacharie Cloutier and his well-known descendants",
+   "repository": "Perche-Québec",
+   "url": "https://www.perche-quebec.com/perche/individus/cloutier-zacharie-en.htm",
+   "date": "read 1 January 2027",
+   "level": "web page",
+   "quote": "Links a family chart for each person. The number of generations comes from those links."
+  },
+  {
+   "id": "src-n-cloutier-cousins",
+   "title": "Cloutier Cousins: notable descendants of Zacharie and Xainte",
+   "repository": "cloutiercousins.wordpress.com",
+   "url": "https://cloutiercousins.wordpress.com/",
+   "date": "read 1 January 2027",
+   "level": "web page",
+   "quote": "Summary: lists the same people, and separately lists claims it considers unproven or disproven."
+  },
+  {
+   "id": "src-n-inca-land",
+   "title": "Inca Land, by Hiram Bingham",
+   "repository": "Project Gutenberg",
+   "url": "https://www.gutenberg.org/files/10772/10772-h/10772-h.htm",
+   "date": "1922",
+   "level": "web search extract",
+   "quote": "Names “Professor Harry Ward Foote” among his companions in 1911."
+  }
+ ],
+ "cousins": [
+  {
+   "group": "presidents",
+   "person": "ulysses-s-grant",
+   "role": "18th President; Union general"
+  },
+  {
+   "group": "presidents",
+   "person": "franklin-d-roosevelt",
+   "role": "32nd President"
+  },
+  {
+   "group": "presidents",
+   "name": "John Adams",
+   "role": "2nd President",
+   "via": "john-alden-mayflower",
+   "line": [
+    "John Adams Sr.",
+    "Hannah Bass",
+    "Ruth Alden"
+   ],
+   "sources": [
+    "src-n-mayflowerhistory"
+   ]
+  },
+  {
+   "group": "presidents",
+   "name": "John Quincy Adams",
+   "role": "6th President",
+   "via": "john-alden-mayflower",
+   "line": [
+    "John Adams",
+    "John Adams Sr.",
+    "Hannah Bass",
+    "Ruth Alden"
+   ],
+   "sources": [
+    "src-n-mayflowerhistory"
+   ]
+  },
+  {
+   "group": "presidents",
+   "name": "George W. Bush",
+   "role": "43rd President",
+   "via": "samuel-hinckley",
+   "steps": 11,
+   "sources": [
+    "src-n-obama-bush",
+    "src-n-capecod"
+   ],
+   "note": "The report gives the cousinship between the two presidents. The number of generations is worked out from it, so the degree could be off by one. His father, George H. W. Bush, would be one step nearer."
+  },
+  {
+   "group": "presidents",
+   "name": "Barack Obama",
+   "role": "44th President",
+   "via": "samuel-hinckley",
+   "steps": 12,
+   "sources": [
+    "src-n-obama-bush",
+    "src-n-capecod"
+   ],
+   "note": "The generations between him and Samuel Hinckley are not printed in the sources read."
+  },
+  {
+   "group": "culture",
+   "name": "Julia Child",
+   "role": "Chef and television personality",
+   "via": "isaac-hubbard-1701",
+   "line": [
+    "John McWilliams Jr.",
+    "Clara Dana",
+    "William Granville Dana",
+    "Hannah Lathrop",
+    "Hannah Hubbard"
+   ],
+   "sources": [
+    "src-n-roberts-lathrop",
+    "src-n-lathrop-memoir",
+    "src-r14-isaac-will"
+   ],
+   "note": "A Hubbard cousin. Captain Isaac Hubbard’s will names his daughter Hannah Lathrop, and the Lathrop genealogy gives her marriage to Hope Lathrop in 1760."
+  },
+  {
+   "group": "culture",
+   "name": "Laura Ingalls Wilder",
+   "role": "Author of the Little House books",
+   "via": "mercy-warren-1658",
+   "line": [
+    "Charles Ingalls",
+    "Lansford Ingalls",
+    "Margaret Delano",
+    "Jonathan Delano",
+    "Jabez Delano",
+    "Jonathan Delano Jr."
+   ],
+   "sources": [
+    "src-n-mayflowerhistory"
+   ],
+   "note": "Some genealogies leave out Jabez, which would make the cousinship one step nearer."
+  },
+  {
+   "group": "culture",
+   "name": "Henry Wadsworth Longfellow",
+   "role": "Poet, who wrote “The Courtship of Miles Standish” about John and Priscilla Alden",
+   "via": "elizabeth-alden",
+   "line": [
+    "Zilpha Wadsworth",
+    "Peleg Wadsworth",
+    "Mercy Wiswall",
+    "Priscilla Pabodie"
+   ],
+   "sources": [
+    "src-n-mayflowerhistory"
+   ]
+  },
+  {
+   "group": "culture",
+   "name": "William Cullen Bryant",
+   "role": "Poet and newspaper editor",
+   "via": "john-alden-mayflower",
+   "line": [
+    "Sarah Snell",
+    "Ebenezer Snell",
+    "Zachariah Snell",
+    "Anna Alden",
+    "Jonathan Alden"
+   ],
+   "sources": [
+    "src-n-mayflowerhistory"
+   ]
+  },
+  {
+   "group": "culture",
+   "name": "Frederick Law Olmsted",
+   "role": "Landscape architect of Central Park",
+   "via": "john-lothrop-minister",
+   "line": [
+    "Charlotte Law Hull",
+    "Abigail Anne Doolittle",
+    "Amos Doolittle",
+    "Tamar Thompson",
+    "Joseph Thompson Jr.",
+    "Elizabeth Lathrop",
+    "Samuel Lathrop"
+   ],
+   "sources": [
+    "src-n-roberts-lathrop"
+   ]
+  },
+  {
+   "group": "culture",
+   "name": "Louis Comfort Tiffany",
+   "role": "Artist in stained glass",
+   "via": "john-lothrop-minister",
+   "line": [
+    "Harriet Olivia Avery Young",
+    "Anna Burnett",
+    "Sarah Avery",
+    "Anna Cushman",
+    "Susanna Shurtleff",
+    "Susanna Lathrop",
+    "Barnabas Lathrop"
+   ],
+   "sources": [
+    "src-n-roberts-lathrop"
+   ]
+  },
+  {
+   "group": "culture",
+   "name": "Jack Kerouac",
+   "role": "Author of On the Road",
+   "via": "zacharie-cloutier",
+   "steps": 10,
+   "sources": [
+    "src-n-perche",
+    "src-n-cloutier-cousins"
+   ]
+  },
+  {
+   "group": "screen",
+   "name": "Marilyn Monroe",
+   "role": "Actor",
+   "via": "elizabeth-alden",
+   "line": [
+    "Charles Stanley Gifford",
+    "Frederick Gifford",
+    "Charles Gifford",
+    "Lydia Tompkins",
+    "Uriah Tompkins",
+    "Micah Tompkins",
+    "Sarah Coe",
+    "Sarah Pabodie"
+   ],
+   "sources": [
+    "src-n-mayflowerhistory"
+   ],
+   "note": "This line runs through Charles Stanley Gifford as her father."
+  },
+  {
+   "group": "screen",
+   "name": "Orson Welles",
+   "role": "Actor and film director",
+   "via": "elizabeth-alden",
+   "line": [
+    "Richard Welles",
+    "Mary Head",
+    "Orson Head",
+    "Jonathan Head",
+    "Ruth Little",
+    "Fobes Little",
+    "Constant Fobes",
+    "Martha Pabodie"
+   ],
+   "sources": [
+    "src-n-mayflowerhistory"
+   ]
+  },
+  {
+   "group": "screen",
+   "name": "Dick Van Dyke",
+   "role": "Actor and comedian",
+   "via": "john-soule-duxbury",
+   "line": [
+    "Hazel McCord",
+    "Charles C. McCord",
+    "Susan Child",
+    "David Lorenzo Child",
+    "Susannah Tinkham",
+    "Isaiah Tinkham",
+    "Sarah Soule",
+    "Zachariah Soule",
+    "Benjamin Soule"
+   ],
+   "sources": [
+    "src-n-mayflowerhistory"
+   ]
+  },
+  {
+   "group": "screen",
+   "name": "Richard Gere",
+   "role": "Actor",
+   "via": "john-soule-duxbury",
+   "line": [
+    "Homer Gere",
+    "Albert Gere",
+    "George Gere",
+    "Sarah Tewksbury",
+    "Lucina Fuller",
+    "Consider Fuller",
+    "Archippus Fuller",
+    "Sarah Wright",
+    "Sarah Soule"
+   ],
+   "sources": [
+    "src-n-mayflowerhistory"
+   ]
+  },
+  {
+   "group": "screen",
+   "name": "Céline Dion",
+   "role": "Singer",
+   "via": "zacharie-cloutier",
+   "steps": 11,
+   "sources": [
+    "src-n-perche",
+    "src-n-cloutier-cousins"
+   ]
+  },
+  {
+   "group": "screen",
+   "name": "Madonna",
+   "role": "Singer",
+   "via": "zacharie-cloutier",
+   "steps": 10,
+   "sources": [
+    "src-n-perche",
+    "src-n-cloutier-cousins"
+   ]
+  },
+  {
+   "group": "screen",
+   "name": "Angelina Jolie",
+   "role": "Actor",
+   "via": "zacharie-cloutier",
+   "steps": 13,
+   "sources": [
+    "src-n-perche",
+    "src-n-cloutier-cousins"
+   ]
+  },
+  {
+   "group": "screen",
+   "name": "Ryan Gosling",
+   "role": "Actor",
+   "via": "zacharie-cloutier",
+   "steps": 13,
+   "sources": [
+    "src-n-perche",
+    "src-n-cloutier-cousins"
+   ]
+  },
+  {
+   "group": "screen",
+   "name": "Jim Carrey",
+   "role": "Actor and comedian",
+   "via": "zacharie-cloutier",
+   "steps": 11,
+   "sources": [
+    "src-n-perche",
+    "src-n-cloutier-cousins"
+   ]
+  },
+  {
+   "group": "screen",
+   "name": "Justin Bieber",
+   "role": "Singer",
+   "via": "zacharie-cloutier",
+   "steps": 13,
+   "sources": [
+    "src-n-perche",
+    "src-n-cloutier-cousins"
+   ]
+  },
+  {
+   "group": "public",
+   "name": "Alan Shepard",
+   "role": "Astronaut, the first American in space",
+   "via": "mercy-warren-1658",
+   "line": [
+    "Alan B. Shepard Sr.",
+    "Frederick Shepard",
+    "Rosina Johnson",
+    "Abner Johnson",
+    "Anna Delano",
+    "Silvanus Delano",
+    "Jonathan Delano Jr."
+   ],
+   "sources": [
+    "src-n-mayflowerhistory"
+   ],
+   "note": "Another published chart differs in the middle generations."
+  },
+  {
+   "group": "public",
+   "name": "Amelia Earhart",
+   "role": "Aviator",
+   "via": "richard-warren-mayflower",
+   "line": [
+    "Amy Otis",
+    "Alfred Otis",
+    "Isaac Otis",
+    "Ephraim Otis",
+    "Ephraim Otis",
+    "Ephraim Otis",
+    "Mercy Little",
+    "Ephraim Little",
+    "Anna Warren"
+   ],
+   "sources": [
+    "src-n-mayflowerhistory"
+   ]
+  },
+  {
+   "group": "public",
+   "name": "J. P. Morgan Jr.",
+   "role": "Banker",
+   "via": "john-hinckley-1644",
+   "line": [
+    "Frances Louise Tracy",
+    "Charles Tracy",
+    "William Gedney Tracy",
+    "Jared Tracy",
+    "Anne Hinckley",
+    "Gershom Hinckley"
+   ],
+   "sources": [
+    "src-n-roberts-lathrop"
+   ],
+   "note": "Descends from John Hinckley and Bethia Lothrop, who are also in the direct line."
+  },
+  {
+   "group": "public",
+   "name": "Benedict Arnold",
+   "role": "Revolutionary War general who changed sides",
+   "via": "john-lothrop-minister",
+   "line": [
+    "Hannah Waterman",
+    "Elizabeth Lathrop",
+    "Samuel Lathrop Jr.",
+    "Samuel Lathrop"
+   ],
+   "sources": [
+    "src-n-roberts-lathrop"
+   ]
+  },
+  {
+   "group": "public",
+   "name": "Thomas E. Dewey",
+   "role": "Governor of New York; candidate for President in 1944 and 1948",
+   "via": "john-lothrop-minister",
+   "line": [
+    "George Martin Dewey Jr.",
+    "Emma Bingham",
+    "Lemuel Bingham",
+    "Hannah Lord",
+    "Mary Nevins",
+    "Mary Lathrop",
+    "Simon Lathrop",
+    "Samuel Lathrop Jr.",
+    "Samuel Lathrop"
+   ],
+   "sources": [
+    "src-n-roberts-lathrop"
+   ]
+  },
+  {
+   "group": "public",
+   "name": "John Foster Dulles and Allen Dulles",
+   "role": "Brothers: Secretary of State, and director of the CIA",
+   "via": "john-lothrop-minister",
+   "line": [
+    "Allen Macy Dulles",
+    "Harriet Lathrop Winslow",
+    "Harriet Wadsworth Lathrop",
+    "Charles Lathrop",
+    "Azariah Lathrop",
+    "Nathaniel Lathrop",
+    "Samuel Lathrop Jr.",
+    "Samuel Lathrop"
+   ],
+   "sources": [
+    "src-n-roberts-lathrop"
+   ]
+  },
+  {
+   "group": "public",
+   "name": "George F. Kennan",
+   "role": "Diplomat",
+   "via": "john-lothrop-minister",
+   "line": [
+    "Kossuth Kent Kennan",
+    "Thomas Lathrop Kennan",
+    "George Kennan",
+    "Sarah Lathrop",
+    "Denison Lathrop",
+    "Elisha Lathrop",
+    "Samuel Lathrop",
+    "Israel Lathrop",
+    "Samuel Lathrop"
+   ],
+   "sources": [
+    "src-n-roberts-lathrop"
+   ]
+  },
+  {
+   "group": "public",
+   "name": "Melville W. Fuller",
+   "role": "Chief Justice of the United States",
+   "via": "john-lothrop-minister",
+   "line": [
+    "Frederick Augustus Fuller",
+    "Henry Weld Fuller",
+    "Caleb Fuller",
+    "Young Fuller",
+    "Matthew Fuller",
+    "Samuel Fuller Jr.",
+    "Jane Lathrop"
+   ],
+   "sources": [
+    "src-n-roberts-lathrop"
+   ]
+  },
+  {
+   "group": "public",
+   "name": "C. W. Post",
+   "role": "Breakfast cereal maker",
+   "via": "john-lothrop-minister",
+   "line": [
+    "Caroline Cushman Lathrop",
+    "Erastus Lathrop",
+    "Azel Lathrop",
+    "John Lathrop",
+    "Israel Lathrop",
+    "Samuel Lathrop"
+   ],
+   "sources": [
+    "src-n-roberts-lathrop"
+   ]
+  },
+  {
+   "group": "public",
+   "name": "George Romney",
+   "role": "Governor of Michigan",
+   "via": "john-lothrop-minister",
+   "line": [
+    "Anne Amelia Pratt",
+    "Helaman Pratt",
+    "Parley Parker Pratt",
+    "Jared Pratt",
+    "Obadiah Pratt",
+    "Christopher Pratt",
+    "Hannah Hough",
+    "Anne Lathrop",
+    "Samuel Lathrop"
+   ],
+   "sources": [
+    "src-n-roberts-lathrop"
+   ]
+  },
+  {
+   "group": "public",
+   "name": "Sarah Palin",
+   "role": "Governor of Alaska; candidate for Vice President in 2008",
+   "via": "richard-warren-mayflower",
+   "line": [
+    "Sarah Sheeran",
+    "Helen Gower",
+    "James Gower",
+    "Arthur Gower",
+    "Cornelius Gower",
+    "Susan Norton",
+    "Lydia Claghorn",
+    "Susannah Gibbs",
+    "Abigail Smith",
+    "Abigail Skiffe",
+    "Lydia Snow",
+    "Abigail Warren"
+   ],
+   "sources": [
+    "src-n-mayflowerhistory"
+   ]
+  },
+  {
+   "group": "public",
+   "name": "Dan Quayle",
+   "role": "44th Vice President",
+   "via": "john-alden-mayflower",
+   "line": [
+    "James Quayle",
+    "Marie Cline",
+    "Delia Burras",
+    "Oscar Burras",
+    "Sally Standish",
+    "Peleg Standish",
+    "Zachariah Standish",
+    "Zachariah Standish",
+    "Ebenezer Standish",
+    "Sarah Alden"
+   ],
+   "sources": [
+    "src-n-mayflowerhistory"
+   ]
+  },
+  {
+   "group": "public",
+   "name": "Justin Trudeau",
+   "role": "Prime Minister of Canada, 2015–2025",
+   "via": "zacharie-cloutier",
+   "steps": 11,
+   "sources": [
+    "src-n-perche",
+    "src-n-cloutier-cousins"
+   ]
+  },
+  {
+   "group": "public",
+   "name": "Queen Camilla",
+   "role": "Queen of the United Kingdom",
+   "via": "zacharie-cloutier",
+   "steps": 12,
+   "sources": [
+    "src-n-perche",
+    "src-n-cloutier-cousins"
+   ]
+  }
+ ],
+ "voyages": [
+  {
+   "name": "Mayflower",
+   "year": "1620",
+   "to": "Plymouth",
+   "people": [
+    {
+     "person": "richard-warren-mayflower",
+     "text": "His wife and children followed later.",
+     "sources": [
+      "src-r4-bradford-list"
+     ]
+    },
+    {
+     "person": "john-alden-mayflower",
+     "text": "Hired as the ship’s cooper.",
+     "sources": [
+      "src-r20-bradford-mullins"
+     ]
+    },
+    {
+     "person": "priscilla-mullins",
+     "text": "The only one of her family on board to survive the first winter.",
+     "sources": [
+      "src-r20-bradford-mullins"
+     ]
+    },
+    {
+     "person": "william-mullins-mayflower",
+     "text": "Died in the first winter.",
+     "sources": [
+      "src-r20-bradford-mullins"
+     ]
+    },
+    {
+     "person": "george-soule-mayflower",
+     "text": "Came as a servant of Edward Winslow.",
+     "sources": [
+      "src-r20-bradford-soule"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Handmaid",
+   "year": "1630",
+   "to": "Plymouth",
+   "people": [
+    {
+     "person": "samuel-eddy-plymouth",
+     "text": "Left London in August and landed in October.",
+     "sources": [
+      "src-r20-eddy-samuel"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Lyon",
+   "year": "1632",
+   "to": "New England",
+   "people": [
+    {
+     "person": "john-coggeshall-president",
+     "text": "Came with his wife and three children.",
+     "sources": [
+      "src-r20-ne-genealogyofantho00anth0-68"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Increase",
+   "year": "1635",
+   "to": "New England",
+   "people": [
+    {
+     "person": "matthew-marvin",
+     "text": "Came with his wife and five children.",
+     "sources": [
+      "src-r19-marvin-children"
+     ]
+    },
+    {
+     "person": "thomas-josselyn-settler",
+     "text": "An ancestor on the Bemis side. Matthew Marvin is on the Hubbard side.",
+     "sources": [
+      "src-r20-josselyn-thomas"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Hercules",
+   "year": "1635",
+   "to": "Plymouth Colony",
+   "people": [
+    {
+     "person": "samuel-hinckley",
+     "text": "Came from Tenterden in Kent.",
+     "sources": [
+      "src-r5-otis"
+     ]
+    },
+    {
+     "person": "sarah-unknown-hinckley",
+     "text": "Came with her husband.",
+     "sources": [
+      "src-r5-otis"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Susan and Ellen",
+   "year": "1635",
+   "to": "Massachusetts",
+   "people": [
+    {
+     "person": "thomas-parker-deacon-reading",
+     "text": "Settled at Lynn, then Reading.",
+     "sources": [
+      "src-r20-ne-genealogicalhist1639eato-137"
+     ]
+    },
+    {
+     "person": "percival-green-cambridge",
+     "text": "Settled at Cambridge.",
+     "sources": [
+      "src-r20-ne-historyofcambrid00paig-604"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Yale Peruvian Expedition",
+   "year": "1911",
+   "to": "Machu Picchu",
+   "expedition": true,
+   "people": [
+    {
+     "person": "harry-ward-foote-1875",
+     "text": "Went as naturalist on the 1911 expedition on which Hiram Bingham reached Machu Picchu.",
+     "sources": [
+      "src-r7-foote",
+      "src-n-inca-land"
+     ]
+    }
+   ]
+  }
+ ],
+ "leaders": [
+  {
+   "person": "john-coggeshall-president",
+   "text": "First president of the Rhode Island colony. He died in office.",
+   "sources": [
+    "src-r20-ne-genealogyofantho00anth0-68"
+   ]
+  },
+  {
+   "person": "william-freeborn-of-portsmouth",
+   "text": "Signed the Portsmouth Compact, which founded the first town on Aquidneck Island.",
+   "sources": [
+    "src-r13-compact"
+   ]
+  },
+  {
+   "person": "john-lothrop-minister",
+   "text": "Led an independent church in London, was jailed for it, and brought his people to found Barnstable.",
+   "sources": [
+    "src-r5-otis"
+   ]
+  },
+  {
+   "person": "george-hubbard-of-guilford",
+   "text": "Sat in the Connecticut General Court and was among the founders of Milford.",
+   "sources": [
+    "src-r13-stiles",
+    "src-r13-milford"
+   ]
+  },
+  {
+   "person": "john-bishop-guilford",
+   "text": "Signed the covenant that founded Guilford, Connecticut.",
+   "sources": [
+    "src-r14-guilford-covenant"
+   ]
+  },
+  {
+   "person": "john-warham-rev",
+   "text": "Minister of Windsor, Connecticut, in its early years.",
+   "sources": [
+    "src-r20-ne-historyofdescend21dwig-630"
+   ]
+  },
+  {
+   "person": "matthew-marvin",
+   "text": "A first settler of Norwalk, Connecticut.",
+   "sources": [
+    "src-r13-norwalk"
+   ]
+  },
+  {
+   "person": "john-hubbard-of-hadley",
+   "text": "One of four ancestors who agreed to found Hadley, Massachusetts.",
+   "sources": [
+    "src-r13-hadley"
+   ]
+  },
+  {
+   "person": "stephen-steele-1696",
+   "text": "First minister of Tolland, Connecticut.",
+   "sources": [
+    "src-hub-waldo"
+   ]
+  },
+  {
+   "person": "edmund-bemis-captain",
+   "text": "Marched as a lieutenant on the alarm of 19 April 1775.",
+   "sources": [
+    "src-r12-mass-soldiers"
+   ]
+  },
+  {
+   "person": "isaac-hall-1740",
+   "text": "Captain of the Medford minutemen, generally taken to be the man Paul Revere woke on his ride.",
+   "sources": [
+    "src-r3-revere",
+    "src-r3-cutter-gen"
+   ]
+  },
+  {
+   "person": "george-hubbard-1739",
+   "text": "Ensign in a battalion raised to reinforce Washington at New York in 1776.",
+   "sources": [
+    "src-hub-rosc"
+   ]
+  },
+  {
+   "person": "jonathan-hatch-hubbard-1768",
+   "text": "Judge and congressman for Vermont.",
+   "sources": [
+    "src-r8-day-jonathan"
+   ]
+  },
+  {
+   "person": "ruth-weaver-hubbard-1897",
+   "text": "Led Philadelphia’s visiting nurses for 25 years and was president of the national public health nurses’ association.",
+   "sources": [
+    "src-hub-freeman-1955"
+   ]
+  },
+  {
+   "person": "mary-foote-painter",
+   "text": "Portrait painter. Her papers are at Yale.",
+   "sources": [
+    "src-r18-mary-foote-papers"
+   ]
+  }
+ ]
+}
